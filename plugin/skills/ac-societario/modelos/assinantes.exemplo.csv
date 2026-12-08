@@ -1,0 +1,7 @@
+# Modelo da lista de assinantes aprovada pela contadora (SOC-12, SOC-13, SOC-15, SOC-17): uma linha por assinante.
+# Exemplo fictício. papel: socio, contador ou advogado. documento: o que a pessoa assina (contrato, distrato, alteração).
+# forma_assinatura: certificado A1 ou A3, gov.br prata ou ouro (com verificação em duas etapas) ou certificado em nuvem.
+# contato: por onde o escritório manda o link. Nunca escreva senha, código, PIN de token ou certificado aqui.
+nome;cpf;papel;documento;forma_assinatura;contato
+Ana Fictícia Teste;000.000.001-00;socio;contrato social;gov.br ouro;WhatsApp (41) 90000-0001
+Bruno Fictício Exemplo;000.000.002-00;socio;contrato social;certificado A3;e-mail bruno@exemplo.invalid

@@ -1,0 +1,6 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-25: planilha de controle de créditos de salário-maternidade e salário-família.
+# tipo: maternidade ou familia; valores em reais; compensado: o que já foi abatido na DCTFWeb ou na GFIP.
+competencia;tipo;segurada;pis;inicio_afastamento;fim_afastamento;remuneracao;valor_pago;compensado
+2026-08;maternidade;Funcionária Fictícia Um;000.00000.00-0;01/08/2026;28/11/2026;3200,00;3200,00;1800,00
+2026-09;maternidade;Funcionária Fictícia Um;000.00000.00-0;01/08/2026;28/11/2026;3200,00;3200,00;3200,00

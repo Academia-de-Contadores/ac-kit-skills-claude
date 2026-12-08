@@ -1,0 +1,88 @@
+{
+  "versao_cadastro": 1,
+  "id": "mei-ficticia",
+  "razao_social": "Maria Fictícia Serviços de Beleza",
+  "nome_fantasia": "Salão Fictício",
+  "cnpj": "33.444.555/0001-00",
+  "natureza_juridica": "MEI",
+  "regime": "mei",
+  "municipio": "Curitiba",
+  "uf": "PR",
+  "codigo_ibge": "4106902",
+  "inscricao_municipal": null,
+  "inscricao_estadual": null,
+  "cnaes": [
+    {
+      "codigo": "9602-5/01",
+      "descricao": "Cabeleireiros, manicure e pedicure",
+      "principal": true
+    }
+  ],
+  "perfil": {
+    "presta_servico": true,
+    "comercio": false,
+    "industria": false,
+    "contribuinte_icms": false,
+    "contribuinte_ipi": false,
+    "emite_nfse": true,
+    "emite_nfe": false,
+    "emite_nfce": false,
+    "emite_cte": false,
+    "retem_tributos": false,
+    "sofre_retencao": false,
+    "fator_r": false,
+    "anexo_iv": false,
+    "tem_funcionarios": false,
+    "tem_estagiario": false,
+    "tem_pro_labore": false,
+    "distribui_lucros": false,
+    "tem_filial": false,
+    "importa": false,
+    "exporta": false,
+    "tem_parcelamento": false,
+    "folha_no_dominio": false,
+    "contabil_no_dominio": false,
+    "cliente_bpo": false,
+    "procuracao_ecac": false,
+    "certificado_no_escritorio": false
+  },
+  "servicos": [
+    {
+      "descricao": "Serviços de cabeleireiro",
+      "item_lc116": "6.01",
+      "codigo_tributacao_nacional": "060101",
+      "nbs": "1.2601.10.00"
+    }
+  ],
+  "socios": [
+    {
+      "nome": "Maria Fictícia",
+      "cpf": "444.555.666-00",
+      "participacao": 100,
+      "administrador": true,
+      "pro_labore": 0
+    }
+  ],
+  "funcionarios": [],
+  "sistemas": {
+    "emissor_nfse": "Emissor Nacional (MEI)"
+  },
+  "acessos": {
+    "gov_br": "a cliente faz o login quando preciso",
+    "certificado": "não tem"
+  },
+  "contato": {
+    "nome": "Maria Fictícia",
+    "canal": "whatsapp",
+    "melhor_horario": "noite"
+  },
+  "honorarios": {
+    "mensal": 120.0,
+    "vencimento_dia": 15,
+    "forma": "pix"
+  },
+  "observacoes": [
+    "cliente fictícia para testes; nenhum dado é real",
+    "códigos da nota a conferir pela contadora"
+  ]
+}

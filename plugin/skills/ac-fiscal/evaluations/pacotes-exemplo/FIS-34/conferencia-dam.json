@@ -1,0 +1,13 @@
+{
+  "competencia": "2026-11",
+  "regime": "simples",
+  "notas": [],
+  "pendencias": [
+    "cliente do regime simples: o ISS vai no DAS (LC 123/2006, art. 13, VIII; MEI no DAS-MEI, art. 18-A): não emitir DAM NFS-e à parte"
+  ],
+  "avisos": [],
+  "iss_dam": "0.00",
+  "iss_retido_tomador": "0.00",
+  "valor_dam": null,
+  "situacao": "nao_emitir"
+}

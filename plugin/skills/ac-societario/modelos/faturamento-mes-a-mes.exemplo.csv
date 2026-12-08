@@ -1,0 +1,5 @@
+# Modelo do faturamento do ano, mês a mês (SOC-22 e SOC-27): uma linha por mês, com a fonte do número.
+# Exemplo fictício. faturamento em reais (ex.: 4000,00). fonte: extrato, notas emitidas ou relatório do cliente.
+mes;faturamento;fonte
+2026-01;4000,00;extrato da conta PJ
+2026-02;4800,00;extrato da conta PJ

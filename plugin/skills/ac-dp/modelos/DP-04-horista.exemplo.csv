@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-04: horista. salario_hora em reais; horas do mês; dias úteis e domingos e feriados do mês (para o DSR).
+nome;salario_hora;horas_mes;dias_uteis;domingos_feriados
+José Fictício Horista;5,50;150;27;4

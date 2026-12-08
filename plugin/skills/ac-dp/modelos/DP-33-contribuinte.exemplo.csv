@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-33: dados do sócio contribuinte quando não houver o PDF do Meu INSS (o PDF é o caminho do POP).
+nome;cpf;nascimento;rg;rg_orgao;rg_emissao;cep;numero;sexo;estado_civil;grau_instrucao;mae;pai;pro_labore
+Sócia Fictícia A;111.222.333-00;12/09/1985;0.000.000-0;SESP;15/05/2005;80000-000;200;feminino;casada;superior completo;Mãe Fictícia A;Pai Fictício A;4500,00

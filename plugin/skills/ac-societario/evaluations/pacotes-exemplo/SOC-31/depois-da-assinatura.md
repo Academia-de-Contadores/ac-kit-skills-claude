@@ -1,0 +1,2 @@
+- Renúncia do vínculo no Meus Clientes da Receita Federal, se for o caso: contadora (irretratável; sistema da Receita, sem robô).
+- Cancelar a cobrança no Asaas e dar baixa no Notion: financeiro.

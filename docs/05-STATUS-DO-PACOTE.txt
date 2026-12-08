@@ -1,3 +1,12 @@
+Pacote 1.5.0 — 08/12/2026
+
+NOVO: lancamentos-contabeis (beta), conciliação de extrato e OFX para o Domínio.
+ATUALIZADO: ac-fiscal, ac-dp e ac-societario passam a levar os POPs do escritório (passo a passo da Day) e as fontes oficiais por id, exportados do repositório de desenvolvimento pelo exportador de produção.
+FICA PARA A PRÓXIMA LEVA: as executoras (notas fiscais, contábil, assistente do escritório, coleta de documentos, portais, Domínio, Integra Contador e IRPF) entram depois do teste de cada uma.
+VALIDADO: testes automatizados e build com doze skills.
+
+---
+
 Pacote 1.4.4 — 08/12/2026
 
 NOVO: ac-feedback (beta), criada para este kit. A aluna pede "manda feedback pra Academia" e o Claude monta um relato curto, sem dados de clientes, para ela enviar pelo WhatsApp. A skill não envia nada sozinha.

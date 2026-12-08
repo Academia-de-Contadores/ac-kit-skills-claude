@@ -1,0 +1,296 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-11-30T23:55:44+00:00",
+  "exercicio": 2026,
+  "ano_calendario": 2025,
+  "contribuinte": {
+    "nome": "Cliente PF Fictício 1",
+    "cpf_mascarado": "***.***.***-00",
+    "cpf_valido": false
+  },
+  "questionario_sha256": "51660a43307c325c13789656fa9d961bcfc8a1daa7d79deced1ccd6f6630cc75",
+  "perfis": [
+    "assalariado",
+    "investimentos",
+    "dependentes",
+    "saude",
+    "bens"
+  ],
+  "obrigatoriedade": {
+    "conclusao": "nao_da_para_afirmar",
+    "criterios": [
+      {
+        "id": "OBR-01",
+        "descricao": "Soma dos rendimentos tributáveis recebidos no ano-calendário",
+        "campo": "rendimentos_tributaveis",
+        "tipo": "valor",
+        "situacao": "lacuna",
+        "regra": "LACUNA DE FONTE OFICIAL",
+        "fonte": null,
+        "fonte_a_conferir": [
+          "fiscal:FIS-KB-036",
+          "fiscal:FIS-KB-022"
+        ],
+        "resposta": "96000.00",
+        "texto": "LACUNA DE FONTE OFICIAL: a base não traz esta regra. A contadora confere no site da Receita e informa no arquivo de limites."
+      },
+      {
+        "id": "OBR-02",
+        "descricao": "Soma dos rendimentos isentos, não tributáveis e tributados exclusivamente na fonte",
+        "campo": "rendimentos_isentos",
+        "tipo": "valor",
+        "situacao": "lacuna",
+        "regra": "LACUNA DE FONTE OFICIAL",
+        "fonte": null,
+        "fonte_a_conferir": [
+          "fiscal:FIS-KB-036",
+          "fiscal:FIS-KB-022"
+        ],
+        "resposta": "1200.00",
+        "texto": "LACUNA DE FONTE OFICIAL: a base não traz esta regra. A contadora confere no site da Receita e informa no arquivo de limites."
+      },
+      {
+        "id": "OBR-03",
+        "descricao": "Valor total de bens e direitos em 31/12 do ano-calendário",
+        "campo": "bens_total_31_12",
+        "tipo": "valor",
+        "situacao": "lacuna",
+        "regra": "LACUNA DE FONTE OFICIAL",
+        "fonte": null,
+        "fonte_a_conferir": [
+          "fiscal:FIS-KB-036",
+          "fiscal:FIS-KB-022"
+        ],
+        "resposta": "45000.00",
+        "texto": "LACUNA DE FONTE OFICIAL: a base não traz esta regra. A contadora confere no site da Receita e informa no arquivo de limites."
+      },
+      {
+        "id": "OBR-04",
+        "descricao": "Receita bruta da atividade rural no ano-calendário",
+        "campo": "rural_receita_bruta",
+        "tipo": "valor",
+        "situacao": "lacuna",
+        "regra": "LACUNA DE FONTE OFICIAL",
+        "fonte": null,
+        "fonte_a_conferir": [
+          "fiscal:FIS-KB-036",
+          "fiscal:FIS-KB-022"
+        ],
+        "resposta": "0.00",
+        "texto": "LACUNA DE FONTE OFICIAL: a base não traz esta regra. A contadora confere no site da Receita e informa no arquivo de limites."
+      },
+      {
+        "id": "OBR-05",
+        "descricao": "Venda de bem ou direito com ganho de capital",
+        "campo": "ganho_capital",
+        "tipo": "fato",
+        "situacao": "lacuna",
+        "regra": "LACUNA DE FONTE OFICIAL",
+        "fonte": null,
+        "fonte_a_conferir": [
+          "fiscal:FIS-KB-036",
+          "fiscal:FIS-KB-022"
+        ],
+        "resposta": false,
+        "texto": "LACUNA DE FONTE OFICIAL: a base não traz esta regra. A contadora confere no site da Receita e informa no arquivo de limites."
+      },
+      {
+        "id": "OBR-06",
+        "descricao": "Operações em bolsa de valores, mercadorias, futuros e assemelhados",
+        "campo": "operacoes_bolsa",
+        "tipo": "fato",
+        "situacao": "lacuna",
+        "regra": "LACUNA DE FONTE OFICIAL",
+        "fonte": null,
+        "fonte_a_conferir": [
+          "fiscal:FIS-KB-036",
+          "fiscal:FIS-KB-022"
+        ],
+        "resposta": false,
+        "texto": "LACUNA DE FONTE OFICIAL: a base não traz esta regra. A contadora confere no site da Receita e informa no arquivo de limites."
+      },
+      {
+        "id": "OBR-07",
+        "descricao": "Bens, investimentos ou rendimentos no exterior",
+        "campo": "exterior",
+        "tipo": "fato",
+        "situacao": "lacuna",
+        "regra": "LACUNA DE FONTE OFICIAL",
+        "fonte": null,
+        "fonte_a_conferir": [
+          "fiscal:FIS-KB-036",
+          "fiscal:FIS-KB-022"
+        ],
+        "resposta": false,
+        "texto": "LACUNA DE FONTE OFICIAL: a base não traz esta regra. A contadora confere no site da Receita e informa no arquivo de limites."
+      },
+      {
+        "id": "OBR-08",
+        "descricao": "Passou a residir no Brasil ou deixou de residir em 2025",
+        "campo": "residente_mudanca",
+        "tipo": "fato",
+        "situacao": "lacuna",
+        "regra": "LACUNA DE FONTE OFICIAL",
+        "fonte": null,
+        "fonte_a_conferir": [
+          "fiscal:FIS-KB-036",
+          "fiscal:FIS-KB-022"
+        ],
+        "resposta": false,
+        "texto": "LACUNA DE FONTE OFICIAL: a base não traz esta regra. A contadora confere no site da Receita e informa no arquivo de limites."
+      },
+      {
+        "id": "OBR-09",
+        "descricao": "Venda de imóvel residencial com compra de outro no prazo (isenção por reinvestimento)",
+        "campo": "venda_imovel_reinvestimento",
+        "tipo": "fato",
+        "situacao": "lacuna",
+        "regra": "LACUNA DE FONTE OFICIAL",
+        "fonte": null,
+        "fonte_a_conferir": [
+          "fiscal:FIS-KB-036",
+          "fiscal:FIS-KB-022"
+        ],
+        "resposta": false,
+        "texto": "LACUNA DE FONTE OFICIAL: a base não traz esta regra. A contadora confere no site da Receita e informa no arquivo de limites."
+      }
+    ],
+    "mensagem": "Não dá para afirmar se o cliente é obrigado a declarar. 9 critério(s) sem fonte na base (OBR-01, OBR-02, OBR-03, OBR-04, OBR-05, OBR-06, OBR-07, OBR-08, OBR-09): LACUNA DE FONTE OFICIAL. Peça a conferência da contadora no site da Receita (fonte a abrir: fiscal:FIS-KB-036).",
+    "conferencia_da_contadora": true
+  },
+  "documentos": [
+    {
+      "id": "DOC-001",
+      "descricao": "CPF, título de eleitor e data de nascimento do contribuinte",
+      "perfis": [
+        "base"
+      ],
+      "essencial": false
+    },
+    {
+      "id": "DOC-002",
+      "descricao": "Endereço completo, e-mail, telefone e profissão",
+      "perfis": [
+        "base"
+      ],
+      "essencial": false
+    },
+    {
+      "id": "DOC-003",
+      "descricao": "Dados bancários (agência e conta) para a restituição",
+      "perfis": [
+        "base"
+      ],
+      "essencial": false
+    },
+    {
+      "id": "DOC-004",
+      "descricao": "Declaração do ano anterior com o recibo, se não foi feita por nós",
+      "perfis": [
+        "base"
+      ],
+      "essencial": false
+    },
+    {
+      "id": "DOC-005",
+      "descricao": "Autorização para consultar a pré-preenchida (o cliente entra no gov.br e autoriza; nunca enviar senha)",
+      "perfis": [
+        "base"
+      ],
+      "essencial": false
+    },
+    {
+      "id": "DOC-010",
+      "descricao": "Informe de rendimentos de cada fonte pagadora (empregador)",
+      "perfis": [
+        "assalariado"
+      ],
+      "essencial": true
+    },
+    {
+      "id": "DOC-030",
+      "descricao": "Informe de rendimentos de todos os bancos e corretoras em que o CPF tem conta",
+      "perfis": [
+        "investimentos",
+        "bens"
+      ],
+      "essencial": true
+    },
+    {
+      "id": "DOC-070",
+      "descricao": "Dependentes: nome completo, CPF e data de nascimento de cada um",
+      "perfis": [
+        "dependentes"
+      ],
+      "essencial": true
+    },
+    {
+      "id": "DOC-071",
+      "descricao": "Informe de rendimentos do dependente que teve renda, se houver",
+      "perfis": [
+        "dependentes"
+      ],
+      "essencial": false
+    },
+    {
+      "id": "DOC-080",
+      "descricao": "Recibos e informes de despesas médicas, com nome, CPF ou CNPJ do prestador, valor e data",
+      "perfis": [
+        "saude"
+      ],
+      "essencial": true
+    },
+    {
+      "id": "DOC-081",
+      "descricao": "Informe do plano de saúde com o valor pago no ano, por beneficiário",
+      "perfis": [
+        "saude"
+      ],
+      "essencial": false
+    },
+    {
+      "id": "DOC-110",
+      "descricao": "Documentos de compra ou venda dos bens (imóvel, terreno, veículo); veículo com RENAVAM",
+      "perfis": [
+        "bens"
+      ],
+      "essencial": true
+    }
+  ],
+  "documentos_essenciais": [
+    "DOC-010",
+    "DOC-030",
+    "DOC-070",
+    "DOC-080",
+    "DOC-110"
+  ],
+  "complexidade": {
+    "classe": "complexa",
+    "motivos": [
+      "investimentos e vários informes"
+    ],
+    "exige_analise_fiscal": false,
+    "motivos_analise_fiscal": [],
+    "pacote_do_pop_com31": "IRPF Completo",
+    "preco": null,
+    "nota": "Preço não é calculado aqui: o pacote e o valor vêm do COM-31, do FIN-03 e da contadora. A classe é sugestão; a contadora confirma antes da proposta."
+  },
+  "avisos": [
+    "CPF do contribuinte não confere nos dígitos verificadores: corrigir antes de seguir",
+    "dependente 1: CPF não confere nos dígitos verificadores",
+    "questionário é do ano-calendário 2026; as regras carregadas são do 2025"
+  ],
+  "regras_com_lacuna": [
+    "OBR-01",
+    "OBR-02",
+    "OBR-03",
+    "OBR-04",
+    "OBR-05",
+    "OBR-06",
+    "OBR-07",
+    "OBR-08",
+    "OBR-09"
+  ],
+  "fonte_das_regras": "dados/irpf-2026.json",
+  "proximo_passo": "A contadora lê a triagem, confere as lacunas e os avisos e aprova o envio da lista de documentos ao cliente (FIS-52). A IA não envia nada ao cliente."
+}

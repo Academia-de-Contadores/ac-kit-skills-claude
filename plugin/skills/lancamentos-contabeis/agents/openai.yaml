@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lançamentos Contábeis"
+  short_description: "Concilia extratos e gera OFX para o Domínio"
+  default_prompt: "Use $lancamentos-contabeis para conciliar este extrato, preparar o XLSX auditável e gerar um OFX para validação no Domínio."

@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DPE-01: carteira para o Raio-X 6x1, um cliente por linha. escala no formato do script de jornada (veja jornada-atual.exemplo.csv).
+cliente;cnpj;folha_conosco;empregados;cct;escala_mais_comum;observacao
+Comércio Fictício Ltda;22.333.444/0001-00;sim;6;comerciários (confirmar no Mediador);seg-sex=09:00-12:00,13:00-17:00 sab=09:00-13:00;loja abre aos sábados
+Tech Fictícia Ltda;11.222.333/0001-00;sim;2;confirmar no Mediador;seg-sex=08:00-12:00,13:00-17:00;

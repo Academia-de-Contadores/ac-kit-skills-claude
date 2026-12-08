@@ -1,0 +1,7 @@
+bloco,dado,valor,situacao,de_onde_vem
+1 empresa,regime e anexo,Simples Anexo III e V (Fator r),confirmado,cadastro do cliente
+1 empresa,RBT12,"812.000,00",confirmado,relatório do Simples do Domínio
+2 receitas,vendas B2B (% da receita),85%,estimado pelo cliente,entrevista
+2 receitas,clientes grandes (lucro real),3,confirmado,lista de notas do ano
+3 custos,fornecedores que dão crédito,a confirmar,FALTA,pedir ao cliente
+4 operação,sistema e emissor,Emissor Nacional NFS-e,confirmado,cadastro do cliente

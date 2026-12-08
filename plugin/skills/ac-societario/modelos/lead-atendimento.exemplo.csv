@@ -1,0 +1,5 @@
+# Modelo do resumo do lead para o atendimento (SOC-21): uma linha por lead, preenchida pela contadora com o que o lead contou.
+# Exemplo fictício. tipo: PF, MEI ou PJ. faturamento_mensal: o que o lead informou, sem conta. tem_contador: sim ou não.
+nome;contato;tipo;atividade;faturamento_mensal;tem_contador;como_chegou
+Maria Fictícia;WhatsApp (41) 90000-0009;MEI;salão de beleza;4000,00;não;indicação
+Pedro Fictício;e-mail pedro@exemplo.invalid;PF;desenvolvedor autônomo;12000,00;não;Instagram

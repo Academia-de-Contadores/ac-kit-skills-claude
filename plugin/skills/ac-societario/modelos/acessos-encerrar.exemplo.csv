@@ -1,0 +1,5 @@
+# Modelo dos acessos da empresa a encerrar na baixa (SOC-16): uma linha por sistema.
+# Exemplo fictício. Liste só o sistema, quem tem o acesso e o que fazer. Nunca escreva senha, código ou certificado aqui.
+sistema;quem_tem_acesso;acao;quando
+Portal do Cliente do escritório;Sócia Fictícia A;desativar o usuário;depois do deferimento da baixa
+Procuração ou autorização de acesso na Receita Federal;escritório;revogar pelo titular no Portal de Serviços;depois do CNPJ baixado

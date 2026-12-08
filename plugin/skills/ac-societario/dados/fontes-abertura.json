@@ -1,0 +1,135 @@
+{
+  "versao_esquema": 1,
+  "descricao": "Fontes da ac-base-conhecimento usadas na abertura de LTDA no Paraná (SOC-10 e SOC-12). Cópia de linhas do catálogo; o resolvedor da Fase 2 (fontes-oficiais.json) substitui este arquivo.",
+  "base": "ac-base-conhecimento",
+  "base_commit": "3ff73e8ab45ce70429ddcdf753d29dfdb637f95f",
+  "copiado_em": "2026-11-30",
+  "regra_verificado_em": "data do catálogo só quando a linha diz 'aberto'; linha 'parcial' ou 'inacessível' fica sem verificado_em e vira ressalva; tabelas de dados usam o verificado_em do arquivo em dados/",
+  "fontes": {
+    "comum:FED-01": {
+      "nome": "Código Civil, Livro II (arts. 966 a 1.195)",
+      "vigencia": "compilado Planalto; sem alteração no Livro II em 2025-2026 encontrada",
+      "verificado_em": null,
+      "nota": "catálogo: aberto, mas truncado antes do Livro II; conferir os artigos citados na minuta"
+    },
+    "comum:FED-13": {
+      "nome": "Lei Complementar 123/2006 (enquadramento ME e EPP)",
+      "vigencia": "alterada pela LC 214/2025",
+      "verificado_em": null,
+      "nota": "catálogo: parcial (truncado no art. 17)"
+    },
+    "comum:RFB-17": {
+      "nome": "CNAE-Subclasses 2.3 (IBGE/CONCLA)",
+      "vigencia": "versão 2.3, em vigor desde 01/01/2019",
+      "verificado_em": "2026-11-30"
+    },
+    "comum:RFB-28": {
+      "nome": "IN RFB 2.320/2026, art. 13 (acesso intermediado vedado)",
+      "vigencia": "DOU 09/04/2026",
+      "verificado_em": "2026-11-30"
+    },
+    "societario:FED-14": {
+      "nome": "IN DREI 81/2020 consolidada (jan/2025)",
+      "vigencia": "consolidada até IN DREI/MEMP 01/2025",
+      "verificado_em": null,
+      "nota": "catálogo: parcial"
+    },
+    "societario:FED-15": {
+      "nome": "Manual de Registro de Sociedade Limitada (IN DREI 81/2020, Anexo IV): modelo de contrato do Cap. III e cláusulas obrigatórias do Cap. II, Seção I, item 4",
+      "vigencia": "compilado até a IN DREI 01/2024; vigente em 30/11/2026",
+      "verificado_em": "2026-11-30",
+      "arquivo_base": "societario/fontes/FED-15-manual-limitada.md"
+    },
+    "societario:PR-01": {
+      "nome": "JUCEPAR: tabela de preços 2026",
+      "vigencia": "Res. CAD 01/2026, desde 01/05/2026",
+      "dados": "dados/jucepar-precos-2026.json"
+    },
+    "societario:PR-02": {
+      "nome": "JUCEPAR: Resolução CAD 01/2026 (tabela de preços, Anexo I)",
+      "vigencia": "desde 01/05/2026",
+      "verificado_em": null,
+      "nota": "catálogo: parcial; regra de cobrança por ato ou por evento não reconferida"
+    },
+    "societario:PR-03": {
+      "nome": "JUCEPAR: Resolução Plenária 01/2023 (natodigital, assinatura, foro, endereço no preâmbulo)",
+      "vigencia": "alterada pelas RP 1/2024 e 2/2025",
+      "verificado_em": "2026-11-30"
+    },
+    "societario:PR-07": {
+      "nome": "JUCEPAR: manual de protocolo no Empresa Fácil (assinatura eletrônica)",
+      "vigencia": "sistema até fev/2026",
+      "verificado_em": "2026-11-30"
+    },
+    "societario:PR-14": {
+      "nome": "Decreto PR 3.434/2023, Anexo Único (baixo risco estadual)",
+      "vigencia": "alterado pelos Decretos 10.590/2025 e 11.063/2025",
+      "dados": "dados/cnae-risco-pr.meta.json#estadual"
+    },
+    "societario:PR-16": {
+      "nome": "Empresa Fácil Paraná (viabilidade, FCN, taxa, assinatura e protocolo)",
+      "vigencia": "portal",
+      "verificado_em": null,
+      "nota": "catálogo: parcial; portal com login, receita de navegação a validar com a contadora"
+    },
+    "societario:PR-17": {
+      "nome": "Curitiba: Decreto 2.350/2025, Anexos I a VII (Facilita Mais)",
+      "vigencia": "desde 09/02/2026",
+      "dados": "dados/cnae-risco-pr.meta.json#curitiba",
+      "municipio": "curitiba"
+    },
+    "societario:PR-19": {
+      "nome": "Curitiba: Consulta Prévia de Viabilidade (CPV)",
+      "vigencia": "página sem data",
+      "verificado_em": "2026-11-30",
+      "municipio": "curitiba"
+    },
+    "societario:PR-21": {
+      "nome": "Curitiba: Lei 15.511/2019 (zoneamento e uso do solo)",
+      "vigencia": "em vigor desde 08/2020",
+      "verificado_em": null,
+      "nota": "catálogo: parcial",
+      "municipio": "curitiba"
+    },
+    "societario:PR-27": {
+      "nome": "São José dos Pinhais: decreto de baixo risco e alvará",
+      "vigencia": "não localizado",
+      "verificado_em": null,
+      "nota": "catálogo: inacessível; LACUNA crítica",
+      "municipio": "sao jose dos pinhais"
+    },
+    "societario:PR-29": {
+      "nome": "CBMPR: NPA 001 versão 02 (Portaria 199/2026), vistoria e licenciamento",
+      "vigencia": "desde 18/04/2026",
+      "verificado_em": "2026-11-30",
+      "nota": "risco de incêndio (condição do baixo risco em Curitiba, art. 6º, I) e licenciamento dos Bombeiros"
+    },
+    "societario:PR-32": {
+      "nome": "SESA-PR: Resolução 1.034/2020 (risco sanitário)",
+      "vigencia": "assinada 24/08/2020",
+      "verificado_em": null,
+      "nota": "catálogo: parcial",
+      "so_se": "licenciamento"
+    },
+    "societario:PR-34": {
+      "nome": "IAT-PR: Instrução Normativa 11/2026 (baixo risco ambiental)",
+      "vigencia": "DOE 04/05/2026",
+      "verificado_em": null,
+      "nota": "catálogo: parcial",
+      "so_se": "licenciamento"
+    },
+    "societario:RFB-11": {
+      "nome": "Boletim do Módulo Administração Tributária (regime antes do CNPJ)",
+      "vigencia": "novembro/2025",
+      "verificado_em": "2026-11-30"
+    },
+    "softwares:ECAC-06": {
+      "nome": "Termo de Uso da Receita Federal, item 7.2.2 (sem robô nos portais da RFB sem autorização expressa)",
+      "vigencia": "página atualizada em 11/06/2026",
+      "verificado_em": "2026-11-30",
+      "arquivo_base": "comum/fontes/ECAC-06-rfb-termo-de-uso.md",
+      "nota": "CC BY-ND: citado por id e link, sem copiar o texto"
+    }
+  },
+  "regra_filtro": "'municipio' limita a fonte ao município da sede (chave sem acento, minúscula); 'so_se: licenciamento' só entra quando algum CNAE fica fora do baixo risco"
+}

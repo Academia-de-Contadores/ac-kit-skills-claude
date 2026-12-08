@@ -1,0 +1,83 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:10:01+00:00",
+  "modo": "preparar",
+  "pop": "FIS-68",
+  "checklist": {
+    "arquivo": "FIS-68.md",
+    "sha256": "f395ec4dd8dae49b6828728954aeed91cdaa451d6fccd947d4219160cc9141ef"
+  },
+  "cliente": {
+    "id": "tech-ficticia",
+    "razao_social": "Tech Fictícia Ltda",
+    "cnpj": "11.222.333/0001-00",
+    "regime": "simples"
+  },
+  "competencia": "2026-11",
+  "dados": {},
+  "esperado": {
+    "cnpj": "11222333000100",
+    "periodo": "2026-11",
+    "valor": null,
+    "vencimento": null
+  },
+  "integra": null,
+  "passos": [
+    {
+      "ordem": 1,
+      "texto": "**Contadora:** abre o serviço da certidão de pessoa jurídica (serviço gov.br `comum:RFB-30`).",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 2,
+      "texto": "**Contadora:** informa o CNPJ com 14 dígitos, 11.222.333/0001-00 → **Consultar**, e lê para a IA a tela de resultado.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "cliente.cnpj"
+      ]
+    },
+    {
+      "ordem": 3,
+      "texto": "**IA:** se a tela diz que as informações são insuficientes para a certidão pela internet, não há certidão: a contadora consulta as pendências no e-CAC e a IA registra o resultado como `insuficiente`.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 4,
+      "texto": "**Contadora (ato externo):** se a certidão sai, ela clica para emitir e salva o PDF.",
+      "detalhes": [],
+      "ato_externo": true,
+      "origem_dados": []
+    },
+    {
+      "ordem": 5,
+      "texto": "**IA, depois do ato:** lê no PDF o tipo (negativa ou positiva com efeito de negativa), o código de controle, a data e a validade.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 6,
+      "texto": "**IA, depois do ato:** registra com `python3 scripts/controle_certidoes.py registrar --tipo cnd_federal --cnpj 11.222.333/0001-00 --resultado <negativa|efeito_negativa|positiva|insuficiente> --numero <código de controle> --emissao <data> --validade <data> --necessaria-em <data do pedido> --controle certidoes.json` e deixa pronta a mensagem ao cliente.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "cliente.cnpj"
+      ]
+    },
+    {
+      "ordem": 7,
+      "texto": "**Contadora (gate):** confere o registro e a mensagem e decide enviar a certidão ao cliente.",
+      "detalhes": [],
+      "ato_externo": true,
+      "origem_dados": []
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "registros": []
+}

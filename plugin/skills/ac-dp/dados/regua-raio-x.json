@@ -1,0 +1,31 @@
+{
+  "arquivo": "regua-raio-x",
+  "descricao": "Régua de preço do Raio-X 6x1 (revisão de escala), regra interna do método da Day no POP DPE-02. Não é norma: não há fonte oficial.",
+  "fontes": [],
+  "fonte_interna": "POP DPE-02, seção 3 (Calcular o preço), régua do kit Raio-X 6x1 Lucrativo",
+  "fontes_nao_se_aplica": "preço de serviço do escritório, definido pelo método da Day; a margem se confere no FIN-03",
+  "vigencia": {
+    "inicio": "2026-11-30",
+    "fim": null,
+    "nota": "Vale enquanto o POP DPE-02 trouxer esta régua. Se a Day mudar o preço no POP, mudar aqui no mesmo PR."
+  },
+  "verificado_em": "2026-11-30",
+  "revisao": {
+    "base": "500.00",
+    "funcionarios_na_base": "5",
+    "por_funcionario_adicional": "50.00",
+    "exemplos_do_kit": {"6": "550.00", "12": "850.00", "20": "1250.00", "30": "1750.00", "50": "2750.00"}
+  },
+  "implantacao_adicional": "300.00",
+  "mais_de_uma_cct": {"acrescimo": "0.20", "observacao": "o POP diz 'cerca de +20%': a contadora confirma"},
+  "acompanhamento": {
+    "base": "150.00",
+    "funcionarios_na_base": "10",
+    "por_funcionario_adicional": "10.00",
+    "observacao": "sugestão do kit: R$ 150 até 10 funcionários + R$ 10 por funcionário adicional"
+  },
+  "pagamento": {
+    "a_vista_ate": "750.00",
+    "observacao": "à vista no aceite até R$ 750; 50% + 50% acima de R$ 750 ou com cliente hesitante"
+  }
+}

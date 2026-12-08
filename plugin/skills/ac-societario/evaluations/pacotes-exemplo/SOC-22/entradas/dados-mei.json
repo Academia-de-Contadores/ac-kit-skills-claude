@@ -1,0 +1,14 @@
+{
+  "cliente": "Maria Fictícia Serviços de Beleza",
+  "cnpj": "33.444.555/0001-00",
+  "municipio": "Curitiba",
+  "ccmei": {"ocupacao": "cabeleireiro(a)", "cnae": "9602-5/01"},
+  "atividade_real": "cabeleireira, manicure e pedicure no salão próprio",
+  "faturamento_ano_ate_out": 48000.00,
+  "faturamento_fonte": "soma dos extratos de jan a out/2026 feita pela contadora",
+  "funcionarios": 0,
+  "das_em_atraso": false,
+  "notas": {"rotina": "mensal pelo escritório", "acesso": "autorização de acesso (SOC-18)"},
+  "bpo_financeiro": false,
+  "contrato_servicos": "assinado"
+}

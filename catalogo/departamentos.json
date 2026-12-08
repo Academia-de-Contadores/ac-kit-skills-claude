@@ -7,7 +7,9 @@
     "societario": { "label": "Societário e Legalização", "emoji": "🏛️", "descricao": "Abertura, alteração, baixa, viabilidade e documentos." },
     "gestao-e-processos": { "label": "Gestão e Processos do Escritório", "emoji": "🗂️", "descricao": "Rotinas, entrada de clientes, responsabilidades e gestão no Notion." },
     "marketing-e-conteudo": { "label": "Marketing e Conteúdo", "emoji": "📣", "descricao": "Carrosséis, Reels, anúncios, sequências e revisão de promessas." },
-    "instalacao": { "label": "Instalação e Atualização", "emoji": "🧰", "descricao": "Instalar e atualizar skills e plugins por link." }
+    "instalacao": { "label": "Instalação e Atualização", "emoji": "🧰", "descricao": "Instalar e atualizar skills e plugins por link." },
+    "contabil": { "label": "Contábil", "emoji": "📒", "descricao": "Lançamentos, conciliação bancária, OFX para o Domínio e fechamento." },
+    "escritorio": { "label": "Escritório e execução", "emoji": "🏢", "descricao": "Gerente que acha o processo certo e executoras que preparam o serviço no sistema, sempre com o ok da contadora." }
   },
   "skills": {
     "ac-fiscal": {
@@ -97,6 +99,14 @@
       "status": "beta",
       "requisitos": [],
       "exemplo": "Manda feedback pra Academia: pedi um checklist de admissão e veio sem os prazos."
+    },
+    "lancamentos-contabeis": {
+      "departamento": "contabil",
+      "titulo": "Lançamentos e OFX",
+      "uso": "Concilia extrato bancário, normaliza PDF ou planilha, sugere contas pelo plano de contas enviado e gera XLSX auditável e OFX para importar no Domínio.",
+      "status": "beta",
+      "requisitos": ["execução de código ligada"],
+      "exemplo": "Use a skill lancamentos-contabeis com este extrato fictício em CSV e este plano de contas. Gere a planilha conferível e o OFX, e liste o que ficou sem conta."
     }
   }
 }

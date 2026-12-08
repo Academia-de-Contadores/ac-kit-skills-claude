@@ -1,0 +1,122 @@
+{
+  "versao_cadastro": 1,
+  "id": "comercio-ficticio",
+  "razao_social": "Comércio Fictício de Utilidades Ltda",
+  "nome_fantasia": "Utilidades Fictícias",
+  "cnpj": "22.333.444/0001-00",
+  "natureza_juridica": "LTDA",
+  "regime": "presumido",
+  "municipio": "São José dos Pinhais",
+  "uf": "PR",
+  "codigo_ibge": "4125506",
+  "inscricao_municipal": "000000",
+  "inscricao_estadual": "000.00000-00",
+  "cnaes": [
+    {
+      "codigo": "4789-0/99",
+      "descricao": "Comércio varejista de outros produtos não especificados anteriormente",
+      "principal": true
+    }
+  ],
+  "perfil": {
+    "presta_servico": false,
+    "comercio": true,
+    "industria": false,
+    "contribuinte_icms": true,
+    "contribuinte_ipi": false,
+    "emite_nfse": false,
+    "emite_nfe": true,
+    "emite_nfce": true,
+    "emite_cte": false,
+    "retem_tributos": true,
+    "sofre_retencao": false,
+    "fator_r": false,
+    "anexo_iv": false,
+    "tem_funcionarios": true,
+    "tem_estagiario": true,
+    "tem_pro_labore": true,
+    "distribui_lucros": true,
+    "tem_filial": false,
+    "importa": false,
+    "exporta": false,
+    "tem_parcelamento": true,
+    "folha_no_dominio": true,
+    "contabil_no_dominio": true,
+    "cliente_bpo": false,
+    "procuracao_ecac": true,
+    "certificado_no_escritorio": true
+  },
+  "servicos": [],
+  "socios": [
+    {
+      "nome": "Sócio Fictício C",
+      "cpf": "333.444.555-00",
+      "participacao": 100,
+      "administrador": true,
+      "pro_labore": 3000.0
+    }
+  ],
+  "funcionarios": [
+    {
+      "nome": "Funcionária Fictícia Três",
+      "cargo": "Vendedora",
+      "admissao": "2024-02-01",
+      "salario": 2300.0
+    },
+    {
+      "nome": "Funcionária Fictícia Quatro",
+      "cargo": "Vendedora",
+      "admissao": "2025-08-04",
+      "salario": 2300.0
+    },
+    {
+      "nome": "Funcionária Fictícia Cinco",
+      "cargo": "Caixa",
+      "admissao": "2023-05-02",
+      "salario": 2150.0
+    },
+    {
+      "nome": "Funcionária Fictícia Seis",
+      "cargo": "Estoquista",
+      "admissao": "2026-09-01",
+      "salario": 2050.0
+    },
+    {
+      "nome": "Funcionária Fictícia Sete",
+      "cargo": "Gerente de loja",
+      "admissao": "2022-01-10",
+      "salario": 3900.0
+    },
+    {
+      "nome": "Funcionária Fictícia Oito",
+      "cargo": "Aprendiz",
+      "admissao": "2026-03-02",
+      "salario": 1050.0
+    }
+  ],
+  "sistemas": {
+    "contabil": "Domínio",
+    "folha": "Domínio",
+    "erp_cliente": "Bling",
+    "emissor_nfe": "Bling"
+  },
+  "acessos": {
+    "certificado": "A1 instalado no computador da contadora",
+    "procuracao_ecac": "ativa",
+    "receita_estadual_pr": "login no cofre do escritório"
+  },
+  "contato": {
+    "nome": "Sócio Fictício C",
+    "canal": "e-mail",
+    "melhor_horario": "tarde"
+  },
+  "honorarios": {
+    "mensal": 2600.0,
+    "vencimento_dia": 5,
+    "forma": "pix"
+  },
+  "observacoes": [
+    "cliente fictício para testes; nenhum dado é real",
+    "parcelamento PGFN fictício em andamento"
+  ]
+}

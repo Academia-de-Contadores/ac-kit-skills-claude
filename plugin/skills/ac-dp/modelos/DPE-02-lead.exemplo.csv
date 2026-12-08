@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DPE-02: dados para o preço e a proposta. funcionarios: contam afastados e em férias; não contam sócio com pró-labore.
+cliente;funcionarios;ccts;unidades;implantacao;decisores;estimativa_simulador
+Comércio Fictício Ltda;6;1;1;não;Sócio Fictício C;relatório do simulador do kit em PDF

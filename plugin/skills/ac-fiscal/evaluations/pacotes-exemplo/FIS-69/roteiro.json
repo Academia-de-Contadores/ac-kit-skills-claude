@@ -1,0 +1,137 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:10:01+00:00",
+  "pop": "FIS-69",
+  "competencia": "2026-11",
+  "cliente": {
+    "id": "comercio-ficticio",
+    "razao_social": "Comércio Fictício de Utilidades Ltda"
+  },
+  "receita": {
+    "arquivo": "fis-69-parcelamento-divida-ativa.md",
+    "sha256": "cd3284e3ea70980b0d86ea55b0de4b816deab5f2c0cd41884c29fa900fd1dab8",
+    "portal": "e-CAC (entrada) e sistema de negociações da PGFN: Parcelamento Simplificado não Previdenciário DAU",
+    "url": "https://cav.receita.fazenda.gov.br/ecac/",
+    "login": [
+      "govbr"
+    ],
+    "modo_origem": "frontmatter"
+  },
+  "modo": "guiado",
+  "contadora_sempre": false,
+  "gate": {
+    "passo": "7",
+    "inferido": false
+  },
+  "saidas": [
+    "guia da parcela em PDF",
+    "parcelas.csv atualizado"
+  ],
+  "saidas_origem": "frontmatter",
+  "passos": [
+    {
+      "id": "p01",
+      "passo": "1",
+      "tela": "e-CAC → Entrar com gov.br",
+      "preencher": "a contadora entra (nível ouro)",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: e-CAC → Entrar com gov.br. a contadora entra (nível ouro). Me avise quando terminar."
+    },
+    {
+      "id": "p02",
+      "passo": "2",
+      "tela": "Dívida Ativa da União → Pagamento e Parcelamento → Parcelamento Simplificado não Previdenciário DAU",
+      "preencher": "a contadora clica",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: Dívida Ativa da União → Pagamento e Parcelamento → Parcelamento Simplificado não Previdenciário DAU. a contadora clica. Me avise quando terminar."
+    },
+    {
+      "id": "p03",
+      "passo": "3",
+      "tela": "Emitir guia de pagamento → DARF/DAS de prestação → Emitir",
+      "preencher": "abre o sistema da PGFN",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": true,
+      "texto": "Você faz: Emitir guia de pagamento → DARF/DAS de prestação → Emitir. abre o sistema da PGFN. Me avise quando terminar."
+    },
+    {
+      "id": "p04",
+      "passo": "4",
+      "tela": "CNPJ/CPF",
+      "preencher": "CNPJ do devedor",
+      "origem_texto": "cliente.cnpj",
+      "origem": "cliente.cnpj",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "22.333.444/0001-00",
+      "texto": "Clique em \"CNPJ/CPF\". CNPJ do devedor. Valor: 22.333.444/0001-00. Confira na tela e me avise quando estiver assim."
+    },
+    {
+      "id": "p05",
+      "passo": "5",
+      "tela": "Número do protocolo",
+      "preencher": "protocolo ou conta de negociação",
+      "origem_texto": "entrada.parcelas",
+      "origem": "entrada.parcelas",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "parcelas.csv",
+      "texto": "Clique em \"Número do protocolo\". protocolo ou conta de negociação. Valor: parcelas.csv. Confira na tela e me avise quando estiver assim."
+    },
+    {
+      "id": "p06",
+      "passo": "6",
+      "tela": "Cálculo e demonstrativo: parcela, valor da prestação, juros, amortização",
+      "preencher": "a IA confere com a tabela de controle",
+      "origem_texto": "script",
+      "origem": "script",
+      "status": "script",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Eu confiro: Cálculo e demonstrativo: parcela, valor da prestação, juros, amortização. a IA confere com a tabela de controle. Me mande o que a tela mostra."
+    },
+    {
+      "id": "p07",
+      "passo": "7",
+      "tela": "gate",
+      "preencher": "a contadora decide emitir",
+      "origem_texto": "gate",
+      "origem": null,
+      "status": "gate",
+      "fase": "gate",
+      "ato_externo": true,
+      "texto": "PARE antes de clicar em \"gate\". Me diga o que a tela mostra para eu conferir com o roteiro. Só clique quando eu responder OK."
+    },
+    {
+      "id": "p08",
+      "passo": "8",
+      "tela": "Emitir",
+      "preencher": "salvar o PDF em Clientes/<cliente>/<AAAA-MM>/FIS-69/",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "depois_gate",
+      "ato_externo": true,
+      "texto": "Você faz: Emitir. salvar o PDF em Clientes/<cliente>/<AAAA-MM>/FIS-69/. Me avise quando terminar."
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "conferencias": [],
+  "registros": [],
+  "avisos": [],
+  "estado": "aguardando_ok"
+}

@@ -1,0 +1,15 @@
+{
+  "gnre_total": "160,65",
+  "itens": [
+    {
+      "ncm": "0000.00.00",
+      "produtos": "1.000,00",
+      "frete": "50,00",
+      "outras": "0",
+      "ipi": "0",
+      "aliquota_operacao": "12%",
+      "mva": "40%",
+      "aliquota_interna": "19,5%"
+    }
+  ]
+}

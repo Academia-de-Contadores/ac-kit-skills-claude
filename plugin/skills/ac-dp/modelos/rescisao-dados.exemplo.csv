@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-36 a DP-41: dados da rescisão. motivo: sem_justa_causa, pedido_demissao, acordo ou justa_causa; aviso: indenizado, trabalhado, nao_cumprido ou dispensado.
+codigo;nome;admissao;desligamento;salario;motivo;aviso;medias;ferias_vencidas;saldo_fgts;data_pagamento
+003;Funcionária Fictícia Três;01/02/2024;10/11/2026;2300,00;sem_justa_causa;indenizado;0,00;0;5980,00;20/11/2026

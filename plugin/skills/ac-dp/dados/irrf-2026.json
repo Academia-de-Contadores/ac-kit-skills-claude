@@ -1,0 +1,182 @@
+{
+  "arquivo": "irrf-2026",
+  "descricao": "IRRF sobre rendimento do trabalho assalariado em 2026: tabela progressiva mensal, deduções, desconto simplificado e redução mensal da Lei 15.270/2025.",
+  "fontes": [
+    {
+      "id": "dp:dp-034",
+      "titulo": "Receita Federal: Tributação de 2026 (tabela mensal do IRRF e tabela de redução da Lei 15.270)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+      "sustenta": "faixas e alíquotas mensais, dedução por dependente, desconto simplificado, limites e fórmula da redução",
+      "verificado_em": "2026-11-30",
+      "observacao": "Página oficial da Receita (CC BY-ND 3.0: aqui só os números e o link), atualizada em 27/04/2026. Valores iguais aos de dp/tabelas/irrf-2026.json da base, inclusive as parcelas a deduzir."
+    },
+    {
+      "id": "comum:dp-013",
+      "titulo": "Lei 15.270/2025 (redução do IR mensal e anual)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+      "sustenta": "art. 3º-A da Lei 9.250 (redação da Lei 15.270): até R$ 5.000,00, redução de até R$ 312,89 para o imposto ficar zero; de R$ 5.000,01 a R$ 7.350,00, redução = R$ 978,62 - (0,133145 x rendimentos tributáveis sujeitos à incidência mensal); § 1º: limitada ao imposto da tabela; § 2º: acima de R$ 7.350,00, sem redução",
+      "verificado_em": "2026-11-30",
+      "texto_na_base": "comum/fontes/dp-013-lei-15270-2025.md"
+    },
+    {
+      "id": "comum:dp-012",
+      "titulo": "Lei 9.250/1995 com as alterações da Lei 15.270/2025",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm",
+      "sustenta": "deduções da base mensal (INSS, dependentes, pensão alimentícia) e art. 3º-A (redução); citada como base legal, os valores vêm de dp:dp-034",
+      "verificado_em": "2026-11-30"
+    }
+  ],
+  "origem_base": {
+    "repositorio": "https://github.com/Academia-de-Contadores/ac-base-conhecimento",
+    "arquivos": [
+      "dp/tabelas/irrf-2026.json",
+      "comum/fontes/dp-013-lei-15270-2025.md"
+    ],
+    "commit": "d272223a355c7ca4ad6b8c0613340a91cbe54008",
+    "conferencia": "tabela mensal, deduções e redução deste arquivo iguais aos da base nesse commit (teste test_dados_batem_com_a_base)"
+  },
+  "vigencia": {
+    "inicio": "2026-01-01",
+    "fim": "2026-12-31",
+    "nota": "A tabela mensal é a mesma desde maio de 2025; a redução vale desde janeiro de 2026. Para 2027, a Receita publica a tabela em tabelas/2027 na mesma estrutura."
+  },
+  "verificado_em": "2026-11-30",
+  "tabela_mensal": [
+    {
+      "ate": "2428.80",
+      "aliquota": "0",
+      "parcela_deduzir": "0.00"
+    },
+    {
+      "ate": "2826.65",
+      "aliquota": "0.075",
+      "parcela_deduzir": "182.16"
+    },
+    {
+      "ate": "3751.05",
+      "aliquota": "0.15",
+      "parcela_deduzir": "394.16"
+    },
+    {
+      "ate": "4664.68",
+      "aliquota": "0.225",
+      "parcela_deduzir": "675.49"
+    },
+    {
+      "ate": null,
+      "aliquota": "0.275",
+      "parcela_deduzir": "908.73"
+    }
+  ],
+  "tabela_mensal_confirmacao": {
+    "limites_e_aliquotas": [
+      "dp:dp-034",
+      "base:dp/tabelas/irrf-2026.json",
+      "dp:dp-067",
+      "dp:dp-069"
+    ],
+    "parcelas_a_deduzir": [
+      "dp:dp-034",
+      "base:dp/tabelas/irrf-2026.json",
+      "dp:dp-067",
+      "dp:dp-069"
+    ],
+    "observacao": "A parcela de 27,5% publicada (R$ 908,73) fica 1 centavo acima da conta pela continuidade das faixas (R$ 908,72). Vale a publicada: é a da página da Receita, gravada na base, e a das duas calculadoras."
+  },
+  "deducao_por_dependente": {
+    "valor": "189.59",
+    "confirmado_por": [
+      "dp:dp-034",
+      "base:dp/tabelas/irrf-2026.json",
+      "dp:dp-067",
+      "dp:dp-069",
+      "dp:dp-068"
+    ]
+  },
+  "desconto_simplificado_mensal": {
+    "valor": "607.20",
+    "confirmado_por": [
+      "dp:dp-034",
+      "base:dp/tabelas/irrf-2026.json",
+      "dp:dp-067",
+      "dp:dp-069"
+    ],
+    "regra": "substitui todas as deduções legais (INSS, dependentes e pensão); a fonte pagadora usa o que der menos imposto"
+  },
+  "reducao_lei_15270": {
+    "base": "rendimentos tributáveis sujeitos à incidência mensal, antes das deduções (texto literal do art. 3º-A da Lei 9.250, comum:dp-013)",
+    "faixas": [
+      {
+        "rendimentos_ate": "5000.00",
+        "reducao_maxima": "312.89",
+        "regra": "redução igual ao imposto, até R$ 312,89, de modo que o imposto fique zero",
+        "confirmado_por": [
+          "comum:dp-013",
+          "dp:dp-034",
+          "base:dp/tabelas/irrf-2026.json",
+          "dp:dp-067",
+          "dp:dp-069"
+        ]
+      },
+      {
+        "rendimentos_ate": "7350.00",
+        "formula": "constante - coeficiente x rendimentos",
+        "constante": "978.62",
+        "coeficiente": "0.133145",
+        "regra": "redução que cai em linha reta até perto de zero em R$ 7.350,00; nunca maior que o imposto",
+        "confirmado_por": [
+          "comum:dp-013",
+          "dp:dp-034",
+          "base:dp/tabelas/irrf-2026.json",
+          "dp:dp-067",
+          "dp:dp-069"
+        ]
+      }
+    ],
+    "acima_do_ultimo_limite": "sem redução",
+    "limite": "a redução não passa do imposto da tabela progressiva com as deduções do art. 4º (art. 3º-A, § 1º)",
+    "fechamento_da_formula": "Em R$ 5.000,00 a fórmula dá R$ 312,895 e a 1ª faixa dá R$ 312,89 (igual ao imposto de R$ 5.000,00 com desconto simplificado). Em R$ 7.350,00 dá R$ 0,00425. As duas pontas fecham."
+  },
+  "arredondamento": {
+    "metodo": "imposto da tabela arredondado no centavo (meio centavo para cima); redução aplicada sem arredondar; imposto final arredondado no centavo",
+    "observacao": "A calculadora dp:dp-067 arredonda a redução antes de subtrair; a diferença máxima é de 1 centavo, dentro da tolerância da conferência. Em R$ 7.000,00 a redução é R$ 46,605 e o imposto final fica R$ 46,60 abaixo do da tabela, como no exemplo da Receita citado por dp:dp-069."
+  },
+  "dispensa_de_retencao": {
+    "valor": "LACUNA DE FONTE OFICIAL",
+    "valor_indicado": "10.00",
+    "explicacao": "A calculadora dp:dp-067 não retém IRRF de até R$ 10,00 (Lei 9.430/1996, art. 67). A base não tem essa lei catalogada. O script não aplica a dispensa; na conferência, se o script der até esse valor e o relatório der zero, o item sai DIVERGE com o motivo provável escrito."
+  },
+  "origens_de_conferencia": {
+    "dp:dp-067": {
+      "repositorio": "https://github.com/mayconwisley/CalculosTrabalhistasTributarios",
+      "licenca": "MIT",
+      "commit": "baa9ad4",
+      "arquivos": [
+        "CalculosTrabalhistasTributarios.Infrastructure.Local/Persistence/Inicializacao/SementesTributarias.cs",
+        "CalculosTrabalhistasTributarios.Infrastructure.Local/Persistence/Inicializacao/CorrecoesBanco.cs",
+        "CalculosTrabalhistasTributarios.Domain/Tributacao/CalculadoraReducaoMensalIrrf.cs"
+      ],
+      "lido_em": "2026-11-30"
+    },
+    "dp:dp-069": {
+      "repositorio": "https://github.com/CaniveteMEI/tabelas-mei-clt",
+      "licenca": "MIT",
+      "commit": "f840ddf",
+      "arquivos": [
+        "index.mjs",
+        "test.mjs"
+      ],
+      "lido_em": "2026-11-30"
+    },
+    "dp:dp-068": {
+      "repositorio": "https://github.com/martinlofranodeoliveira/rescisao-trabalhista-clt",
+      "licenca": "MIT",
+      "commit": "c7d22c6",
+      "arquivos": [
+        "src/rescisao_trabalhista/tabelas_clt.py"
+      ],
+      "lido_em": "2026-11-30",
+      "observacao": "Só a dedução por dependente (R$ 189,59) bate. A tabela do código é a anterior (isenção até R$ 2.259,20, simplificado R$ 564,80) e não tem a redução da Lei 15.270."
+    }
+  }
+}

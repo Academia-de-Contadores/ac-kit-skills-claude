@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-20: dados da empregada e do pedido de reintegração. entrega: protocolo ou correio com AR.
+nome;estado_civil;cpf;ctps;rua;numero;bairro;cidade;uf;data_pedido_demissao;data_exame;local;data_documento;entrega
+Funcionária Fictícia Quatro;solteira;444.333.222-00;0000000;Rua Fictícia;50;Centro;São José dos Pinhais;PR;03/11/2026;24/11/2026;São José dos Pinhais;27/11/2026;protocolo

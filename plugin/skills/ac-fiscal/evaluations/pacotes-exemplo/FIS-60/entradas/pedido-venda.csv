@@ -1,0 +1,5 @@
+# Modelo do pedido de venda para a NFA-e (POP FIS-60): uma linha por produto da nota.
+# Exemplo fictício: CNPJ com dígito inválido de propósito. CFOP e NCM ficam em branco: quem decide é a contadora, no rascunho.
+# pagamento: dinheiro, pix, cartão, boleto ou sem pagamento. frete: sem transporte, por conta do emitente ou do destinatário.
+destinatario_documento;destinatario_nome;cep;logradouro;numero;bairro;municipio;uf;produto;unidade;quantidade;valor_unitario;pagamento;frete
+00.000.000/0005-00;Salão Parceiro Fictício Ltda;80000-000;Rua Fictícia das Flores;50;Centro;Curitiba;PR;Kit fictício de produtos para cabelo;UN;10;45,00;sem pagamento;sem transporte

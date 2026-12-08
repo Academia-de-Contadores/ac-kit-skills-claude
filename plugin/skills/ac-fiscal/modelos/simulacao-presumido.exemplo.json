@@ -1,0 +1,12 @@
+{
+  "inicio": "2026-10-01",
+  "meses": 3,
+  "presumido": {
+    "receitas": {
+      "servicos_em_geral": "300.000,00"
+    },
+    "iss_aliquota": "5%"
+  },
+  "simples_informado": "45.000,00",
+  "_leia": "exemplo fictício; receitas do período inteiro (PIS, Cofins e ISS saem do mesmo período); use receita_mes só para o quadro mensal do FIS-75; o valor do Simples vem do PGDAS-D ou do Domínio; a alíquota do ISS é conferida pela contadora"
+}

@@ -1,0 +1,344 @@
+{
+  "pop": "DP-11",
+  "etapa": "conferência da folha por script",
+  "competencia": "2026-11",
+  "gerado_em": "2026-11-30T18:23:44-03:00",
+  "folha": {
+    "arquivo": "relatorio-folha-2026-11.csv",
+    "sha256": "2c5e51a6d628f07860268019faff6815d0441ebe10c7dcd641724256e8d8351c"
+  },
+  "dados": [
+    {
+      "arquivo": "dados/inss-2026.json",
+      "sha256": "f96f88a8a055af93fc449a29cf50d968f73a2e9e495951df1b19d1ea97b3ae7b"
+    },
+    {
+      "arquivo": "dados/irrf-2026.json",
+      "sha256": "980dd82d116a41ade96ce17df54fb85c66616562dd7de0771bde0c4a49846c23"
+    },
+    {
+      "arquivo": "dados/fgts.json",
+      "sha256": "2fc933502b1de36155c00f37cb0db32cd9934e0aeea2a4d05d5a591c51977b90"
+    }
+  ],
+  "fontes": [
+    {
+      "id": "dp:dp-033",
+      "url": "https://www.gov.br/esocial/pt-br/noticias/liberado-o-envio-de-eventos-de-folha-para-o-esocial-apos-publicacao-de-portaria-que-reajusta-valores-previdenciarios-em-2026-1",
+      "sustenta": "faixas, alíquotas e teto de 2026",
+      "vigencia": {
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "nota": "Em janeiro de 2027 sai nova portaria, em geral retroativa a 01/01. Trocar este arquivo por inss-2027.json com a fonte nova."
+      },
+      "verificado_em": "2026-11-30",
+      "arquivo": "dados/inss-2026.json"
+    },
+    {
+      "id": "dp:dp-050",
+      "url": "https://www.in.gov.br/en/web/dou/-/portaria-interministerial-mps/mf-n-13-de-9-de-janeiro-de-2026-680382603",
+      "sustenta": "ato que fixa as faixas e o teto de 2026; texto NÃO conferido",
+      "vigencia": {
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "nota": "Em janeiro de 2027 sai nova portaria, em geral retroativa a 01/01. Trocar este arquivo por inss-2027.json com a fonte nova."
+      },
+      "verificado_em": "2026-11-30",
+      "arquivo": "dados/inss-2026.json",
+      "situacao": "inacessível em 2026-11-30: o DOU recusa acesso automatizado; os valores vêm da página do eSocial (dp:dp-033)"
+    },
+    {
+      "id": "dp:dp-034",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+      "sustenta": "faixas e alíquotas mensais, dedução por dependente, desconto simplificado, limites e fórmula da redução",
+      "vigencia": {
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "nota": "A tabela mensal é a mesma desde maio de 2025; a redução vale desde janeiro de 2026. Para 2027, a Receita publica a tabela em tabelas/2027 na mesma estrutura."
+      },
+      "verificado_em": "2026-11-30",
+      "arquivo": "dados/irrf-2026.json"
+    },
+    {
+      "id": "comum:dp-013",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+      "sustenta": "art. 3º-A da Lei 9.250 (redação da Lei 15.270): até R$ 5.000,00, redução de até R$ 312,89 para o imposto ficar zero; de R$ 5.000,01 a R$ 7.350,00, redução = R$ 978,62 - (0,133145 x rendimentos tributáveis sujeitos à incidência mensal); § 1º: limitada ao imposto da tabela; § 2º: acima de R$ 7.350,00, sem redução",
+      "vigencia": {
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "nota": "A tabela mensal é a mesma desde maio de 2025; a redução vale desde janeiro de 2026. Para 2027, a Receita publica a tabela em tabelas/2027 na mesma estrutura."
+      },
+      "verificado_em": "2026-11-30",
+      "arquivo": "dados/irrf-2026.json"
+    },
+    {
+      "id": "comum:dp-012",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm",
+      "sustenta": "deduções da base mensal (INSS, dependentes, pensão alimentícia) e art. 3º-A (redução); citada como base legal, os valores vêm de dp:dp-034",
+      "vigencia": {
+        "inicio": "2026-01-01",
+        "fim": "2026-12-31",
+        "nota": "A tabela mensal é a mesma desde maio de 2025; a redução vale desde janeiro de 2026. Para 2027, a Receita publica a tabela em tabelas/2027 na mesma estrutura."
+      },
+      "verificado_em": "2026-11-30",
+      "arquivo": "dados/irrf-2026.json"
+    },
+    {
+      "id": "dp:dp-007",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+      "sustenta": "art. 15: depósito de 8% da remuneração paga ou devida no mês",
+      "vigencia": {
+        "inicio": "2026-01-01",
+        "fim": null,
+        "nota": "Alíquota de lei, sem prazo. O arquivo foi conferido para as competências de 2026; reabrir se a Lei 8.036 mudar."
+      },
+      "verificado_em": "2026-11-30",
+      "arquivo": "dados/fgts.json"
+    }
+  ],
+  "tolerancia": "0.01",
+  "metodo_inss_padrao": "soma_exata",
+  "totais": {
+    "funcionarios": 5,
+    "itens": 15,
+    "OK": 14,
+    "DIVERGE": 1,
+    "NAO_CONFERIDO": 0
+  },
+  "divergencias": [
+    {
+      "codigo": "001",
+      "nome": "Ana",
+      "item": "IRRF",
+      "relatorio": "312.40",
+      "script": "0.00",
+      "diferenca": "312.40",
+      "situacao": "DIVERGE",
+      "motivo": "rendimentos de R$ 4.800,00, até R$ 5.000,00: o IR fica zerado pela redução da Lei 15.270/2025 (comum:dp-013)"
+    }
+  ],
+  "nao_conferidos": [],
+  "ressalvas_dos_dados": [
+    {
+      "arquivo": "dados/inss-2026.json",
+      "ressalva": "Ressalva a conferir (não é lacuna): os valores são da página oficial do eSocial de 13/01/2026 (dp:dp-033). O texto da Portaria Interministerial MPS/MF 13/2026 no DOU (dp:dp-050) ficou inacessível e não foi conferido. A Day deve abrir a portaria no DOU e conferir as quatro faixas e o teto."
+    }
+  ],
+  "lacunas_que_afetaram": [],
+  "lacunas_dos_dados": [
+    {
+      "arquivo": "dados/inss-2026.json",
+      "campo": "arredondamento",
+      "explicacao": "As duas calculadoras abertas discordam em até 3 centavos e nenhuma fonte oficial lida pela base diz qual método vale; a notícia do eSocial não traz o desconto máximo (observação de dp/tabelas/inss-2026.json). Até alguém conferir no MOS do eSocial (dp:dp-024) ou ver o que o Domínio mostra para um salário no teto, a conferência aceita os dois métodos e diz qual bateu."
+    },
+    {
+      "arquivo": "dados/irrf-2026.json",
+      "campo": "dispensa_de_retencao",
+      "explicacao": "A calculadora dp:dp-067 não retém IRRF de até R$ 10,00 (Lei 9.430/1996, art. 67). A base não tem essa lei catalogada. O script não aplica a dispensa; na conferência, se o script der até esse valor e o relatório der zero, o item sai DIVERGE com o motivo provável escrito."
+    },
+    {
+      "arquivo": "dados/fgts.json",
+      "campo": "aliquota_aprendiz",
+      "explicacao": "Só uma calculadora (dp:dp-067, que cita a Lei 8.036, art. 15, § 7º) traz 2% para o contrato de aprendizagem. A dp:dp-069 não trata aprendiz e a pesquisa da base não confirmou o parágrafo no texto do Planalto. Para fechar: abrir o art. 15, § 7º, no link de dp:dp-007, trocar 'valor' por \"0.02\" e registrar quem conferiu e quando."
+    }
+  ],
+  "estado_sugerido": "COM RESSALVA",
+  "nota_estado": "Estado só desta conferência. O pacote do DP-11 fica COM RESSALVA enquanto o POP estiver com conferido_por pendente.",
+  "limites": "Confere INSS, IRRF e FGTS a partir das bases do relatório. Não recalcula salário, horas extras, DSR, faltas, adicionais nem piso da CCT.",
+  "produzidos": [
+    "conferencia-folha.csv",
+    "resumo-conferencia.json"
+  ],
+  "memoria": [
+    {
+      "codigo": "001",
+      "nome": "Ana",
+      "linha": 2,
+      "inss": {
+        "base": "4800.00",
+        "teto": "8475.55",
+        "por_metodo": {
+          "soma_exata": "473.51",
+          "trunca_por_faixa": "473.50"
+        },
+        "metodo_padrao": "soma_exata"
+      },
+      "irrf": {
+        "rendimentos": "4800.00",
+        "inss": "473.51",
+        "dependentes": 0,
+        "pensao": "0.00",
+        "modalidade": "desconto_simplificado",
+        "base": "4192.80",
+        "imposto_tabela": "267.89",
+        "reducao": "267.89",
+        "imposto": "0.00",
+        "outra_modalidade": {
+          "modalidade": "deducoes_legais",
+          "base": "4326.49",
+          "imposto_tabela": "297.97",
+          "reducao": "297.97",
+          "imposto": "0.00"
+        }
+      },
+      "fgts": {
+        "base": "4800.00",
+        "aliquota": "0.08",
+        "aprendiz": false,
+        "deposito": "384.00"
+      }
+    },
+    {
+      "codigo": "002",
+      "nome": "Bruno",
+      "linha": 3,
+      "inss": {
+        "base": "3200.00",
+        "teto": "8475.55",
+        "por_metodo": {
+          "soma_exata": "272.60",
+          "trunca_por_faixa": "272.58"
+        },
+        "metodo_padrao": "soma_exata"
+      },
+      "irrf": {
+        "rendimentos": "3200.00",
+        "inss": "272.60",
+        "dependentes": 0,
+        "pensao": "0.00",
+        "modalidade": "desconto_simplificado",
+        "base": "2592.80",
+        "imposto_tabela": "12.30",
+        "reducao": "12.30",
+        "imposto": "0.00",
+        "outra_modalidade": {
+          "modalidade": "deducoes_legais",
+          "base": "2927.40",
+          "imposto_tabela": "44.95",
+          "reducao": "44.95",
+          "imposto": "0.00"
+        }
+      },
+      "fgts": {
+        "base": "3200.00",
+        "aliquota": "0.08",
+        "aprendiz": false,
+        "deposito": "256.00"
+      }
+    },
+    {
+      "codigo": "003",
+      "nome": "Fulano de Tal",
+      "linha": 4,
+      "inss": {
+        "base": "2889.95",
+        "teto": "8475.55",
+        "por_metodo": {
+          "soma_exata": "235.78",
+          "trunca_por_faixa": "235.77"
+        },
+        "metodo_padrao": "soma_exata"
+      },
+      "irrf": {
+        "rendimentos": "2889.95",
+        "inss": "235.78",
+        "dependentes": 0,
+        "pensao": "0.00",
+        "modalidade": "desconto_simplificado",
+        "base": "2282.75",
+        "imposto_tabela": "0.00",
+        "reducao": "0.00",
+        "imposto": "0.00",
+        "outra_modalidade": {
+          "modalidade": "deducoes_legais",
+          "base": "2654.17",
+          "imposto_tabela": "16.90",
+          "reducao": "16.90",
+          "imposto": "0.00"
+        }
+      },
+      "fgts": {
+        "base": "2889.95",
+        "aliquota": "0.08",
+        "aprendiz": false,
+        "deposito": "231.20"
+      }
+    },
+    {
+      "codigo": "004",
+      "nome": "Beltrana",
+      "linha": 5,
+      "inss": {
+        "base": "2800.00",
+        "teto": "8475.55",
+        "por_metodo": {
+          "soma_exata": "227.69",
+          "trunca_por_faixa": "227.68"
+        },
+        "metodo_padrao": "soma_exata"
+      },
+      "irrf": {
+        "rendimentos": "2800.00",
+        "inss": "227.69",
+        "dependentes": 0,
+        "pensao": "0.00",
+        "modalidade": "desconto_simplificado",
+        "base": "2192.80",
+        "imposto_tabela": "0.00",
+        "reducao": "0.00",
+        "imposto": "0.00",
+        "outra_modalidade": {
+          "modalidade": "deducoes_legais",
+          "base": "2572.31",
+          "imposto_tabela": "10.76",
+          "reducao": "10.76",
+          "imposto": "0.00"
+        }
+      },
+      "fgts": {
+        "base": "2800.00",
+        "aliquota": "0.08",
+        "aprendiz": false,
+        "deposito": "224.00"
+      }
+    },
+    {
+      "codigo": "005",
+      "nome": "Carla",
+      "linha": 6,
+      "inss": {
+        "base": "9500.00",
+        "teto": "8475.55",
+        "por_metodo": {
+          "soma_exata": "988.09",
+          "trunca_por_faixa": "988.07"
+        },
+        "metodo_padrao": "soma_exata"
+      },
+      "irrf": {
+        "rendimentos": "9500.00",
+        "inss": "988.09",
+        "dependentes": 2,
+        "pensao": "0.00",
+        "modalidade": "deducoes_legais",
+        "base": "8132.73",
+        "imposto_tabela": "1327.77",
+        "reducao": "0.00",
+        "imposto": "1327.77",
+        "outra_modalidade": {
+          "modalidade": "desconto_simplificado",
+          "base": "8892.80",
+          "imposto_tabela": "1536.79",
+          "reducao": "0.00",
+          "imposto": "1536.79"
+        }
+      },
+      "fgts": {
+        "base": "9500.00",
+        "aliquota": "0.08",
+        "aprendiz": false,
+        "deposito": "760.00"
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NFS-e FICTÍCIA de MEI para testes da ac-notas-fiscais (POP FIS-59). Não é nota real. Homologação (tpAmb 2).
+     Estrutura do leiaute nacional v1.01. Assinatura fictícia. CNPJs com dígito inválido de propósito. -->
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+  <infNFSe Id="NFS41069022233444555000100000000000000726110000000070">
+    <xLocEmi>Curitiba</xLocEmi>
+    <xLocPrestacao>Curitiba</xLocPrestacao>
+    <nNFSe>7</nNFSe>
+    <cLocIncid>4106902</cLocIncid>
+    <xLocIncid>Curitiba</xLocIncid>
+    <xTribNac>Cabeleireiros, manicuros e pedicuros (descrição fictícia)</xTribNac>
+    <verAplic>EmissorWeb_ficticio</verAplic>
+    <ambGer>2</ambGer>
+    <tpEmis>1</tpEmis>
+    <procEmi>2</procEmi>
+    <cStat>100</cStat>
+    <dhProc>2026-11-20T18:10:00-03:00</dhProc>
+    <nDFSe>7</nDFSe>
+    <emit>
+      <CNPJ>33444555000100</CNPJ>
+      <xNome>MARIA FICTICIA SERVICOS DE BELEZA</xNome>
+      <enderNac>
+        <xLgr>RUA FICTICIA DO SALAO</xLgr>
+        <nro>10</nro>
+        <xBairro>CENTRO</xBairro>
+        <cMun>4106902</cMun>
+        <UF>PR</UF>
+        <CEP>00000000</CEP>
+      </enderNac>
+    </emit>
+    <valores>
+      <vBC>1500.00</vBC>
+      <vLiq>1500.00</vLiq>
+    </valores>
+    <DPS versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+      <infDPS Id="DPS410690223344455500010000900000000000000007">
+        <tpAmb>2</tpAmb>
+        <dhEmi>2026-11-20T18:09:00-03:00</dhEmi>
+        <verAplic>EmissorWeb_ficticio</verAplic>
+        <serie>900</serie>
+        <nDPS>7</nDPS>
+        <dCompet>2026-11-20</dCompet>
+        <tpEmit>1</tpEmit>
+        <cLocEmi>4106902</cLocEmi>
+        <prest>
+          <CNPJ>33444555000100</CNPJ>
+          <regTrib>
+            <opSimpNac>2</opSimpNac>
+            <regEspTrib>0</regEspTrib>
+          </regTrib>
+        </prest>
+        <toma>
+          <CNPJ>00000000000400</CNPJ>
+          <xNome>EVENTOS FICTICIOS LTDA</xNome>
+        </toma>
+        <serv>
+          <locPrest>
+            <cLocPrestacao>4106902</cLocPrestacao>
+          </locPrest>
+          <cServ>
+            <cTribNac>060101</cTribNac>
+            <xDescServ>Penteado e maquiagem para evento corporativo em 20/11/2026</xDescServ>
+            <cNBS>126011000</cNBS>
+          </cServ>
+        </serv>
+        <valores>
+          <vServPrest>
+            <vServ>1500.00</vServ>
+          </vServPrest>
+          <trib>
+            <tribMun>
+              <tribISSQN>1</tribISSQN>
+              <tpRetISSQN>1</tpRetISSQN>
+            </tribMun>
+          </trib>
+        </valores>
+      </infDPS>
+    </DPS>
+  </infNFSe>
+  <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+    <SignedInfo>
+      <CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#WithComments" />
+      <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" />
+      <Reference URI="#NFS41069022233444555000100000000000000726110000000070">
+        <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+        <DigestValue>FICTICIO</DigestValue>
+      </Reference>
+    </SignedInfo>
+    <SignatureValue>FICTICIO</SignatureValue>
+  </Signature>
+</NFSe>

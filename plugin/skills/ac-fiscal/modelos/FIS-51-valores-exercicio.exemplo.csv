@@ -1,0 +1,6 @@
+campo,valor,fonte_conferida,conferido_em
+ano-exercício e ano-base,{{exercício}} / {{ano-base}},site da Receita,
+início e fim do prazo,{{data inicial}} a {{data final}},site da Receita,
+limite de rendimentos tributáveis para declarar,{{valor}},site da Receita,
+multa mínima por atraso,{{valor}},site da Receita,
+número máximo de quotas,{{número}},site da Receita,

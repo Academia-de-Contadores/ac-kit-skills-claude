@@ -1,0 +1,1 @@
+Descrição da NFS-e (separada do honorário): Consultoria de revisão de escala de trabalho e simulação de custos de pessoal, conforme proposta nº 001/2026. Código de serviço: a contadora confirma no município.

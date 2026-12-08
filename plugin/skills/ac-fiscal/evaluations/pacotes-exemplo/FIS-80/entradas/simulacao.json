@@ -1,0 +1,10 @@
+{
+  "inicio": "2026-10-01",
+  "meses": 3,
+  "presumido": {
+    "receitas": {
+      "servicos_em_geral": "300.000,00"
+    },
+    "iss_aliquota": "5%"
+  }
+}

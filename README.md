@@ -1,10 +1,10 @@
 # Kit da Academia de Contadores — Claude e Codex
 
-Onze skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
+Doze skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
 
 ## Copie e cole no aplicativo em que deseja instalar
 
-> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as onze skills ao terminar.
+> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as doze skills ao terminar.
 
 Cole o endereço inteiro, sem inserir espaço ou quebra de linha depois de `Academia-de-`.
 
@@ -172,6 +172,20 @@ Instalar e atualizar skills e plugins por link.
 
 </details>
 
+### 📒 Contábil
+
+Lançamentos, conciliação bancária, OFX para o Domínio e fechamento.
+
+| Skill | Para que usar | Precisa de |
+|---|---|---|
+| `lancamentos-contabeis` · Lançamentos e OFX (beta) | Concilia extrato bancário, normaliza PDF ou planilha, sugere contas pelo plano de contas enviado e gera XLSX auditável e OFX para importar no Domínio. | execução de código ligada |
+
+<details><summary>Exemplo de pedido para <code>lancamentos-contabeis</code></summary>
+
+> Use a skill lancamentos-contabeis com este extrato fictício em CSV e este plano de contas. Gere a planilha conferível e o OFX, e liste o que ficou sem conta.
+
+</details>
+
 <!-- catalogo:fim -->
 
 Veja [o guia detalhado e exemplos de pedidos](docs/01-GUIA-DA-ALUNA.md). As skills apoiam a profissional responsável e não integram automaticamente sistemas externos. Agentes apenas citados em encaminhamentos não estão necessariamente instalados.
@@ -181,7 +195,7 @@ Veja [o guia detalhado e exemplos de pedidos](docs/01-GUIA-DA-ALUNA.md). As skil
 
 Peça: “Confira a versão publicada do kit e atualize minha instalação preservando personalizações.” O instalador Codex aceita repetir a mesma instalação sem duplicar; se encontrar conteúdo diferente, preserva tudo e informa o conflito antes de escrever. Atualizações precisam de comparação e backup. A publicação de uma release não atualiza contas automaticamente.
 
-Confira as onze skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
+Confira as doze skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
 
 ## Padrão de qualidade
 

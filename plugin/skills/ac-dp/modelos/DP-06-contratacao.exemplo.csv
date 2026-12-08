@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-06: como vai ser o trabalho da pessoa que o cliente quer contratar.
+# quem_define_horario: empresa ou a pessoa; exclusividade e substitui_alguem: sim ou não; tem_cnpj: MEI, outro CNPJ ou não.
+funcao;atividade;quem_define_horario;horario;exclusividade;local;prazo;motivo;substitui_alguem;tem_cnpj;forma_pagamento;tipo_pedido
+Vendedor temporário;atendimento na loja no fim do ano;empresa;seg a sex 09:00-17:00;sim;loja;01/12/2026 a 31/01/2027;aumento de vendas no fim do ano;não;não;mensal;contrato por prazo determinado

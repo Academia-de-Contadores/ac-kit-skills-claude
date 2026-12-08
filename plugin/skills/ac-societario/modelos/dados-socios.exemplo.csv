@@ -1,0 +1,7 @@
+# Modelo dos dados dos sócios (SOC-01, SOC-15, SOC-17 e outros POPs do societário): uma linha por sócio.
+# Exemplo fictício: CPFs com dígito verificador inválido de propósito. Linhas que começam com # são ignoradas.
+# estado_civil: solteiro(a), casado(a), divorciado(a), viúvo(a) ou união estável. regime_bens e cpf_conjuge só para casado(a) ou união estável.
+# percentual e quotas: a divisão do capital. administra: sim ou não. Nunca escreva senha, código ou PIN aqui.
+nome;cpf;estado_civil;regime_bens;cpf_conjuge;profissao;cidade_nascimento;endereco;quotas;percentual;administra
+Ana Fictícia Teste;000.000.001-00;solteira;;;analista de sistemas;Curitiba/PR;Rua Exemplo Fictícia, 10, apto 1, Centro, Curitiba/PR, 80000-001;6000;60;sim
+Bruno Fictício Exemplo;000.000.002-00;casado;comunhão parcial de bens;000.000.003-00;designer;Ponta Grossa/PR;Rua Modelo Fictícia, 20, Batel, Curitiba/PR, 80000-002;4000;40;não

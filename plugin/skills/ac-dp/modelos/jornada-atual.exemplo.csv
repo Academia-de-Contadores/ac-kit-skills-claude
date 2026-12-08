@@ -1,0 +1,6 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-05, DPE-01 e DPE-03: jornada atual por função. escala no formato do script de jornada:
+# dia=HH:MM-HH:MM,HH:MM-HH:MM separados por espaço; dia: seg, ter, qua, qui, sex, sab, dom ou faixa seg-sex.
+funcao;empregados;escala;acordo_compensacao;banco_de_horas
+Vendedora;2;seg-sex=09:00-12:00,13:00-17:00 sab=09:00-13:00;não;não
+Caixa;1;seg-sex=10:00-13:00,14:00-18:00 sab=09:00-13:00;não;não

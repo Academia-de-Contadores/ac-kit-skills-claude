@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-27: dados da obra para a inscrição no CNO. vinculo: Construtora, Consórcio, Líder de consórcio,
+# Construção em nome coletivo, Dono da obra, Incorporador ou Proprietário do imóvel; plus_code: código do endereço em plus.codes.
+nome_obra;inicio;cnae;unidade;medida;empreitada_total;vinculo;responsavel;contratante;cep;tipo_logradouro;logradouro;numero;bairro;plus_code;categoria;destinacao;tipo_obra;area_principal;area_complementar
+Tech Fictícia Ltda;16/11/2026;4120-4/00;m²;250;não;Proprietário do imóvel;11.222.333/0001-00;;80000-000;Rua;Rua Fictícia das Obras;300;Centro;0000XX00+00;Obra nova;Comercial salas e lojas;alvenaria;250;0

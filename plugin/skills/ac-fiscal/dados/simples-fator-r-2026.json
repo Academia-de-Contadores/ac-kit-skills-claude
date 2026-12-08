@@ -1,0 +1,33 @@
+{
+  "arquivo": "simples-fator-r-2026",
+  "descricao": "Fator r do Simples Nacional: folha de salários dos 12 meses anteriores dividida pela receita bruta dos 12 meses anteriores (RBT12). Igual ou acima do limiar, a atividade sujeita ao Fator r é tributada no Anexo III; abaixo, no Anexo V. Usado por scripts/fator_r.py (FIS-32).",
+  "fontes": [
+    {
+      "id": "fiscal:FIS-KB-001",
+      "titulo": "LC 123/2006 compilada",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "sustenta": "art. 18, § 5º-J e § 5º-M: Fator r igual ou superior a 28% leva ao Anexo III; abaixo disso, Anexo V",
+      "verificado_em": "2026-11-30",
+      "observacao": "Texto da LC 123 não convertido na base; a regra está no quadro de legislação vigente da skill (references/legislacao-vigente.md, conferido em 30/11/2026)."
+    }
+  ],
+  "vigencia": {
+    "inicio": "2026-01-01",
+    "fim": "2026-12-31",
+    "nota": "A regra do Fator r vale sem data de fim; o arquivo é do ano para obrigar a reconferência em 2027, quando o DAS passa a ter IBS e CBS (Res. CGSN 190/2026)."
+  },
+  "verificado_em": "2026-11-30",
+  "ressalvas": [
+    "LACUNA DE FONTE OFICIAL: as tabelas dos Anexos III e V (faixas, alíquotas nominais e parcela a deduzir) não estão convertidas na base. O script não calcula o DAS; o valor a recolher vem do Domínio ou do PGDAS-D.",
+    "A folha mínima do mês (receita do período x 28%) é a regra prática do FIS-32, passo 8. A lei mede a folha e a receita de 12 meses; a regra prática só ajuda a manter o Fator r."
+  ],
+  "limiar_fator_r": "0.28",
+  "folha_minima_pop": {
+    "percentual": "0.28",
+    "origem": "FIS-32, passo 8 (valor faturado x 28%)"
+  },
+  "margem_alerta": {
+    "pontos": "0.01",
+    "origem": "alerta do escritório para Fator r muito perto de 28% (caso de borda do FIS-32); ajustável"
+  }
+}

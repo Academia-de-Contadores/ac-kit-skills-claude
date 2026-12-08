@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, CNPJ e valores inventados. Linhas que começam com # são ignoradas.
+# DP-18: uma linha por funcionário com vale-transporte; dias_uteis é o que o cliente informa para o mês.
+# salario_basico e tarifa em reais; vales_por_dia: quantos vales por dia de trabalho (ida e volta = 2).
+codigo;nome;salario_basico;itinerario;tarifa;vales_por_dia;dias_uteis
+003;Funcionária Fictícia Três;2300,00;Linha Fictícia 101;6,00;2;21

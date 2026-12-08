@@ -31,6 +31,55 @@ tabela, cálculo, evento, fonte, recibo, status de sistema ou decisão.
    cadastro, enviar documento ou agir em sistema externo, aplique
    `references/approval-policy.md`.
 
+## POPs do escritório
+
+Os POPs do Departamento Pessoal ficam em `pops/`, um arquivo por código da
+Central de Processos. Veja o índice em [pops/INDEX.md](pops/INDEX.md). Quando o
+pedido casar com um POP, siga o passo a passo dele; o campo
+`executora` da ficha diz qual skill faz o ato final, sempre depois do gate
+humano. Campo vazio ou listado em `a_conferir` não autoriza a IA a decidir
+sozinha: pergunte.
+
+## Contrato de entrega
+
+Quando o pedido seguir um POP desta skill (direto ou vindo do
+`ac-assistente-escritorio`), entregue o serviço feito e conferível, não um
+checklist. Siga [references/contrato-entrega.md](references/contrato-entrega.md):
+
+1. Leia primeiro a ficha do POP (bloco `ficha:` no topo de
+   `pops/<CÓDIGO>.md`). Campo listado em `a_conferir` é proposta ainda não
+   conferida pela Day: diga isso uma vez na entrega.
+2. Peça de uma vez só as `entradas` que faltam e as perguntas da `entrevista`
+   (no máximo três). Se algo de `pare_se` acontecer, pare e diga o motivo.
+3. Cite cada regra pelo id da fonte, no formato `pasta:id` (de preferência
+   entre as `fontes` da ficha). Sem fonte oficial vigente, escreva
+   `LACUNA DE FONTE OFICIAL`. Notícia não sustenta regra.
+4. Número calculado só sai de script (`calculo.script`, com as tabelas de
+   `calculo.dados`). Sem script, a conta é simulação e a entrega não sai como
+   PRONTO.
+5. O aviso de legislação no topo do POP manda no passo a passo antigo.
+6. Com `ato_externo: true`, pare no gate humano: mostre o resumo com cliente,
+   competência e valores e espere o ok explícito da contadora. e-CAC e Portal
+   de Serviços da RFB: a IA prepara, a contadora clica.
+7. Abra o pacote com `python3 scripts/pacote_entrega.py novo` e termine com
+   `python3 scripts/pacote_entrega.py validar <pasta do pacote>`. Nunca declare
+   estado melhor que o permitido (PRONTO, COM RESSALVA ou BLOQUEADO).
+
+Na folha mensal (DP-11), depois do cálculo no Domínio, confira INSS, IRRF e
+FGTS de cada funcionário com
+`python3 scripts/calculo_folha.py conferir --folha <relatorio.csv> --competencia AAAA-MM --saida <pasta do pacote>`.
+O relatório segue `modelos/relatorio-folha.modelo.csv`. As tabelas ficam em
+`dados/` (`inss-2026.json`, `irrf-2026.json`, `fgts.json`), com fonte, vigência
+e data de verificação. O script grava `conferencia-folha.csv` e
+`resumo-conferencia.json` no pacote. Ele não recalcula salário, horas extras,
+DSR, faltas, adicionais nem piso da CCT, e não mexe no Domínio. Cada DIVERGE
+vai para "Para a contadora decidir". A etapa está no fim de `pops/DP-11.md`.
+
+Ao abrir `pops/<CÓDIGO>.md`, abra também `references/aulas/<CÓDIGO>.md` se
+existir (índice em `references/aulas/INDEX.md`). É o que as aulas ensinam e
+ainda não está no POP: use como sugestão e diga à contadora que ainda não foi
+validado pela Day.
+
 ## Knowledge distribuível
 
 Use somente os 16 arquivos em `agent.yaml` sob `skill_runtime.knowledge`. Abra

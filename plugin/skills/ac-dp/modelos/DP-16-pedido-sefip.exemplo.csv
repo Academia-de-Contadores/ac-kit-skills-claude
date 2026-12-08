@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, CNPJ e valores inventados. Linhas que começam com # são ignoradas.
+# DP-16: competência e motivo do pedido de SEFIP/GFIP (só competência até 02/2024).
+competencia;motivo;observacao
+02/2024;retificação pedida pelo cliente;valor do FGTS informado a menor na GFIP original

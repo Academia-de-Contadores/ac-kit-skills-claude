@@ -1,0 +1,17 @@
+# Relatório da folha para a conferência do DP-11 (scripts/calculo_folha.py conferir).
+# Uma linha por funcionário, com os valores que o Domínio calculou na competência. Linhas que começam com # são ignoradas.
+# Separador: ponto e vírgula (;) ou vírgula (,). Valores: 4800,00 ou 4800.00 ou 4.800,00. Pode apagar estas linhas de comentário.
+# De onde vem: o guia do Domínio na base (softwares:guia-dominio; índice da Folha em softwares:DOM-03) não documenta um leiaute público para exportar o relatório da folha.
+# Monte este CSV a partir do relatório da folha que o escritório já tira do Domínio (PDF ou planilha). Se a IA montar o CSV lendo o PDF, a contadora confere as bases antes de rodar.
+# codigo: código do empregado no Domínio
+# nome: nome ou apelido (no exemplo do GitHub, só nomes fictícios)
+# aprendiz: S para contrato de aprendizagem, N para os demais
+# dependentes_irrf: número de dependentes para o IRRF
+# pensao_alimenticia: pensão alimentícia judicial descontada no mês (0 se não houver)
+# base_inss: salário de contribuição do mês (base do INSS no relatório)
+# inss: INSS do empregado descontado no relatório
+# rendimentos_tributaveis_irrf: rendimentos tributáveis do mês, antes das deduções (é sobre eles que a redução da Lei 15.270/2025 é medida)
+# irrf: IRRF retido no relatório
+# base_fgts: base do FGTS do mês
+# fgts: depósito do FGTS informado no relatório
+codigo;nome;aprendiz;dependentes_irrf;pensao_alimenticia;base_inss;inss;rendimentos_tributaveis_irrf;irrf;base_fgts;fgts

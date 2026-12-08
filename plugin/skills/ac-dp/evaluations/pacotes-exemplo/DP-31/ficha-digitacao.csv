@@ -1,0 +1,15 @@
+ordem;campo;valor;origem
+1;Gerar eSocial;Sim, Ambiente Oficial;POP
+2;Empresa já enviada anteriormente;Sim;POP
+3;Competência de início;11/2026;contadora (um mês antes de 12/2026)
+4;Certificado digital;Empresa (tem e-CNPJ);POP e cliente
+5;Classificação tributária;Simples Nacional anexos I a III e V (igual ao eSocial);Econet e cartão CNPJ
+6;Registro eletrônico de empregados;Sim;POP
+7;Regime;ME;cartão CNPJ
+8;Adiantamento;Salário contratual; 40,00;POP
+9;13º Adiantamento;50,00;POP
+10;Código FPAS;igual ao eSocial;contadora pelo CNAE 1091-1/02
+11;Código de terceiros;0000;POP
+12;Acid. Trabalho (%);Conforme CNAE; Automática;POP
+13;Código SEFIP;115;POP
+14;Código GPS;2003;POP

@@ -1,0 +1,186 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:09:52+00:00",
+  "pop": "FIS-41",
+  "competencia": "2026-11",
+  "cliente": {
+    "id": "tech-ficticia",
+    "razao_social": "Tech Fictícia Ltda"
+  },
+  "receita": {
+    "arquivo": "fis-41-onvio-usuario-cliente.md",
+    "sha256": "7ef34f976bd6d2c58dfacffc57bd36495a4e9d7780d8e83fc894dce8004c2cd2",
+    "portal": "Onvio, Portal do Cliente (Configurações > Usuários de Clientes)",
+    "url": "https://onvio.com.br/staff/#/dashboard-core-center",
+    "login": [
+      "senhacontadora"
+    ],
+    "modo_origem": "frontmatter"
+  },
+  "modo": "guiado",
+  "contadora_sempre": false,
+  "gate": {
+    "passo": "10",
+    "inferido": false
+  },
+  "saidas": [
+    "registro do usuário e do convite (print ou anotação na ficha do cliente)"
+  ],
+  "saidas_origem": "frontmatter",
+  "passos": [
+    {
+      "id": "p01",
+      "passo": "1",
+      "tela": "Onvio (login e segundo fator)",
+      "preencher": "a contadora entra",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: Onvio (login e segundo fator). a contadora entra. Me avise quando terminar."
+    },
+    {
+      "id": "p02",
+      "passo": "2",
+      "tela": "menu (barrinhas) → Minhas aplicações → Portal do Cliente",
+      "preencher": "a contadora clica",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: menu (barrinhas) → Minhas aplicações → Portal do Cliente. a contadora clica. Me avise quando terminar."
+    },
+    {
+      "id": "p03",
+      "passo": "3",
+      "tela": "Configurações → Usuários de Clientes → Novo Usuário",
+      "preencher": "a contadora clica",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: Configurações → Usuários de Clientes → Novo Usuário. a contadora clica. Me avise quando terminar."
+    },
+    {
+      "id": "p04",
+      "passo": "4",
+      "tela": "aba 1 Geral: Nome, CPF, Telefone, E-mail de contato",
+      "preencher": "dados do responsável",
+      "origem_texto": "entrada.usuario",
+      "origem": "entrada.usuario",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "usuario-portal.csv",
+      "texto": "Clique em \"aba 1 Geral: Nome, CPF, Telefone, E-mail de contato\". dados do responsável. Valor: usuario-portal.csv. Confira na tela e me avise quando estiver assim."
+    },
+    {
+      "id": "p05",
+      "passo": "5",
+      "tela": "Acesso ao Portal do Cliente → Ativar",
+      "preencher": "a contadora clica",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: Acesso ao Portal do Cliente → Ativar. a contadora clica. Me avise quando terminar."
+    },
+    {
+      "id": "p06",
+      "passo": "6",
+      "tela": "aba 2 Departamentos",
+      "preencher": "os departamentos que a contadora definiu",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: aba 2 Departamentos. os departamentos que a contadora definiu. Me avise quando terminar."
+    },
+    {
+      "id": "p07",
+      "passo": "7",
+      "tela": "aba 3 Clientes",
+      "preencher": "só a empresa do cliente",
+      "origem_texto": "cliente.razao_social",
+      "origem": "cliente.razao_social",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "Tech Fictícia Ltda",
+      "texto": "Clique em \"aba 3 Clientes\". só a empresa do cliente. Valor: Tech Fictícia Ltda. Confira na tela e me avise quando estiver assim."
+    },
+    {
+      "id": "p08",
+      "passo": "8",
+      "tela": "aba 4 Permissões",
+      "preencher": "só Habilitar a Manifestação de NF-e → Avançar",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Clique em \"aba 4 Permissões\". só Habilitar a Manifestação de NF-e → Avançar. Confira na tela e me avise quando estiver assim."
+    },
+    {
+      "id": "p09",
+      "passo": "9",
+      "tela": "aba 5 Notificações",
+      "preencher": "as duas primeiras (trâmites e documentos publicados); CND e BOX-e desligadas",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Clique em \"aba 5 Notificações\". as duas primeiras (trâmites e documentos publicados); CND e BOX-e desligadas. Confira na tela e me avise quando estiver assim."
+    },
+    {
+      "id": "p10",
+      "passo": "10",
+      "tela": "gate",
+      "preencher": "a contadora revê a ficha e decide mandar o convite",
+      "origem_texto": "gate",
+      "origem": null,
+      "status": "gate",
+      "fase": "gate",
+      "ato_externo": true,
+      "texto": "PARE antes de clicar em \"gate\". Me diga o que a tela mostra para eu conferir com o roteiro. Só clique quando eu responder OK."
+    },
+    {
+      "id": "p11",
+      "passo": "11",
+      "tela": "Enviar um convite → Envie agora (ou Concluir)",
+      "preencher": "a contadora clica",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "depois_gate",
+      "ato_externo": true,
+      "texto": "Você faz: Enviar um convite → Envie agora (ou Concluir). a contadora clica. Me avise quando terminar."
+    },
+    {
+      "id": "p12",
+      "passo": "12",
+      "tela": "aviso ao cliente",
+      "preencher": "mandar a mensagem que a IA redigiu, depois do ok",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "depois_gate",
+      "ato_externo": false,
+      "texto": "Você faz: aviso ao cliente. mandar a mensagem que a IA redigiu, depois do ok. Me avise quando terminar."
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "conferencias": [],
+  "registros": [],
+  "avisos": [
+    "login 'senhacontadora' não é um de certificado, govbr, senha_contadora"
+  ],
+  "estado": "aguardando_ok"
+}

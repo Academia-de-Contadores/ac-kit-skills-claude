@@ -1,0 +1,37 @@
+{
+  "presumido": {
+    "regime": "Lucro Presumido",
+    "inicio": "2026-10-01",
+    "meses": 3,
+    "receita_periodo": "900000.00",
+    "receita_base_mensal": "900000.00",
+    "limite_majorada_periodo": "1250000.00",
+    "excedente": "0.00",
+    "atividades": [
+      {
+        "atividade": "comercio_industria",
+        "receita": "900000.00",
+        "ate_o_limite": "900000.00",
+        "excedente": "0",
+        "presuncao_irpj": "0.08",
+        "presuncao_csll": "0.12",
+        "base_irpj": "72000.00",
+        "base_csll": "108000.00"
+      }
+    ],
+    "base_irpj": "72000.00",
+    "base_csll": "108000.00",
+    "tributos": {
+      "IRPJ": "10800.00",
+      "IRPJ adicional": "1200.00",
+      "CSLL": "9720.00",
+      "PIS": "5850.00",
+      "COFINS": "27000.00"
+    },
+    "total": "54570.00",
+    "avisos": [
+      "ISS fora da conta: falta a alíquota do município conferida"
+    ],
+    "natureza": "ESTIMATIVA"
+  }
+}

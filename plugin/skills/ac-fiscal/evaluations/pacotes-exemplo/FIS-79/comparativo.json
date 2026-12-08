@@ -1,0 +1,42 @@
+{
+  "presumido": {
+    "regime": "Lucro Presumido",
+    "inicio": "2026-10-01",
+    "meses": 3,
+    "receita_periodo": "203000.00",
+    "receita_base_mensal": "203000.00",
+    "limite_majorada_periodo": "1250000.00",
+    "excedente": "0.00",
+    "atividades": [
+      {
+        "atividade": "servicos_em_geral",
+        "receita": "203000.00",
+        "ate_o_limite": "203000.00",
+        "excedente": "0",
+        "presuncao_irpj": "0.32",
+        "presuncao_csll": "0.32",
+        "base_irpj": "64960.00",
+        "base_csll": "64960.00"
+      }
+    ],
+    "base_irpj": "64960.00",
+    "base_csll": "64960.00",
+    "tributos": {
+      "IRPJ": "9744.00",
+      "IRPJ adicional": "496.00",
+      "CSLL": "5846.40",
+      "PIS": "1319.50",
+      "COFINS": "6090.00",
+      "ISS": "4060.00"
+    },
+    "total": "27555.90",
+    "avisos": [],
+    "natureza": "ESTIMATIVA"
+  },
+  "comparacao_presumido": {
+    "simples_informado": "21000.00",
+    "Lucro Presumido": "27555.90",
+    "diferenca_simples_menos_outro": "-6555.90",
+    "leitura": "Sob estas premissas, o regime com menor valor estimado é o Simples Nacional. Estimativa para a contadora conferir; não é promessa de economia."
+  }
+}

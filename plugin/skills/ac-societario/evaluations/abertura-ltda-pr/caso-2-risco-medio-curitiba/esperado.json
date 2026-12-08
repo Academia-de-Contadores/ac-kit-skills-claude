@@ -1,0 +1,36 @@
+{
+  "descricao": "Beleza Fictícia Ltda, Curitiba, salão (9602-5/01): Anexo V de Curitiba (médio, art. 11) e fora do Anexo Único estadual. Três sócios, uma casada em comunhão parcial; só ela administra.",
+  "pop": "SOC-12",
+  "hoje": "2026-11-30",
+  "estado_sugerido": "COM RESSALVA",
+  "motivo": "atividade fora do baixo risco: alvará, Bombeiros e licença sanitária depois do CNPJ; POP não conferido; regra de cobrança da Junta",
+  "bloqueios": 0,
+  "risco_consolidado": {
+    "estadual": "fora_da_lista_baixo_risco",
+    "municipal": "medio"
+  },
+  "taxa_valor": "134.55",
+  "clausulas_obrigatorias_ok": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "IX",
+    "X"
+  ],
+  "ressalva_contem": [
+    "fora do baixo risco",
+    "16, II"
+  ],
+  "fontes_contem": [
+    "societario:PR-29",
+    "societario:PR-32",
+    "societario:PR-34"
+  ],
+  "fontes_nao_contem": [
+    "societario:PR-27"
+  ]
+}

@@ -1,0 +1,3 @@
+data,numero,valor,cliente,documento_cliente,descricao,tipo
+2026-11-04,1,250.00,Cliente Exemplo,000.000.000-00,suporte avulso,servico
+2026-11-20,2,400.00,Cliente Exemplo Dois,000.000.000-00,configuração de rede,servico

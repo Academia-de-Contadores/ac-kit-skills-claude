@@ -1,0 +1,85 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:09:52+00:00",
+  "modo": "preparar",
+  "pop": "FIS-53",
+  "checklist": {
+    "arquivo": "FIS-53.md",
+    "sha256": "e8d916863663721f146b3e91f875cffbec1089c7f56e095705ab036f165509d3"
+  },
+  "cliente": {
+    "id": "tech-ficticia",
+    "razao_social": "Tech Fictícia Ltda",
+    "cnpj": "11.222.333/0001-00",
+    "regime": "simples"
+  },
+  "competencia": "2026-11",
+  "dados": {
+    "exercicio": "2026"
+  },
+  "esperado": {
+    "cnpj": "11222333000100",
+    "periodo": "2026-11",
+    "valor": null,
+    "vencimento": null
+  },
+  "integra": null,
+  "passos": [
+    {
+      "ordem": 1,
+      "texto": "**Contadora:** entra no e-CAC com o certificado dela e muda o perfil para o CPF do cliente (procuração), ou o cliente entra com o e-CPF dele.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 2,
+      "texto": "**Contadora:** abre **Meu Imposto de Renda (Extrato da DIRPF)**.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 3,
+      "texto": "**Contadora:** escolhe a aba do exercício pedido (2026) e lê para a IA a situação da declaração.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "dados.exercicio"
+      ]
+    },
+    {
+      "ordem": 4,
+      "texto": "**IA:** situação diferente de processada, ou declaração com pendência: parar; a contadora decide.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 5,
+      "texto": "**Contadora:** clica **Cópia da Declaração** (em **Declarações** ou no grupo **Documentos**) e salva o PDF.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 6,
+      "texto": "**IA, depois do ato:** confere no PDF o CPF, o nome e o exercício, renomeia como `IRPF-2026-copia-<nome do cliente>.pdf` e deixa pronta a mensagem ao cliente.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "dados.exercicio"
+      ]
+    },
+    {
+      "ordem": 7,
+      "texto": "**Contadora (ato externo, gate):** revê o arquivo e a mensagem e decide enviar ao cliente.",
+      "detalhes": [],
+      "ato_externo": true,
+      "origem_dados": []
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "registros": []
+}

@@ -1,0 +1,113 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:09:52+00:00",
+  "pop": "FIS-42",
+  "competencia": "2026-11",
+  "cliente": {
+    "id": "comercio-ficticio",
+    "razao_social": "Comércio Fictício de Utilidades Ltda"
+  },
+  "receita": {
+    "arquivo": "fis-42-cadastro-receita-pr.md",
+    "sha256": "86cb205e6d709ac1f81213bb2b128161d5148a2a35eefda9a508f1c0c6c19c08",
+    "portal": "Receita Estadual do Paraná, sistema Receita/PR (solicitação de cadastro de usuário)",
+    "url": "https://www.receita.pr.gov.br/receitapr/solicitacao_cadastros",
+    "login": [
+      "certificado"
+    ],
+    "modo_origem": "frontmatter"
+  },
+  "modo": "navegador",
+  "contadora_sempre": false,
+  "gate": {
+    "passo": "3",
+    "inferido": false
+  },
+  "saidas": [
+    "termo de adesão assinado (PDF)",
+    "tela ou e-mail de homologação"
+  ],
+  "saidas_origem": "frontmatter",
+  "passos": [
+    {
+      "id": "p01",
+      "passo": "1",
+      "tela": "formulário de solicitação de cadastro",
+      "preencher": "dados do solicitante e da empresa",
+      "origem_texto": "entrada.solicitacao",
+      "origem": "entrada.solicitacao",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "solicitacao-acesso.csv",
+      "texto": "Leia o texto da página, vá para \"formulário de solicitação de cadastro\". dados do solicitante e da empresa. Valor: solicitacao-acesso.csv. Uma ação por vez."
+    },
+    {
+      "id": "p02",
+      "passo": "2",
+      "tela": "confirmação dos dados",
+      "preencher": "conferir contra o cadastro antes de confirmar",
+      "origem_texto": "cliente.cnpj",
+      "origem": "cliente.cnpj",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": true,
+      "valor": "22.333.444/0001-00",
+      "texto": "Leia o texto da página, vá para \"confirmação dos dados\". conferir contra o cadastro antes de confirmar. Valor: 22.333.444/0001-00. Uma ação por vez."
+    },
+    {
+      "id": "p03",
+      "passo": "3",
+      "tela": "gate",
+      "preencher": "mostrar à contadora o formulário preenchido e esperar o ok",
+      "origem_texto": "gate",
+      "origem": null,
+      "status": "gate",
+      "fase": "gate",
+      "ato_externo": true,
+      "texto": "Não clique em \"gate\" ainda. Leia o resumo da tela, grave em tela.json e rode conferir-tela. Só aja com resultado OK."
+    },
+    {
+      "id": "p04",
+      "passo": "4",
+      "tela": "Termo de Adesão → Assinar Digitalmente",
+      "preencher": "com e-CPF: a contadora ou o sócio assina; homologação na hora",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "depois_gate",
+      "ato_externo": true,
+      "texto": "Chame a contadora: Termo de Adesão → Assinar Digitalmente. com e-CPF: a contadora ou o sócio assina; homologação na hora."
+    },
+    {
+      "id": "p05",
+      "passo": "5",
+      "tela": "sem e-CPF: Imprimir Termo",
+      "preencher": "salvar o PDF; o solicitante assina, reconhece firma e envia em até 30 dias ao endereço do item 4 do termo",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "depois_gate",
+      "ato_externo": false,
+      "texto": "Chame a contadora: sem e-CPF: Imprimir Termo. salvar o PDF; o solicitante assina, reconhece firma e envia em até 30 dias ao endereço do item 4 do termo."
+    },
+    {
+      "id": "p06",
+      "passo": "6",
+      "tela": "Cancelar Solicitação",
+      "preencher": "não usar sem pedido da contadora",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "depois_gate",
+      "ato_externo": false,
+      "texto": "Leia o texto da página, vá para \"Cancelar Solicitação\". não usar sem pedido da contadora. Uma ação por vez."
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "conferencias": [],
+  "registros": [],
+  "avisos": [],
+  "estado": "aguardando_ok"
+}

@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "bank_id": "999",
+    "branch_id": "0001",
+    "account_id": "CONTA-TESTE",
+    "currency": "BRL",
+    "start_date": "2026-04-01",
+    "end_date": "2026-04-30",
+    "opening_balance": "1000.00",
+    "closing_balance": "1070.00",
+    "expected_pdf_pages": [1, 2],
+    "domain_import_validated": false,
+    "reviewer": "Contador responsável"
+  },
+  "movements": [
+    {
+      "source_page": 1,
+      "date": "2026-04-01",
+      "description_original": "PIX RECEBIDO CLIENTE ALFA",
+      "description_normalized": "PIX RECEBIDO CLIENTE ALFA",
+      "document": "DOC-001",
+      "amount": "100.00",
+      "nature": "entrada",
+      "account_code": "101",
+      "account_name": "Duplicatas a receber - Cliente Alfa",
+      "justification": "Correspondência nominal no plano de contas",
+      "confidence": "alto",
+      "status": "conciliado",
+      "pending_reason": ""
+    },
+    {
+      "source_page": 1,
+      "date": "2026-04-03",
+      "description_original": "PAGAMENTO FORNECEDOR BETA",
+      "description_normalized": "PAGAMENTO FORNECEDOR BETA",
+      "document": "DOC-002",
+      "amount": "-50.00",
+      "nature": "saida",
+      "account_code": "201",
+      "account_name": "Fornecedor Beta",
+      "justification": "Correspondência nominal no plano de contas",
+      "confidence": "alto",
+      "status": "conciliado",
+      "pending_reason": ""
+    },
+    {
+      "source_page": 2,
+      "date": "2026-04-10",
+      "description_original": "RECEBIMENTO BOLETO CLIENTE GAMA",
+      "description_normalized": "RECEBIMENTO BOLETO CLIENTE GAMA",
+      "document": "DOC-003",
+      "amount": "50.00",
+      "nature": "entrada",
+      "account_code": "102",
+      "account_name": "Duplicatas a receber - Cliente Gama",
+      "justification": "Correspondência nominal no plano de contas",
+      "confidence": "alto",
+      "status": "conciliado",
+      "pending_reason": ""
+    },
+    {
+      "source_page": 2,
+      "date": "2026-04-20",
+      "description_original": "PIX ENVIADO NAO IDENTIFICADO",
+      "description_normalized": "PIX ENVIADO NAO IDENTIFICADO",
+      "document": "DOC-004",
+      "amount": "-30.00",
+      "nature": "saida",
+      "account_code": "",
+      "account_name": "",
+      "justification": "",
+      "confidence": "baixo",
+      "status": "pendente",
+      "pending_reason": "Favorecido não localizado no plano de contas"
+    }
+  ]
+}

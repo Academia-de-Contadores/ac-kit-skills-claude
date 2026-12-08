@@ -1,0 +1,8 @@
+# Exemplo fictício: Tech Fictícia Ltda (CNPJ 00.000.000/0000-00, inválido de propósito), folha de 11/2026.
+# Pessoas e valores inventados. Layout de modelos/relatorio-folha.modelo.csv.
+codigo;nome;aprendiz;dependentes_irrf;pensao_alimenticia;base_inss;inss;rendimentos_tributaveis_irrf;irrf;base_fgts;fgts
+001;Ana;N;0;0;4.800,00;473,51;4.800,00;312,40;4.800,00;384,00
+002;Bruno;N;0;0;3.200,00;272,60;3.200,00;0,00;3.200,00;256,00
+003;Fulano de Tal;N;0;0;2.889,95;235,78;2.889,95;0,00;2.889,95;231,20
+004;Beltrana;N;0;0;2.800,00;227,69;2.800,00;0,00;2.800,00;224,00
+005;Carla;N;2;0;9.500,00;988,09;9.500,00;1.327,77;9.500,00;760,00

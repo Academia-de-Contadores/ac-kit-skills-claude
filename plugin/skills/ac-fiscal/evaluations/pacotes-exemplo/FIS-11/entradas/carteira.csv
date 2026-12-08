@@ -1,0 +1,3 @@
+cliente,regime,tipo_venda,cliente_grande,credito_ao_comprador,concentracao,faturamento_aprox,prioridade
+Tech Fictícia Ltda,simples,B2B,sim,importa,3 clientes = 60%,"812.000,00",alta
+Maria Fictícia Serviços de Beleza,mei,B2C,não,não importa,pulverizada,"58.000,00",baixa

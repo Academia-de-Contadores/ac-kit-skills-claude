@@ -1,0 +1,179 @@
+{
+  "versao_ficha": 1,
+  "ficticio": true,
+  "aviso": "Exemplo fictício. Nomes, CPFs (dígito verificador inválido de propósito), endereço e indicação fiscal não existem.",
+  "cliente": "Beleza Fictícia Ltda",
+  "competencia": "2026-11",
+  "empresa": {
+    "nomes_pretendidos": [
+      "Beleza Fictícia Ltda",
+      "Beleza Fictícia Estética Ltda",
+      "BF Fictícia Beleza Ltda"
+    ],
+    "nome_fantasia": "Beleza Fictícia",
+    "natureza_juridica": "206-2 Sociedade Empresária Limitada",
+    "porte": "ME",
+    "enquadramento_em_clausula": true,
+    "capital_social": "30000.00",
+    "valor_quota": "1.00",
+    "integralizacao": {
+      "forma": "moeda corrente",
+      "momento": "no ato",
+      "data_limite": null,
+      "data_inicio": null
+    },
+    "inicio_atividades": "na data do registro",
+    "prazo": "indeterminado",
+    "fim_exercicio": "31 de dezembro",
+    "administracao": {
+      "modo": "isoladamente",
+      "nao_socios": []
+    },
+    "clausulas": {
+      "regencia_supletiva_sa": false,
+      "exclusao_justa_causa": true,
+      "pro_labore": true
+    },
+    "cnaes_definidos_pela_contadora": true,
+    "cnaes": [
+      {
+        "codigo": "9602-5/01",
+        "descricao": "Cabeleireiros, manicure e pedicure",
+        "principal": true
+      }
+    ],
+    "objeto_social": null,
+    "contato": {
+      "email": "contato@belezaficticia.exemplo",
+      "telefone": "(41) 0000-0001"
+    },
+    "regime_tributario": {
+      "regime": "Simples Nacional",
+      "definido_pela_contadora": true
+    },
+    "tipo_contrato": "proprio",
+    "tipo_unidade": [
+      "Unidade Produtiva"
+    ],
+    "forma_atuacao": [
+      "Estabelecimento Fixo"
+    ],
+    "documentos": {
+      "termo_aprovacao_soc11": "termo-aprovacao-soc11.pdf",
+      "iptu_indicacao_fiscal": "carne-iptu.pdf"
+    }
+  },
+  "endereco": {
+    "logradouro": "Avenida Fictícia das Flores",
+    "numero": "200",
+    "complemento": "loja 2",
+    "bairro": "Centro",
+    "cep": "80000-000",
+    "municipio": "Curitiba",
+    "uf": "PR",
+    "indicacao_fiscal": "000000000 (fictícia)",
+    "residencial": false,
+    "atividade_no_endereco": true,
+    "natureza_imovel": "alugado",
+    "area_m2": "80"
+  },
+  "viabilidade_complementar": {
+    "estoque_no_local": false,
+    "atendimento_publico_no_local": true,
+    "capacidade_acima_100_pessoas": false,
+    "subsolo_uso_distinto_estacionamento": false,
+    "inflamavel_acima_1000_litros": false,
+    "glp_acima_190_kg": false,
+    "reside_no_local": false,
+    "pavimento_terreo": true,
+    "carga_descarga_no_local": false
+  },
+  "risco": {
+    "_nota": "respostas que mudam o risco: incendio_baixo vem do resultado da viabilidade ou do Corpo de Bombeiros; respostas_estadual responde às condições 'desde que' do Anexo Único estadual por CNAE; cnae_curitiba escolhe o desdobramento de 9 dígitos de Curitiba",
+    "incendio_baixo": true,
+    "respostas_estadual": {},
+    "cnae_curitiba": {}
+  },
+  "socios": [
+    {
+      "nome": "Carla Fictícia Modelo",
+      "cpf": "000.000.003-00",
+      "nacionalidade": "brasileira",
+      "estado_civil": "casada",
+      "regime_bens": "comunhão parcial de bens",
+      "conjuge_cpf": "000.000.009-00",
+      "profissao": "cabeleireira",
+      "data_nascimento": "1990-05-10",
+      "naturalidade": "Curitiba/PR",
+      "residencia": "Rua Exemplo Fictícia, 10, apto 1, Centro, Curitiba/PR, CEP 80000-001",
+      "documento_identidade": {
+        "tipo": "CNH",
+        "numero": "00000000000",
+        "orgao": "DETRAN/PR"
+      },
+      "pessoa_juridica": false,
+      "quotas": 12000,
+      "administrador": true,
+      "assinatura": "gov.br ouro",
+      "documentos": {
+        "identidade": "cnh-carla.pdf",
+        "cpf": "cnh-carla.pdf",
+        "certidao_casamento": "casamento-carla.pdf"
+      }
+    },
+    {
+      "nome": "Diego Fictício Teste",
+      "cpf": "000.000.004-00",
+      "nacionalidade": "brasileiro",
+      "estado_civil": "solteiro",
+      "regime_bens": null,
+      "conjuge_cpf": null,
+      "profissao": "manicure",
+      "data_nascimento": "1988-02-20",
+      "naturalidade": "Ponta Grossa/PR",
+      "residencia": "Rua Modelo Fictícia, 20, Batel, Curitiba/PR, CEP 80000-002",
+      "documento_identidade": {
+        "tipo": "RG",
+        "numero": "0.000.000-0",
+        "orgao": "SESP/PR"
+      },
+      "pessoa_juridica": false,
+      "quotas": 9000,
+      "administrador": false,
+      "assinatura": "certificado A3",
+      "documentos": {
+        "identidade": "rg-diego.pdf",
+        "cpf": "rg-diego.pdf"
+      }
+    },
+    {
+      "nome": "Elisa Fictícia Exemplo",
+      "cpf": "000.000.005-00",
+      "nacionalidade": "brasileira",
+      "estado_civil": "solteira",
+      "regime_bens": null,
+      "conjuge_cpf": null,
+      "profissao": "esteticista",
+      "data_nascimento": "1995-08-15",
+      "naturalidade": "Ponta Grossa/PR",
+      "residencia": "Rua Modelo Fictícia, 20, Batel, Curitiba/PR, CEP 80000-002",
+      "documento_identidade": {
+        "tipo": "RG",
+        "numero": "0.000.000-1",
+        "orgao": "SESP/PR"
+      },
+      "pessoa_juridica": false,
+      "quotas": 9000,
+      "administrador": false,
+      "assinatura": "gov.br prata",
+      "documentos": {
+        "identidade": "rg-elisa.pdf",
+        "cpf": "rg-elisa.pdf"
+      }
+    }
+  ],
+  "contador_solicitante": {
+    "nome": "Contadora Fictícia",
+    "crc": "PR-000000/O-0"
+  }
+}

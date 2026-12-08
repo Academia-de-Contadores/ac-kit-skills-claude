@@ -1,0 +1,43 @@
+{
+  "referencia": "dominio",
+  "tolerancia": "0.01",
+  "linhas": [
+    {
+      "item": "PIS",
+      "valores": {
+        "dominio": "650.00",
+        "guia": "650.00",
+        "efd": "650.00"
+      },
+      "diferenca_contra_dominio": {
+        "guia": "0.00",
+        "efd": "0.00"
+      },
+      "situacao": "OK"
+    },
+    {
+      "item": "COFINS",
+      "valores": {
+        "dominio": "3000.00",
+        "guia": "3000.00",
+        "efd": "3000.00"
+      },
+      "diferenca_contra_dominio": {
+        "guia": "0.00",
+        "efd": "0.00"
+      },
+      "situacao": "OK"
+    }
+  ],
+  "totais": {
+    "dominio": "3650.00",
+    "guia": "3650.00",
+    "efd": "3650.00"
+  },
+  "resumo": {
+    "OK": 2,
+    "DIVERGE": 0,
+    "FALTA": 0
+  },
+  "situacao": "BATE"
+}

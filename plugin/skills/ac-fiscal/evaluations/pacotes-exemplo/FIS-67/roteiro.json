@@ -1,0 +1,134 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:10:01+00:00",
+  "pop": "FIS-67",
+  "competencia": "2026-11",
+  "cliente": {
+    "id": "comercio-ficticio",
+    "razao_social": "Comércio Fictício de Utilidades Ltda"
+  },
+  "receita": {
+    "arquivo": "fis-67-crf-fgts.md",
+    "sha256": "4052f6488968317262df637930b604d1223a5ff29e1bb514aa83c773a322f625",
+    "portal": "Caixa, Consulta Regularidade do Empregador (CRF do FGTS)",
+    "url": "https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf",
+    "login": [],
+    "modo_origem": "frontmatter"
+  },
+  "modo": "navegador",
+  "contadora_sempre": false,
+  "gate": {
+    "passo": "8",
+    "inferido": false
+  },
+  "saidas": [
+    "CRF em PDF",
+    "certidoes.json"
+  ],
+  "saidas_origem": "frontmatter",
+  "passos": [
+    {
+      "id": "p01",
+      "passo": "1",
+      "tela": "Tipo de inscrição",
+      "preencher": "CNPJ",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Leia o texto da página, vá para \"Tipo de inscrição\". CNPJ. Uma ação por vez."
+    },
+    {
+      "id": "p02",
+      "passo": "2",
+      "tela": "Inscrição",
+      "preencher": "CNPJ só com números",
+      "origem_texto": "cliente.cnpj",
+      "origem": "cliente.cnpj",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "22.333.444/0001-00",
+      "texto": "Leia o texto da página, vá para \"Inscrição\". CNPJ só com números. Valor: 22.333.444/0001-00. Uma ação por vez."
+    },
+    {
+      "id": "p03",
+      "passo": "3",
+      "tela": "UF",
+      "preencher": "deixar em branco",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Leia o texto da página, vá para \"UF\". deixar em branco. Uma ação por vez."
+    },
+    {
+      "id": "p04",
+      "passo": "4",
+      "tela": "caracteres de validação",
+      "preencher": "a contadora digita",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Chame a contadora: caracteres de validação. a contadora digita."
+    },
+    {
+      "id": "p05",
+      "passo": "5",
+      "tela": "Consultar",
+      "preencher": "clicar e ler a situação",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Leia o texto da página, vá para \"Consultar\". clicar e ler a situação. Uma ação por vez."
+    },
+    {
+      "id": "p06",
+      "passo": "6",
+      "tela": "Certificado de Regularidade do FGTS - CRF → Visualizar",
+      "preencher": "só se a tela disser REGULAR",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Leia o texto da página, vá para \"Certificado de Regularidade do FGTS - CRF → Visualizar\". só se a tela disser REGULAR. Uma ação por vez."
+    },
+    {
+      "id": "p07",
+      "passo": "7",
+      "tela": "certificado",
+      "preencher": "salvar o PDF e ler Validade e Certificado Número",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Leia o texto da página, vá para \"certificado\". salvar o PDF e ler Validade e Certificado Número. Uma ação por vez."
+    },
+    {
+      "id": "p08",
+      "passo": "8",
+      "tela": "gate",
+      "preencher": "mostrar à contadora validade e número antes de mandar ao cliente",
+      "origem_texto": "gate",
+      "origem": null,
+      "status": "gate",
+      "fase": "gate",
+      "ato_externo": true,
+      "texto": "Não clique em \"gate\" ainda. Leia o resumo da tela, grave em tela.json e rode conferir-tela. Só aja com resultado OK."
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "conferencias": [],
+  "registros": [],
+  "avisos": [],
+  "estado": "aguardando_ok"
+}

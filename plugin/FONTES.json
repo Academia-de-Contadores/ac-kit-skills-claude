@@ -9,13 +9,16 @@
     "source_sha256": "d35963cb8b11c1e0a7f6399af730164af04a27b133114aabf8ab681522388bd4"
   },
   {
-    "repository": "ac-agente-societario",
-    "commit": "c5b8740124971e086ea25d3dbe8737722ef14d33",
-    "url": "https://github.com/Academia-de-Contadores/ac-agente-societario",
+    "repository": "ac-skills",
+    "commit": "e81ad592e1fd771e2d0517a40d633d493fdaa6b6",
+    "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-societario",
-    "files": 93,
+    "files": 301,
     "entrypoint_adapted": false,
-    "source_sha256": "ea560caced18e38f58fec655b11bd4c3c20b8687500c4addf6b960d19b44cbe4"
+    "source_sha256": "3dbfe756d3e84b1b835747972f877d56e5535a5553ff02f074ddac52230ff4a3",
+    "exported_at": "2026-12-08",
+    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+    "note": "Exportada do ac-skills por scripts/exportar_producao.py. Origem anterior: ac-agente-societario@c5b8740."
   },
   {
     "repository": "ac-agente-processos-escritorio",
@@ -27,22 +30,28 @@
     "source_sha256": "440e93e0fa158eb09e60a36b14bb024f57493d47a6eaaf86de99d6fd5dcc223f"
   },
   {
-    "repository": "ac-agente-fiscal",
-    "commit": "b36a6f7186c51db02183f858c9404c80856d65f2",
-    "url": "https://github.com/Academia-de-Contadores/ac-agente-fiscal",
+    "repository": "ac-skills",
+    "commit": "e81ad592e1fd771e2d0517a40d633d493fdaa6b6",
+    "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-fiscal",
-    "files": 127,
+    "files": 673,
     "entrypoint_adapted": true,
-    "source_sha256": "ed43f81dad3443b8daa7a9ef5935ac8a7761d5cdf4aab1131de898e7b23ebcd8"
+    "source_sha256": "29a45915b798bd70ee9eedbc077fca905684c50ff7bc6bceafd098dc9f17df81",
+    "exported_at": "2026-12-08",
+    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+    "note": "Exportada do ac-skills por scripts/exportar_producao.py. Origem anterior: ac-agente-fiscal@b36a6f7."
   },
   {
-    "repository": "ac-agente-dp",
-    "commit": "8038c6a3cedead9884f001b8f622755a7f757098",
-    "url": "https://github.com/Academia-de-Contadores/ac-agente-dp",
+    "repository": "ac-skills",
+    "commit": "e81ad592e1fd771e2d0517a40d633d493fdaa6b6",
+    "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-dp",
-    "files": 93,
+    "files": 524,
     "entrypoint_adapted": false,
-    "source_sha256": "80b43d0bce104e412c55f9eb308f429097174dfb047ce53d792795bc2f8eb599"
+    "source_sha256": "059558d147b39015ecd0be9850f46ab3d645924820825b107639db605a069d89",
+    "exported_at": "2026-12-08",
+    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+    "note": "Exportada do ac-skills por scripts/exportar_producao.py. Origem anterior: ac-agente-dp@8038c6a."
   },
   {
     "repository": "ac-agente-estrategista-conteudo-dai",
@@ -80,5 +89,16 @@
     "skill": "ac-instalar-skills",
     "origin": "Criada para este kit por solicitação de Copetti em 2026-09-30",
     "version": "1.1.0"
+  },
+  {
+    "repository": "ac-skills",
+    "commit": "e81ad592e1fd771e2d0517a40d633d493fdaa6b6",
+    "url": "https://github.com/Academia-de-Contadores/ac-skills",
+    "skill": "lancamentos-contabeis",
+    "files": 23,
+    "entrypoint_adapted": false,
+    "source_sha256": "4cedaf2b1a74575e741f9f28b95c395591ff87378e9e7a0300c42afeed57b525",
+    "exported_at": "2026-12-08",
+    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a"
   }
 ]

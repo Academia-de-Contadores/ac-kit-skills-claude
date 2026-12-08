@@ -1,0 +1,99 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:10:02+00:00",
+  "modo": "preparar",
+  "pop": "FIS-73",
+  "checklist": {
+    "arquivo": "FIS-73.md",
+    "sha256": "cd63a56ba85978a8065ddc7d403fcd9fe4d9285720e83920604de6597d8b1047"
+  },
+  "cliente": {
+    "id": "comercio-ficticio",
+    "razao_social": "Comércio Fictício de Utilidades Ltda",
+    "cnpj": "22.333.444/0001-00",
+    "regime": "presumido"
+  },
+  "competencia": "2026-11",
+  "dados": {},
+  "esperado": {
+    "cnpj": "22333444000100",
+    "periodo": "2026-11",
+    "valor": null,
+    "vencimento": null
+  },
+  "integra": null,
+  "passos": [
+    {
+      "ordem": 1,
+      "texto": "**Contadora:** entra no e-CAC pelo acesso do procurador e muda o perfil para 22.333.444/0001-00, ou entra no acesso da empresa.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "cliente.cnpj"
+      ]
+    },
+    {
+      "ordem": 2,
+      "texto": "**Contadora:** abre **Pagamentos e Parcelamentos** → **Pagamento/Parcelamento Lei 12.996/14 - débitos até 31/12/2013** (bloco **Parcelamentos Especiais**).",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 3,
+      "texto": "**Contadora:** clica no item do DARF e escolhe a modalidade da tabela de controle (por exemplo **Previdenciários**, em débitos administrados pela PGFN).",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 4,
+      "texto": "**Contadora:** lê para a IA o aviso de rescisão da tela.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 5,
+      "texto": "**Contadora:** clica **Darf para Parcela Mensal** (antecipação só com decisão dela, fora deste checklist).",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 6,
+      "texto": "**Contadora:** escolhe o mês 11/2026 → **Continuar** e lê para a IA a parcela, o valor corrigido e o principal.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "competencia"
+      ]
+    },
+    {
+      "ordem": 7,
+      "texto": "**IA:** confere com a tabela de controle. Valor do principal sem clareza: parar.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 8,
+      "texto": "**Contadora (ato externo, gate):** com o ok, clica **Continuar** para emitir o DARF e salva o PDF em `Clientes/<cliente>/2026-11/FIS-73/`.",
+      "detalhes": [],
+      "ato_externo": true,
+      "origem_dados": [
+        "competencia"
+      ]
+    },
+    {
+      "ordem": 9,
+      "texto": "**IA, depois do ato:** registra a guia com `python3 scripts/controle_parcelas.py registrar --parcelas parcelas.csv --negociacao <número> --parcela <n> --vencimento <data do DARF> --valor <valor do DARF>`.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "registros": []
+}

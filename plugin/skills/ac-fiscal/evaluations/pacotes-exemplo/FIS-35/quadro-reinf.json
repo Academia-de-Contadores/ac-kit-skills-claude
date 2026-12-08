@@ -1,0 +1,39 @@
+{
+  "competencia": "2026-11",
+  "tomador": "22333444000100",
+  "percentual": "11.00",
+  "fonte_percentual": "dp:dp-008",
+  "tabela_verificada_em": "2026-11-30",
+  "prestadores": [
+    {
+      "cnpj_prestador": "44555666000100",
+      "nome_prestador": "Limpeza Fictícia Ltda",
+      "tipo_inscricao": "1 - CNPJ",
+      "indicativo_obra": "0 - Não é obra de construção civil ou não está sujeita a matrícula",
+      "prestador_cprb": "0 - Não é contribuinte da CPRB",
+      "notas": [
+        {
+          "serie": "1",
+          "numero": "128",
+          "data_emissao": "2026-11-10",
+          "valor_bruto": "5000.00",
+          "tipo_servico": "a contadora escolhe na tabela da EFD-Reinf (LACUNA DE FONTE OFICIAL)",
+          "base_calculo": "5000.00",
+          "valor_retencao": "550.00",
+          "retencao_calculada": "550.00"
+        }
+      ],
+      "total_bruto": "5000.00",
+      "total_base": "5000.00",
+      "total_retencao": "550.00"
+    }
+  ],
+  "pendencias": [],
+  "avisos": [],
+  "situacao": "ok",
+  "total_retencao": "550.00",
+  "fechamento": {
+    "contratou_servicos_com_retencao": "Sim",
+    "demais_perguntas": "a contadora confere conforme o mês"
+  }
+}

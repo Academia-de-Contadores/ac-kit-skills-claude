@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DPE-04: números do mês, tirados do fechamento do ponto e da folha (não são calculados pela IA).
+competencia;funcionario;horas_extras;saldo_banco_horas;limite_he_cct;limite_banco_cct;custo_pessoal;faturamento;fonte_dos_numeros
+2026-11;Funcionária Fictícia Três;6h00;+4h00;confirmar na CCT;confirmar na CCT;relatório do simulador;relatório do simulador;fechamento do ponto e simulador do kit

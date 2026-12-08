@@ -1,0 +1,61 @@
+{
+  "versao": 1,
+  "aviso": "Cliente fictício. CPF inválido de propósito. Nenhum dado é real.",
+  "ano_calendario": 2026,
+  "contribuinte": {
+    "nome": "Cliente PF Fictício 1",
+    "cpf": "000.111.222-00",
+    "data_nascimento": "1988-04-12",
+    "ocupacao": "Analista (CLT)"
+  },
+  "fontes_de_renda": {
+    "salario_clt": true,
+    "autonomo": false,
+    "aluguel_recebido": false,
+    "aposentadoria_pensao": false,
+    "socio_empresa": false,
+    "investimentos": true,
+    "previdencia_privada": false,
+    "criptoativos": false,
+    "numero_fontes_pagadoras": 1
+  },
+  "fatos_do_ano": {
+    "ganho_capital": false,
+    "operacoes_bolsa": false,
+    "rural": false,
+    "exterior": false,
+    "residente_mudanca": false,
+    "venda_imovel_reinvestimento": false
+  },
+  "dependentes": [
+    {
+      "nome": "Dependente Fictício 1",
+      "cpf": "000.111.333-00",
+      "parentesco": "filho",
+      "data_nascimento": "2016-09-01"
+    }
+  ],
+  "despesas": {
+    "saude": true,
+    "educacao": false,
+    "pensao_alimenticia_paga": false,
+    "doacoes": false,
+    "livro_caixa": false
+  },
+  "bens": {
+    "imoveis": false,
+    "veiculos": false,
+    "contas_e_aplicacoes": true,
+    "participacoes_societarias": false,
+    "dividas_e_financiamentos": false
+  },
+  "valores_do_ano": {
+    "rendimentos_tributaveis": "96000.00",
+    "rendimentos_isentos": "1200.00",
+    "bens_total_31_12": "45000.00",
+    "rural_receita_bruta": "0.00"
+  },
+  "declaracao_anterior": true,
+  "pre_preenchida_disponivel": null,
+  "autorizou_uso_de_ia": true
+}

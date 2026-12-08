@@ -1,0 +1,49 @@
+{
+  "competencia": "2026-11",
+  "cnpj": "33444555000100",
+  "fontes_do_leiaute": [
+    "fiscal:FIS-KB-057",
+    "fiscal:FIS-KB-058"
+  ],
+  "resumo": {
+    "arquivos": 1,
+    "notas": 1,
+    "autorizadas": 1,
+    "canceladas": 0,
+    "outras": 0,
+    "eventos": 0,
+    "inutilizacoes": 0,
+    "erros_de_leitura": 0,
+    "total_autorizadas": "450.00"
+  },
+  "series": [
+    {
+      "modelo": "55",
+      "serie": "890",
+      "primeira": 12,
+      "ultima": 12,
+      "quantidade": 1,
+      "buracos": []
+    }
+  ],
+  "notas": [
+    {
+      "arquivo": "NFAe-12.xml",
+      "tipo": "nfe",
+      "chave": "41261133444555000100558900000000121000000120",
+      "modelo": "55",
+      "serie": "890",
+      "numero": "12",
+      "data_emissao": "2026-11-25",
+      "emitente": "33444555000100",
+      "destinatario": "00000000000500",
+      "valor": "450.00",
+      "cstat": "100",
+      "protocolo": "141260000000999",
+      "situacao": "autorizada",
+      "motivos": []
+    }
+  ],
+  "pendencias": [],
+  "confere": true
+}

@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-04: empregados que já fazem a mesma função, para o alerta de equiparação salarial.
+codigo;nome;funcao;salario;admissao
+003;Funcionária Fictícia Três;vendedor;2300,00;01/02/2024
+004;Funcionária Fictícia Quatro;vendedor;2300,00;04/08/2025

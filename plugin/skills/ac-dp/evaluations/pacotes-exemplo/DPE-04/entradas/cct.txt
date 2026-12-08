@@ -1,0 +1,1 @@
+extrato fictício do Mediador: banco de horas com saldo de até 40 horas, compensado em até 6 meses

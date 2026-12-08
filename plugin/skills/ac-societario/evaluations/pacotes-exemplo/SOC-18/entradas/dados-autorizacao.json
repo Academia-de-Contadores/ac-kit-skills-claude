@@ -1,0 +1,8 @@
+{
+  "cliente": {"razao_social": "Maria Fictícia Serviços de Beleza", "cnpj": "33.444.555/0001-00", "situacao_cartao_cnpj": "ativa"},
+  "titular": {"nome": "Maria Fictícia", "cpf": "444.555.666-00", "gov_br": "prata"},
+  "representante": {"nome": "Contadora Fictícia", "cpf": "000.000.003-00"},
+  "servicos_definidos_pela_contadora": ["cadastro do CNPJ", "Simples Nacional e MEI", "consulta de débitos"],
+  "prazo_final": "2031-11-30",
+  "tipo": "primeira autorização"
+}

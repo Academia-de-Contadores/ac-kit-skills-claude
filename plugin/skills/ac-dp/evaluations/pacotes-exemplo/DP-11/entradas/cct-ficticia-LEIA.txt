@@ -1,0 +1,10 @@
+EXEMPLO FICTÍCIO. Este arquivo não é uma convenção coletiva.
+
+Num pacote real, aqui fica o PDF da CCT ou do ACT vigente do sindicato do
+cliente, com o extrato do Mediador do MTE (dp:dp-036): número de registro,
+sindicatos e vigência. Sem esse documento na pasta do escritório, o DP-11 para
+("CCT do cliente não está na pasta do escritório") e o pacote fica BLOQUEADO.
+
+Neste exemplo a CCT é tratada como presente e vigente só para mostrar o
+caminho da conferência por script. Piso, reajuste e adicionais da CCT não
+foram conferidos pelo script.

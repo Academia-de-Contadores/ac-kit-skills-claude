@@ -1,0 +1,148 @@
+{
+  "arquivo": "inss-2026",
+  "descricao": "INSS do segurado empregado (inclusive aprendiz e doméstico): tabela progressiva mensal de 2026, com teto do salário de contribuição.",
+  "fontes": [
+    {
+      "id": "dp:dp-033",
+      "titulo": "INSS 2026: faixas de contribuição do segurado, teto e salário-família (Portaria Interministerial MPS/MF 13/2026)",
+      "url": "https://www.gov.br/esocial/pt-br/noticias/liberado-o-envio-de-eventos-de-folha-para-o-esocial-apos-publicacao-de-portaria-que-reajusta-valores-previdenciarios-em-2026-1",
+      "sustenta": "faixas, alíquotas e teto de 2026",
+      "verificado_em": "2026-11-30",
+      "observacao": "Página oficial do eSocial, notícia de 13/01/2026 (CC BY-ND 3.0: aqui só os números e o link). Valores iguais aos de dp/tabelas/inss-2026.json da base."
+    },
+    {
+      "id": "dp:dp-050",
+      "titulo": "Portaria Interministerial MPS/MF nº 13, de 09/01/2026 (DOU)",
+      "url": "https://www.in.gov.br/en/web/dou/-/portaria-interministerial-mps/mf-n-13-de-9-de-janeiro-de-2026-680382603",
+      "sustenta": "ato que fixa as faixas e o teto de 2026; texto NÃO conferido",
+      "verificado_em": "2026-11-30",
+      "situacao": "inacessível em 2026-11-30: o DOU recusa acesso automatizado; os valores vêm da página do eSocial (dp:dp-033)"
+    }
+  ],
+  "origem_base": {
+    "repositorio": "https://github.com/Academia-de-Contadores/ac-base-conhecimento",
+    "arquivo": "dp/tabelas/inss-2026.json",
+    "commit": "d272223a355c7ca4ad6b8c0613340a91cbe54008",
+    "conferencia": "faixas, alíquotas e teto deste arquivo iguais aos da base nesse commit (teste test_dados_batem_com_a_base)"
+  },
+  "vigencia": {
+    "inicio": "2026-01-01",
+    "fim": "2026-12-31",
+    "nota": "Em janeiro de 2027 sai nova portaria, em geral retroativa a 01/01. Trocar este arquivo por inss-2027.json com a fonte nova."
+  },
+  "verificado_em": "2026-11-30",
+  "ressalvas": [
+    "Ressalva a conferir (não é lacuna): os valores são da página oficial do eSocial de 13/01/2026 (dp:dp-033). O texto da Portaria Interministerial MPS/MF 13/2026 no DOU (dp:dp-050) ficou inacessível e não foi conferido. A Day deve abrir a portaria no DOU e conferir as quatro faixas e o teto."
+  ],
+  "faixas": [
+    {
+      "ate": "1621.00",
+      "aliquota": "0.075",
+      "confirmado_por": [
+        "dp:dp-033",
+        "base:dp/tabelas/inss-2026.json",
+        "dp:dp-067",
+        "dp:dp-069"
+      ]
+    },
+    {
+      "ate": "2902.84",
+      "aliquota": "0.09",
+      "confirmado_por": [
+        "dp:dp-033",
+        "base:dp/tabelas/inss-2026.json",
+        "dp:dp-067",
+        "dp:dp-069"
+      ]
+    },
+    {
+      "ate": "4354.27",
+      "aliquota": "0.12",
+      "confirmado_por": [
+        "dp:dp-033",
+        "base:dp/tabelas/inss-2026.json",
+        "dp:dp-067",
+        "dp:dp-069"
+      ]
+    },
+    {
+      "ate": "8475.55",
+      "aliquota": "0.14",
+      "confirmado_por": [
+        "dp:dp-033",
+        "base:dp/tabelas/inss-2026.json",
+        "dp:dp-067",
+        "dp:dp-069"
+      ]
+    }
+  ],
+  "teto_salario_contribuicao": {
+    "valor": "8475.55",
+    "confirmado_por": [
+      "dp:dp-033",
+      "base:dp/tabelas/inss-2026.json",
+      "dp:dp-067",
+      "dp:dp-069"
+    ],
+    "observacao": "O teto é o fim da última faixa. Base acima dele paga o mesmo que o teto."
+  },
+  "arredondamento": {
+    "situacao": "LACUNA DE FONTE OFICIAL",
+    "metodo_padrao": "soma_exata",
+    "metodos_aceitos_na_conferencia": [
+      "soma_exata",
+      "trunca_por_faixa"
+    ],
+    "metodos": {
+      "soma_exata": "soma o valor exato de cada faixa e arredonda o total no centavo (meio centavo para cima). No teto dá R$ 988,09, valor que a calculadora dp:dp-069 trata como o publicado.",
+      "trunca_por_faixa": "corta (sem arredondar) cada faixa no centavo e soma. No teto dá R$ 988,07. A calculadora dp:dp-067 diz que é assim que o eSocial calcula (S-5001), mas a base não tem o Manual de Orientação do eSocial lido nesse ponto."
+    },
+    "explicacao": "As duas calculadoras abertas discordam em até 3 centavos e nenhuma fonte oficial lida pela base diz qual método vale; a notícia do eSocial não traz o desconto máximo (observação de dp/tabelas/inss-2026.json). Até alguém conferir no MOS do eSocial (dp:dp-024) ou ver o que o Domínio mostra para um salário no teto, a conferência aceita os dois métodos e diz qual bateu."
+  },
+  "conferencias_numericas": [
+    {
+      "caso": "contribuição no teto, soma exata",
+      "base": "8475.55",
+      "esperado": "988.09",
+      "origem": "dp:dp-069 (test.mjs: contribuição máxima R$ 988,09)"
+    },
+    {
+      "caso": "contribuição no teto, truncando cada faixa",
+      "base": "8475.55",
+      "esperado": "988.07",
+      "origem": "dp:dp-067 (SimulacaoTributariaTests: Inss_trunca_cada_faixa_como_o_eSocial)"
+    }
+  ],
+  "origens_de_conferencia": {
+    "dp:dp-067": {
+      "repositorio": "https://github.com/mayconwisley/CalculosTrabalhistasTributarios",
+      "licenca": "MIT",
+      "commit": "baa9ad4",
+      "arquivos": [
+        "CalculosTrabalhistasTributarios.Infrastructure.Local/Persistence/Inicializacao/SementesTributarias.cs",
+        "CalculosTrabalhistasTributarios.Tests/SimulacaoTributariaTests.cs"
+      ],
+      "lido_em": "2026-11-30"
+    },
+    "dp:dp-069": {
+      "repositorio": "https://github.com/CaniveteMEI/tabelas-mei-clt",
+      "licenca": "MIT",
+      "commit": "f840ddf",
+      "arquivos": [
+        "index.mjs",
+        "test.mjs"
+      ],
+      "lido_em": "2026-11-30"
+    },
+    "dp:dp-068": {
+      "repositorio": "https://github.com/martinlofranodeoliveira/rescisao-trabalhista-clt",
+      "licenca": "MIT",
+      "commit": "c7d22c6",
+      "arquivos": [
+        "src/rescisao_trabalhista/tabelas_clt.py"
+      ],
+      "lido_em": "2026-11-30",
+      "observacao": "Não serve para 2026: o código ainda traz a tabela de 2025 (1ª faixa até R$ 1.518,00, teto R$ 8.157,41), apesar de o README e o registro dp:dp-068 falarem em 2026."
+    }
+  }
+}

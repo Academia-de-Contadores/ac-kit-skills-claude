@@ -1,0 +1,1467 @@
+{
+  "gerado_em": "2026-12-01T00:12:18+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "comum:RFB-23": {
+      "titulo": "Resoluções CGSN nº 190 e 191/2026 (Reforma Tributária no Simples/MEI)",
+      "orgao": "Comitê Gestor do Simples Nacional",
+      "url": "https://www.normaslegais.com.br/legislacao/Resolucao-cgsn-190-2026.htm",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "190: 04/08/2026, DOU 10/08/2026; efeitos em regra 01/01/2027; 191/2026: mesmo dia (conteúdo não lido)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-56",
+        "FIS-57",
+        "FIS-61",
+        "FIS-62"
+      ]
+    },
+    "comum:RFB-24": {
+      "titulo": "Lei Complementar nº 238/2026 — novo teto e empregados do MEI + remissão de dívidas",
+      "orgao": "Presidência da República",
+      "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "21/10/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-02",
+        "FIS-03",
+        "FIS-31",
+        "FIS-70"
+      ],
+      "dados": [
+        "dados/mei-limite-2026.json"
+      ]
+    },
+    "comum:RFB-28": {
+      "titulo": "IN RFB nº 2.320/2026 — acesso a serviços digitais da RFB (autorização de acesso/procuração digital)",
+      "orgao": "Receita Federal (RFB)",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150461/visao/original",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "06/04/2026, DOU 09/04/2026; revoga IN 2.066/2022 e 2.149/2023",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-03",
+        "FIS-20",
+        "FIS-31",
+        "FIS-33",
+        "FIS-35",
+        "FIS-36",
+        "FIS-37",
+        "FIS-40",
+        "FIS-45",
+        "FIS-46",
+        "FIS-47",
+        "FIS-48",
+        "FIS-49",
+        "FIS-50",
+        "FIS-52",
+        "FIS-53",
+        "FIS-54",
+        "FIS-59",
+        "FIS-63",
+        "FIS-68",
+        "FIS-69",
+        "FIS-70",
+        "FIS-71",
+        "FIS-72",
+        "FIS-73"
+      ]
+    },
+    "comum:RFB-29": {
+      "titulo": "Guia do Usuário — Autorizações de Acesso (antiga Procuração Digital) e serviço 'Cadastrar autorização de acesso'",
+      "orgao": "Receita Federal (Cogea)",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/autorizacoes-de-acesso-guia-do-usuario",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; sem derivações — usar como consulta interna/RAG com link e citação da fonte, não republicar)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Guia v1.0 sem data; serviço gov.br (pt-br/servicos/cadastrar-ou-cancelar-procuracao-para-acesso-ao-e-cac) modificado em 12/11/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-40"
+      ]
+    },
+    "comum:RFB-30": {
+      "titulo": "Certidão de Regularidade Fiscal perante a Fazenda Nacional (CND/CPEND/CPD conjunta RFB-PGFN) — serviço gov.br",
+      "orgao": "PGFN / Receita Federal",
+      "url": "https://www.gov.br/pt-br/servicos/emitir-certidao-de-regularidade-fiscal-perante-a-fazenda-nacional",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; sem derivações — usar como consulta interna/RAG com link e citação da fonte, não republicar)",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Página modificada em 15/12/2025; base: Portaria Conjunta RFB/PGFN 1.751/2014",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-68"
+      ]
+    },
+    "comum:dp-030": {
+      "titulo": "DCTFWeb - Manual de Orientação (atualização jan/2025)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-dctfweb/manual-dctfweb-atualizacao-janeiro2025_versao_final.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "atualização de jan/2025 (mais recente listado na página)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-35"
+      ]
+    },
+    "contabil:ctb-016": {
+      "titulo": "Perguntas e Respostas da Pessoa Jurídica 2026 (Cosit/RFB)",
+      "orgao": "RFB/Cosit",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/ecf/perguntas-e-respostas-da-pessoa-juridica-2026/view",
+      "tipo": "manual_oficial",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Edição 2026 | Publicada 31/07/2026; 'Atualizado em 11/09/2026' (Cap. XVIII Acréscimos Legais)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-74",
+        "FIS-75",
+        "FIS-76",
+        "FIS-79",
+        "FIS-80"
+      ],
+      "dados": [
+        "dados/presumido-real-2026.json"
+      ]
+    },
+    "contabil:ctb-020": {
+      "titulo": "Domínio Central de Soluções 672 - leiaute de importação TXT com separador (lançamentos)",
+      "orgao": "Domínio Sistemas (Thomson Reuters)",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=672",
+      "tipo": "portal_servico",
+      "licenca": "proprietário - doc pública",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "codigo de solucao 672",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-66"
+      ]
+    },
+    "contabil:ctb-149": {
+      "titulo": "Econet Editora",
+      "orgao": "Econet Editora",
+      "url": "https://www.econeteditora.com.br/manual_assinante.php",
+      "tipo": "portal_servico",
+      "licenca": "pago",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "não aberto",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-30",
+        "FIS-81",
+        "FIS-82"
+      ]
+    },
+    "dp:dp-007": {
+      "titulo": "Lei 8.036/1990 (FGTS) - texto compilado",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; últimas notas: MP 1.336/2026 e Lei 15.486/2026 (art. 9º-C, aplicações do FGTS)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-67"
+      ]
+    },
+    "dp:dp-008": {
+      "titulo": "Lei 8.212/1991 (custeio da Previdência) - compilada",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; última nota vista: Lei 15.363/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-35"
+      ],
+      "dados": [
+        "dados/retencao-inss-2026.json"
+      ]
+    },
+    "dp:dp-034": {
+      "titulo": "Receita Federal - Tributação de 2026 (tabela mensal do IRRF e tabela de redução da Lei 15.270)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "anual",
+      "vigencia_versao": "mensal 2026: isenta até 2.428,80; 7,5% até 2.826,65; 15% até 3.751,05; 22,5% até 4.664,68; 27,5% acima; dedução dependente 189,59; simplificado 607,20; redução até 312,89 para renda até 5.000 e linear até 7.350",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-20"
+      ]
+    },
+    "dp:dp-042": {
+      "titulo": "IN RFB 2.110/2022 (contribuições previdenciárias) - consulta no Sijut",
+      "orgao": "Receita Federal",
+      "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action?facetsExistentes=&orgaosSelecionados=RFB&tiposAtosSelecionados=42&lblTiposAtosSelecionados=IN&ordemColuna=&ordemDirecao=&tipoConsulta=formulario&tipoAtoFacet=&siglaOrgaoFacet=&anoAtoFacet=&termoBusca=&numero_ato=2110&tipoData=2&dt_inicio=&dt_fim=&ano_ato=2022",
+      "tipo": "instrucao_normativa",
+      "licenca": "Ato oficial (art. 8º IV); Sijut sem licença lida",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "a página respondeu 200 mas o conteúdo veio vazio (JS); texto vigente não confirmado",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-35"
+      ],
+      "dados": [
+        "dados/retencao-inss-2026.json"
+      ]
+    },
+    "dp:dp-103": {
+      "titulo": "EFD-Reinf - Manual de Orientação do Usuário v2.1.2.1",
+      "orgao": "Receita Federal (SPED)",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/sped/manuais-efd-reinf/manual-de-orientacao-do-usuario/manual-da-efd-reinf-versao-2-1-2-1.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "v2.1.2.1 (visto em resultado de busca)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-35"
+      ]
+    },
+    "dp:dp-169": {
+      "titulo": "MIT - Manual de Orientação (Módulo de Inclusão de Tributos) e leiaute JSON",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/DCTFWeb/arquivos/manual-mit-1-0-14-02.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "MIT 1.0; leiaute retificado em 20/02/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-45",
+        "FIS-46"
+      ]
+    },
+    "fiscal:FIS-KB-001": {
+      "titulo": "LC 123/2006 Simples Nacional (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compilada (1,6 MB; 124 trechos tachados). Conferir se a compilação já traz a LC 238/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-03",
+        "FIS-10",
+        "FIS-31",
+        "FIS-32",
+        "FIS-34",
+        "FIS-36",
+        "FIS-37",
+        "FIS-59",
+        "FIS-77",
+        "FIS-79",
+        "FIS-81"
+      ],
+      "dados": [
+        "dados/mei-limite-2026.json",
+        "dados/simples-fator-r-2026.json"
+      ]
+    },
+    "fiscal:FIS-KB-002": {
+      "titulo": "Resolução CGSN 140/2018 multivigente (API do Normas, idAto 92278)",
+      "orgao": "CGSN / Receita Federal",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/92278/visao/multivigente",
+      "tipo": "resolucao",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada resolução",
+      "vigencia_versao": "Multivigente; histórico vai até a Res. CGSN 198 de 16/11/2026 (inclui 182, 183, 184, 187, 190, 191, 194, 195, 196, 198)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-32",
+        "FIS-36",
+        "FIS-37",
+        "FIS-70",
+        "FIS-71",
+        "FIS-77",
+        "FIS-81"
+      ]
+    },
+    "fiscal:FIS-KB-003": {
+      "titulo": "Manuais do Simples Nacional (PGDAS-D e DEFIS; MEI; Pert; Relp; Exclusão)",
+      "orgao": "Receita Federal / CGSN",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Manuais/TelaManuais.aspx",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "irregular (PGDAS-D v4 de 2018)",
+      "vigencia_versao": "Datas dos PDFs (HEAD): PGDAS-D 14/11/2026; PGMEI 20/10/2026; Roteiro opção 2027 07/10/2026; Manual opção regime regular IBS/CBS 07/10/2026; DASN-SIMEI 28/05/2026; Parcelamento 09/08/2025; Parcelamento MEI 02/09/2025; Restituição 20/10/2025; Exclusão 17/10/2024; PERT 27/12/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-10",
+        "FIS-31",
+        "FIS-36",
+        "FIS-37",
+        "FIS-70",
+        "FIS-71"
+      ]
+    },
+    "fiscal:FIS-KB-004": {
+      "titulo": "Perguntão Simples Nacional e Perguntão MEI (PDF)",
+      "orgao": "Receita Federal / CGSN",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/PerguntaoSN.pdf",
+      "tipo": "interpretacao_oficial",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "irregular",
+      "vigencia_versao": "Perguntão SN atualizado em 09/10/2026; Perguntão MEI de 29/04/2025 (anterior à LC 238/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-03",
+        "FIS-32",
+        "FIS-36",
+        "FIS-37",
+        "FIS-77"
+      ]
+    },
+    "fiscal:FIS-KB-005": {
+      "titulo": "LC 238/2026 MEI (altera LC 123)",
+      "orgao": "Presidência da República",
+      "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "estático (ato publicado 21/10/2026)",
+      "vigencia_versao": "Só o ato publicado (não há versão compilada própria; as mudanças entram na LC 123)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-01",
+        "FIS-02",
+        "FIS-03",
+        "FIS-31",
+        "FIS-59",
+        "FIS-70"
+      ],
+      "dados": [
+        "dados/mei-limite-2026.json"
+      ]
+    },
+    "fiscal:FIS-KB-006": {
+      "titulo": "LC 116/2003 ISS (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compilada (30 trechos tachados); já cita a LC 214/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-78",
+        "FIS-82"
+      ]
+    },
+    "fiscal:FIS-KB-007": {
+      "titulo": "NFS-e Nacional: Documentacao Atual (Producao)",
+      "orgao": "CGNFS-e / Receita Federal",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "por versao (Guia Emissor v1.3 de 31/10/2026; Manual APIs ADN v1.1 de 03/11/2026)",
+      "vigencia_versao": "Guia do Emissor v1.3 (31/10/2026); Manual de APIs do ADN v1.1 (03/11/2026); XSD v1.01",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59",
+        "FIS-63",
+        "FIS-65"
+      ]
+    },
+    "fiscal:FIS-KB-009": {
+      "titulo": "Lista de Servicos LC 116 em 6 digitos (Codigo de Tributacao Nacional) - pagina gov.br/nfse",
+      "orgao": "Portal NFS-e Nacional (CGNFS-e/RFB)",
+      "url": "https://www.gov.br/nfse/pt-br/mei-e-demais-empresas/codigos-de-tributacao-nacional-nbs",
+      "tipo": "tabela_dados",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "publicado 20/02/2024 atualizado 20/08/2024",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59",
+        "FIS-82"
+      ]
+    },
+    "fiscal:FIS-KB-010": {
+      "titulo": "Curitiba: página Legislação Tributária (Finanças), índice de ISS, NFS-e e ME/EPP",
+      "orgao": "Prefeitura de Curitiba SMF",
+      "url": "https://financas.curitiba.pr.gov.br/Conteudo/legislao-tributria/18",
+      "tipo": "portal_servico",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-34",
+        "FIS-56",
+        "FIS-61",
+        "FIS-78"
+      ]
+    },
+    "fiscal:FIS-KB-011": {
+      "titulo": "Agenda Tributaria RFB (mensal)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "mensal",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-33",
+        "FIS-36",
+        "FIS-45",
+        "FIS-48",
+        "FIS-49",
+        "FIS-54"
+      ]
+    },
+    "fiscal:FIS-KB-012": {
+      "titulo": "DCTFWeb: Manual de Orientacao (jan/2025, inclui MIT?)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-dctfweb/manual-dctfweb-atualizacao-janeiro2025_versao_final.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "pagina atualizada 08/07/2026; PDF de jan/2025",
+      "vigencia_versao": "PDF de jan/2025; página atualizada em 08/07/2026; MIT sem manual confirmado",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-33",
+        "FIS-45",
+        "FIS-46"
+      ]
+    },
+    "fiscal:FIS-KB-013": {
+      "titulo": "Perguntas e Respostas Pessoa Jurídica 2026 (Perguntão PJ)",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/ecf/perguntas-e-respostas-da-pessoa-juridica-2026/view",
+      "tipo": "interpretacao_oficial",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "anual (2026 publicada 31/07/2026; cap. XVIII atualizado 11/09/2026)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-33",
+        "FIS-45",
+        "FIS-46"
+      ]
+    },
+    "fiscal:FIS-KB-014": {
+      "titulo": "Lei 15.270/2025 dividendos/IRPFM",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "estático (vigor 1/1/2026)",
+      "vigencia_versao": "Ato publicado; efeitos a partir de 2026 (dividendos/IRPFM)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-20",
+        "FIS-51",
+        "FIS-52",
+        "FIS-74",
+        "FIS-76",
+        "FIS-79"
+      ]
+    },
+    "fiscal:FIS-KB-015": {
+      "titulo": "CNAE - API IBGE v2 (secoes/classes/subclasses)",
+      "orgao": "IBGE/CONCLA",
+      "url": "https://servicodados.ibge.gov.br/api/docs/CNAE?versao=2",
+      "tipo": "api",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "estatico (CNAE 2.3 subclasses)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-02",
+        "FIS-77",
+        "FIS-81"
+      ]
+    },
+    "fiscal:FIS-KB-018": {
+      "titulo": "RAG da reforma tributária v2.3 (repo agente-ia-reforma-com-rag)",
+      "orgao": "Academia de Contadores",
+      "url": "",
+      "tipo": "outro",
+      "licenca": "próprio da AC (conteúdo oficial dentro dele: domínio público)",
+      "atualizacao": "por PR em dev",
+      "vigencia_versao": "v2.3, foto de ago/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-10",
+        "FIS-11",
+        "FIS-12",
+        "FIS-13"
+      ]
+    },
+    "fiscal:FIS-KB-019": {
+      "titulo": "API Integra Contador (Serpro): documentação e cenários por serviço",
+      "orgao": "Serpro / Receita Federal",
+      "url": "https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/",
+      "tipo": "api",
+      "licenca": "documentação pública de contrato pago; licença não declarada: só resumo próprio e links",
+      "atualizacao": "por versão da API",
+      "vigencia_versao": "Serviços listados em 30/11/2026: PGDASD, PGMEI, CCMEI, DEFIS, DCTFWEB, MIT, SITFIS, PARCSN, PARCMEI, PERTSN, RELPSN, PAGTOWEB, SICALC, PROCURACOES, CAIXAPOSTAL, DTE, REGIMEAPURACAO, entre outros",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-33",
+        "FIS-36",
+        "FIS-37",
+        "FIS-45",
+        "FIS-46",
+        "FIS-54",
+        "FIS-70",
+        "FIS-71"
+      ]
+    },
+    "fiscal:FIS-KB-020": {
+      "titulo": "NFS-e Nacional: APIs (Prod. Restrita e Producao)",
+      "orgao": "CGNFS-e",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/apis-prod-restrita-e-producao",
+      "tipo": "api",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-63"
+      ]
+    },
+    "fiscal:FIS-KB-021": {
+      "titulo": "Curitiba: LC 40/2001 (Codigo Tributario Municipal) PDF",
+      "orgao": "Prefeitura de Curitiba",
+      "url": "https://mid.curitiba.pr.gov.br/2020/00293800.pdf",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "por alteracao (nao confirmei se e consolidado)",
+      "vigencia_versao": "PDF de 79 páginas gerado em 06/11/2019 (servidor: 05/03/2020); não traz alterações posteriores",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-34",
+        "FIS-78"
+      ]
+    },
+    "fiscal:FIS-KB-022": {
+      "titulo": "Leis 9.250/1995 (IRPF) e 9.249/1995 (IRPJ/CSLL), textos compilados",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compiladas; ambas já citam a Lei 15.270/2025 (9.250: 192 trechos tachados; 9.249: 45)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-20",
+        "FIS-51",
+        "FIS-52",
+        "FIS-54"
+      ]
+    },
+    "fiscal:FIS-KB-023": {
+      "titulo": "Resolucao CGSN 140/2018 (texto consolidado + Anexos VI e VII CNAE impeditivos/ambiguos)",
+      "orgao": "CGSN (Receita/Simples Nacional)",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-n-140-de-22-de-maio-de-2018-15742358",
+      "tipo": "resolucao",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada Res CGSN (existem 183/2025, 190 de 04/08/2026 e 196 de 16/11/2026 alterando a 140)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-02",
+        "FIS-77",
+        "FIS-81"
+      ]
+    },
+    "fiscal:FIS-KB-024": {
+      "titulo": "NFS-e Nacional: Municipios aderentes (planilha + Power BI)",
+      "orgao": "CGNFS-e",
+      "url": "https://www.gov.br/nfse/pt-br/municipios/monitoramento-adesoes",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "semanal/quinzenal (versao 24/11/2026)",
+      "vigencia_versao": "Planilha XLSX de 24/11/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-56",
+        "FIS-57",
+        "FIS-61",
+        "FIS-62",
+        "FIS-63"
+      ]
+    },
+    "fiscal:FIS-KB-025": {
+      "titulo": "NFS-e RTC - Anexo VIII correlacao Item Servico x NBS x cClassTrib x cIndOp v1.02.00 (26/10/2026)",
+      "orgao": "Portal NFS-e Nacional (SE/CGNFS-e)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx",
+      "tipo": "tabela_dados",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "versionada (v1.02.00 de 26/10/2026)",
+      "vigencia_versao": "Anexo VIII v1.02.00 (26/10/2026); o RAG tem a v1.01.00",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-13",
+        "FIS-63"
+      ]
+    },
+    "fiscal:FIS-KB-026": {
+      "titulo": "Res CGSN 140 Anexo XI - Ocupacoes permitidas ao MEI (Tabelas A e B com CNAE)",
+      "orgao": "Receita Federal / Portal Simples Nacional",
+      "url": "https://www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/anexo_xi.pdf",
+      "tipo": "tabela_dados",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada alteracao do Anexo XI",
+      "vigencia_versao": "PDF de 06/03/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-01",
+        "FIS-02",
+        "FIS-03"
+      ]
+    },
+    "fiscal:FIS-KB-036": {
+      "titulo": "Hub Perguntas e Respostas da Receita (DCTFWeb; DIRPF; CSLL; CNPJ; ECF; eSocial; benefícios fiscais)",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas",
+      "tipo": "interpretacao_oficial",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "por tema/ano",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-20",
+        "FIS-51"
+      ]
+    },
+    "fiscal:FIS-KB-038": {
+      "titulo": "Soluções de Consulta COSIT e Pareceres Normativos",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+      "tipo": "interpretacao_oficial",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "diária",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-12",
+        "FIS-82"
+      ]
+    },
+    "fiscal:FIS-KB-039": {
+      "titulo": "CONFAZ Atos COTEPE / Ajustes SINIEF / Protocolos / Conv. 142/2018",
+      "orgao": "CONFAZ",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/atos/2012/atocotepe_2012",
+      "tipo": "resolucao",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-30",
+        "FIS-47"
+      ]
+    },
+    "fiscal:FIS-KB-040": {
+      "titulo": "CONFAZ Convênios ICMS (ex. Conv. ICMS 236/2021 DIFAL)",
+      "orgao": "CONFAZ",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV236_21",
+      "tipo": "resolucao",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-30",
+        "FIS-47"
+      ]
+    },
+    "fiscal:FIS-KB-042": {
+      "titulo": "Curitiba: Legislacao Municipal (base de atos)",
+      "orgao": "Prefeitura de Curitiba",
+      "url": "https://legisladocexterno.curitiba.pr.gov.br/AtosConsultaExterna.aspx",
+      "tipo": "portal_servico",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-78"
+      ]
+    },
+    "fiscal:FIS-KB-043": {
+      "titulo": "LC 224/2025 benefícios fiscais (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://planalto.gov.br/ccivil_03/leis/LCP/Lcp224.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-74",
+        "FIS-75",
+        "FIS-79",
+        "FIS-80"
+      ],
+      "dados": [
+        "dados/presumido-real-2026.json"
+      ]
+    },
+    "fiscal:FIS-KB-044": {
+      "titulo": "LC 87/1996 Kandir (ICMS)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Texto com alterações (235 trechos tachados)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-30",
+        "FIS-47"
+      ]
+    },
+    "fiscal:FIS-KB-045": {
+      "titulo": "Lei 9.430/1996 (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compilada (552 KB; 588 trechos tachados)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-74",
+        "FIS-75",
+        "FIS-76",
+        "FIS-79",
+        "FIS-80"
+      ]
+    },
+    "fiscal:FIS-KB-046": {
+      "titulo": "Leis 10.637/2002 e 10.833/2003 e 9.718/1998 (PIS/Cofins)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compiladas: l10637.htm (161 tachados), l10.833.htm (463), l9718compilada.htm (43)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-50",
+        "FIS-74",
+        "FIS-75",
+        "FIS-76",
+        "FIS-79",
+        "FIS-80"
+      ]
+    },
+    "fiscal:FIS-KB-048": {
+      "titulo": "RICMS/PR Decreto 7.871/2017 (PDF consolidado oficial)",
+      "orgao": "SEFA-PR / Receita Estadual PR",
+      "url": "https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/106201707871.pdf",
+      "tipo": "decreto",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada alteracao (consolidado pode atrasar vs DOE)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-30",
+        "FIS-42",
+        "FIS-44",
+        "FIS-47"
+      ]
+    },
+    "fiscal:FIS-KB-053": {
+      "titulo": "Curitiba: ISS Manuais e Orientacoes",
+      "orgao": "Prefeitura de Curitiba",
+      "url": "https://www.curitiba.pr.gov.br/conteudo/iss-manuais-e-orientacoes/3094",
+      "tipo": "manual_oficial",
+      "licenca": "página de órgão público sem licença explícita; licença a verificar",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-34",
+        "FIS-78",
+        "FIS-82"
+      ]
+    },
+    "fiscal:FIS-KB-054": {
+      "titulo": "EFD ICMS/IPI: Guia Pratico (v3.2.2 de 25/03/2026)",
+      "orgao": "Receita Federal/CONFAZ",
+      "url": "http://sped.rfb.gov.br/item/show/8113",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "por versao (3.2.2)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-47",
+        "FIS-50"
+      ]
+    },
+    "fiscal:FIS-KB-055": {
+      "titulo": "EFD-Contribuicoes / ECF / EFD-Reinf manuais",
+      "orgao": "Receita Federal",
+      "url": "http://sped.rfb.gov.br/projeto/show/268",
+      "tipo": "manual_oficial",
+      "licenca": "página de órgão público sem licença explícita; licença a verificar",
+      "atualizacao": "por versao",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-48",
+        "FIS-50"
+      ]
+    },
+    "fiscal:FIS-KB-057": {
+      "titulo": "Portal NF-e: Esquemas XML (XSD)",
+      "orgao": "Receita Federal/ENCAT (Portal Nacional NF-e)",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w=",
+      "tipo": "manual_oficial",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "por pacote (atual PL 010h v1.03 de 13/11/2026)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-58",
+        "FIS-60",
+        "FIS-64"
+      ]
+    },
+    "fiscal:FIS-KB-058": {
+      "titulo": "Portal NF-e: Manuais (MOC) e Notas Tecnicas / Informes",
+      "orgao": "Receita Federal/ENCAT",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ndIjl+iEFdE=",
+      "tipo": "manual_oficial",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "por versao, 3 paginas de lista: Manuais (ndIjl+iEFdE=), Notas Tecnicas (04BIflQt1aY=)",
+      "vigencia_versao": "MOC 7.0 vigente; NT 2025.002 v1.53 (30/10/2026); NTs 2026.005 (Simples na NF-e), 2026.006 (split payment), 2026.007, 2026.008, 2026.010 (DANFE RTC)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-58",
+        "FIS-60",
+        "FIS-64"
+      ]
+    },
+    "fiscal:FIS-KB-059": {
+      "titulo": "IN RFB 1.700/2017 (IRPJ/CSLL)",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-74",
+        "FIS-75",
+        "FIS-76",
+        "FIS-79",
+        "FIS-80"
+      ]
+    },
+    "fiscal:FIS-KB-060": {
+      "titulo": "IN RFB 2.121/2022 (PIS/Cofins consolidada)",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-74",
+        "FIS-75",
+        "FIS-76",
+        "FIS-79",
+        "FIS-80"
+      ]
+    },
+    "fiscal:FIS-KB-061": {
+      "titulo": "IN RFB 2.320/2026 (procuração do e-CAC vira \"Autorização de Acesso\")",
+      "orgao": "Receita Federal",
+      "url": "",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "estático",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-40"
+      ]
+    },
+    "fiscal:FIS-KB-064": {
+      "titulo": "DIRBI (pagina oficial)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/dirbi-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "atualizada 28/07/2026",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-49"
+      ]
+    },
+    "fiscal:FIS-KB-065": {
+      "titulo": "SPED novo: gov.br/sped (home)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/sped/pt-br",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-48"
+      ]
+    },
+    "fiscal:FIS-KB-066": {
+      "titulo": "CEST - Convenio ICMS 142/2018 Anexos II a XXVI (CONFAZ)",
+      "orgao": "CONFAZ",
+      "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2018/CV142_18",
+      "tipo": "tabela_dados",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada convenio alterador (ex.: 107/26)",
+      "vigencia_versao": "Alterações até o Conv. ICMS 107/26; Anexos I a XXVII (CEST x NCM)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-30",
+        "FIS-47"
+      ]
+    },
+    "fiscal:FIS-KB-131": {
+      "titulo": "NFC-e PR / NFA-e PR / CT-e / MDF-e / PER-DCOMP",
+      "orgao": "SEFA-PR / Receita Federal",
+      "url": "https://sped.fazenda.pr.gov.br/",
+      "tipo": "manual_oficial",
+      "licenca": "desconhecida; licença a verificar",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-44"
+      ]
+    },
+    "fiscal:FIS-KB-150": {
+      "titulo": "Emissor Nacional NFS-e: termos de uso aplicáveis (login sem termo próprio; rodapé usa termo gov.br; termo RFB 7.2.2)",
+      "orgao": "CGNFS-e / Receita Federal; termo genérico gov.br",
+      "url": "https://www.nfse.gov.br/EmissorNacional/Login",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Emissor v1.6.0.0; termo gov.br atualizado 10/11/2025; termo RFB atualizado 11/06/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59",
+        "FIS-63"
+      ]
+    },
+    "societario:PR-35": {
+      "titulo": "Receita Estadual PR – Cadastro Eletrônico / CAD-ICMS (inscrição estadual) — handoff",
+      "orgao": "Secretaria da Fazenda do Paraná (SEFA)",
+      "url": "https://www.fazenda.pr.gov.br/servicos/Empresa/Cadastro-de-Contribuintes-do-ICMS/Conhecer-o-Cadastro-Eletronico-da-Receita-Estadual-PlNa15NO",
+      "tipo": "portal_servico",
+      "licenca": "verificar — portal do Governo do PR/município sem termo de uso lido; conteúdo institucional, citar fonte",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Sem data; cita NPF 092/2017 (CAD/ICMS)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-42"
+      ]
+    },
+    "softwares:BLI-12": {
+      "titulo": "Espaço Meu Contador",
+      "orgao": "Bling (Olist)",
+      "url": "https://ajuda.bling.com.br/hc/pt-br/articles/360059947433",
+      "tipo": "manual_oficial",
+      "licenca": "proprietário (Bling (Olist)) — só link e resumo próprio",
+      "atualizacao": "não informada",
+      "vigencia_versao": "vigente em 2026-11-30",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-58"
+      ]
+    },
+    "softwares:BLI-13": {
+      "titulo": "Exportar XML das notas",
+      "orgao": "Bling (Olist)",
+      "url": "https://ajuda.bling.com.br/hc/pt-br/articles/360035753933",
+      "tipo": "manual_oficial",
+      "licenca": "proprietário (Bling (Olist)) — só link e resumo próprio",
+      "atualizacao": "não informada",
+      "vigencia_versao": "vigente em 2026-11-30",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-58"
+      ]
+    },
+    "softwares:DOM-101": {
+      "titulo": "Central de Soluções 13120 - Erro Importação NFS-e Padrão Nacional: 'Não foi encontrada relação de acumulador para Tributação ISS...'",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=13120",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-65"
+      ]
+    },
+    "softwares:DOM-130": {
+      "titulo": "Central de Soluções 9176 - Como importar as NFS-e?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=9176",
+      "tipo": "manual_oficial",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-65"
+      ]
+    },
+    "softwares:DOM-15": {
+      "titulo": "Central de Soluções 2095 - Como importar Notas Fiscais do Domínio? (todas as formas de importação da Escrita Fiscal)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=2095",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-64"
+      ]
+    },
+    "softwares:DOM-17": {
+      "titulo": "Central de Soluções 11565 - Como acessar e instalar plugin Domínio Web?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=11565",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-39"
+      ]
+    },
+    "softwares:DOM-34": {
+      "titulo": "Central de Soluções 1195 - Como configurar importação NF-e Arquivo XML?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=1195",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-64"
+      ]
+    },
+    "softwares:DOM-67": {
+      "titulo": "Central de Soluções 7643 - 1º - Cadastro de Empresa e Parametrização | Área para Iniciantes em Escrita Fiscal",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7643",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-39"
+      ]
+    },
+    "softwares:DOM-68": {
+      "titulo": "Central de Soluções 7644 - 2º - Cadastro de Acumuladores, Produtos e Configuração de Importação | Área para Iniciantes da Escrita Fiscal",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7644",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-66"
+      ]
+    },
+    "softwares:DOM-71": {
+      "titulo": "Central de Soluções 7652 - 1º - Cadastro de Empresa, Parametrização e Plano de Contas | Área para Iniciantes na Contabilidade",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7652",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-39"
+      ]
+    },
+    "softwares:ECAC-04": {
+      "titulo": "Serviços Disponíveis no Portal e-CAC (lista por tema: cadastros, situação fiscal, parcelamento, PER/DCOMP, Simples, SPED…)",
+      "orgao": "Receita Federal",
+      "url": "https://servicos.receita.fazenda.gov.br/servicos/servicos-ecac/default.aspx",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) presumido — confirmar no rodapé",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "lido em 30/11/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-53",
+        "FIS-68",
+        "FIS-69",
+        "FIS-72",
+        "FIS-73"
+      ]
+    },
+    "softwares:ECAC-06": {
+      "titulo": "Termo de Uso e Política de Privacidade Geral da Receita Federal (item 7.2: condutas vedadas, inclui bots/scrapers e contornar procuração)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/lgpd/termo-de-uso",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Atualizado 11/06/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-20",
+        "FIS-31",
+        "FIS-33",
+        "FIS-35",
+        "FIS-36",
+        "FIS-37",
+        "FIS-40",
+        "FIS-45",
+        "FIS-46",
+        "FIS-47",
+        "FIS-48",
+        "FIS-49",
+        "FIS-50",
+        "FIS-53",
+        "FIS-54",
+        "FIS-59",
+        "FIS-63",
+        "FIS-68",
+        "FIS-69",
+        "FIS-70",
+        "FIS-71",
+        "FIS-72",
+        "FIS-73"
+      ]
+    },
+    "softwares:ECAC-08": {
+      "titulo": "Serviço gov.br: Cadastrar Autorização de Acesso (Procuração Digital) para acesso ao Portal de Serviços (quem pode, etapas, validade até 5 anos)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/pt-br/servicos/cadastrar-ou-cancelar-procuracao-para-acesso-ao-e-cac",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Última modificação 12/11/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-40"
+      ]
+    },
+    "softwares:IC-01": {
+      "titulo": "Integra Contador — Catálogo de Serviços (idSistema/idServico, tipo, data de implantação)",
+      "orgao": "Serpro / Receita Federal",
+      "url": "https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/catalogo_de_servicos",
+      "tipo": "api",
+      "licenca": "documentação pública de produto pago; licença não declarada — só link e resumo próprio",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "15/10/2026 (rodapé da página)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-33",
+        "FIS-36",
+        "FIS-37",
+        "FIS-54",
+        "FIS-70",
+        "FIS-71"
+      ]
+    },
+    "softwares:IC-02": {
+      "titulo": "Integra Contador — Serviços x Procurações (código de procuração do e-CAC exigido por serviço)",
+      "orgao": "Serpro / Receita Federal",
+      "url": "https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/servicos_vs_procuracoes",
+      "tipo": "api",
+      "licenca": "documentação pública de produto pago; licença não declarada — só link e resumo próprio",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "1 de junho de 2026 (rodapé)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-36",
+        "FIS-37",
+        "FIS-70",
+        "FIS-71"
+      ]
+    },
+    "softwares:NFSE-02": {
+      "titulo": "Emissor Nacional NFS-e (Portal de Gestão NFS-e — Contribuinte): tela de acesso por usuário/senha, certificado ou gov.br",
+      "orgao": "CGNFS-e / Receita Federal",
+      "url": "https://www.nfse.gov.br/EmissorNacional",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) presumido — confirmar",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Versão 1.6.0.0 na tela de login",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59",
+        "FIS-63"
+      ]
+    },
+    "softwares:NFSE-04": {
+      "titulo": "Serviço gov.br: Emitir NFS-e Padrão Nacional (quem pode usar, etapas web/app/API, credenciamento para API)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/pt-br/servicos/emitir-nota-fiscal-de-servico-eletronica",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Última modificação 29/10/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-63"
+      ]
+    },
+    "softwares:ONV-17": {
+      "titulo": "Central de Soluções 6326 - Como habilitar empresa no Portal do Cliente?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=6326",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-41"
+      ]
+    },
+    "softwares:ONV-20": {
+      "titulo": "Central de Soluções 6602 - Como cadastrar usuário de cliente?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=6602",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-41"
+      ]
+    },
+    "softwares:ONV-35": {
+      "titulo": "Central de Soluções 10376 - Como fazer autenticação dois fatores (MFA)?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10376",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-41"
+      ]
+    },
+    "softwares:ONV-38": {
+      "titulo": "Central de Soluções 10961 - Como cadastrar usuário com e-mail já utilizado?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10961",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-41"
+      ]
+    }
+  }
+}

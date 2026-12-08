@@ -1,0 +1,1 @@
+Olá! A COMÉRCIO FICTÍCIO DE UTILIDADES LTDA transferiu a contabilidade para ESCRITÓRIO FICTÍCIO DE CONTABILIDADE LTDA a partir de 01/12/2026. Segue o termo assinado. Pedimos que nos encaminhem os documentos da lista anexa (SOC-30) e nos avisem de qualquer fato que devamos conhecer. Obrigado!

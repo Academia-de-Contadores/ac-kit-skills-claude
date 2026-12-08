@@ -1,0 +1,27 @@
+{
+  "versao_esquema": 1,
+  "tabela": "Limite de receita bruta do MEI e faixas do excesso (desenquadramento do Simei)",
+  "moeda": "BRL",
+  "verificado_em": "2026-11-30",
+  "reverificar_em": "2027-01-31",
+  "anos": {
+    "2026": {
+      "limite_anual": "81000.00",
+      "limite_mensal_inicio_no_ano": "6750.00",
+      "vigencia": "ano-calendário de 2026",
+      "estado": "conferido",
+      "fonte": "societario:RFB-26",
+      "nota": "Perguntão MEI (atualizado em 29/04/2025), com o teto de R$ 81 mil; a LC 238/2026 (comum:RFB-24) muda o teto só a partir de 2027"
+    }
+  },
+  "anos_sem_limite_conferido": {
+    "2027": "a LC 238/2026 (comum:RFB-24) prevê teto maior a partir de 2027, mas o art. 3º condiciona a ampliação: a contadora confere antes de o script usar"
+  },
+  "faixas_do_excesso": {
+    "percentual_tolerado": "20",
+    "fonte": ["societario:RFB-26", "comum:RFB-23"],
+    "ate_o_percentual": "excesso de até 20% do limite: o desenquadramento produz efeitos a partir de 1º de janeiro do ano seguinte (Perguntão MEI, seção 6)",
+    "acima_do_percentual": "excesso acima de 20% do limite: o desenquadramento produz efeitos retroativos a 1º de janeiro do ano do excesso, ou ao início da atividade se a empresa começou no ano (Perguntão MEI, seção 6)",
+    "decisao": "a contadora confere o efeito na fonte e decide como tratar; o script só mede o excesso"
+  }
+}

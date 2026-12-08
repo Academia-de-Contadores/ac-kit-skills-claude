@@ -1,0 +1,212 @@
+{
+  "arquivo": "parametros-trabalhistas",
+  "descricao": "Parâmetros de lei usados nas contas de eventos do DP (férias, 13º, aviso prévio, rescisão, horas extras, DSR, jornada, vale-transporte, pró-labore e Fator R). São números de lei sem prazo; os valores do ano (salário mínimo, salário-família) ficam em valores-AAAA.json e as tabelas do INSS e do IRRF em inss-AAAA.json e irrf-AAAA.json.",
+  "fontes": [
+    {
+      "id": "dp:dp-001",
+      "titulo": "CLT, Decreto-Lei 5.452/1943, texto compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+      "sustenta": "férias (arts. 130, 134, 135, 143, 145 e 146), horas extras (art. 59, § 1º), aviso prévio (art. 487), prazo das verbas rescisórias (art. 477, § 6º), extinção por acordo (art. 484-A) e jornada: 8 horas por dia e 44 por semana (art. 58), até 2 horas extras por dia (art. 59), interjornada de 11 horas (art. 66) e intervalo para repouso e alimentação (art. 71)",
+      "verificado_em": "2026-11-30",
+      "observacao": "Lei catalogada na base; a pesquisa da base conferiu no texto só os arts. 58, 59 e 67. Os outros artigos não foram lidos no texto oficial pela base."
+    },
+    {
+      "id": "dp:dp-003",
+      "titulo": "Lei 4.090/1962 (13º salário)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm",
+      "sustenta": "13º: 1/12 por mês de serviço e fração de 15 dias ou mais como mês inteiro (art. 1º, §§ 1º e 2º); 13º proporcional na dispensa sem justa causa (art. 3º)",
+      "verificado_em": "2026-11-30",
+      "observacao": "URL respondeu na pesquisa da base, texto não lido."
+    },
+    {
+      "id": "dp:dp-004",
+      "titulo": "Lei 4.749/1965 (pagamento do 13º salário)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4749.htm",
+      "sustenta": "adiantamento de metade do 13º entre fevereiro e novembro e saldo até 20 de dezembro",
+      "verificado_em": "2026-11-30",
+      "observacao": "O catálogo da base registra os prazos: 1ª parcela até 30/11 e 2ª até 20/12."
+    },
+    {
+      "id": "dp:dp-005",
+      "titulo": "Lei 7.418/1985 (vale-transporte)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7418.htm",
+      "sustenta": "desconto do vale-transporte limitado a 6% do salário básico (art. 4º, parágrafo único)",
+      "verificado_em": "2026-11-30",
+      "observacao": "O catálogo da base registra o desconto de 6% do salário base."
+    },
+    {
+      "id": "dp:dp-007",
+      "titulo": "Lei 8.036/1990 (FGTS), texto compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+      "sustenta": "multa de 40% sobre os depósitos do contrato na dispensa sem justa causa (art. 18, § 1º)",
+      "verificado_em": "2026-11-30",
+      "observacao": "A pesquisa da base leu o art. 15 (8%); o art. 18 não foi lido no texto oficial pela base."
+    },
+    {
+      "id": "dp:dp-008",
+      "titulo": "Lei 8.212/1991 (custeio da Previdência), compilada",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+      "sustenta": "contribuinte individual: 20% (art. 21) com dedução de até 9% quando presta serviço a empresa (art. 30, § 4º), o que dá os 11% retidos do pró-labore; parte da empresa de 20% (art. 22, III)",
+      "verificado_em": "2026-11-30",
+      "observacao": "Lei catalogada na base, artigos não lidos no texto oficial pela base."
+    },
+    {
+      "id": "dp:dp-011",
+      "titulo": "Lei 12.506/2011 (aviso prévio proporcional)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm",
+      "sustenta": "aviso prévio de 30 dias mais 3 dias por ano de serviço, até 90 dias",
+      "verificado_em": "2026-11-30",
+      "observacao": "O catálogo da base registra: lei de 2 artigos, 30 dias + 3 por ano até 90."
+    },
+    {
+      "id": "dp:dp-014",
+      "titulo": "Emenda Constitucional 141/2026 (fim da escala 6x1)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+      "sustenta": "jornada de 8 horas por dia e 40 por semana e 2 dias de repouso semanal (CF, art. 7º, XIII e XV, na redação da EC); transição de 42 horas a partir de 16/12/2026 (2 meses depois da publicação) e 40 horas a partir de 16/12/2027 (art. 6º)",
+      "verificado_em": "2026-11-30",
+      "observacao": "Lida na íntegra pela base (promulgada em 16/10/2026). Art. 3º: cláusulas coletivas incompatíveis perdem efeito em 2 meses; art. 5º: lei complementar pode dar transição a MEI, ME e EPP (ainda não editada em 30/11/2026)."
+    },
+    {
+      "id": "dp:dp-043",
+      "titulo": "TST, livro de jurisprudência (súmulas)",
+      "url": "https://www.tst.jus.br/en/livro-de-sumulas-ojs-e-pns",
+      "sustenta": "Súmula 328 (terço constitucional em todas as férias), Súmula 171 (férias proporcionais), Súmula 261 (férias proporcionais no pedido de demissão com menos de um ano) e Súmula 157 (13º no pedido de demissão)",
+      "verificado_em": "2026-11-30",
+      "observacao": "A Constituição Federal (art. 7º, XVII, terço de férias) não está catalogada na base; o terço entra pela Súmula 328 do TST, que cita o artigo. Texto das súmulas não lido pela base."
+    },
+    {
+      "id": "dp:dp-081",
+      "titulo": "Lei 605/1949 (repouso semanal remunerado)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l0605.htm",
+      "sustenta": "repouso semanal de 24 horas (art. 1º); DSR do horista pago à parte e reflexo das horas extras habituais no DSR (art. 7º)",
+      "verificado_em": "2026-11-30",
+      "observacao": "URL respondeu na pesquisa da base, texto não lido. A conta (variável ÷ dias úteis × domingos e feriados) é a do guia do DP-04 e da calculadora dp:dp-069."
+    },
+    {
+      "id": "comum:FED-13",
+      "titulo": "Lei Complementar 123/2006, compilada",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "sustenta": "Fator R: folha de salários de 12 meses igual ou maior que 28% da receita bruta de 12 meses leva a atividade do Anexo V para o Anexo III (art. 18, §§ 5º-J e 5º-M)",
+      "verificado_em": "2026-11-30",
+      "observacao": "Lei catalogada na base, parágrafos não lidos no texto oficial pela base."
+    },
+    {
+      "id": "comum:dp-013",
+      "titulo": "Lei 15.270/2025 (redução do IR até R$ 5.000,00)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+      "sustenta": "redução mensal do IRRF (art. 3º-A da Lei 9.250), aplicada também ao 13º (§ 3º)",
+      "verificado_em": "2026-11-30",
+      "observacao": "A redução mensal está em dados/irrf-2026.json; a extensão ao 13º (§ 3º) foi lida na calculadora dp:dp-069, não no texto oficial."
+    },
+    {
+      "id": "dp:dp-069",
+      "titulo": "CaniveteMEI/tabelas-mei-clt (MIT), commit f840ddf",
+      "url": "https://github.com/CaniveteMEI/tabelas-mei-clt",
+      "sustenta": "calculadora de conferência: cita os artigos de cada parâmetro (aviso prévio, 13º, horas extras, DSR, vale-transporte, contribuinte individual, multa do FGTS)",
+      "verificado_em": "2026-11-30",
+      "observacao": "Código lido em 2026-11-30 (index.mjs). Não é fonte oficial: serve para conferir que o número e o artigo batem."
+    },
+    {
+      "id": "dp:dp-067",
+      "titulo": "mayconwisley/CalculosTrabalhistasTributarios (MIT), commit baa9ad4",
+      "url": "https://github.com/mayconwisley/CalculosTrabalhistasTributarios",
+      "sustenta": "calculadora de conferência: férias com 1/3, dias de direito conforme as faltas, abono de 1/3 e rescisão por motivo",
+      "verificado_em": "2026-11-30",
+      "observacao": "Só o README foi lido. Não é fonte oficial."
+    }
+  ],
+  "vigencia": {
+    "inicio": "2026-01-01",
+    "fim": null,
+    "nota": "Parâmetros de lei, sem prazo. Conferidos para as competências de 2026. Reabrir se a CLT, a Lei 8.036, a Lei 8.212 ou a LC 123 mudarem, e na virada da EC 141/2026 (dp:dp-014) para o divisor de horas."
+  },
+  "verificado_em": "2026-11-30",
+  "ressalvas": [
+    "Ressalva a conferir (não é lacuna): os artigos citados aqui estão em leis catalogadas na base (CLT, Leis 4.090, 4.749, 7.418, 8.036, 8.212, 12.506, 605 e LC 123), mas o texto de cada artigo não foi lido no texto oficial pela base em 2026-11-30. O número e o artigo batem com a calculadora dp:dp-069. A Day confere cada artigo no link oficial e troca a ressalva por 'conferido_por'.",
+    "Ressalva a conferir: o terço de férias é da Constituição (art. 7º, XVII), que não está na base; entra pela Súmula 328 do TST (dp:dp-043)."
+  ],
+  "ferias": {
+    "periodo_aquisitivo_meses": {"valor": "12", "artigo": "CLT, art. 130, caput", "confirmado_por": ["dp:dp-001"]},
+    "periodo_concessivo_meses": {"valor": "12", "artigo": "CLT, art. 134, caput", "confirmado_por": ["dp:dp-001"]},
+    "dias_por_faltas": {
+      "artigo": "CLT, art. 130, I a IV; acima de 32 faltas não há direito a férias no período",
+      "confirmado_por": ["dp:dp-001", "dp:dp-067"],
+      "faixas": [
+        {"faltas_ate": "5", "dias": "30"},
+        {"faltas_ate": "14", "dias": "24"},
+        {"faltas_ate": "23", "dias": "18"},
+        {"faltas_ate": "32", "dias": "12"}
+      ]
+    },
+    "terco_constitucional": {"valor": "1/3", "artigo": "CF, art. 7º, XVII; Súmula 328 do TST", "confirmado_por": ["dp:dp-043", "dp:dp-067"]},
+    "abono_pecuniario_fracao_dias": {"valor": "1/3", "artigo": "CLT, art. 143", "confirmado_por": ["dp:dp-001", "dp:dp-067"]},
+    "aviso_antecedencia_dias": {"valor": "30", "artigo": "CLT, art. 135", "confirmado_por": ["dp:dp-001"]},
+    "pagamento_antecedencia_dias": {"valor": "2", "artigo": "CLT, art. 145", "confirmado_por": ["dp:dp-001"]},
+    "fracao_mes_dias": {"valor": "15", "artigo": "CLT, art. 146, parágrafo único (fração superior a 14 dias conta como mês)", "confirmado_por": ["dp:dp-001"]}
+  },
+  "decimo_terceiro": {
+    "avos_no_ano": {"valor": "12", "artigo": "Lei 4.090/1962, art. 1º, § 1º", "confirmado_por": ["dp:dp-003", "dp:dp-069"]},
+    "dias_para_avo": {"valor": "15", "artigo": "Lei 4.090/1962, art. 1º, § 2º", "confirmado_por": ["dp:dp-003", "dp:dp-069"]},
+    "fracao_adiantamento": {"valor": "1/2", "artigo": "Lei 4.749/1965, art. 2º", "confirmado_por": ["dp:dp-004", "dp:dp-069"]},
+    "prazo_primeira_parcela": {"valor": "30/11", "artigo": "Lei 4.749/1965, art. 2º", "confirmado_por": ["dp:dp-004", "dp:dp-069"]},
+    "prazo_segunda_parcela": {"valor": "20/12", "artigo": "Lei 4.749/1965, art. 1º", "confirmado_por": ["dp:dp-004", "dp:dp-069"]},
+    "irrf_sem_desconto_simplificado": {"valor": "sim", "artigo": "tributação exclusiva do 13º só com as deduções legais e com a redução da Lei 15.270/2025 (Lei 9.250, art. 3º-A, § 3º)", "confirmado_por": ["dp:dp-069", "comum:dp-013"]}
+  },
+  "aviso_previo": {
+    "minimo_dias": {"valor": "30", "artigo": "CLT, art. 487, II; Lei 12.506/2011, art. 1º", "confirmado_por": ["dp:dp-011", "dp:dp-069"]},
+    "dias_por_ano": {"valor": "3", "artigo": "Lei 12.506/2011, art. 1º, parágrafo único", "confirmado_por": ["dp:dp-011", "dp:dp-069"]},
+    "maximo_dias": {"valor": "90", "artigo": "Lei 12.506/2011, art. 1º, parágrafo único", "confirmado_por": ["dp:dp-011", "dp:dp-069"]},
+    "proporcional_so_para_o_empregado": {"valor": "sim", "artigo": "no pedido de demissão o empregado deve só os 30 dias do art. 487", "confirmado_por": ["dp:dp-069"]}
+  },
+  "rescisao": {
+    "prazo_pagamento_dias": {"valor": "10", "artigo": "CLT, art. 477, § 6º", "confirmado_por": ["dp:dp-001", "dp:dp-069"]},
+    "multa_fgts_sem_justa_causa": {"valor": "0.40", "artigo": "Lei 8.036/1990, art. 18, § 1º", "confirmado_por": ["dp:dp-007", "dp:dp-069"]},
+    "multa_fgts_acordo": {"valor": "0.20", "artigo": "CLT, art. 484-A, I, b", "confirmado_por": ["dp:dp-001", "dp:dp-069"]},
+    "fracao_aviso_acordo": {"valor": "1/2", "artigo": "CLT, art. 484-A, I, a", "confirmado_por": ["dp:dp-001"]}
+  },
+  "horas_extras": {
+    "adicional_minimo": {"valor": "0.50", "artigo": "CLT, art. 59, § 1º (e CF, art. 7º, XVI)", "confirmado_por": ["dp:dp-001", "dp:dp-069"]},
+    "divisor_formula": {"valor": "jornada_semanal / 6 * 30", "artigo": "conta usada pelas calculadoras: 44h dá 220", "confirmado_por": ["dp:dp-069"], "explicacao": "Não é texto de lei. Com a EC 141/2026 (dp:dp-014, 42h a partir de 16/12/2026), conferir o divisor na CCT do cliente; o script pede o divisor quando a jornada não é 44h."}
+  },
+  "dsr": {
+    "formula": {"valor": "variavel / dias_uteis * domingos_e_feriados", "artigo": "Lei 605/1949, art. 7º", "confirmado_por": ["dp:dp-081", "dp:dp-069"]}
+  },
+  "jornada": {
+    "limite_diario_horas": {"valor": "8", "artigo": "CLT, art. 58; CF, art. 7º, XIII, na redação da EC 141/2026", "confirmado_por": ["dp:dp-001", "dp:dp-014"]},
+    "maximo_diario_com_extras_horas": {"valor": "10", "artigo": "CLT, art. 59, caput: até 2 horas extras por dia", "confirmado_por": ["dp:dp-001"]},
+    "limite_semanal_horas": {
+      "artigo": "a regra muda com a EC 141/2026; o script escolhe a faixa pela data de referência",
+      "vigencias": [
+        {"inicio": null, "fim": "2026-12-15", "valor": "44", "artigo": "CLT, art. 58 (antes da EC 141/2026)", "confirmado_por": ["dp:dp-001"]},
+        {"inicio": "2026-12-16", "fim": "2027-12-15", "valor": "42", "artigo": "EC 141/2026, art. 6º (2 meses depois da publicação)", "confirmado_por": ["dp:dp-014"]},
+        {"inicio": "2027-12-16", "fim": null, "valor": "40", "artigo": "CF, art. 7º, XIII, na redação da EC 141/2026 (1 ano depois da fase de 42 horas)", "confirmado_por": ["dp:dp-014"]}
+      ]
+    },
+    "repousos_semanais_dias": {
+      "artigo": "a regra muda com a EC 141/2026; o script escolhe a faixa pela data de referência",
+      "vigencias": [
+        {"inicio": null, "fim": "2026-12-15", "valor": "1", "artigo": "Lei 605/1949, art. 1º: repouso semanal de 24 horas", "confirmado_por": ["dp:dp-081"]},
+        {"inicio": "2026-12-16", "fim": null, "valor": "2", "artigo": "CF, art. 7º, XV, na redação da EC 141/2026", "confirmado_por": ["dp:dp-014"]}
+      ]
+    },
+    "intervalo_intrajornada": {
+      "artigo": "CLT, art. 71, caput e § 1º: acima de 6 horas, intervalo de 1 a 2 horas; acima de 4 até 6 horas, 15 minutos",
+      "confirmado_por": ["dp:dp-001"],
+      "faixas": [{"acima_de_horas": "6", "minimo_minutos": "60"}, {"acima_de_horas": "4", "minimo_minutos": "15"}],
+      "explicacao": "Artigo não lido no texto oficial pela base; os números são os do POP DP-05 da Day (seção 6)."
+    },
+    "interjornada_horas": {"valor": "11", "artigo": "CLT, art. 66", "confirmado_por": ["dp:dp-001"], "explicacao": "Artigo não lido no texto oficial pela base; o POP DP-05 da Day cita o texto do art. 66."}
+  },
+  "vale_transporte": {
+    "teto_desconto_salario_basico": {"valor": "0.06", "artigo": "Lei 7.418/1985, art. 4º, parágrafo único", "confirmado_por": ["dp:dp-005", "dp:dp-069"]}
+  },
+  "pro_labore": {
+    "aliquota_retida": {"valor": "0.11", "artigo": "Lei 8.212/1991, art. 21 e art. 30, § 4º (20% menos a dedução de até 9%)", "confirmado_por": ["dp:dp-008", "dp:dp-069"]},
+    "aliquota_empresa": {"valor": "0.20", "artigo": "Lei 8.212/1991, art. 22, III (fora do Simples, ou Simples no Anexo IV)", "confirmado_por": ["dp:dp-008", "dp:dp-069"]},
+    "cpp_dentro_do_das_anexos": {"valor": "I, II, III, V", "artigo": "LC 123/2006, art. 13, VI: a CPP da empresa do Simples vai no DAS, exceto no Anexo IV (art. 18, § 5º-C)", "confirmado_por": ["comum:FED-13"]},
+    "dia_vencimento": {"valor": "20", "artigo": "recolhimento até o dia 20 do mês seguinte", "confirmado_por": ["dp:dp-069"], "explicacao": "A calculadora cita a Lei 10.666/2003, art. 4º, que não está na base; o POP DP-32 também diz dia 20."}
+  },
+  "fator_r": {
+    "limite": {"valor": "0.28", "artigo": "LC 123/2006, art. 18, §§ 5º-J e 5º-M", "confirmado_por": ["comum:FED-13"]}
+  }
+}

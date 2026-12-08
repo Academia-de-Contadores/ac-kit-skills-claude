@@ -1,0 +1,6 @@
+# Modelo da planilha de ponto do mês para o DP-11 (preencha uma linha por funcionário).
+# Exemplo fictício: nomes e valores inventados. Linhas que começam com # são ignoradas.
+# horas_extras_50 em horas (ex.: 6 ou 6,5); faltas_dias em dias inteiros; bonificacao em reais (ex.: 300,00).
+codigo;nome;horas_extras_50;faltas_dias;bonificacao;observacao
+001;Fulano de Tal;6;0;0,00;
+002;Beltrana de Tal;0;1;300,00;falta não justificada em 12/11

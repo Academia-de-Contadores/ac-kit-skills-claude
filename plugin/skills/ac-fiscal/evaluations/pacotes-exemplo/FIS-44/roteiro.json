@@ -1,0 +1,151 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:09:52+00:00",
+  "pop": "FIS-44",
+  "competencia": "2026-11",
+  "cliente": {
+    "id": "comercio-ficticio",
+    "razao_social": "Comércio Fictício de Utilidades Ltda"
+  },
+  "receita": {
+    "arquivo": "fis-44-csc-nfce-pr.md",
+    "sha256": "1259144fff80d4cd96def1c8df6f1077d4cde5975c69b82697db17c2e53dcc17",
+    "portal": "Receita Estadual do Paraná, sistema Receita/PR (DF-e, NFC-e, CSC)",
+    "url": "https://receita.pr.gov.br/",
+    "login": [
+      "senhacontadora"
+    ],
+    "modo_origem": "frontmatter"
+  },
+  "modo": "navegador",
+  "contadora_sempre": false,
+  "gate": {
+    "passo": "6",
+    "inferido": false
+  },
+  "saidas": [
+    "registro do Id Token e da situação (CSC tarjado)",
+    "confirmação do emissor"
+  ],
+  "saidas_origem": "frontmatter",
+  "passos": [
+    {
+      "id": "p01",
+      "passo": "1",
+      "tela": "Receita/PR, login",
+      "preencher": "a contadora entra",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Chame a contadora: Receita/PR, login. a contadora entra."
+    },
+    {
+      "id": "p02",
+      "passo": "2",
+      "tela": "menu à esquerda DF-e → NFC-e → CSC → Controle",
+      "preencher": "clicar",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Leia o texto da página, vá para \"menu à esquerda DF-e → NFC-e → CSC → Controle\". clicar. Uma ação por vez."
+    },
+    {
+      "id": "p03",
+      "passo": "3",
+      "tela": "tabela de CSC",
+      "preencher": "contar os CSC com situação Ativo; com 2 ativos, parar",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Leia o texto da página, vá para \"tabela de CSC\". contar os CSC com situação Ativo; com 2 ativos, parar. Uma ação por vez."
+    },
+    {
+      "id": "p04",
+      "passo": "4",
+      "tela": "Ambiente",
+      "preencher": "Produção (ou Homologação, se o pedido for de teste)",
+      "origem_texto": "entrada.pedido",
+      "origem": "entrada.pedido",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "pedido-csc.csv",
+      "texto": "Leia o texto da página, vá para \"Ambiente\". Produção (ou Homologação, se o pedido for de teste). Valor: pedido-csc.csv. Uma ação por vez."
+    },
+    {
+      "id": "p05",
+      "passo": "5",
+      "tela": "CNPJ",
+      "preencher": "CNPJ do cliente",
+      "origem_texto": "cliente.cnpj",
+      "origem": "cliente.cnpj",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "22.333.444/0001-00",
+      "texto": "Leia o texto da página, vá para \"CNPJ\". CNPJ do cliente. Valor: 22.333.444/0001-00. Uma ação por vez."
+    },
+    {
+      "id": "p06",
+      "passo": "6",
+      "tela": "gate",
+      "preencher": "mostrar à contadora ambiente, CNPJ e quantos CSC ativos; esperar o ok",
+      "origem_texto": "gate",
+      "origem": null,
+      "status": "gate",
+      "fase": "gate",
+      "ato_externo": true,
+      "texto": "Não clique em \"gate\" ainda. Leia o resumo da tela, grave em tela.json e rode conferir-tela. Só aja com resultado OK."
+    },
+    {
+      "id": "p07",
+      "passo": "7",
+      "tela": "Solicitar",
+      "preencher": "depois do ok",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "depois_gate",
+      "ato_externo": false,
+      "texto": "Chame a contadora: Solicitar. depois do ok."
+    },
+    {
+      "id": "p08",
+      "passo": "8",
+      "tela": "tabela: CSC e Id Token",
+      "preencher": "a contadora copia os dois para o emissor; a IA anota só o Id Token e a situação",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "depois_gate",
+      "ato_externo": false,
+      "texto": "Chame a contadora: tabela: CSC e Id Token. a contadora copia os dois para o emissor; a IA anota só o Id Token e a situação."
+    },
+    {
+      "id": "p09",
+      "passo": "9",
+      "tela": "Revogar",
+      "preencher": "não usar: revogação é decisão da contadora, fora desta receita",
+      "origem_texto": "—",
+      "origem": null,
+      "status": "sem_dado",
+      "fase": "depois_gate",
+      "ato_externo": false,
+      "texto": "Leia o texto da página, vá para \"Revogar\". não usar: revogação é decisão da contadora, fora desta receita. Uma ação por vez."
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "conferencias": [],
+  "registros": [],
+  "avisos": [
+    "login 'senhacontadora' não é um de certificado, govbr, senha_contadora"
+  ],
+  "estado": "aguardando_ok"
+}

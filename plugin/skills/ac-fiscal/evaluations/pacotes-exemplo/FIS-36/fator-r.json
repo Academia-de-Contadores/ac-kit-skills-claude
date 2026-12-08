@@ -1,0 +1,27 @@
+{
+  "competencia": "2026-11",
+  "rpa": "17710.00",
+  "rbt12": "210000.00",
+  "folha12": "60900.00",
+  "fator_r": "0.2900",
+  "fator_r_pct": "29.00",
+  "anexo": "III",
+  "folha_minima_dp": "4958.80",
+  "conferencias": [
+    {
+      "item": "Fator r do Domínio (%)",
+      "documento": "29.00",
+      "script": "29.00",
+      "situacao": "OK"
+    },
+    {
+      "item": "RPA x soma das notas",
+      "documento": "17710.00",
+      "script": "17710.00",
+      "situacao": "OK"
+    }
+  ],
+  "pare": [],
+  "das": "não calculado: tabelas dos Anexos fora da base; o valor vem do Domínio ou do PGDAS-D",
+  "mensagem_dp": "Oi! Fechamento do Simples de [cliente], competência 2026-11: o Fator r ficou em 29,00% (Anexo III). Para manter o Fator r, a folha do mês precisa ser de pelo menos R$ 4.958,80 (receita do mês x 28%). Valor conferido pela contadora antes do envio."
+}

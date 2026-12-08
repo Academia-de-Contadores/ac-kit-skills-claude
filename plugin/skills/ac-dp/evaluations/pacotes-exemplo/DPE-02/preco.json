@@ -1,0 +1,25 @@
+{
+  "calculo": "preco_raio_x",
+  "resultado": {
+    "funcionarios": 6,
+    "revisao": "550.00",
+    "implantacao": false,
+    "ccts": 1,
+    "preco": "550.00",
+    "acompanhamento_mensal_sugerido": "150.00",
+    "pagamento": "à vista no aceite",
+    "alertas": []
+  },
+  "memoria": [
+    "revisão = R$ 500 + (6 - 5) x R$ 50 = R$ 550,00",
+    "acompanhamento sugerido = R$ 150 + R$ 10 por funcionário acima de 10 = R$ 150,00/mês"
+  ],
+  "fontes": [],
+  "fonte_interna": "POP DPE-02, seção 3 (Calcular o preço), régua do kit Raio-X 6x1 Lucrativo",
+  "dados": [
+    "dados/regua-raio-x.json"
+  ],
+  "ressalvas": [
+    "preço interno do método (DPE-02); margem conferida no FIN-03 antes de enviar a proposta"
+  ]
+}

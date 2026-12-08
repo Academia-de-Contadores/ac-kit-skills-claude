@@ -1,0 +1,43 @@
+{
+  "referencia": "dominio",
+  "tolerancia": "0.01",
+  "linhas": [
+    {
+      "item": "ICMS próprio",
+      "valores": {
+        "dominio": "3480.00",
+        "guia": "3480.00",
+        "efd": "3480.00"
+      },
+      "diferenca_contra_dominio": {
+        "guia": "0.00",
+        "efd": "0.00"
+      },
+      "situacao": "OK"
+    },
+    {
+      "item": "ICMS-ST",
+      "valores": {
+        "dominio": "620.50",
+        "guia": "620.50",
+        "efd": "620.50"
+      },
+      "diferenca_contra_dominio": {
+        "guia": "0.00",
+        "efd": "0.00"
+      },
+      "situacao": "OK"
+    }
+  ],
+  "totais": {
+    "dominio": "4100.50",
+    "guia": "4100.50",
+    "efd": "4100.50"
+  },
+  "resumo": {
+    "OK": 2,
+    "DIVERGE": 0,
+    "FALTA": 0
+  },
+  "situacao": "BATE"
+}

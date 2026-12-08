@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-08: dados do termo de compromisso de estágio. jornada em horas por dia e por semana; seguro: apólice e seguradora.
+empresa;cnpj;estagiario;cpf;instituicao;curso;semestre;obrigatorio;inicio;fim;jornada_dia;jornada_semana;bolsa;auxilio_transporte;supervisor;seguro_apolice;seguradora
+Comércio Fictício Ltda;22.333.444/0001-00;Estagiária Fictícia Dez;777.888.999-00;Faculdade Fictícia;Administração;3º;não;01/12/2026;30/11/2027;6;30;1200,00;200,00;Funcionário Fictício Sete;AP-0000;Seguradora Fictícia

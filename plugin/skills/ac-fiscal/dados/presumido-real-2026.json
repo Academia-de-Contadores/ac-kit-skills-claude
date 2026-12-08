@@ -1,0 +1,56 @@
+{
+  "arquivo": "presumido-real-2026",
+  "descricao": "Percentuais de presunção e alíquotas federais do Lucro Presumido e do Lucro Real usados por scripts/simulador_tributario.py (FIS-74, FIS-75, FIS-76, FIS-79 e FIS-80). ISS e ICMS não estão aqui: entram como alíquota conferida pela contadora.",
+  "fontes": [
+    {
+      "id": "contabil:ctb-016",
+      "titulo": "Perguntas e Respostas da Pessoa Jurídica 2026 (Cosit/RFB)",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/ecf/perguntas-e-respostas-da-pessoa-juridica-2026/view",
+      "sustenta": "cap. XIII p-015 e p-019 (presunção do IRPJ: 8% atividades em geral e empreitada total com todos os materiais; 32% serviços em geral e empreitada só de mão de obra ou com materiais parciais); cap. XIII p-023 e cap. VI p-028 e p-029 (IRPJ 15% e adicional de 10% sobre a parcela acima de R$ 20.000,00 vezes o número de meses); cap. XVI p-003 e p-016 (CSLL 9%, base presumida de 12% em geral e 32% para serviços em geral); cap. XXII p-031 (PIS 0,65% e Cofins 3% cumulativos) e p-038 (PIS 1,65% e Cofins 7,6% não cumulativos)",
+      "verificado_em": "2026-11-30",
+      "observacao": "Edição 2026, convertida na base em contabil/fontes/ctb-016-pr-pj-2026-capNN. Não substitui a lei. A presunção majorada da LC 224/2025 não aparece nessa edição."
+    },
+    {
+      "id": "fiscal:FIS-KB-043",
+      "titulo": "LC 224/2025 (compilada)",
+      "url": "https://planalto.gov.br/ccivil_03/leis/LCP/Lcp224.htm",
+      "sustenta": "acréscimo de 10% nos percentuais de presunção sobre a receita que passar de R$ 5 milhões no ano (32% para 35,2%; 8% para 8,8%; CSLL 12% para 13,2%), no IRPJ desde 01/01/2026 e na CSLL desde 01/04/2026",
+      "verificado_em": "2026-11-30",
+      "observacao": "Números conferidos no quadro de legislação vigente da skill (references/legislacao-vigente.md, 30/11/2026). O limite de R$ 1.250.000,00 por trimestre é o de R$ 5 milhões no ano dividido por 4, como está no FIS-75."
+    }
+  ],
+  "vigencia": {
+    "inicio": "2026-01-01",
+    "fim": "2026-12-31",
+    "nota": "PIS e Cofins valem até 31/12/2026. Em 2027 entra a CBS (referência de 11,3% do TCU pendente de resolução do Senado até 15/12/2026): o script recusa simular 2027 até sair o arquivo de 2027."
+  },
+  "verificado_em": "2026-11-30",
+  "ressalvas": [
+    "LACUNA DE FONTE OFICIAL: tabelas dos Anexos do Simples Nacional não estão na base; o lado do Simples entra como valor do DAS ou alíquota efetiva tirados do PGDAS-D ou do Domínio.",
+    "Percentuais especiais (16% de transporte de passageiros e de serviços até R$ 120 mil, 1,6% de combustíveis, 38,4% de ESC e outros) não estão no arquivo: a contadora informa o percentual quando a atividade for dessas."
+  ],
+  "presuncao_irpj": {
+    "comercio_industria": "0.08",
+    "empreitada_total_materiais": "0.08",
+    "servicos_em_geral": "0.32",
+    "empreitada_mao_de_obra": "0.32"
+  },
+  "presuncao_csll": {
+    "comercio_industria": "0.12",
+    "empreitada_total_materiais": "0.12",
+    "servicos_em_geral": "0.32",
+    "empreitada_mao_de_obra": "0.32"
+  },
+  "irpj": {"aliquota": "0.15", "adicional": "0.10", "limite_adicional_mensal": "20000.00"},
+  "csll": {"aliquota": "0.09"},
+  "pis_cofins": {
+    "cumulativo": {"pis": "0.0065", "cofins": "0.03"},
+    "nao_cumulativo": {"pis": "0.0165", "cofins": "0.076"}
+  },
+  "presuncao_majorada": {
+    "acrescimo": "0.10",
+    "limite_anual": "5000000.00",
+    "inicio_irpj": "2026-01-01",
+    "inicio_csll": "2026-04-01"
+  }
+}

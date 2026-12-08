@@ -1,0 +1,87 @@
+{
+  "calculo": "ferias",
+  "competencia": "2026-11",
+  "resultado": {
+    "faltas": 0,
+    "dias_de_direito": 30,
+    "dias_de_gozo": 30,
+    "dias_de_abono": 0,
+    "remuneracao_base": "2150.00",
+    "ferias": "2150.00",
+    "terco_ferias": "716.67",
+    "abono_pecuniario": "0.00",
+    "terco_abono": "0.00",
+    "total_bruto": "2866.67",
+    "inicio_gozo": "2027-01-04",
+    "fim_gozo": "2027-02-02",
+    "retorno": "2027-02-03",
+    "aviso_ate": "2026-12-05",
+    "pagamento_ate": "2027-01-02",
+    "periodo_aquisitivo": "2025-05-02 a 2026-05-01",
+    "concessivo_ate": "2027-05-01",
+    "alertas": [
+      "há 3 períodos aquisitivos completos: confirmar se o anterior já foi gozado; período concessivo vencido manda pagar em dobro (CLT, art. 137), que o script não calcula"
+    ]
+  },
+  "memoria": [
+    "dias de direito com 0 faltas: 30 (CLT, art. 130)",
+    "valor do dia = (R$ 2.150,00 + médias R$ 0,00) / 30",
+    "férias = dia x 30 dias = R$ 2.150,00; 1/3 = R$ 716,67",
+    "aviso até 05/12/2026 (30 dias antes, CLT, art. 135); pagamento até 02/01/2027 (2 dias antes, CLT, art. 145)",
+    "período aquisitivo mais recente: 02/05/2025 a 01/05/2026; conceder até 01/05/2027 (CLT, art. 134)"
+  ],
+  "parametros_usados": [
+    {
+      "parametro": "ferias.dias_por_faltas",
+      "artigo": "CLT, art. 130, I a IV; acima de 32 faltas não há direito a férias no período",
+      "fontes": [
+        "dp:dp-001",
+        "dp:dp-067"
+      ]
+    },
+    {
+      "parametro": "ferias.terco_constitucional",
+      "artigo": "CF, art. 7º, XVII; Súmula 328 do TST",
+      "fontes": [
+        "dp:dp-043",
+        "dp:dp-067"
+      ]
+    },
+    {
+      "parametro": "ferias.aviso_antecedencia_dias",
+      "artigo": "CLT, art. 135",
+      "fontes": [
+        "dp:dp-001"
+      ]
+    },
+    {
+      "parametro": "ferias.pagamento_antecedencia_dias",
+      "artigo": "CLT, art. 145",
+      "fontes": [
+        "dp:dp-001"
+      ]
+    },
+    {
+      "parametro": "ferias.periodo_concessivo_meses",
+      "artigo": "CLT, art. 134, caput",
+      "fontes": [
+        "dp:dp-001"
+      ]
+    }
+  ],
+  "fontes": [
+    "dp:dp-001",
+    "dp:dp-067",
+    "dp:dp-043"
+  ],
+  "ressalvas": [
+    "Ressalva a conferir (não é lacuna): os artigos citados aqui estão em leis catalogadas na base (CLT, Leis 4.090, 4.749, 7.418, 8.036, 8.212, 12.506, 605 e LC 123), mas o texto de cada artigo não foi lido no texto oficial pela base em 2026-11-30. O número e o artigo batem com a calculadora dp:dp-069. A Day confere cada artigo no link oficial e troca a ressalva por 'conferido_por'.",
+    "Ressalva a conferir: o terço de férias é da Constituição (art. 7º, XVII), que não está na base; entra pela Súmula 328 do TST (dp:dp-043).",
+    "Ressalva a conferir (não é lacuna): o salário-família vem da página do eSocial (dp:dp-033); a portaria no DOU (dp:dp-050) não foi conferida."
+  ],
+  "dados": [
+    "dados/parametros-trabalhistas.json",
+    "dados/valores-2026.json"
+  ],
+  "nao_calcula": "incidência de INSS, IRRF e FGTS por rubrica: conferir no Domínio (Tabelas 03 e 21 do eSocial, dp:dp-019 e dp:dp-023) e com calculo_folha.py calcular"
+}

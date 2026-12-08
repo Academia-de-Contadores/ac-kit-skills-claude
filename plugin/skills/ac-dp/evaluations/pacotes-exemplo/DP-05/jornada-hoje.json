@@ -1,0 +1,117 @@
+{
+  "calculo": "jornada",
+  "resultado": {
+    "data_referencia": "2026-11-30",
+    "escala": "5x2",
+    "dias_trabalhados": [
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex"
+    ],
+    "repousos_na_semana": 2,
+    "repousos_minimos": 1,
+    "semana": "40h00",
+    "semana_minutos": 2400,
+    "limite_semanal": "44h00",
+    "excede_semana_em": "0h00",
+    "por_dia": [
+      {
+        "dia": "seg",
+        "periodos": [
+          "08:00-12:00",
+          "13:00-17:00"
+        ],
+        "trabalhado": "8h00",
+        "minutos": 480,
+        "maior_intervalo": "1h00",
+        "alertas": []
+      },
+      {
+        "dia": "ter",
+        "periodos": [
+          "08:00-12:00",
+          "13:00-17:00"
+        ],
+        "trabalhado": "8h00",
+        "minutos": 480,
+        "maior_intervalo": "1h00",
+        "alertas": []
+      },
+      {
+        "dia": "qua",
+        "periodos": [
+          "08:00-12:00",
+          "13:00-17:00"
+        ],
+        "trabalhado": "8h00",
+        "minutos": 480,
+        "maior_intervalo": "1h00",
+        "alertas": []
+      },
+      {
+        "dia": "qui",
+        "periodos": [
+          "08:00-12:00",
+          "13:00-17:00"
+        ],
+        "trabalhado": "8h00",
+        "minutos": 480,
+        "maior_intervalo": "1h00",
+        "alertas": []
+      },
+      {
+        "dia": "sex",
+        "periodos": [
+          "08:00-12:00",
+          "13:00-17:00"
+        ],
+        "trabalhado": "8h00",
+        "minutos": 480,
+        "maior_intervalo": "1h00",
+        "alertas": []
+      }
+    ],
+    "proximas_regras": [
+      {
+        "a_partir_de": "2026-12-16",
+        "regra": "limite semanal: 42 horas",
+        "escala_atende": true,
+        "artigo": "EC 141/2026, art. 6º (2 meses depois da publicação)"
+      },
+      {
+        "a_partir_de": "2026-12-16",
+        "regra": "repousos: 2 dia(s)",
+        "escala_atende": true,
+        "artigo": "CF, art. 7º, XV, na redação da EC 141/2026"
+      },
+      {
+        "a_partir_de": "2027-12-16",
+        "regra": "limite semanal: 40 horas",
+        "escala_atende": true,
+        "artigo": "CF, art. 7º, XIII, na redação da EC 141/2026 (1 ano depois da fase de 42 horas)"
+      }
+    ],
+    "alertas": []
+  },
+  "memoria": [
+    "semana = soma dos períodos de cada dia = 40h00; limite em 30/11/2026 = 44h00 (CLT, art. 58 (antes da EC 141/2026))",
+    "repousos = 7 - 5 dias trabalhados = 2; mínimo 1 (Lei 605/1949, art. 1º: repouso semanal de 24 horas)"
+  ],
+  "fontes": [
+    "dp:dp-001",
+    "dp:dp-014",
+    "dp:dp-081"
+  ],
+  "dados": [
+    "dados/parametros-trabalhistas.json"
+  ],
+  "ressalvas": [
+    "Ressalva a conferir (não é lacuna): os artigos citados aqui estão em leis catalogadas na base (CLT, Leis 4.090, 4.749, 7.418, 8.036, 8.212, 12.506, 605 e LC 123), mas o texto de cada artigo não foi lido no texto oficial pela base em 2026-11-30. O número e o artigo batem com a calculadora dp:dp-069. A Day confere cada artigo no link oficial e troca a ressalva por 'conferido_por'.",
+    "Ressalva a conferir: o terço de férias é da Constituição (art. 7º, XVII), que não está na base; entra pela Súmula 328 do TST (dp:dp-043).",
+    "EC 141/2026, art. 5º: lei complementar pode dar transição a MEI, ME e EPP (não editada em 30/11/2026); conferir antes de aplicar a data a esses clientes",
+    "a CCT do cliente pode ter regra própria de compensação; o script não lê a CCT",
+    "trabalho noturno, turno que vira o dia, 12x36 e escalas de mais de uma semana não são tratados"
+  ]
+}

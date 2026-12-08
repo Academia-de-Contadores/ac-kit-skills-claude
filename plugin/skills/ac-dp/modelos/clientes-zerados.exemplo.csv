@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, CNPJ e valores inventados. Linhas que começam com # são ignoradas.
+# DP-14 e DP-15: clientes sem movimento no DP na competência, com a confirmação de cada um.
+# sem_empregado, sem_pro_labore e sem_autonomo: sim ou nao; confirmado_em em DD/MM/AAAA.
+cliente;cnpj;competencia;sem_empregado;sem_pro_labore;sem_autonomo;confirmado_em;como_confirmou
+Consultoria Zero Fictícia Ltda;33.444.555/0001-00;11/2026;sim;sim;sim;27/11/2026;mensagem no grupo do cliente

@@ -1,0 +1,59 @@
+{
+  "lote": {
+    "cliente": "Maria Fictícia Serviços de Beleza",
+    "competencia": "2026-11"
+  },
+  "leiaute": {
+    "namespace": "http://www.sped.fazenda.gov.br/nfse",
+    "raiz": "NFSe",
+    "versoes_aceitas": [
+      "1.00",
+      "1.01"
+    ],
+    "fonte": "fiscal:FIS-KB-007",
+    "base_commit": "d272223a355c7ca4ad6b8c0613340a91cbe54008",
+    "xsd_conferidos": [
+      {
+        "arquivo": "fiscal/tabelas/nfse-xsd/producao-v1.01-20260209/tiposComplexos_v1.01.xsd",
+        "sha256": "e8e09d525574cc224ca6d1f8d8eb0366043ab2a3aa8d0d234058e6244d60e371",
+        "uso": "produção (leiaute 1.01)"
+      },
+      {
+        "arquivo": "fiscal/tabelas/nfse-xsd/producao-restrita-v1.01-20261124/tiposComplexos_v1.01.xsd",
+        "sha256": "3e72f4d443dfefb6c9eb97c97719261e2c0bba7a1542193729a1799ac3abdb96",
+        "uso": "produção restrita com a NT 009 v1.01 (produção em 07/12/2026)"
+      }
+    ],
+    "verificado_em": "2026-11-30",
+    "reverificar_em": "2026-12-07"
+  },
+  "lacunas": [
+    "assinatura digital não é verificada; a prova de autenticidade é a consulta pela chave no portal",
+    "eventos (cancelamento, substituição) vêm em XML próprio e não são lidos aqui",
+    "a alíquota do Simples informada na tela não é comparada: a tag que a guarda não foi confirmada (candidatas: tribMun/pAliq e totTrib/pTotTribSN)",
+    "valor do ISS não é comparado: o lote não calcula ISS"
+  ],
+  "resumo": {
+    "notas_lidas": 1,
+    "ok": 1,
+    "diverge": 0,
+    "linhas_aprovadas_sem_xml": 0,
+    "xml_com_erro": 0
+  },
+  "notas": [
+    {
+      "arquivo": "NFSe-7-M1.xml",
+      "sha256": "8bcec6a74e85b5be509c808a9be0f8b5cda8ca334747b68ec909c37f77c1ba01",
+      "numero": "7",
+      "chave": "41069022233444555000100000000000000726110000000070",
+      "valor_servico": "1500.00",
+      "linha_lote": "M1",
+      "situacao": "OK",
+      "divergencias": [],
+      "nao_conferidos": [],
+      "lacunas": []
+    }
+  ],
+  "linhas_aprovadas_sem_xml": [],
+  "erros": []
+}

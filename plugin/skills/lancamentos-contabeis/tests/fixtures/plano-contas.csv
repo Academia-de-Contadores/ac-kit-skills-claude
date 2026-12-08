@@ -1,0 +1,6 @@
+codigo,nome,tipo,aliases
+101,Duplicatas a receber - Cliente Alfa,cliente,CLIENTE ALFA|ALFA
+102,Duplicatas a receber - Cliente Gama,cliente,CLIENTE GAMA|GAMA
+201,Fornecedor Beta,fornecedor,FORNECEDOR BETA|BETA
+527,Adiantamentos a fornecedores,adiantamento,ADIANTAMENTO FORNECEDOR
+607,Adiantamentos de clientes,adiantamento,ADIANTAMENTO CLIENTE

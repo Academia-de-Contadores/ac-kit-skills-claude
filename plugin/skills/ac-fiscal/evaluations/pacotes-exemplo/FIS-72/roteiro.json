@@ -1,0 +1,149 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:10:02+00:00",
+  "pop": "FIS-72",
+  "competencia": "2026-11",
+  "cliente": {
+    "id": "comercio-ficticio",
+    "razao_social": "Comércio Fictício de Utilidades Ltda"
+  },
+  "receita": {
+    "arquivo": "fis-72-parcelamento-pgfn.md",
+    "sha256": "92ebab2e2fcd8dce252f05c87a30c26a36518a7a43249de5d3bfd1f532e52c4b",
+    "portal": "e-CAC (entrada) e sistema de negociações da PGFN (parcelamento ou acordo de transação)",
+    "url": "https://cav.receita.fazenda.gov.br/autenticacao/login",
+    "login": [
+      "certificado"
+    ],
+    "modo_origem": "frontmatter"
+  },
+  "modo": "guiado",
+  "contadora_sempre": false,
+  "gate": {
+    "passo": "7",
+    "inferido": false
+  },
+  "saidas": [
+    "documento de arrecadação da parcela em PDF",
+    "parcelas.csv atualizado"
+  ],
+  "saidas_origem": "frontmatter",
+  "passos": [
+    {
+      "id": "p01",
+      "passo": "1",
+      "tela": "Entrar com gov.br → Seu certificado digital",
+      "preencher": "certificado do escritório",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: Entrar com gov.br → Seu certificado digital. certificado do escritório. Me avise quando terminar."
+    },
+    {
+      "id": "p02",
+      "passo": "2",
+      "tela": "Alterar perfil de acesso → Procurador de pessoa jurídica - CNPJ",
+      "preencher": "CNPJ do cliente",
+      "origem_texto": "cliente.cnpj",
+      "origem": "cliente.cnpj",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "22.333.444/0001-00",
+      "texto": "Clique em \"Alterar perfil de acesso → Procurador de pessoa jurídica - CNPJ\". CNPJ do cliente. Valor: 22.333.444/0001-00. Confira na tela e me avise quando estiver assim."
+    },
+    {
+      "id": "p03",
+      "passo": "3",
+      "tela": "Dívida Ativa da União → Pagamento e Parcelamento → Parcelamento Dívida Ativa da União → Ciente",
+      "preencher": "a contadora clica",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: Dívida Ativa da União → Pagamento e Parcelamento → Parcelamento Dívida Ativa da União → Ciente. a contadora clica. Me avise quando terminar."
+    },
+    {
+      "id": "p04",
+      "passo": "4",
+      "tela": "Negociar Dívida → Acessar (novo)",
+      "preencher": "conferir o horário de funcionamento na tela",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: Negociar Dívida → Acessar (novo). conferir o horário de funcionamento na tela. Me avise quando terminar."
+    },
+    {
+      "id": "p05",
+      "passo": "5",
+      "tela": "Consultar → Continuar → Emissão de Documento → Documento de arrecadação",
+      "preencher": "a contadora clica",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "texto": "Você faz: Consultar → Continuar → Emissão de Documento → Documento de arrecadação. a contadora clica. Me avise quando terminar."
+    },
+    {
+      "id": "p06",
+      "passo": "6",
+      "tela": "negociação com Situação da Conta = Deferida",
+      "preencher": "escolher a negociação da tabela",
+      "origem_texto": "entrada.parcelas",
+      "origem": "entrada.parcelas",
+      "status": "resolvido",
+      "fase": "antes_gate",
+      "ato_externo": false,
+      "valor": "parcelas.csv",
+      "texto": "Clique em \"negociação com Situação da Conta = Deferida\". escolher a negociação da tabela. Valor: parcelas.csv. Confira na tela e me avise quando estiver assim."
+    },
+    {
+      "id": "p07",
+      "passo": "7",
+      "tela": "gate",
+      "preencher": "a contadora decide emitir a parcela do mês",
+      "origem_texto": "gate",
+      "origem": null,
+      "status": "gate",
+      "fase": "gate",
+      "ato_externo": true,
+      "texto": "PARE antes de clicar em \"gate\". Me diga o que a tela mostra para eu conferir com o roteiro. Só clique quando eu responder OK."
+    },
+    {
+      "id": "p08",
+      "passo": "8",
+      "tela": "ícone de impressora da prestação do mês",
+      "preencher": "salvar o PDF",
+      "origem_texto": "contadora",
+      "origem": "contadora",
+      "status": "contadora",
+      "fase": "depois_gate",
+      "ato_externo": false,
+      "texto": "Você faz: ícone de impressora da prestação do mês. salvar o PDF. Me avise quando terminar."
+    },
+    {
+      "id": "p09",
+      "passo": "9",
+      "tela": "nome do arquivo",
+      "preencher": "PARC.<modalidade> <MMAAAA> <cliente> (o POP marca A VALIDAR a pasta \"MEI\")",
+      "origem_texto": "script",
+      "origem": "script",
+      "status": "script",
+      "fase": "depois_gate",
+      "ato_externo": false,
+      "texto": "Eu confiro: nome do arquivo. PARC.<modalidade> <MMAAAA> <cliente> (o POP marca A VALIDAR a pasta \"MEI\"). Me mande o que a tela mostra."
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "conferencias": [],
+  "registros": [],
+  "avisos": [],
+  "estado": "aguardando_ok"
+}
