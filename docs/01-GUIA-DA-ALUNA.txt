@@ -4,7 +4,7 @@ Guia para alunas da Mentoria Master • pacote 1.4.3 • 27/11/2026
 
 ## Comece pelo comando único (Claude ou Codex)
 
-Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as dez skills ao terminar.
+Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as onze skills ao terminar.
 
 O procedimento completo está em INSTALL.md no repositório e no kit. No Claude, a primeira rota é Personalizar > Plugins > Adicionar > Adicionar marketplace, informando o link do repositório, e instalar o plugin Academia. Se esse controle não existir, use o ZIP conforme abaixo. No Codex local, o assistente usa o instalador para a pasta de skills do usuário deste computador. Não precisa fazer o download manual antes de tentar o comando.
 
@@ -12,7 +12,7 @@ As seções seguintes descrevem a alternativa de importação no Claude.
 
 ## O resultado esperado
 
-Ao terminar, você terá dez skills disponíveis (nove especialistas e uma de instalação) na sua conta, para usar em novas conversas. Elas funcionam como especialistas que o Claude consulta conforme a tarefa. Não são contas separadas nem novos GPTs e não executam obrigações contábeis sozinhas.
+Ao terminar, você terá onze skills disponíveis (nove especialistas, uma de instalação e uma de feedback) na sua conta, para usar em novas conversas. Elas funcionam como especialistas que o Claude consulta conforme a tarefa. Não são contas separadas nem novos GPTs e não executam obrigações contábeis sozinhas.
 
 O pacote foi preparado e validado estruturalmente. A instalação e o teste em sua conta ainda precisam ser feitos. Um comando pode conduzir a instalação, mas não garante que o Claude possa mudar permissões ou salvar plugins sozinho: os cliques nativos de consentimento e importação, quando exigidos, são feitos por você.
 
@@ -20,7 +20,7 @@ O pacote foi preparado e validado estruturalmente. A instalação e o teste em s
 
 - `academia-skills-contabeis.zip`: plugin com nove skills especialistas e ac-instalar-skills. É o arquivo principal.
 - `02-COMANDO-PARA-COLAR-NO-CLAUDE.txt`: pedido completo para conduzir a configuração e verificar a instalação.
-- `skills-individuais/`: dez ZIPs alternativos, para contas que não ofereçam importação de plugin. Use o plugin OU os ZIPs individuais, evitando duplicatas.
+- `skills-individuais/`: onze ZIPs alternativos, para contas que não ofereçam importação de plugin. Use o plugin OU os ZIPs individuais, evitando duplicatas.
 - `03-TESTE-EM-CONVERSA-NOVA.txt`: teste final de persistência.
 
 Se recebeu `KIT-ALUNAS-CLAUDE.zip`, extraia esse kit no Windows (botão direito > Extrair tudo). Não extraia o ZIP do plugin antes de enviá-lo no importador. Não envie o kit inteiro como se fosse uma skill.
@@ -62,15 +62,15 @@ As regras das próprias skills continuam distinguindo preparar um rascunho de en
 2. Procure a opção de adicionar/enviar um plugin personalizado. O nome do botão pode variar com a versão.
 3. Selecione `academia-skills-contabeis.zip` e conclua o fluxo de importação.
 4. Confirme que `academia-skills-contabeis` está instalado e habilitado.
-5. Abra Personalização > Habilidades/Skills > Meus e confira as dez skills. Algumas versões agrupam as skills dentro do plugin.
+5. Abra Personalização > Habilidades/Skills > Meus e confira as onze skills. Algumas versões agrupam as skills dentro do plugin.
 
 Se a interface não oferecer importação de plugin, ou rejeitar esse formato, use a Opção B e anote o erro para a Mentoria. Não trate uma rejeição como instalação concluída.
 
-### Opção B — dez skills individuais
+### Opção B — onze skills individuais
 
 1. Abra Personalização > Habilidades/Skills.
 2. Use Adicionar habilidade > Criar skill > Enviar uma skill, ou a opção equivalente de upload da sua versão.
-3. Envie os dez ZIPs de `skills-individuais`, UM POR VEZ.
+3. Envie os onze ZIPs de `skills-individuais`, UM POR VEZ.
 4. Ative cada skill e confira seu nome na lista.
 5. Não envie o ZIP do plugin no importador de UMA skill: são estruturas diferentes.
 
@@ -146,7 +146,7 @@ Se uma skill citar Contábil, Captação ou Guia de Operação, isso pode ser um
 3. Cole o conteúdo de `03-TESTE-EM-CONVERSA-NOVA.txt`.
 4. Confira a lista da conta e, quando a interface mostrar, a leitura/ativação da skill durante a execução. Uma resposta “instalei” sozinha não serve como comprovação.
 
-Critério de conclusão: dez skills visíveis/ativas na conta ou dentro do plugin habilitado; uma skill carregada e usada em conversa nova; RAG marcada separadamente como consulta externa testada ou pendente. A leitura de um ZIP na conversa original comprova apenas acesso ao arquivo.
+Critério de conclusão: onze skills visíveis/ativas na conta ou dentro do plugin habilitado; uma skill carregada e usada em conversa nova; RAG marcada separadamente como consulta externa testada ou pendente. A leitura de um ZIP na conversa original comprova apenas acesso ao arquivo.
 
 ## 9. Teste da Reforma RAG
 

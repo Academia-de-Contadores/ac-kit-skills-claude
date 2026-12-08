@@ -1,3 +1,11 @@
+Pacote 1.4.4 — 08/12/2026
+
+NOVO: ac-feedback (beta), criada para este kit. A aluna pede "manda feedback pra Academia" e o Claude monta um relato curto, sem dados de clientes, para ela enviar pelo WhatsApp. A skill não envia nada sozinha.
+PENDENTE: definir o número do WhatsApp em plugin/skills/ac-feedback/references/canal.md (enquanto estiver A_DEFINIR, a skill entrega só o texto para copiar) e testar em conversa nova numa conta real de aluna.
+VALIDADO: testes automatizados e build com onze skills.
+
+---
+
 Pacote 1.4.3 — 27/11/2026
 
 ORGANIZADO: catálogo das dez skills por departamento (catalogo/departamentos.json), README com o catálogo gerado a partir dele, SCOPE.md e CONTRIBUTING.md com o padrão de qualidade.

@@ -1,10 +1,10 @@
 # Kit da Academia de Contadores — Claude e Codex
 
-Dez skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
+Onze skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
 
 ## Copie e cole no aplicativo em que deseja instalar
 
-> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as dez skills ao terminar.
+> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as onze skills ao terminar.
 
 Cole o endereço inteiro, sem inserir espaço ou quebra de linha depois de `Academia-de-`.
 
@@ -157,7 +157,14 @@ Instalar e atualizar skills e plugins por link.
 
 | Skill | Para que usar | Precisa de |
 |---|---|---|
+| `ac-feedback` · Feedback para a Academia (beta) | Monta um relato curto do que deu errado (ou de uma sugestão), sem dados de clientes, pronto para a aluna enviar pelo WhatsApp da Academia. | — |
 | `ac-instalar-skills` · Instalação e atualização | Conduz futuras instalações por link, confere compatibilidade, duplicatas e persistência na conta. | — |
+
+<details><summary>Exemplo de pedido para <code>ac-feedback</code></summary>
+
+> Manda feedback pra Academia: pedi um checklist de admissão e veio sem os prazos.
+
+</details>
 
 <details><summary>Exemplo de pedido para <code>ac-instalar-skills</code></summary>
 
@@ -174,7 +181,7 @@ Veja [o guia detalhado e exemplos de pedidos](docs/01-GUIA-DA-ALUNA.md). As skil
 
 Peça: “Confira a versão publicada do kit e atualize minha instalação preservando personalizações.” O instalador Codex aceita repetir a mesma instalação sem duplicar; se encontrar conteúdo diferente, preserva tudo e informa o conflito antes de escrever. Atualizações precisam de comparação e backup. A publicação de uma release não atualiza contas automaticamente.
 
-Confira as dez skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
+Confira as onze skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
 
 ## Padrão de qualidade
 

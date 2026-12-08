@@ -9,6 +9,7 @@ Gerado por `python3 scripts/check_catalogo.py --relatorio`. Os critérios estão
 | Gestão e Processos do Escritório | `ac-entrada-clientes` | 99 | 289 | 27 | sim | description começa em inglês; beta |
 | Gestão e Processos do Escritório | `ac-processos-escritorio` | 94 | 145 | 83 | sim | description começa em inglês |
 | Gestão e Processos do Escritório | `notion-home-negocio` | 55 | 461 | 8 | não | sem cenários de teste |
+| Instalação e Atualização | `ac-feedback` | 39 | 331 | 5 | sim | beta |
 | Instalação e Atualização | `ac-instalar-skills` | 77 | 268 | 1 | não | sem cenários de teste |
 | Marketing e Conteúdo | `ac-estrategista-conteudo-dai` | 102 | 231 | 115 | sim | description começa em inglês |
 | Reforma Tributária | `ac-concierge-combo-reforma-sem-surto` | 59 | 237 | 72 | sim | ok |

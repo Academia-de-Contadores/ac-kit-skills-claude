@@ -89,6 +89,14 @@
       "status": "estavel",
       "requisitos": [],
       "exemplo": "Use ac-instalar-skills e instale na minha conta esta skill: [link]. Confira se aparece na conta e me dê um teste em conversa nova."
+    },
+    "ac-feedback": {
+      "departamento": "instalacao",
+      "titulo": "Feedback para a Academia",
+      "uso": "Monta um relato curto do que deu errado (ou de uma sugestão), sem dados de clientes, pronto para a aluna enviar pelo WhatsApp da Academia.",
+      "status": "beta",
+      "requisitos": [],
+      "exemplo": "Manda feedback pra Academia: pedi um checklist de admissão e veio sem os prazos."
     }
   }
 }
