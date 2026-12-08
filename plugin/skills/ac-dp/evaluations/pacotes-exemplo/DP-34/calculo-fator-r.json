@@ -1,0 +1,44 @@
+{
+  "calculo": "fator_r",
+  "competencia": "2026-11",
+  "resultado": {
+    "folha_12m": "58000.00",
+    "receita_12m": "200000.00",
+    "fator_r": "0.29",
+    "limite": "0.28",
+    "anexo": "III",
+    "folha_minima_12m": "56000.00",
+    "falta_na_folha_12m": "0.00",
+    "pro_labore_regra_pratica": "5040.00",
+    "alertas": [
+      "a folha do Fator R inclui salários, pró-labore e encargos (CPP e FGTS) dos 12 meses; o Fiscal confere a soma no PGDAS-D"
+    ]
+  },
+  "memoria": [
+    "Fator R = folha 12 meses R$ 58.000,00 / receita 12 meses R$ 200.000,00 = 29.00%",
+    "igual ou acima de 28%: atividade no Anexo III",
+    "regra prática do DP-32: pró-labore = 28% do faturamento do mês = R$ 5.040,00 (não substitui o Fator R dos 12 meses, que o Fiscal confere)"
+  ],
+  "parametros_usados": [
+    {
+      "parametro": "fator_r.limite",
+      "artigo": "LC 123/2006, art. 18, §§ 5º-J e 5º-M",
+      "fontes": [
+        "comum:FED-13"
+      ]
+    }
+  ],
+  "fontes": [
+    "comum:FED-13"
+  ],
+  "ressalvas": [
+    "Ressalva a conferir (não é lacuna): os artigos citados aqui estão em leis catalogadas na base (CLT, Leis 4.090, 4.749, 7.418, 8.036, 8.212, 12.506, 605 e LC 123), mas o texto de cada artigo não foi lido no texto oficial pela base em 2026-11-30. O número e o artigo batem com a calculadora dp:dp-069. A Day confere cada artigo no link oficial e troca a ressalva por 'conferido_por'.",
+    "Ressalva a conferir: o terço de férias é da Constituição (art. 7º, XVII), que não está na base; entra pela Súmula 328 do TST (dp:dp-043).",
+    "Ressalva a conferir (não é lacuna): o salário-família vem da página do eSocial (dp:dp-033); a portaria no DOU (dp:dp-050) não foi conferida."
+  ],
+  "dados": [
+    "dados/parametros-trabalhistas.json",
+    "dados/valores-2026.json"
+  ],
+  "nao_calcula": "incidência de INSS, IRRF e FGTS por rubrica: conferir no Domínio (Tabelas 03 e 21 do eSocial, dp:dp-019 e dp:dp-023) e com calculo_folha.py calcular"
+}

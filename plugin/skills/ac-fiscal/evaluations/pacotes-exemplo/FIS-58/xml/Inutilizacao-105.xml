@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NFC-e FICTÍCIA para testes (POP FIS-58). Não é nota real. Homologação (tpAmb 2). CNPJ com dígito inválido de propósito. -->
+<procInutNFe versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <inutNFe versao="4.00"><infInut Id="ID41262233344400010065001000000105000000105"><tpAmb>2</tpAmb><xServ>INUTILIZAR</xServ><cUF>41</cUF><ano>26</ano><CNPJ>22333444000100</CNPJ><mod>65</mod><serie>1</serie><nNFIni>105</nNFIni><nNFFin>105</nNFFin><xJust>numero pulado por falha do sistema (ficticio)</xJust></infInut></inutNFe>
+  <retInutNFe versao="4.00"><infInut><tpAmb>2</tpAmb><cStat>102</cStat><xMotivo>Inutilizacao de numero homologado</xMotivo></infInut></retInutNFe>
+</procInutNFe>

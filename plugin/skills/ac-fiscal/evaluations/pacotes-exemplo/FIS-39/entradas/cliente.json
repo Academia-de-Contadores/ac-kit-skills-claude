@@ -1,0 +1,121 @@
+{
+  "versao_cadastro": 1,
+  "id": "tech-ficticia",
+  "razao_social": "Tech Fictícia Ltda",
+  "nome_fantasia": "Tech Fictícia",
+  "cnpj": "11.222.333/0001-00",
+  "natureza_juridica": "LTDA",
+  "regime": "simples",
+  "anexos_simples": [
+    "III",
+    "V"
+  ],
+  "municipio": "Curitiba",
+  "uf": "PR",
+  "codigo_ibge": "4106902",
+  "inscricao_municipal": "0000000-0",
+  "inscricao_estadual": null,
+  "cnaes": [
+    {
+      "codigo": "6201-5/01",
+      "descricao": "Desenvolvimento de programas de computador sob encomenda",
+      "principal": true
+    },
+    {
+      "codigo": "6204-0/00",
+      "descricao": "Consultoria em tecnologia da informação",
+      "principal": false
+    }
+  ],
+  "perfil": {
+    "presta_servico": true,
+    "comercio": false,
+    "industria": false,
+    "contribuinte_icms": false,
+    "contribuinte_ipi": false,
+    "emite_nfse": true,
+    "emite_nfe": false,
+    "emite_nfce": false,
+    "emite_cte": false,
+    "retem_tributos": false,
+    "sofre_retencao": true,
+    "fator_r": true,
+    "anexo_iv": false,
+    "tem_funcionarios": true,
+    "tem_estagiario": false,
+    "tem_pro_labore": true,
+    "distribui_lucros": true,
+    "tem_filial": false,
+    "importa": false,
+    "exporta": false,
+    "tem_parcelamento": false,
+    "folha_no_dominio": true,
+    "contabil_no_dominio": true,
+    "cliente_bpo": false,
+    "procuracao_ecac": true,
+    "certificado_no_escritorio": true
+  },
+  "servicos": [
+    {
+      "descricao": "Desenvolvimento de software sob encomenda",
+      "item_lc116": "1.01",
+      "codigo_tributacao_nacional": "010101",
+      "nbs": "1.1502.10.00"
+    }
+  ],
+  "socios": [
+    {
+      "nome": "Sócia Fictícia A",
+      "cpf": "111.222.333-00",
+      "participacao": 60,
+      "administrador": true,
+      "pro_labore": 4500.0
+    },
+    {
+      "nome": "Sócio Fictício B",
+      "cpf": "222.333.444-00",
+      "participacao": 40,
+      "administrador": false,
+      "pro_labore": 0
+    }
+  ],
+  "funcionarios": [
+    {
+      "nome": "Funcionária Fictícia Um",
+      "cargo": "Analista de suporte",
+      "admissao": "2025-03-03",
+      "salario": 3200.0
+    },
+    {
+      "nome": "Funcionário Fictício Dois",
+      "cargo": "Desenvolvedor júnior",
+      "admissao": "2026-06-01",
+      "salario": 4100.0
+    }
+  ],
+  "sistemas": {
+    "contabil": "Domínio",
+    "folha": "Domínio",
+    "emissor_nfse": "Emissor Nacional",
+    "erp_cliente": "Conta Azul"
+  },
+  "acessos": {
+    "certificado": "A1 instalado no computador da contadora",
+    "procuracao_ecac": "ativa",
+    "emissor_nfse": "login no cofre do escritório"
+  },
+  "contato": {
+    "nome": "Sócia Fictícia A",
+    "canal": "whatsapp",
+    "melhor_horario": "manhã"
+  },
+  "honorarios": {
+    "mensal": 1450.0,
+    "vencimento_dia": 10,
+    "forma": "boleto"
+  },
+  "observacoes": [
+    "cliente fictício para testes; nenhum dado é real",
+    "códigos de serviço da nota são ilustrativos: conferir antes de usar como exemplo de regra"
+  ]
+}

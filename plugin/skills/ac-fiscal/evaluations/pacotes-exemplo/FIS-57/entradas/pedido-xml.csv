@@ -1,0 +1,3 @@
+# pedido fictício
+cliente;cnpj;origem;competencia;loja;modelo_nota;quantidade_esperada;motivo
+Comércio Fictício Ltda;22.333.444/0001-00;iss_sjp;2025-10;;nfse;2;Pedido da contadora (30/11/2026): XML das NFS-e de outubro de 2025 da Comércio Fictício (serviços de instalação), emitidas no ISS Online antes da adesão ao Emissor Nacional. O cliente diz que foram 2 notas.

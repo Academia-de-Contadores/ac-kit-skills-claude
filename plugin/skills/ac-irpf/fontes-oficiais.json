@@ -1,0 +1,114 @@
+{
+  "gerado_em": "2026-11-30T23:50:15+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "comum:RFB-28": {
+      "titulo": "IN RFB nº 2.320/2026 — acesso a serviços digitais da RFB (autorização de acesso/procuração digital)",
+      "orgao": "Receita Federal (RFB)",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150461/visao/original",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "06/04/2026, DOU 09/04/2026; revoga IN 2.066/2022 e 2.149/2023",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-20",
+        "FIS-52"
+      ]
+    },
+    "dp:dp-034": {
+      "titulo": "Receita Federal - Tributação de 2026 (tabela mensal do IRRF e tabela de redução da Lei 15.270)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "anual",
+      "vigencia_versao": "mensal 2026: isenta até 2.428,80; 7,5% até 2.826,65; 15% até 3.751,05; 22,5% até 4.664,68; 27,5% acima; dedução dependente 189,59; simplificado 607,20; redução até 312,89 para renda até 5.000 e linear até 7.350",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-20"
+      ]
+    },
+    "fiscal:FIS-KB-014": {
+      "titulo": "Lei 15.270/2025 dividendos/IRPFM",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "estático (vigor 1/1/2026)",
+      "vigencia_versao": "Ato publicado; efeitos a partir de 2026 (dividendos/IRPFM)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-20",
+        "FIS-51",
+        "FIS-52"
+      ],
+      "dados": [
+        "dados/irpf-2026.json"
+      ]
+    },
+    "fiscal:FIS-KB-022": {
+      "titulo": "Leis 9.250/1995 (IRPF) e 9.249/1995 (IRPJ/CSLL), textos compilados",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compiladas; ambas já citam a Lei 15.270/2025 (9.250: 192 trechos tachados; 9.249: 45)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-20",
+        "FIS-51",
+        "FIS-52"
+      ],
+      "dados": [
+        "dados/irpf-2026.json"
+      ]
+    },
+    "fiscal:FIS-KB-036": {
+      "titulo": "Hub Perguntas e Respostas da Receita (DCTFWeb; DIRPF; CSLL; CNPJ; ECF; eSocial; benefícios fiscais)",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas",
+      "tipo": "interpretacao_oficial",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "por tema/ano",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-20",
+        "FIS-51"
+      ],
+      "dados": [
+        "dados/irpf-2026.json"
+      ]
+    },
+    "softwares:ECAC-06": {
+      "titulo": "Termo de Uso e Política de Privacidade Geral da Receita Federal (item 7.2: condutas vedadas, inclui bots/scrapers e contornar procuração)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/lgpd/termo-de-uso",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Atualizado 11/06/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-20"
+      ]
+    }
+  }
+}

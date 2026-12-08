@@ -1,0 +1,69 @@
+{
+  "calculo": "pro_labore",
+  "competencia": "2026-11",
+  "resultado": {
+    "pro_labore": "3000.00",
+    "base_inss": "3000.00",
+    "inss_retido": "330.00",
+    "irrf": "0.00",
+    "irrf_modalidade": "desconto_simplificado",
+    "irrf_reducao_lei_15270": "0.00",
+    "liquido": "2670.00",
+    "cpp_empresa": null,
+    "nota_cpp": null,
+    "vencimento_guia": "2026-12-20",
+    "alertas": []
+  },
+  "memoria": [
+    "INSS = R$ 3.000,00 x 11% = R$ 330,00 (base limitada ao teto R$ 8.475,55)",
+    "IRRF (desconto_simplificado) = R$ 0,00, redução da Lei 15.270 de R$ 0,00",
+    "líquido = R$ 2.670,00",
+    "guia vence em 20/12/2026"
+  ],
+  "parametros_usados": [
+    {
+      "parametro": "pro_labore.aliquota_retida",
+      "artigo": "Lei 8.212/1991, art. 21 e art. 30, § 4º (20% menos a dedução de até 9%)",
+      "fontes": [
+        "dp:dp-008",
+        "dp:dp-069"
+      ]
+    },
+    {
+      "parametro": "pro_labore.dia_vencimento",
+      "artigo": "recolhimento até o dia 20 do mês seguinte",
+      "fontes": [
+        "dp:dp-069"
+      ]
+    },
+    {
+      "parametro": "tabelas INSS e IRRF",
+      "artigo": "teto do INSS e IRRF mensal",
+      "fontes": [
+        "dp:dp-033",
+        "dp:dp-034",
+        "comum:dp-013"
+      ]
+    }
+  ],
+  "fontes": [
+    "dp:dp-008",
+    "dp:dp-069",
+    "dp:dp-033",
+    "dp:dp-034",
+    "comum:dp-013"
+  ],
+  "ressalvas": [
+    "Ressalva a conferir (não é lacuna): os artigos citados aqui estão em leis catalogadas na base (CLT, Leis 4.090, 4.749, 7.418, 8.036, 8.212, 12.506, 605 e LC 123), mas o texto de cada artigo não foi lido no texto oficial pela base em 2026-11-30. O número e o artigo batem com a calculadora dp:dp-069. A Day confere cada artigo no link oficial e troca a ressalva por 'conferido_por'.",
+    "Ressalva a conferir: o terço de férias é da Constituição (art. 7º, XVII), que não está na base; entra pela Súmula 328 do TST (dp:dp-043).",
+    "Ressalva a conferir (não é lacuna): o salário-família vem da página do eSocial (dp:dp-033); a portaria no DOU (dp:dp-050) não foi conferida."
+  ],
+  "dados": [
+    "dados/fgts.json",
+    "dados/inss-2026.json",
+    "dados/irrf-2026.json",
+    "dados/parametros-trabalhistas.json",
+    "dados/valores-2026.json"
+  ],
+  "nao_calcula": "incidência de INSS, IRRF e FGTS por rubrica: conferir no Domínio (Tabelas 03 e 21 do eSocial, dp:dp-019 e dp:dp-023) e com calculo_folha.py calcular"
+}

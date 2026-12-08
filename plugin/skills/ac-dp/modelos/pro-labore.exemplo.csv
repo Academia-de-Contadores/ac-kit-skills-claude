@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, CNPJ e valores inventados. Linhas que começam com # são ignoradas.
+# DP-32, DP-34 e DP-35: pró-labore do mês por sócio e o que o recibo do Domínio trouxe.
+# regime_ou_anexo: I, II, III, IV, V (Simples) ou FORA (Presumido ou Real); valores em reais; dependentes_irrf em número.
+socio;cpf;pro_labore;regime_ou_anexo;dependentes_irrf;inss_dominio;irrf_dominio;liquido_dominio
+Sócia Fictícia A;111.222.333-00;4500,00;III;0;495,00;0,00;4005,00

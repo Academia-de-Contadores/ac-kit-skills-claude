@@ -1,0 +1,40 @@
+{
+  "_aviso": "Pedido FICTÍCIO de outubro/2026 da Tech Fictícia Ltda. Serve de histórico para os casos de novembro.",
+  "cliente": "Tech Fictícia Ltda",
+  "competencia": "2026-10",
+  "recebido_de": "cliente, e-mail fictício de 28/10/2026",
+  "notas": [
+    {
+      "id": "N1",
+      "acao": "emitir",
+      "tomador": {
+        "documento": "00.000.000/0002-00"
+      },
+      "servico": "suporte-ti",
+      "valor": "3500.00",
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "respostas": {
+        "aliquota_de_outra_competencia": "conferida na apuração de 10/2026 (fictícia): 2,01%"
+      }
+    },
+    {
+      "id": "N2",
+      "acao": "emitir",
+      "tomador": {
+        "documento": "00.000.000/0003-00"
+      },
+      "servico": "suporte-ti",
+      "valor": "3500.00",
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "respostas": {
+        "aliquota_de_outra_competencia": "conferida na apuração de 10/2026 (fictícia): 2,01%"
+      }
+    }
+  ]
+}

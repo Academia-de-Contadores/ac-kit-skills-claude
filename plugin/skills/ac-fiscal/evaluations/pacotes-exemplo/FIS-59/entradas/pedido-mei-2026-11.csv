@@ -1,0 +1,5 @@
+# Modelo do pedido de NFS-e do MEI (POP FIS-59): uma nota por linha.
+# Exemplo fictício: CNPJ com dígito inválido de propósito. servico: número do serviço no cadastro (0 = o primeiro) ou a descrição dele.
+# data no formato AAAA-MM-DD; valor com vírgula. local em branco = município do MEI. caso_especial: sim só para exportação, imunidade ou não incidência.
+id;data;tomador_documento;tomador_nome;servico;descricao;valor;local_prestacao_ibge;local_prestacao_nome;caso_especial
+M1;2026-11-20;00.000.000/0004-00;Eventos Fictícios Ltda;0;Penteado e maquiagem para evento corporativo em 20/11/2026;1.500,00;;;não

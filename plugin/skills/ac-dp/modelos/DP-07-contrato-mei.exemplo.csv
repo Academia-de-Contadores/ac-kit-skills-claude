@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-07: dados do contrato com MEI. pagamento: parcela única ou número de parcelas; reajuste_mes em % (só se houver prorrogação).
+contratante;cnpj_contratante;representante;mei;cnpj_mei;cnae_mei;servico;atividades;valor;pagamento;prazo_inicio;prazo_fim;reajuste_mes;foro
+Tech Fictícia Ltda;11.222.333/0001-00;Sócia Fictícia A;Design Fictício MEI;44.555.666/0001-00;7410-2/02;criação de identidade visual;logotipo e manual de marca;3000,00;2 parcelas;01/12/2026;31/12/2026;1;Curitiba

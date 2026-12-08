@@ -1,0 +1,19 @@
+{
+  "cnpj": "11222333000100",
+  "leiaute": "não conferido em fonte (portal municipal); contagem por nome de tag",
+  "arquivos": [
+    {
+      "arquivo": "NFSe-ISS-Curitiba-2025-10.xml",
+      "bytes": 838,
+      "sha256": "c400da21b5bcc461531d495058b5c74a41d4acd0c1ba6c7cfb2c4b56af574103",
+      "abre": true,
+      "raiz": "ListaNfse",
+      "elementos_de_nota": 3,
+      "cnpj_do_cliente": true
+    }
+  ],
+  "notas_contadas": 3,
+  "esperado": 3,
+  "pendencias": [],
+  "confere": true
+}

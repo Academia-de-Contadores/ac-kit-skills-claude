@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- XML FICTÍCIO de exemplo (ISS Online SJP). Estrutura simplificada: o leiaute real do portal municipal não está na base. CNPJ com dígito inválido de propósito. -->
+<ListaNfse>
+  <CompNfse><Nfse><InfNfse><Numero>31</Numero><Competencia>2025-10-01</Competencia><ValorServicos>800.00</ValorServicos><Prestador><Cnpj>22333444000100</Cnpj></Prestador></InfNfse></Nfse></CompNfse>
+  <CompNfse><Nfse><InfNfse><Numero>32</Numero><Competencia>2025-10-01</Competencia><ValorServicos>450.00</ValorServicos><Prestador><Cnpj>22333444000100</Cnpj></Prestador></InfNfse></Nfse></CompNfse>
+</ListaNfse>

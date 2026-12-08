@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, CNPJ e valores inventados. Linhas que começam com # são ignoradas.
+# DP-19: pedido do cliente para o recibo de vale-refeição (VR) ou vale-alimentação (VA).
+# funcionario: código ou * para todos; valor em reais; data_emissao em DD/MM/AAAA.
+competencia;tipo;funcionario;valor;data_emissao
+11/2026;VR;*;400,00;30/11/2026

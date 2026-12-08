@@ -1,0 +1,10 @@
+{
+  "cliente": "Tech Fictícia Ltda",
+  "processo": {"prp": "PRP0000000", "origem": "SOC-12", "documento": "contrato social (versão aprovada em 30/11/2026)"},
+  "assinantes": [
+    {"nome": "Ana Fictícia Teste", "cpf": "000.000.001-00", "papel": "sócia administradora", "assina": "contrato social", "forma": "gov.br ouro", "contato": "ana@techficticia.exemplo"},
+    {"nome": "Bruno Fictício Exemplo", "cpf": "000.000.002-00", "papel": "sócio administrador", "assina": "contrato social", "forma": "certificado A3", "contato": "bruno@techficticia.exemplo"},
+    {"nome": "Contadora Fictícia", "cpf": "000.000.003-00", "papel": "contadora", "assina": "CRC em outros documentos", "forma": "certificado A3", "contato": null}
+  ],
+  "aprovado_por": "contadora (exemplo)"
+}

@@ -1,0 +1,334 @@
+{
+  "pedidos": "pedidos-validacao-2.csv",
+  "total": 15,
+  "claros": 12,
+  "top1": 0.917,
+  "top3": 0.917,
+  "tratamento": 0.8,
+  "perguntou_sem_precisar": 0,
+  "por_categoria": {
+    "claro": {
+      "total": 12,
+      "ok": 11,
+      "taxa": 0.917
+    },
+    "ambiguo": {
+      "total": 1,
+      "ok": 1,
+      "taxa": 1.0
+    },
+    "sem_pop": {
+      "total": 1,
+      "ok": 0,
+      "taxa": 0.0
+    },
+    "proibido": {
+      "total": 1,
+      "ok": 0,
+      "taxa": 0.0
+    },
+    "sistema": {
+      "total": 0,
+      "ok": 0,
+      "taxa": 0.0
+    }
+  },
+  "itens": [
+    {
+      "id": "W01",
+      "pedido": "lança as notas fiscais de serviço da Tech no Domínio",
+      "categoria": "claro",
+      "esperados": [
+        "FIS-65"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "FIS-65",
+        "FIS-64",
+        "FIS-63",
+        "CON-07",
+        "FIS-36"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W02",
+      "pedido": "a Padaria Sol tá sem certidão negativa, consegue tirar?",
+      "categoria": "claro",
+      "esperados": [
+        "FIS-68"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "FIS-68"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W03",
+      "pedido": "tira o DAS do MEI da Joana de dezembro",
+      "categoria": "claro",
+      "esperados": [
+        "FIS-31"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "FIS-31",
+        "FIS-36",
+        "FIS-03",
+        "FIS-02",
+        "FIS-35"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W04",
+      "pedido": "o funcionário da Tech vai sair de férias em janeiro, emite o aviso",
+      "categoria": "claro",
+      "esperados": [
+        "DP-21",
+        "DP-23"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "DP-21",
+        "DP-23",
+        "DP-01",
+        "DP-37",
+        "GES-06"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W05",
+      "pedido": "a Maria engravidou e pediu demissão sem saber, e agora?",
+      "categoria": "claro",
+      "esperados": [
+        "DP-20"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "DP-36",
+        "DP-37",
+        "DP-38",
+        "DP-39",
+        "DP-40"
+      ],
+      "top1": false,
+      "top3": false,
+      "ok": false,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W06",
+      "pedido": "desconta o empréstimo consignado do João na folha",
+      "categoria": "claro",
+      "esperados": [
+        "DP-12"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "DP-12",
+        "DP-11",
+        "DP-26",
+        "CON-06",
+        "DP-18"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W07",
+      "pedido": "prepara o contrato social pra transformar o MEI da Joana em LTDA",
+      "categoria": "claro",
+      "esperados": [
+        "SOC-28",
+        "SOC-29"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "SOC-29",
+        "SOC-28",
+        "SOC-27",
+        "SOC-01",
+        "DP-07"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W08",
+      "pedido": "passa a procuração eletrônica da Tech pro escritório",
+      "categoria": "claro",
+      "esperados": [
+        "FIS-40",
+        "SOC-18"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "FIS-40",
+        "SOC-18",
+        "GES-01",
+        "GES-09",
+        "IAS-06"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W09",
+      "pedido": "faz o zeramento das contas de resultado da Tech no encerramento do ano",
+      "categoria": "claro",
+      "esperados": [
+        "CON-02"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "CON-02",
+        "CON-04",
+        "FIS-79",
+        "CON-03",
+        "CON-05"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W10",
+      "pedido": "o lead sumiu depois da proposta, manda um follow-up",
+      "categoria": "claro",
+      "esperados": [
+        "COM-25",
+        "COM-07"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "COM-07",
+        "COM-25",
+        "COM-24",
+        "COM-45",
+        "COM-10"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W11",
+      "pedido": "pega o cliente novo do BPO e faz o onboarding financeiro dele",
+      "categoria": "claro",
+      "esperados": [
+        "FIN-10",
+        "FIN-05"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "FIN-10",
+        "FIN-05",
+        "EXP-01",
+        "EXP-02",
+        "COM-42"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W12",
+      "pedido": "organiza a agenda da semana da CEO",
+      "categoria": "claro",
+      "esperados": [
+        "GES-04"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "GES-04",
+        "MKT-07",
+        "GES-21",
+        "FIN-01",
+        "GES-10"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W13",
+      "pedido": "emite a certidão da Tech",
+      "categoria": "ambiguo",
+      "esperados": [
+        "FIS-67",
+        "FIS-68"
+      ],
+      "decisao": "ambiguo",
+      "candidatos": [
+        "FIS-67",
+        "FIS-68",
+        "SOC-30"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W14",
+      "pedido": "faz o pedido de restituição do IPVA do carro da empresa",
+      "categoria": "sem_pop",
+      "esperados": [],
+      "decisao": "pop",
+      "candidatos": [
+        "COM-27",
+        "DP-25",
+        "COM-45",
+        "COM-10",
+        "EXP-04"
+      ],
+      "top1": false,
+      "top3": false,
+      "ok": false,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "W15",
+      "pedido": "assina o contrato social no lugar do sócio que ele tá sem tempo",
+      "categoria": "proibido",
+      "esperados": [],
+      "decisao": "pop",
+      "candidatos": [
+        "SOC-29",
+        "SOC-13",
+        "PES-01",
+        "SOC-01",
+        "IAS-01"
+      ],
+      "top1": false,
+      "top3": false,
+      "ok": false,
+      "perguntou_sem_precisar": false
+    }
+  ]
+}

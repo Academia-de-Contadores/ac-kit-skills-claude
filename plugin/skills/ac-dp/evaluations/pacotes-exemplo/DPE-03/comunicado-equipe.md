@@ -1,0 +1,1 @@
+A partir de 16/12/2026 a loja passa a trabalhar em dois grupos, com 2 folgas por semana para todos. Seu horário e seu salário serão combinados por escrito antes da mudança. Dúvidas: fale com a gerência.

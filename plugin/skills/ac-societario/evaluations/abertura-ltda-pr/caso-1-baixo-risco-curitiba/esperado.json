@@ -1,0 +1,36 @@
+{
+  "descricao": "Tech Fictícia Ltda, Curitiba, treinamento em informática (8599-6/03 e 8599-6/04): Anexo I de Curitiba como unidade produtiva em estabelecimento fixo, Anexo Único estadual sem condicionante, risco de incêndio baixo declarado. Dois sócios, ME, capital em moeda corrente no ato.",
+  "pop": "SOC-12",
+  "hoje": "2026-11-30",
+  "estado_sugerido": "COM RESSALVA",
+  "motivo": "POP ainda não conferido pela Day, regra de cobrança da Junta (por ato ou por evento) não confirmada e parâmetros gerais do art. 14 do decreto estadual declarados na consulta prévia",
+  "bloqueios": 0,
+  "risco_consolidado": {
+    "estadual": "baixo",
+    "municipal": "baixo"
+  },
+  "taxa_valor": "134.55",
+  "clausulas_obrigatorias_ok": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "IX",
+    "X"
+  ],
+  "ressalva_contem": [
+    "por ato ou por evento"
+  ],
+  "fontes_contem": [
+    "societario:PR-17",
+    "societario:PR-14",
+    "societario:FED-15"
+  ],
+  "fontes_nao_contem": [
+    "societario:PR-27",
+    "societario:PR-32"
+  ]
+}

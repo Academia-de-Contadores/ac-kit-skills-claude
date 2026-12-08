@@ -1,0 +1,18 @@
+{
+  "certidoes": [
+    {
+      "tipo": "cnd_federal",
+      "nome": "Certidão de Débitos Relativos a Créditos Tributários Federais e à Dívida Ativa da União",
+      "cnpj": "11222333000100",
+      "resultado": "negativa",
+      "numero": "ABCD.1234.EF56.7890",
+      "emissao": "2026-11-30",
+      "validade": "2027-05-29",
+      "necessaria_em": "2026-12-15",
+      "dias_para_vencer": 180,
+      "situacao": "ok",
+      "pendencias": [],
+      "registrado_em": "2026-11-30"
+    }
+  ]
+}

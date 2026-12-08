@@ -1,0 +1,6 @@
+# Modelo do que muda na alteração contratual (SOC-15): uma linha por mudança, como o cliente aceitou no termo do SOC-01.
+# Exemplo fictício. item: socio_entra, socio_sai, endereco, atividade, capital, nome ou administracao.
+# antes e depois: como está no contrato vigente e como vai ficar. decidido_por: cliente ou contadora (CNAE é da contadora).
+item;antes;depois;decidido_por
+endereco;Rua Exemplo Fictícia, 10, Centro, Curitiba/PR;Rua Nova Fictícia, 99, sala 2, Água Verde, Curitiba/PR;cliente
+atividade;6201-5/01 desenvolvimento de software sob encomenda;6201-5/01 e 6204-0/00 consultoria em TI;contadora

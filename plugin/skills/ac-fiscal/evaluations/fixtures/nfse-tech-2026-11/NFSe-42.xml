@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NFS-e FICTÍCIA no leiaute nacional, para testes (POP FIS-65). Não é nota real. Homologação. CNPJ com dígito inválido de propósito. -->
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+  <infNFSe Id="NFS41069022112223330001000000000042">
+    <nNFSe>42</nNFSe>
+    <cStat>100</cStat>
+    <emit><CNPJ>11222333000100</CNPJ><IM>00000000</IM><xNome>TECH FICTICIA LTDA</xNome></emit>
+    <valores><vBC>3500.00</vBC><vLiq>3500.00</vLiq></valores>
+    <DPS versao="1.01">
+      <infDPS>
+        <tpAmb>2</tpAmb><dhEmi>2026-11-30T10:00:00-03:00</dhEmi><serie>900</serie><nDPS>42</nDPS><dCompet>2026-11-30</dCompet>
+        <prest><CNPJ>11222333000100</CNPJ></prest>
+        <toma><CNPJ>00000000000200</CNPJ><xNome>TOMADOR FICTICIO</xNome></toma>
+        <serv><cServ><cTribNac>010101</cTribNac><xDescServ>desenvolvimento de software (exemplo fictício)</xDescServ></cServ></serv>
+        <valores><vServPrest><vServ>3500.00</vServ></vServPrest></valores>
+      </infDPS>
+    </DPS>
+  </infNFSe>
+</NFSe>

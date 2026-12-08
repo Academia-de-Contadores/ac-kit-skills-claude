@@ -1,0 +1,6 @@
+# Exemplo fictício: nomes, CPF, CNPJ e valores inventados. Linhas que começam com # são ignoradas.
+# Movimento do mês que o cliente informa ao DP: férias, afastamentos, admissões e desligamentos.
+# evento: ferias, afastamento, admissao ou desligamento; data_inicio em DD/MM/AAAA; dias em dias corridos.
+codigo;nome;evento;data_inicio;dias;observacao
+003;Funcionária Fictícia Três;ferias;03/11/2026;20;com abono de 10 dias
+005;Funcionária Fictícia Cinco;afastamento;10/11/2026;3;atestado médico, sem CID

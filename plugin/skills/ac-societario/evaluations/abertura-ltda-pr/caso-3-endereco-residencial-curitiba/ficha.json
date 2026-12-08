@@ -1,0 +1,131 @@
+{
+  "versao_ficha": 1,
+  "ficticio": true,
+  "aviso": "Exemplo fictício. Nomes, CPFs (dígito verificador inválido de propósito), endereço e indicação fiscal não existem.",
+  "cliente": "Distribuidora Fictícia Ltda",
+  "competencia": "2026-11",
+  "empresa": {
+    "nomes_pretendidos": [
+      "Distribuidora Fictícia Ltda",
+      "DF Fictícia Comércio Ltda",
+      "Fictícia Atacado Ltda"
+    ],
+    "nome_fantasia": null,
+    "natureza_juridica": "206-2 Sociedade Empresária Limitada",
+    "porte": "ME",
+    "enquadramento_em_clausula": true,
+    "capital_social": "5000.00",
+    "valor_quota": "1.00",
+    "integralizacao": {
+      "forma": "moeda corrente",
+      "momento": "no ato",
+      "data_limite": null,
+      "data_inicio": null
+    },
+    "inicio_atividades": "na data do registro",
+    "prazo": "indeterminado",
+    "fim_exercicio": "31 de dezembro",
+    "administracao": {
+      "modo": "isoladamente",
+      "nao_socios": []
+    },
+    "clausulas": {
+      "regencia_supletiva_sa": false,
+      "exclusao_justa_causa": false,
+      "pro_labore": true
+    },
+    "cnaes_definidos_pela_contadora": true,
+    "cnaes": [
+      {
+        "codigo": "4649-4/02",
+        "descricao": "Comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico",
+        "principal": true
+      },
+      {
+        "codigo": "4664-8/00",
+        "descricao": "Comércio atacadista de máquinas, aparelhos e equipamentos para uso odonto-médico-hospitalar; partes e peças",
+        "principal": false
+      }
+    ],
+    "objeto_social": null,
+    "contato": {
+      "email": "contato@distribuidoraficticia.exemplo",
+      "telefone": "(41) 0000-0002"
+    },
+    "regime_tributario": {
+      "regime": "Simples Nacional",
+      "definido_pela_contadora": true
+    },
+    "tipo_contrato": "proprio",
+    "tipo_unidade": [
+      "Sede"
+    ],
+    "forma_atuacao": [],
+    "documentos": {
+      "termo_aprovacao_soc11": "termo-aprovacao-soc11.pdf",
+      "iptu_indicacao_fiscal": null
+    }
+  },
+  "endereco": {
+    "logradouro": "Rua Residencial Fictícia",
+    "numero": "30",
+    "complemento": "casa 2",
+    "bairro": "Bacacheri",
+    "cep": "80000-003",
+    "municipio": "Curitiba",
+    "uf": "PR",
+    "indicacao_fiscal": null,
+    "residencial": true,
+    "atividade_no_endereco": false,
+    "natureza_imovel": "próprio",
+    "area_m2": "120"
+  },
+  "viabilidade_complementar": {
+    "estoque_no_local": null,
+    "atendimento_publico_no_local": null,
+    "capacidade_acima_100_pessoas": null,
+    "subsolo_uso_distinto_estacionamento": null,
+    "inflamavel_acima_1000_litros": null,
+    "glp_acima_190_kg": null,
+    "reside_no_local": null,
+    "pavimento_terreo": null,
+    "carga_descarga_no_local": null
+  },
+  "risco": {
+    "_nota": "respostas que mudam o risco: incendio_baixo vem do resultado da viabilidade ou do Corpo de Bombeiros; respostas_estadual responde às condições 'desde que' do Anexo Único estadual por CNAE; cnae_curitiba escolhe o desdobramento de 9 dígitos de Curitiba",
+    "incendio_baixo": null,
+    "respostas_estadual": {},
+    "cnae_curitiba": {}
+  },
+  "socios": [
+    {
+      "nome": "Fábio Fictício Único",
+      "cpf": "000.000.006-00",
+      "nacionalidade": "brasileiro",
+      "estado_civil": "solteiro",
+      "regime_bens": null,
+      "conjuge_cpf": null,
+      "profissao": "representante comercial",
+      "data_nascimento": "1985-03-03",
+      "naturalidade": "Curitiba/PR",
+      "residencia": "Rua Exemplo Fictícia, 10, apto 1, Centro, Curitiba/PR, CEP 80000-001",
+      "documento_identidade": {
+        "tipo": "CNH",
+        "numero": "00000000000",
+        "orgao": "DETRAN/PR"
+      },
+      "pessoa_juridica": false,
+      "quotas": 5000,
+      "administrador": true,
+      "assinatura": "gov.br ouro",
+      "documentos": {
+        "identidade": "cnh-fabio.pdf",
+        "cpf": "cnh-fabio.pdf"
+      }
+    }
+  ],
+  "contador_solicitante": {
+    "nome": "Contadora Fictícia",
+    "crc": "PR-000000/O-0"
+  }
+}

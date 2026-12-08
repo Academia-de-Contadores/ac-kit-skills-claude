@@ -26,6 +26,73 @@ regra local, documento, protocolo, prazo, registro nem conclusão jurídica.
 5. Escolha o modo adequado em `references/response-modes.md` e termine com
    responsável, evidência de conclusão e próxima ação.
 
+## POPs do escritório
+
+Os POPs do Societário/Legalização ficam em `pops/`, um arquivo por código da
+Central de Processos. Veja o índice em [pops/INDEX.md](pops/INDEX.md). Quando o
+pedido casar com um POP, siga o passo a passo dele; o campo
+`executora` da ficha diz qual skill faz o ato final, sempre depois do gate
+humano. Campo vazio ou listado em `a_conferir` não autoriza a IA a decidir
+sozinha: pergunte.
+
+## Contrato de entrega
+
+Quando o pedido seguir um POP desta skill (direto ou vindo do
+`ac-assistente-escritorio`), entregue o serviço feito e conferível, não um
+checklist. Siga [references/contrato-entrega.md](references/contrato-entrega.md):
+
+1. Leia primeiro a ficha do POP (bloco `ficha:` no topo de
+   `pops/<CÓDIGO>.md`). Campo listado em `a_conferir` é proposta ainda não
+   conferida pela Day: diga isso uma vez na entrega.
+2. Peça de uma vez só as `entradas` que faltam e as perguntas da `entrevista`
+   (no máximo três). Se algo de `pare_se` acontecer, pare e diga o motivo.
+3. Cite cada regra pelo id da fonte, no formato `pasta:id` (de preferência
+   entre as `fontes` da ficha). Sem fonte oficial vigente, escreva
+   `LACUNA DE FONTE OFICIAL`. Notícia não sustenta regra.
+4. Número calculado só sai de script (`calculo.script`, com as tabelas de
+   `calculo.dados`). Sem script, a conta é simulação e a entrega não sai como
+   PRONTO.
+5. O aviso de legislação no topo do POP manda no passo a passo antigo.
+6. Com `ato_externo: true`, pare no gate humano: mostre o resumo com cliente,
+   competência e valores e espere o ok explícito da contadora. e-CAC e Portal
+   de Serviços da RFB: a IA prepara, a contadora clica.
+7. Abra o pacote com `python3 scripts/pacote_entrega.py novo` e termine com
+   `python3 scripts/pacote_entrega.py validar <pasta do pacote>`. Nunca declare
+   estado melhor que o permitido (PRONTO, COM RESSALVA ou BLOQUEADO).
+
+Ao abrir `pops/<CÓDIGO>.md`, abra também `references/aulas/<CÓDIGO>.md` se
+existir (índice em `references/aulas/INDEX.md`). É o que as aulas ensinam e
+ainda não está no POP: use como sugestão e diga à contadora que ainda não foi
+validado pela Day.
+
+## Abertura de LTDA no Paraná (SOC-10 e SOC-12)
+
+Para abrir LTDA no Paraná, preencha a ficha no formato de
+[modelos/ficha-abertura.exemplo.json](modelos/ficha-abertura.exemplo.json) e rode:
+
+1. `python3 scripts/pacote_entrega.py novo --raiz <escritório> --cliente "<cliente>" --competencia AAAA-MM --pop SOC-12`
+   e `python3 scripts/pacote_entrega.py registrar-entrada <pasta> <ficha.json> --documento "ficha da abertura em JSON (modelo em modelos/ficha-abertura.exemplo.json)"`.
+2. `python3 scripts/montar_abertura.py <pasta>/entradas/<ficha.json> --saida <pasta> [--pop SOC-10]`.
+   Grava dossiê para o Empresa Fácil, minuta do contrato social pelo modelo do
+   Manual de Registro de Sociedade Limitada (`societario:FED-15`, Cap. III, em
+   [modelos/contrato-social-ltda.md](modelos/contrato-social-ltda.md)) com a
+   conferência das 10 cláusulas obrigatórias, taxa da JUCEPAR
+   (`societario:PR-01`), risco estadual e de Curitiba, entrevista, mensagem ao
+   cliente e `entrega.md`.
+3. `python3 scripts/pacote_entrega.py validar <pasta>`.
+
+O risco sozinho sai de `python3 scripts/classificar_risco.py --municipio Curitiba <CNAEs> --texto`
+(Decreto PR 3.434/2023, `societario:PR-14`, e Decreto de Curitiba 2.350/2025,
+`societario:PR-17`; vale o maior grau). Condição "desde que" do anexo estadual
+vira pergunta ao cliente, nunca baixo risco automático. Município sem tabela na
+skill sai como `LACUNA DE FONTE OFICIAL`. Os arquivos de `dados/` são gerados
+da `ac-base-conhecimento` por `python3 scripts/importar_dados_base.py --base <clone>`,
+que grava o commit da base; não edite à mão. Gerar a taxa, assinar,
+protocolar, emitir o CNPJ e qualquer passo no e-CAC ou em outro portal da
+Receita são atos da contadora (`comum:RFB-28`, art. 13; Termo de Uso da RFB,
+item 7.2.2, `softwares:ECAC-06`). Exemplo completo em
+`evaluations/pacotes-exemplo/SOC-12/`.
+
 ## Pacote documental
 
 Use apenas a baseline provisória declarada em `agent.yaml`: o índice

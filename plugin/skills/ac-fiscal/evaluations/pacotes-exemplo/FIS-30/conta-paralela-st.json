@@ -1,0 +1,16 @@
+{
+  "itens": [
+    {
+      "ncm": "0000.00.00",
+      "base_propria": "1050.00",
+      "icms_proprio": "126.00",
+      "base_st": "1470.00",
+      "icms_st": "160.65"
+    }
+  ],
+  "icms_st_calculado": "160.65",
+  "gnre_total": "160.65",
+  "diferenca": "0.00",
+  "situacao": "BATE",
+  "motivos_provaveis": []
+}

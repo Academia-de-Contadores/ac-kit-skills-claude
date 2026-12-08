@@ -1,0 +1,14 @@
+# Exemplo fictício (Tech Fictícia Ltda, competência 2026-11) para scripts/montar_lancamentos.py
+# Uma linha por partida simples: uma conta a débito e uma a crédito (códigos reduzidos do plano do cliente).
+# lote: linhas com o mesmo lote ficam juntas e viram um lote no Domínio ("Inicia Lote" = 1 na primeira).
+# data dd/mm/aaaa; valor 1.234,56; historico ou cod_historico (um dos dois).
+# Pró-labore líquido de 10/2026 (3.892,55) saiu de: montar_lancamentos.py pro-labore --bruto 4500,00 --inss 495,00 --irrf 112,45
+lote;data;debito;credito;valor;cod_historico;historico;filial;cc_debito;cc_credito
+1;05/11/2026;188;5;3.892,55;;PAGAMENTO PRO-LABORE LIQUIDO 10/2026 SOCIA FICTICIA A;;;
+2;10/11/2026;510;5;1.200,00;;PAGAMENTO REFERENTE HONORARIO CONTABIL 10/2026;;;
+3;20/11/2026;479;5;2.150,00;;PAGAMENTO SIMPLES NACIONAL 10/2026;;;
+4;30/11/2026;332;188;4.500,00;;PRO-LABORE 11/2026 SOCIA FICTICIA A;;;
+4;30/11/2026;188;191;495,00;;INSS RETIDO PRO-LABORE 11/2026;;;
+4;30/11/2026;188;178;112,45;;IRRF RETIDO PRO-LABORE 11/2026;;;
+5;30/11/2026;361;510;1.200,00;;VALOR REFERENTE HONORARIO CONTABIL 11/2026;;;
+6;30/11/2026;480;479;2.310,00;;SIMPLES NACIONAL 11/2026;;;

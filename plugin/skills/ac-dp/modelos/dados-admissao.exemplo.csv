@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-01, DP-02, DP-04 e DP-09: dados do contrato que o cliente informa para cada admissão.
+# experiencia: 45+45, 30+60 ou efetivo; jornada: horário de cada dia e intervalo; vt_vales_dia: 0 se não usa vale-transporte.
+nome;cpf;admissao;funcao;cbo;salario;tipo_salario;jornada;experiencia;vt_vales_dia;vt_tarifa;sindicato;data_aso
+Funcionário Fictício Nove;555.666.777-00;16/11/2026;vendedor;521110;2300,00;mensalista;seg a sex 08:00-12:00 e 13:00-17:48;45+45;2;6,00;comerciários (conferir CCT);13/11/2026

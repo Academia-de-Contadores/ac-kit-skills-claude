@@ -1,0 +1,69 @@
+{
+  "empresa": "Tech Fictícia Ltda",
+  "cnpj": "11222333000100",
+  "capital_social": "50000.00",
+  "ficha": {
+    "Empresa": {
+      "CNPJ": "11222333000100",
+      "Apelido": "TECH FICTICIA",
+      "Razão social": "Tech Fictícia Ltda",
+      "Nome fantasia": "Tech Fictícia",
+      "Natureza jurídica": "206-2 - Sociedade Empresária Limitada",
+      "Endereço": "Rua Fictícia, 100, Centro",
+      "Município (F2)": "Curitiba/PR",
+      "Inscrição estadual": null,
+      "Inscrição municipal": "0000000-0",
+      "Início atividades": "2024-02-01",
+      "Cliente desde": "2026-11-01",
+      "Situação": "Ativo"
+    },
+    "Atividades": {
+      "CNAE principal": "6201-5/01",
+      "Atividades secundárias": [
+        "6204-0/00"
+      ],
+      "Objeto social": "desenvolvimento de programas de computador sob encomenda e consultoria em tecnologia da informação"
+    },
+    "Responsável Legal": [
+      {
+        "nome": "Sócia Fictícia A",
+        "cpf": "111.222.333-00"
+      }
+    ],
+    "Quadro Societário": [
+      {
+        "nome": "Sócia Fictícia A",
+        "cpf": "111.222.333-00",
+        "quotas": 30000,
+        "valor_quotas": "30000.00",
+        "administrador": true,
+        "estado_civil": "casada"
+      },
+      {
+        "nome": "Sócio Fictício B",
+        "cpf": "222.333.444-00",
+        "quotas": 20000,
+        "valor_quotas": "20000.00",
+        "administrador": false,
+        "estado_civil": ""
+      }
+    ],
+    "Observações": "a IA não preenche; login e senha ficam fora da ficha (a contadora decide o que registra no Domínio)",
+    "Certificado Digital": "a contadora carrega o e-CNPJ na tela, com a senha digitada por ela",
+    "Empresa Transmissora": "não preencher (o escritório transmite)",
+    "Módulos": [
+      "Folha",
+      "Escrita Fiscal",
+      "Contabilidade",
+      "Patrimônio"
+    ],
+    "Onvio": [
+      "Portal do Cliente"
+    ]
+  },
+  "pendencias": [],
+  "avisos": [
+    "estado civil de Sócio Fictício B não lido: completar com o documento do sócio"
+  ],
+  "situacao": "pronta"
+}

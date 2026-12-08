@@ -1,0 +1,19 @@
+{
+  "competencia": "2026-11",
+  "linhas": [
+    {
+      "linha": 1,
+      "beneficio": "CPRB",
+      "tributo": "CPP",
+      "devido_sem_beneficio": "10000.00",
+      "recolhido": "2000.00",
+      "valor_beneficio": "8000.00"
+    }
+  ],
+  "por_beneficio_e_tributo": {
+    "CPRB | CPP": "8000.00"
+  },
+  "total": "8000.00",
+  "pare": [],
+  "observacao": "o código de cada benefício e o prazo de entrega são conferidos pela contadora na página da DIRBI"
+}

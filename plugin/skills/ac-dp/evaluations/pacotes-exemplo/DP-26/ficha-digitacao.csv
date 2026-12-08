@@ -1,0 +1,19 @@
+ordem;campo;valor;origem
+1;Gerar eSocial;Sim, Ambiente Oficial;POP
+2;Empresa já enviada anteriormente;Não;POP
+3;Certificado digital;Contador (padrão do DP-26);POP e cliente
+4;Classificação tributária;Simples Nacional anexos I a III e V (anexo III);Econet e cartão CNPJ
+5;Registro eletrônico de empregados;Sim;POP
+6;Regime;ME;cartão CNPJ
+7;Adiantamento;Salário contratual; 40,00;POP
+8;13º Adiantamento;50,00;POP
+9;Código FPAS;pela Tabela 04 conforme o CNAE (a contadora confirma);contadora pelo CNAE 7311-4/00
+10;Código de terceiros;515 com convênio 0000 (texto do POP; a contadora confirma);POP
+11;Pró-Lab./Aut. (%);11,00 (POP; a conferir);POP
+12;Acid. Trabalho (%);Conforme CNAE; Automática;POP
+13;Código SEFIP;115;POP
+14;Código GPS;2003;POP
+15;Contribuinte: categoria eSocial;723;Tabela 01
+16;Contribuinte: rubrica;9380 (POP) ou 100 (artigo do Domínio): confirmar;contadora
+17;Contribuinte: início do contrato;03/11/2026;cartão CNPJ
+18;Contribuinte: pró-labore;2.000,00;cliente

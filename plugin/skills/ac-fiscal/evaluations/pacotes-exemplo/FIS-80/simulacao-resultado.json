@@ -1,0 +1,36 @@
+{
+  "presumido": {
+    "regime": "Lucro Presumido",
+    "inicio": "2026-10-01",
+    "meses": 3,
+    "receita_periodo": "300000.00",
+    "receita_base_mensal": "300000.00",
+    "limite_majorada_periodo": "1250000.00",
+    "excedente": "0.00",
+    "atividades": [
+      {
+        "atividade": "servicos_em_geral",
+        "receita": "300000.00",
+        "ate_o_limite": "300000.00",
+        "excedente": "0",
+        "presuncao_irpj": "0.32",
+        "presuncao_csll": "0.32",
+        "base_irpj": "96000.00",
+        "base_csll": "96000.00"
+      }
+    ],
+    "base_irpj": "96000.00",
+    "base_csll": "96000.00",
+    "tributos": {
+      "IRPJ": "14400.00",
+      "IRPJ adicional": "3600.00",
+      "CSLL": "8640.00",
+      "PIS": "1950.00",
+      "COFINS": "9000.00",
+      "ISS": "15000.00"
+    },
+    "total": "52590.00",
+    "avisos": [],
+    "natureza": "ESTIMATIVA"
+  }
+}

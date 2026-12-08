@@ -1,0 +1,5 @@
+﻿arquivo;tipo;direcao;situacao;motivo;chave;numero;serie;emitente_cnpj;emitente_nome;destinatario_cnpj;destinatario_nome;data;valor;destino
+NFe-entrada-9001.xml;nfe;entrada;importar;;41261100000000000700550010000090011000090011;9001;1;00000000000700;FORNECEDOR FICTICIO LTDA;22333444000100;COMERCIO FICTICIO LTDA;2026-11-05;3000.00;entrada/NFe-entrada-9001.xml
+NFe-saida-201.xml;nfe;saida;importar;;41261122333444000100550010000002011000002011;201;1;22333444000100;COMERCIO FICTICIO LTDA;00000000000500;CLIENTE PJ FICTICIO;2026-11-09;1200.00;saida/NFe-saida-201.xml
+NFe-saida-202.xml;nfe;saida;cancelada;evento de cancelamento na pasta;41261122333444000100550010000002021000002021;202;1;22333444000100;COMERCIO FICTICIO LTDA;00000000000600;OUTRO CLIENTE PJ FICTICIO;2026-11-16;800.00;canceladas/NFe-saida-202.xml
+Cancelamento-NFe-202.xml;evento_nfe;;evento;evento de cancelamento;41261122333444000100550010000002021000002021;;;;;;;;;

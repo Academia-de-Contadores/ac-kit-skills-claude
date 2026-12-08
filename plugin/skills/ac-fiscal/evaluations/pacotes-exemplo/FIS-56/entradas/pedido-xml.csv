@@ -1,0 +1,3 @@
+# pedido fictício
+cliente;cnpj;origem;competencia;loja;modelo_nota;quantidade_esperada;motivo
+Tech Fictícia Ltda;11.222.333/0001-00;iss_curitiba;2025-10;;nfse;3;Pedido da contadora (30/11/2026): XML das NFS-e de outubro de 2025 da Tech Fictícia, emitidas no portal do ISS de Curitiba antes da migração, para retificar a apuração. O cliente diz que foram 3 notas.

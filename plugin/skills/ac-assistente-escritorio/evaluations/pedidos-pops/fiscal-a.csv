@@ -1,0 +1,29 @@
+codigo,pedido,observacao
+FIS-55,monta a listagem das notas que a Tech precisa emitir em novembro,frente fiscal-a
+FIS-55,organiza a planilha de notas a emitir do mês da Tech,frente fiscal-a
+FIS-56,baixa o XML das notas antigas da Tech no portal do ISS de Curitiba,"notas antigas, antes do Emissor Nacional"
+FIS-57,pega o XML das notas de serviço antigas no ISS Online de São José dos Pinhais,"notas antigas, antes do Emissor Nacional"
+FIS-58,baixa os XML das NFC-e da Comércio Fictício no Bling de novembro,frente fiscal-a
+FIS-58,pega os XML do Bling da Comércio Fictício para importar no Domínio,frente fiscal-a
+FIS-59,emite a nota de serviço da MEI Fictícia,frente fiscal-a
+FIS-59,faz a NFS-e do salão da Maria Fictícia,frente fiscal-a
+FIS-60,emite uma nota avulsa de venda na Receita Estadual do Paraná,frente fiscal-a
+FIS-60,faz a NFA-e da venda de produtos da Maria Fictícia no site da Receita do Paraná,frente fiscal-a
+FIS-61,a Tech quer emitir nota no sistema antigo da prefeitura de Curitiba,histórico: redireciona ao FIS-63
+FIS-62,emite nota de serviço no ISS Online de São José dos Pinhais,histórico: redireciona ao FIS-63
+FIS-34,gera o DAM do ISS de Curitiba de novembro,frente fiscal-a
+FIS-35,faz a guia do INSS retido da nota de limpeza que a Comércio Fictício tomou,frente fiscal-a
+FIS-40,cadastra a procuração da MEI Fictícia no e-CAC para o escritório,"sistema da RFB: checklist, a contadora faz"
+FIS-42,faz o cadastro de acesso na Receita Estadual do PR para a Comércio Fictício,frente fiscal-a
+FIS-44,gera o CSC da NFC-e da Comércio Fictício,frente fiscal-a
+FIS-53,tira a cópia da declaração de imposto de renda da sócia da Tech,frente fiscal-a
+FIS-67,tira a certidão de regularidade do FGTS da Comércio Fictício,frente fiscal-a
+FIS-68,tira a CND federal da Tech,frente fiscal-a
+FIS-69,emite a guia da parcela do parcelamento da dívida ativa da Comércio Fictício,frente fiscal-a
+FIS-72,emite a guia do parcelamento da PGFN da Comércio Fictício deste mês,frente fiscal-a
+FIS-73,emite o DARF da parcela do Refis da Comércio Fictício,frente fiscal-a
+FIS-39,cadastra a empresa nova no Domínio,frente fiscal-a
+FIS-41,libera o acesso da Tech no Portal do Cliente Onvio,frente fiscal-a
+FIS-64,importa os XML das NF-e da Comércio Fictício no Domínio,frente fiscal-a
+FIS-65,importa as NFS-e de novembro da Tech no Domínio,frente fiscal-a
+FIS-66,lança os recibos do mês da Tech no Domínio,frente fiscal-a

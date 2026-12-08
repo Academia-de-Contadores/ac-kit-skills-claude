@@ -1,0 +1,109 @@
+{
+  "versao_esquema": 2,
+  "arquivo": "cnae-risco-pr.csv",
+  "descricao": "CNAE x nível de risco no Paraná: Anexo Único do decreto estadual de baixo risco e, em Curitiba, os Anexos I a VII do decreto municipal. Gerado por scripts/importar_dados_base.py a partir da ac-base-conhecimento.",
+  "colunas": {
+    "cnae": "subclasse CNAE 2.3 no formato 0000-0/00 (comum:RFB-17)",
+    "cnae_detalhe": "código de Curitiba com o desdobramento de 2 dígitos (0000-0/00-00); vazio na esfera estadual",
+    "descricao": "descrição como está no anexo do decreto",
+    "esfera": "estadual ou municipal",
+    "municipio": "vazio na esfera estadual; nome do município na municipal",
+    "nivel": "baixo, medio, alto ou depende (Curitiba, Anexo VII)",
+    "anexo": "anexo do decreto de onde a linha saiu",
+    "condicao": "estadual: o 'desde que' do Anexo Único (vazio se não houver); Curitiba: o artigo que dá a condição do anexo",
+    "fonte_id": "id da fonte na ac-base-conhecimento",
+    "estado": "pendente ou conferido",
+    "observacao": "texto livre"
+  },
+  "niveis_validos": [
+    "baixo",
+    "medio",
+    "alto",
+    "depende"
+  ],
+  "esferas": {
+    "estadual": {
+      "fonte_id": "societario:PR-14",
+      "ato": "Decreto Estadual PR 3.434/2023, Anexo Único na redação do Decreto 11.063/2025",
+      "url": "https://www.legislacao.pr.gov.br/legislacao/pesquisarAto.do?action=exibir&codAto=305655&codTipoAto=&tipoVisualizacao=compilado",
+      "lista": "so_baixo_risco",
+      "sem_linha_significa": "fora da lista estadual de baixo risco: licenciamento nos órgãos estaduais conforme a atividade (Bombeiros societario:PR-29, Vigilância Sanitária societario:PR-32, IAT societario:PR-34)",
+      "regra_consolidacao": "art. 8º: o estabelecimento é enquadrado pela atividade de maior grau de risco, principal ou secundária",
+      "parametros_gerais": "art. 14, I a III, do Decreto 3.434/2023 (ambiental, área protegida e uso de água), cumulativos para todos os CNAEs do anexo (§ 1º); declarados na consulta prévia",
+      "estado": "conferido",
+      "completa": true,
+      "vigencia_inicio": "2024-01-31",
+      "verificado_em": "2026-11-30",
+      "reverificar_a_cada_meses": 3,
+      "arquivo_base": "societario/tabelas/pr-baixo-risco-anexo-unico.csv",
+      "vigencia_nota": "vigente em 2026-11-30; efeitos a partir de 2024-01-31 (art. 27, red. Dec. 4.505/2023); alterações do Dec. 10.590/2025 com efeitos a partir de 2025-10-01",
+      "sha256_arquivo_base": "f5463f03288a1dec5838400426a9ab752b8bd9c05f7f97a04abe73fee08b924b",
+      "sha256_anexo_oficial": "ba1e2a88f96f3a4cf0beb452eca374828707640314f8c1cfbb3ccedf7dd29ba0 (PDF do Anexo Único do Decreto 11.063/2025, codArquivoAnexado=77700)",
+      "linhas": 975,
+      "reverificar_em": "2027-02-28"
+    },
+    "municipal": {
+      "curitiba": {
+        "municipio": "Curitiba",
+        "fonte_id": "societario:PR-17",
+        "ato": "Decreto Municipal 2.350/2025 de Curitiba (Facilita Mais), Anexos I a VII",
+        "url": "https://mid.curitiba.pr.gov.br/2025/00462198.pdf",
+        "lista": "completa",
+        "sem_linha_significa": "fora dos Anexos I a VII: o art. 14 classifica como alto risco a atividade não enquadrada no baixo ou no médio, e o art. 10 exige alvará e licenciamentos; confirmar na consulta de viabilidade",
+        "regra_consolidacao": "art. 4º: vale sempre a atividade de maior grau de risco, principal ou secundária",
+        "estado": "conferido",
+        "completa": true,
+        "vigencia_inicio": "2026-02-09",
+        "verificado_em": "2026-11-30",
+        "reverificar_a_cada_meses": 6,
+        "arquivo_base": "societario/tabelas/curitiba-risco-cnae.csv",
+        "formas_anexos_i_ii": [
+          "Atividade Desenvolvida Fora do Estabelecimento",
+          "Estabelecimento Fixo",
+          "Internet",
+          "Em Local Fixo Fora de Loja",
+          "Correio",
+          "Televendas",
+          "Máquinas Automáticas"
+        ],
+        "formas_anexo_iii": [
+          "Atividade Desenvolvida Fora do Estabelecimento"
+        ],
+        "unidades_auxiliares_baixo": [
+          "Sede",
+          "Escritório Administrativo",
+          "Ponto de Exposição",
+          "Centro de Treinamento",
+          "Centro de Processamento de Dados",
+          "Posto de Coleta"
+        ],
+        "unidades_anexo_iv": [
+          "Sede",
+          "Escritório Administrativo"
+        ],
+        "unidades_alto_risco": [
+          "Depósito Fechado",
+          "Almoxarifado",
+          "Oficina de Reparação",
+          "Garagem",
+          "Unidade de Abastecimento de Combustíveis",
+          "Posto de Serviço"
+        ],
+        "efeitos_por_nivel": {
+          "baixo": "dispensa de Alvará de Licença para Localização e de licenciamento sanitário e ambiental (art. 16, I); inscrição no Cadastro Fiscal continua obrigatória, depois da Consulta Prévia de Viabilidade (art. 8º); a Consulta de Dados Cadastrais substitui o alvará (art. 19)",
+          "medio": "Alvará de Licença para Localização obrigatório, sem vistoria prévia; vale junto com o CLCB ou CVCB do Corpo de Bombeiros (ou a dispensa) e a licença sanitária quando exigida (arts. 12 e 16, II)",
+          "medio_ou_alto": "médio ou alto conforme as declarações no licenciamento (arts. 9º e 17); conferir na consulta de viabilidade",
+          "alto": "vistorias e autorizações prévias dos órgãos de licenciamento e do Corpo de Bombeiros antes do Alvará de Licença para Localização (art. 16, III)"
+        },
+        "sha256_arquivo_base": "5b1ddc430ab601210e2341d1862c798b6fc3a42720dc2471b9876ec11078c64b",
+        "linhas": 1246,
+        "reverificar_em": "2027-05-30"
+      }
+    }
+  },
+  "municipios_sem_tabela": {
+    "sao jose dos pinhais": "societario:PR-27: decreto municipal de baixo risco e alvará não localizado (LACUNA crítica no catálogo)"
+  },
+  "base_commit": "3ff73e8ab45ce70429ddcdf753d29dfdb637f95f",
+  "gerado_por": "scripts/importar_dados_base.py"
+}

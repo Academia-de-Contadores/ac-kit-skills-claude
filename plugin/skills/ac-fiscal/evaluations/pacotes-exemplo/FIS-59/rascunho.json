@@ -1,0 +1,65 @@
+{
+  "pop": "FIS-59",
+  "cliente": "Maria Fictícia Serviços de Beleza",
+  "cnpj_prestador": "33444555000100",
+  "regime": "mei",
+  "portal": "emissor_nacional",
+  "competencia": "2026-11",
+  "limite": {
+    "situacao": "dentro",
+    "ano": "2026",
+    "teto": "81000.00",
+    "base_do_teto": "teto anual",
+    "fonte": "fiscal:FIS-KB-001",
+    "acumulado_antes": "60000.00",
+    "valor_nota": "1500.00",
+    "acumulado_com_nota": "61500.00",
+    "percentual_do_teto": "75.9",
+    "excesso": "0.00",
+    "competencia_da_nota": "2026-11",
+    "avisos": []
+  },
+  "avisos": [],
+  "linhas": [
+    {
+      "id": "M1",
+      "acao": "emitir",
+      "estado": "pronta",
+      "tomador": {
+        "documento": "00000000000400",
+        "nome": "Eventos Fictícios Ltda"
+      },
+      "codigo_tributacao_nacional": "060101",
+      "nbs": "126011000",
+      "descricao": "Penteado e maquiagem para evento corporativo em 20/11/2026",
+      "valor_servico": "1500.00",
+      "data_competencia": "2026-11-20",
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "tributos": "MEI: tributos federais e municipal não informados na nota (recolhidos no DAS-MEI)",
+      "fonte_dos_dados": {
+        "prestador": "cadastro do cliente",
+        "codigo_tributacao_nacional": "cadastro do cliente (cliente.servicos)",
+        "nbs": "cadastro do cliente (cliente.servicos)",
+        "tomador": "pedido",
+        "valor_servico": "pedido",
+        "descricao": "pedido"
+      },
+      "bloqueios": [],
+      "perguntas": [],
+      "aprovacao": {
+        "por": "Contadora Fictícia",
+        "texto": "pode emitir a nota da Maria",
+        "em": "2026-11-20T17:40:00-03:00"
+      },
+      "execucao": {
+        "situacao": "emitida",
+        "numero": "7",
+        "chave": "41069022233444555000100000000000000726110000000070",
+        "conferencia_tela": "resumo igual ao rascunho (tomador, código 060101, descrição, R$ 1.500,00, 20/11/2026)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "cliente": "Tech Fictícia Ltda",
+  "regime": "simples",
+  "pro_labore": {"socia": "Sócia Fictícia A", "valor": 4500.00, "data": "até o 5º dia útil"},
+  "vencimentos_conferidos": {"DAS": "dia 20 do mês seguinte (fiscal:FIS-KB-002)", "DARF DCTFWeb": "dia 20 do mês seguinte (dp:dp-031)"},
+  "conta_pj": "aberta",
+  "grupo_whatsapp": "Tech Fictícia + Escritório",
+  "canal_guias": "e-mail",
+  "responsavel_escritorio": "Analista Fictícia"
+}

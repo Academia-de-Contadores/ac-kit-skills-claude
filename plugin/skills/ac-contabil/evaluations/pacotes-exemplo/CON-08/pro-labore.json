@@ -1,0 +1,8 @@
+{
+  "bruto": "4.500,00",
+  "inss": "495,00",
+  "irrf": "112,45",
+  "liquido": "3.892,55",
+  "conta": "líquido = bruto - INSS - IRRF",
+  "situacao": "CALCULADO"
+}

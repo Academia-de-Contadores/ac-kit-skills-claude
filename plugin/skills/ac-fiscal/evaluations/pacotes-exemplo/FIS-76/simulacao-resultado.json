@@ -1,0 +1,22 @@
+{
+  "real": {
+    "regime": "Lucro Real",
+    "inicio": "2026-07-01",
+    "meses": 3,
+    "receita": "900000.00",
+    "lucro": "120000.00",
+    "base_creditos": "400000.00",
+    "tributos": {
+      "IRPJ": "18000.00",
+      "IRPJ adicional": "6000.00",
+      "CSLL": "10800.00",
+      "PIS": "8250.00",
+      "COFINS": "38000.00"
+    },
+    "total": "81050.00",
+    "avisos": [
+      "lucro informado pela contadora (DRE com adições, exclusões e compensação já feitas)"
+    ],
+    "natureza": "ESTIMATIVA"
+  }
+}

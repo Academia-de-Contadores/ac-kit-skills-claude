@@ -1,0 +1,11 @@
+{
+  "inicio": "2026-01-01",
+  "meses": 3,
+  "presumido": {
+    "receitas": {
+      "servicos_em_geral": "2.094.800,20"
+    },
+    "receita_mes": "889.336,41",
+    "iss_aliquota": "5%"
+  }
+}

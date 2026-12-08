@@ -1,0 +1,33 @@
+{
+  "calculo": "saldo_reembolso",
+  "resultado": {
+    "competencias": [
+      {
+        "competencia": "2026-08",
+        "credito": "3200.00",
+        "compensado": "1800.00",
+        "saldo": "1400.00"
+      },
+      {
+        "competencia": "2026-09",
+        "credito": "3200.00",
+        "compensado": "3200.00",
+        "saldo": "0.00"
+      }
+    ],
+    "saldo_total": "1400.00",
+    "alertas": [
+      "2026-09: crédito já todo compensado; não entra no pedido"
+    ]
+  },
+  "memoria": [
+    "2026-08: R$ 3.200,00 - R$ 1.800,00 = R$ 1.400,00",
+    "2026-09: R$ 3.200,00 - R$ 3.200,00 = R$ 0,00",
+    "saldo a pedir = R$ 1.400,00"
+  ],
+  "fontes": [],
+  "fonte_interna": "POP DP-25 (planilha de controle de créditos)",
+  "ressalvas": [
+    "conta de conferência da planilha; o direito ao crédito e a forma do pedido (reembolso ou restituição) são conferidos pela contadora no PER/DCOMP (dp:dp-151)"
+  ]
+}

@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-17 e DP-22: dados da inscrição no PAT, uma linha por CNPJ (matriz e filiais).
+# faixas: quantos ganham até 5 salários mínimos e acima; modalidade como no formulário; refeicao: almoço ou jantar.
+cnpj;tipo;trabalhadores;ate_5_sm;acima_5_sm;modalidade;fornecedora;registro_pat_fornecedora;refeicoes_dia;refeicao
+22.333.444/0001-00;matriz;6;6;0;Refeição-Convênio;Fornecedora Fictícia de Benefícios Ltda;000000;6;almoço

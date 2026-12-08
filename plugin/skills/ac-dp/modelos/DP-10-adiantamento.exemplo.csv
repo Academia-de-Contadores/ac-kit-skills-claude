@@ -1,0 +1,6 @@
+# Exemplo fictício: nomes, CPF, CNPJ e valores inventados. Linhas que começam com # são ignoradas.
+# DP-10: uma linha por funcionário, com o valor que o Domínio calculou no adiantamento.
+# salario_contratual e valor_dominio em reais (3200,00); percentual do cliente (parâmetro DP-26) em %; admissao_no_mes: sim ou nao.
+codigo;nome;salario_contratual;percentual;admissao_no_mes;valor_dominio
+001;Funcionária Fictícia Um;3200,00;40;nao;1280,00
+002;Funcionário Fictício Dois;4100,00;40;nao;1640,00

@@ -1,0 +1,15 @@
+{
+  "_aviso": "Pedido FICTÍCIO da MEI Fictícia (Salão Fictício). Nenhum dado real; CNPJ do tomador com dígito inválido de propósito.",
+  "cliente": "Maria Fictícia Serviços de Beleza",
+  "competencia": "2026-11",
+  "recebido_de": "cliente, WhatsApp fictício de 19/11/2026",
+  "nota": {
+    "id": "M1",
+    "data": "2026-11-20",
+    "tomador": {"documento": "00.000.000/0004-00", "nome": "Eventos Fictícios Ltda"},
+    "servico": 0,
+    "descricao": "Penteado e maquiagem para evento corporativo em 20/11/2026",
+    "valor": "1.500,00",
+    "caso_especial": false
+  }
+}

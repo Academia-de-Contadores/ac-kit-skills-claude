@@ -1,0 +1,300 @@
+{
+  "gerado_em": "2026-12-01T00:12:18+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "comum:RFB-23": {
+      "titulo": "Resoluções CGSN nº 190 e 191/2026 (Reforma Tributária no Simples/MEI)",
+      "orgao": "Comitê Gestor do Simples Nacional",
+      "url": "https://www.normaslegais.com.br/legislacao/Resolucao-cgsn-190-2026.htm",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "190: 04/08/2026, DOU 10/08/2026; efeitos em regra 01/01/2027; 191/2026: mesmo dia (conteúdo não lido)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-56",
+        "FIS-57",
+        "FIS-61",
+        "FIS-62"
+      ]
+    },
+    "comum:RFB-28": {
+      "titulo": "IN RFB nº 2.320/2026 — acesso a serviços digitais da RFB (autorização de acesso/procuração digital)",
+      "orgao": "Receita Federal (RFB)",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150461/visao/original",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "06/04/2026, DOU 09/04/2026; revoga IN 2.066/2022 e 2.149/2023",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59",
+        "FIS-63"
+      ]
+    },
+    "fiscal:FIS-KB-001": {
+      "titulo": "LC 123/2006 Simples Nacional (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compilada (1,6 MB; 124 trechos tachados). Conferir se a compilação já traz a LC 238/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59"
+      ],
+      "dados": [
+        "dados/teto-mei-2026.json"
+      ]
+    },
+    "fiscal:FIS-KB-005": {
+      "titulo": "LC 238/2026 MEI (altera LC 123)",
+      "orgao": "Presidência da República",
+      "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "estático (ato publicado 21/10/2026)",
+      "vigencia_versao": "Só o ato publicado (não há versão compilada própria; as mudanças entram na LC 123)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59"
+      ],
+      "dados": [
+        "dados/teto-mei-2026.json"
+      ]
+    },
+    "fiscal:FIS-KB-007": {
+      "titulo": "NFS-e Nacional: Documentacao Atual (Producao)",
+      "orgao": "CGNFS-e / Receita Federal",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "por versao (Guia Emissor v1.3 de 31/10/2026; Manual APIs ADN v1.1 de 03/11/2026)",
+      "vigencia_versao": "Guia do Emissor v1.3 (31/10/2026); Manual de APIs do ADN v1.1 (03/11/2026); XSD v1.01",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59",
+        "FIS-63"
+      ]
+    },
+    "fiscal:FIS-KB-009": {
+      "titulo": "Lista de Servicos LC 116 em 6 digitos (Codigo de Tributacao Nacional) - pagina gov.br/nfse",
+      "orgao": "Portal NFS-e Nacional (CGNFS-e/RFB)",
+      "url": "https://www.gov.br/nfse/pt-br/mei-e-demais-empresas/codigos-de-tributacao-nacional-nbs",
+      "tipo": "tabela_dados",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "publicado 20/02/2024 atualizado 20/08/2024",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59"
+      ]
+    },
+    "fiscal:FIS-KB-010": {
+      "titulo": "Curitiba: página Legislação Tributária (Finanças), índice de ISS, NFS-e e ME/EPP",
+      "orgao": "Prefeitura de Curitiba SMF",
+      "url": "https://financas.curitiba.pr.gov.br/Conteudo/legislao-tributria/18",
+      "tipo": "portal_servico",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-56",
+        "FIS-61"
+      ]
+    },
+    "fiscal:FIS-KB-020": {
+      "titulo": "NFS-e Nacional: APIs (Prod. Restrita e Producao)",
+      "orgao": "CGNFS-e",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/apis-prod-restrita-e-producao",
+      "tipo": "api",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-63"
+      ]
+    },
+    "fiscal:FIS-KB-024": {
+      "titulo": "NFS-e Nacional: Municipios aderentes (planilha + Power BI)",
+      "orgao": "CGNFS-e",
+      "url": "https://www.gov.br/nfse/pt-br/municipios/monitoramento-adesoes",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "semanal/quinzenal (versao 24/11/2026)",
+      "vigencia_versao": "Planilha XLSX de 24/11/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-56",
+        "FIS-57",
+        "FIS-61",
+        "FIS-62",
+        "FIS-63"
+      ]
+    },
+    "fiscal:FIS-KB-025": {
+      "titulo": "NFS-e RTC - Anexo VIII correlacao Item Servico x NBS x cClassTrib x cIndOp v1.02.00 (26/10/2026)",
+      "orgao": "Portal NFS-e Nacional (SE/CGNFS-e)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx",
+      "tipo": "tabela_dados",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "versionada (v1.02.00 de 26/10/2026)",
+      "vigencia_versao": "Anexo VIII v1.02.00 (26/10/2026); o RAG tem a v1.01.00",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-63"
+      ]
+    },
+    "fiscal:FIS-KB-057": {
+      "titulo": "Portal NF-e: Esquemas XML (XSD)",
+      "orgao": "Receita Federal/ENCAT (Portal Nacional NF-e)",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w=",
+      "tipo": "manual_oficial",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "por pacote (atual PL 010h v1.03 de 13/11/2026)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-58",
+        "FIS-60"
+      ]
+    },
+    "fiscal:FIS-KB-058": {
+      "titulo": "Portal NF-e: Manuais (MOC) e Notas Tecnicas / Informes",
+      "orgao": "Receita Federal/ENCAT",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ndIjl+iEFdE=",
+      "tipo": "manual_oficial",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "por versao, 3 paginas de lista: Manuais (ndIjl+iEFdE=), Notas Tecnicas (04BIflQt1aY=)",
+      "vigencia_versao": "MOC 7.0 vigente; NT 2025.002 v1.53 (30/10/2026); NTs 2026.005 (Simples na NF-e), 2026.006 (split payment), 2026.007, 2026.008, 2026.010 (DANFE RTC)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-58",
+        "FIS-60"
+      ]
+    },
+    "fiscal:FIS-KB-150": {
+      "titulo": "Emissor Nacional NFS-e: termos de uso aplicáveis (login sem termo próprio; rodapé usa termo gov.br; termo RFB 7.2.2)",
+      "orgao": "CGNFS-e / Receita Federal; termo genérico gov.br",
+      "url": "https://www.nfse.gov.br/EmissorNacional/Login",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Emissor v1.6.0.0; termo gov.br atualizado 10/11/2025; termo RFB atualizado 11/06/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59",
+        "FIS-63"
+      ]
+    },
+    "softwares:BLI-12": {
+      "titulo": "Espaço Meu Contador",
+      "orgao": "Bling (Olist)",
+      "url": "https://ajuda.bling.com.br/hc/pt-br/articles/360059947433",
+      "tipo": "manual_oficial",
+      "licenca": "proprietário (Bling (Olist)) — só link e resumo próprio",
+      "atualizacao": "não informada",
+      "vigencia_versao": "vigente em 2026-11-30",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-58"
+      ]
+    },
+    "softwares:BLI-13": {
+      "titulo": "Exportar XML das notas",
+      "orgao": "Bling (Olist)",
+      "url": "https://ajuda.bling.com.br/hc/pt-br/articles/360035753933",
+      "tipo": "manual_oficial",
+      "licenca": "proprietário (Bling (Olist)) — só link e resumo próprio",
+      "atualizacao": "não informada",
+      "vigencia_versao": "vigente em 2026-11-30",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-58"
+      ]
+    },
+    "softwares:ECAC-06": {
+      "titulo": "Termo de Uso e Política de Privacidade Geral da Receita Federal (item 7.2: condutas vedadas, inclui bots/scrapers e contornar procuração)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/lgpd/termo-de-uso",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Atualizado 11/06/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59",
+        "FIS-63"
+      ]
+    },
+    "softwares:NFSE-02": {
+      "titulo": "Emissor Nacional NFS-e (Portal de Gestão NFS-e — Contribuinte): tela de acesso por usuário/senha, certificado ou gov.br",
+      "orgao": "CGNFS-e / Receita Federal",
+      "url": "https://www.nfse.gov.br/EmissorNacional",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) presumido — confirmar",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Versão 1.6.0.0 na tela de login",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-59",
+        "FIS-63"
+      ]
+    },
+    "softwares:NFSE-04": {
+      "titulo": "Serviço gov.br: Emitir NFS-e Padrão Nacional (quem pode usar, etapas web/app/API, credenciamento para API)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/pt-br/servicos/emitir-nota-fiscal-de-servico-eletronica",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Última modificação 29/10/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-63"
+      ]
+    }
+  }
+}

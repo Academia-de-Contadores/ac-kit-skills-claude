@@ -1,0 +1,27 @@
+{
+  "descricao": "Distribuidora Fictícia Ltda, sócio único, atacado (4649-4/02 e 4664-8/00) com sede em casa em Curitiba: Anexo IV (baixo só em residência, sem atendimento, estoque nem carga e descarga, unidade Sede ou Escritório Administrativo). 4664-8/00 tem condição \"desde que\" no Anexo Único estadual. Indicação fiscal e respostas do local em aberto.",
+  "pop": "SOC-12",
+  "hoje": "2026-11-30",
+  "estado_sugerido": "BLOQUEADO",
+  "motivo": "falta a indicação fiscal do endereço e as respostas complementares da viabilidade",
+  "bloqueio_contem": [
+    "indicação fiscal"
+  ],
+  "risco_consolidado": {
+    "estadual": "a_confirmar",
+    "municipal": "a_confirmar"
+  },
+  "taxa_valor": "134.55",
+  "pergunta_contem": [
+    "Desde que não haja manutenção",
+    "mora no endereço da empresa"
+  ],
+  "fontes_contem": [
+    "societario:PR-17",
+    "societario:PR-19",
+    "societario:PR-21"
+  ],
+  "fontes_nao_contem": [
+    "societario:PR-27"
+  ]
+}

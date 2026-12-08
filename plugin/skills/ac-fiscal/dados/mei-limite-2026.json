@@ -1,0 +1,45 @@
+{
+  "arquivo": "mei-limite-2026",
+  "descricao": "Limite de receita bruta do MEI por ano-calendário (LC 123/2006, art. 18-A, com a LC 238/2026) e limite proporcional por mês para quem começa a atividade no ano. Usado por scripts/limite_mei.py (FIS-02 e FIS-03).",
+  "fontes": [
+    {
+      "id": "comum:RFB-24",
+      "titulo": "Lei Complementar nº 238/2026: novo teto e empregados do MEI",
+      "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+      "sustenta": "teto de R$ 110.000,00 em 2027 e R$ 140.000,00 a partir de 2028; proporcional de R$ 9.166,67 por mês em 2027 e R$ 11.666,67 em 2028; em 2026 continua R$ 81.000,00",
+      "verificado_em": "2026-11-30",
+      "observacao": "Linha do catálogo da base lida em 30/11/2026. O art. 3º da LC 238/2026 condiciona a ampliação à previsão orçamentária de 2027 a 2029: reconferir antes de usar o teto de 2027."
+    },
+    {
+      "id": "fiscal:FIS-KB-005",
+      "titulo": "LC 238/2026 MEI (altera a LC 123)",
+      "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+      "sustenta": "mesmos valores de 2027 e 2028 (limite mensal no início de atividade de R$ 9.166,67 em 2027 e R$ 11.666,67 em 2028)",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "fiscal:FIS-KB-001",
+      "titulo": "LC 123/2006 compilada",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "sustenta": "art. 18-A, §§ 1º e 2º: limite anual do MEI e limite proporcional por mês no ano de início de atividade",
+      "verificado_em": "2026-11-30",
+      "observacao": "O texto da LC 123 não está convertido na base. O proporcional de 2026 (R$ 6.750,00 por mês) não foi conferido no texto: o script avisa e a contadora confere."
+    }
+  ],
+  "vigencia": {
+    "inicio": "2026-01-01",
+    "fim": "2028-12-31",
+    "nota": "Valores de 2027 e 2028 já publicados (LC 238/2026). Reconferir em janeiro de 2027 e sempre que sair norma nova do MEI."
+  },
+  "verificado_em": "2026-11-30",
+  "ressalvas": [
+    "O proporcional de 2026 por mês (R$ 6.750,00) está marcado com conferido false: falta conferir no texto do art. 18-A, § 2º, da LC 123.",
+    "O alerta de 80% do limite é regra do escritório (FIS-02 e FIS-03), não é regra legal."
+  ],
+  "alerta_escritorio": "0.80",
+  "limites": {
+    "2026": {"anual": "81000.00", "mensal_inicio_atividade": "6750.00", "conferido": false, "fonte": "comum:RFB-24 (anual); fiscal:FIS-KB-001 (mensal, a conferir)"},
+    "2027": {"anual": "110000.00", "mensal_inicio_atividade": "9166.67", "conferido": true, "fonte": "comum:RFB-24"},
+    "2028": {"anual": "140000.00", "mensal_inicio_atividade": "11666.67", "conferido": true, "fonte": "comum:RFB-24"}
+  }
+}

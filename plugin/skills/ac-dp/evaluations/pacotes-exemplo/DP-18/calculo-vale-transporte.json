@@ -1,0 +1,39 @@
+{
+  "calculo": "vale_transporte",
+  "competencia": "2026-11",
+  "resultado": {
+    "vales": 42,
+    "custo": "252.00",
+    "teto_desconto": "138.00",
+    "desconto_empregado": "138.00",
+    "parte_empresa": "114.00"
+  },
+  "memoria": [
+    "vales = 2 por dia x 21 dias = 42; custo = 42 x R$ 6,00 = R$ 252,00",
+    "teto do desconto = R$ 2.300,00 x 6% = R$ 138,00; desconto = menor entre teto e custo = R$ 138,00; empresa paga R$ 114,00"
+  ],
+  "parametros_usados": [
+    {
+      "parametro": "vale_transporte.teto_desconto_salario_basico",
+      "artigo": "Lei 7.418/1985, art. 4º, parágrafo único",
+      "fontes": [
+        "dp:dp-005",
+        "dp:dp-069"
+      ]
+    }
+  ],
+  "fontes": [
+    "dp:dp-005",
+    "dp:dp-069"
+  ],
+  "ressalvas": [
+    "Ressalva a conferir (não é lacuna): os artigos citados aqui estão em leis catalogadas na base (CLT, Leis 4.090, 4.749, 7.418, 8.036, 8.212, 12.506, 605 e LC 123), mas o texto de cada artigo não foi lido no texto oficial pela base em 2026-11-30. O número e o artigo batem com a calculadora dp:dp-069. A Day confere cada artigo no link oficial e troca a ressalva por 'conferido_por'.",
+    "Ressalva a conferir: o terço de férias é da Constituição (art. 7º, XVII), que não está na base; entra pela Súmula 328 do TST (dp:dp-043).",
+    "Ressalva a conferir (não é lacuna): o salário-família vem da página do eSocial (dp:dp-033); a portaria no DOU (dp:dp-050) não foi conferida."
+  ],
+  "dados": [
+    "dados/parametros-trabalhistas.json",
+    "dados/valores-2026.json"
+  ],
+  "nao_calcula": "incidência de INSS, IRRF e FGTS por rubrica: conferir no Domínio (Tabelas 03 e 21 do eSocial, dp:dp-019 e dp:dp-023) e com calculo_folha.py calcular"
+}

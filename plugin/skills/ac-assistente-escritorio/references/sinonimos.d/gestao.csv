@@ -1,0 +1,5 @@
+grupo,tipo,departamento,termos
+diagnosticoescritorio,assunto,ac-gestao-ceo,diagnostico do escritorio|diagnostico da empresa|numeros de partida|indicadores de partida|qual area esta pior
+fidelizacaoequipe,assunto,ac-gestao-ceo,fidelizacao do colaborador|fidelizacao da equipe|fidelizar a equipe|fidelizar colaborador|fidelizar colaboradora|reter colaborador|reter colaboradora|reter colaboradores|reter colaboradoras|reter a equipe|reter talentos|rotatividade da equipe
+prompt,assunto,ac-gestao-ceo,prompt|prompts|biblioteca de prompts|comando para a ia|comandos para a ia
+linguagemcliente,assunto,ac-entrada-clientes,contabiles|sem contabiles|linguagem simples|sem jargao|padrao de atendimento|padrao ouro

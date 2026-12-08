@@ -1,0 +1,1 @@
+Registro de encerramento: acompanhamento até 15/01/2027. Checklist: NFS-e separada, parcela final, pasta completa, datas anotadas, revisão da segunda etapa sugerida (tarefa para 16/12/2027), indicação pedida, depoimento só com autorização, próximo serviço apresentado.

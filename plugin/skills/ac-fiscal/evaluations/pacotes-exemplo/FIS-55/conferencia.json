@@ -1,0 +1,95 @@
+{
+  "pop": "FIS-55",
+  "competencia": "2026-11",
+  "linhas": [
+    {
+      "linha": 1,
+      "cliente": "Cliente Recorrente Fictício S.A.",
+      "documento": "00000000000200",
+      "tipo_documento": "CNPJ",
+      "endereco": "Rua Fictícia, 100, Curitiba/PR",
+      "email": "financeiro@cliente-recorrente.invalid",
+      "descricao": "Suporte técnico em TI 11/2026",
+      "valor": "3500.00",
+      "quer_nota": true,
+      "situacao": "ok",
+      "motivos": []
+    },
+    {
+      "linha": 2,
+      "cliente": "Varejo Fictício Ltda",
+      "documento": "00000000000300",
+      "tipo_documento": "CNPJ",
+      "endereco": "Av. Exemplo, 200, Curitiba/PR",
+      "email": "contas@varejo-ficticio.invalid",
+      "descricao": "Suporte técnico em TI 11/2026",
+      "valor": "2800.00",
+      "quer_nota": true,
+      "situacao": "ok",
+      "motivos": []
+    },
+    {
+      "linha": 3,
+      "cliente": "Pessoa Fictícia Um",
+      "documento": "00011122200",
+      "tipo_documento": "CPF",
+      "endereco": "Rua Modelo, 5, Curitiba/PR",
+      "email": "pessoa.um@exemplo.invalid",
+      "descricao": "Suporte remoto avulso",
+      "valor": "300.00",
+      "quer_nota": false,
+      "situacao": "sem_nota",
+      "motivos": []
+    },
+    {
+      "linha": 4,
+      "cliente": "Padaria Nova Fictícia",
+      "documento": null,
+      "tipo_documento": null,
+      "endereco": "Rua Teste, 9, Curitiba/PR",
+      "email": "padaria@exemplo.invalid",
+      "descricao": "Instalação de rede",
+      "valor": "600.00",
+      "quer_nota": true,
+      "situacao": "incompleta",
+      "motivos": [
+        "falta CPF ou CNPJ"
+      ]
+    },
+    {
+      "linha": 5,
+      "cliente": "Varejo Fictício Ltda",
+      "documento": "00000000000300",
+      "tipo_documento": "CNPJ",
+      "endereco": "Av. Exemplo, 200, Curitiba/PR",
+      "email": "contas@varejo-ficticio.invalid",
+      "descricao": "Suporte técnico em TI 11/2026",
+      "valor": "2800.00",
+      "quer_nota": null,
+      "situacao": "pergunta",
+      "motivos": [
+        "o cliente não informou se quer nota",
+        "duplicada com a linha 2 (mesmo documento e mesmo valor)"
+      ]
+    }
+  ],
+  "contagem": {
+    "ok": 2,
+    "sem_nota": 1,
+    "pergunta": 1,
+    "incompleta": 1
+  },
+  "totais": {
+    "soma_das_linhas": "10000.00",
+    "soma_com_nota": "6900.00",
+    "total_informado": "10000.00",
+    "confere": true
+  },
+  "pendencias": [
+    "linha 4 (Padaria Nova Fictícia): falta CPF ou CNPJ",
+    "linha 5 (Varejo Fictício Ltda): o cliente não informou se quer nota",
+    "linha 5 (Varejo Fictício Ltda): duplicada com a linha 2 (mesmo documento e mesmo valor)"
+  ],
+  "pode_seguir_para_emissao": false,
+  "avisos": []
+}

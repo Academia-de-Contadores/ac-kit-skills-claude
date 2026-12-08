@@ -1,0 +1,16 @@
+codigo;nome;item;relatorio;script;diferenca;situacao;motivo
+001;Ana;INSS;473,51;473,51;0,00;OK;
+001;Ana;IRRF;312,40;0,00;312,40;DIVERGE;rendimentos de R$ 4.800,00, até R$ 5.000,00: o IR fica zerado pela redução da Lei 15.270/2025 (comum:dp-013)
+001;Ana;FGTS;384,00;384,00;0,00;OK;
+002;Bruno;INSS;272,60;272,60;0,00;OK;
+002;Bruno;IRRF;0,00;0,00;0,00;OK;
+002;Bruno;FGTS;256,00;256,00;0,00;OK;
+003;Fulano de Tal;INSS;235,78;235,78;0,00;OK;
+003;Fulano de Tal;IRRF;0,00;0,00;0,00;OK;
+003;Fulano de Tal;FGTS;231,20;231,20;0,00;OK;
+004;Beltrana;INSS;227,69;227,69;0,00;OK;
+004;Beltrana;IRRF;0,00;0,00;0,00;OK;
+004;Beltrana;FGTS;224,00;224,00;0,00;OK;
+005;Carla;INSS;988,09;988,09;0,00;OK;
+005;Carla;IRRF;1327,77;1327,77;0,00;OK;
+005;Carla;FGTS;760,00;760,00;0,00;OK;

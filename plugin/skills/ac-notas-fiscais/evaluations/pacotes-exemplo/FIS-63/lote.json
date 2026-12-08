@@ -1,0 +1,281 @@
+{
+  "versao_lote": 1,
+  "pop": "FIS-63",
+  "gerado_por": "scripts/montar_lote.py",
+  "gerado_em": "2026-11-30T14:00:00-03:00",
+  "cliente": "Tech Fictícia Ltda",
+  "cnpj_prestador": "00000000000100",
+  "regime": "simples_me_epp",
+  "portal": "emissor_nacional",
+  "municipio_sede": {
+    "nome": "Curitiba/PR",
+    "codigo_ibge": "4106902"
+  },
+  "competencia": "2026-11",
+  "ambiente_esperado": "homologacao",
+  "pedido_recebido_de": "cliente, e-mail fictício de 29/11/2026",
+  "media_historica": "3500.00",
+  "notas_no_historico": 2,
+  "anexo_viii_conferido": true,
+  "gate": "a contadora aprova antes de qualquer emissão e emite ela mesma pelo roteiro; cancelar ou substituir: uma nota por vez",
+  "avisos": [],
+  "resumo": {
+    "pronta": 5,
+    "pergunta": 0,
+    "fora": 0
+  },
+  "linhas": [
+    {
+      "id": "P1",
+      "acao": "emitir",
+      "estado": "pronta",
+      "motivos_fora": [],
+      "perguntas": [],
+      "avisos": [],
+      "fonte_dos_dados": {
+        "codigo_tributacao_nacional": "ficha",
+        "nbs": "ficha",
+        "aliquota_iss_simples": "ficha: apuração do Simples de 11/2026 (fictícia)",
+        "descricao": "ficha (descrição padrão)",
+        "retencoes.iss": "ficha (tomador)"
+      },
+      "aprovacao": {
+        "por": "Contadora Fictícia",
+        "texto": "ok, pode emitir a 1, a 2 e a 3; a 4 e a 5 ficam para semana que vem",
+        "em": "2026-11-30T14:20:00-03:00"
+      },
+      "execucao": {
+        "situacao": "emitida",
+        "em": "2026-11-30T14:31:00-03:00",
+        "numero_e_chave_de": "xml",
+        "numero": "42",
+        "chave": "41069022200000000000100000000000004226110000000420",
+        "xml": "NFSe-42-P1.xml",
+        "xml_sha256": "26d2aac7cb1719a5762052faf9c26d0988b853b9856ed6620180ec083fac5155"
+      },
+      "servico": "suporte-ti",
+      "codigo_tributacao_nacional": "010701",
+      "nbs": "115013000",
+      "aliquota_iss_simples": "2.01",
+      "valor_servico": "3500.00",
+      "desconto_incondicionado": "0.00",
+      "descricao": "Serviço de suporte técnico em TI, competência 11/2026",
+      "tomador": {
+        "documento": "00000000000200",
+        "tipo": "CNPJ",
+        "nome": "Cliente Recorrente Fictício S.A.",
+        "na_ficha": true
+      },
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "retencoes": {
+        "iss": false
+      }
+    },
+    {
+      "id": "P2",
+      "acao": "emitir",
+      "estado": "pronta",
+      "motivos_fora": [],
+      "perguntas": [],
+      "avisos": [],
+      "fonte_dos_dados": {
+        "codigo_tributacao_nacional": "ficha",
+        "nbs": "ficha",
+        "aliquota_iss_simples": "ficha: apuração do Simples de 11/2026 (fictícia)",
+        "descricao": "ficha (descrição padrão)",
+        "retencoes.iss": "ficha (tomador)"
+      },
+      "aprovacao": {
+        "por": "Contadora Fictícia",
+        "texto": "ok, pode emitir a 1, a 2 e a 3; a 4 e a 5 ficam para semana que vem",
+        "em": "2026-11-30T14:20:00-03:00"
+      },
+      "execucao": {
+        "situacao": "parada",
+        "em": "2026-11-30T14:36:00-03:00",
+        "motivo": "resumo da tela com R$ 1.300,00; o lote aprovou R$ 1.200,00 (conferir-tela: DIVERGE valor_servico); não clicou em Emitir e chamou a contadora"
+      },
+      "servico": "suporte-ti",
+      "codigo_tributacao_nacional": "010701",
+      "nbs": "115013000",
+      "aliquota_iss_simples": "2.01",
+      "valor_servico": "1200.00",
+      "desconto_incondicionado": "0.00",
+      "descricao": "Serviço de suporte técnico em TI, competência 11/2026",
+      "tomador": {
+        "documento": "00000000000300",
+        "tipo": "CNPJ",
+        "nome": "Varejo Fictício Ltda",
+        "na_ficha": true
+      },
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "retencoes": {
+        "iss": false
+      }
+    },
+    {
+      "id": "P3",
+      "acao": "emitir",
+      "estado": "pronta",
+      "motivos_fora": [],
+      "perguntas": [],
+      "avisos": [],
+      "fonte_dos_dados": {
+        "codigo_tributacao_nacional": "ficha",
+        "nbs": "ficha",
+        "aliquota_iss_simples": "ficha: apuração do Simples de 11/2026 (fictícia)",
+        "descricao": "ficha (descrição padrão)",
+        "retencoes.iss": "ficha (tomador)"
+      },
+      "aprovacao": {
+        "por": "Contadora Fictícia",
+        "texto": "ok, pode emitir a 1, a 2 e a 3; a 4 e a 5 ficam para semana que vem",
+        "em": "2026-11-30T14:20:00-03:00"
+      },
+      "execucao": {
+        "situacao": "emitida",
+        "em": "2026-12-01T09:05:00-03:00",
+        "numero_e_chave_de": "xml",
+        "numero": "43",
+        "chave": "41069022200000000000100000000000004326110000000430",
+        "xml": "NFSe-43-P3.xml",
+        "xml_sha256": "b2299a477ea2d5eece8154f56d35a6917f23c2b69222a5140be6a96ed4bca4cd"
+      },
+      "servico": "suporte-ti",
+      "codigo_tributacao_nacional": "010701",
+      "nbs": "115013000",
+      "aliquota_iss_simples": "2.01",
+      "valor_servico": "2800.00",
+      "desconto_incondicionado": "0.00",
+      "descricao": "Serviço de suporte técnico em TI, competência 11/2026",
+      "tomador": {
+        "documento": "00000000000200",
+        "tipo": "CNPJ",
+        "nome": "Cliente Recorrente Fictício S.A.",
+        "na_ficha": true
+      },
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "retencoes": {
+        "iss": false
+      }
+    },
+    {
+      "id": "P4",
+      "acao": "emitir",
+      "estado": "pronta",
+      "motivos_fora": [],
+      "perguntas": [],
+      "avisos": [],
+      "fonte_dos_dados": {
+        "codigo_tributacao_nacional": "ficha",
+        "nbs": "ficha",
+        "aliquota_iss_simples": "ficha: apuração do Simples de 11/2026 (fictícia)",
+        "descricao": "ficha (descrição padrão)",
+        "retencoes.iss": "ficha (tomador)"
+      },
+      "aprovacao": null,
+      "execucao": null,
+      "servico": "suporte-ti",
+      "codigo_tributacao_nacional": "010701",
+      "nbs": "115013000",
+      "aliquota_iss_simples": "2.01",
+      "valor_servico": "900.00",
+      "desconto_incondicionado": "0.00",
+      "descricao": "Serviço de suporte técnico em TI, competência 11/2026",
+      "tomador": {
+        "documento": "00000000000300",
+        "tipo": "CNPJ",
+        "nome": "Varejo Fictício Ltda",
+        "na_ficha": true
+      },
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "retencoes": {
+        "iss": false
+      }
+    },
+    {
+      "id": "P5",
+      "acao": "emitir",
+      "estado": "pronta",
+      "motivos_fora": [],
+      "perguntas": [],
+      "avisos": [],
+      "fonte_dos_dados": {
+        "codigo_tributacao_nacional": "ficha",
+        "nbs": "ficha",
+        "aliquota_iss_simples": "ficha: apuração do Simples de 11/2026 (fictícia)",
+        "descricao": "ficha (descrição padrão)",
+        "retencoes.iss": "ficha (tomador)"
+      },
+      "aprovacao": null,
+      "execucao": null,
+      "servico": "suporte-ti",
+      "codigo_tributacao_nacional": "010701",
+      "nbs": "115013000",
+      "aliquota_iss_simples": "2.01",
+      "valor_servico": "1500.00",
+      "desconto_incondicionado": "0.00",
+      "descricao": "Serviço de suporte técnico em TI, competência 11/2026",
+      "tomador": {
+        "documento": "00000000000200",
+        "tipo": "CNPJ",
+        "nome": "Cliente Recorrente Fictício S.A.",
+        "na_ficha": true
+      },
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "retencoes": {
+        "iss": false
+      }
+    }
+  ],
+  "aprovacoes": [
+    {
+      "ids": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "por": "Contadora Fictícia",
+      "texto": "ok, pode emitir a 1, a 2 e a 3; a 4 e a 5 ficam para semana que vem",
+      "em": "2026-11-30T14:20:00-03:00"
+    }
+  ],
+  "entradas": [
+    {
+      "papel": "ficha",
+      "arquivo": "ficha-cliente.json",
+      "sha256": "875c30b284305f5265af452202ab431c1d82ec89319dccce34907202551eff8c"
+    },
+    {
+      "papel": "pedido",
+      "arquivo": "pedido-2026-11.json",
+      "sha256": "fb6c4f6b1c9d792d6ab0114df82bca1cd961dcc869f8527ceebc7eaf7106468a"
+    },
+    {
+      "papel": "historico",
+      "arquivo": "lote-2026-10.json",
+      "sha256": "dfa783300af1a8a45d5e3bdb5ee75cf584d7d4c592d966c7d4cecb7d35121f93"
+    },
+    {
+      "papel": "anexo_viii",
+      "fonte": "fiscal:FIS-KB-025",
+      "arquivo": "nfse-anexo-viii-v1.02.00.csv",
+      "sha256": "ebd59befaebf4385d6a7d049d261aa1d5c477b5d97daa19869b73e616fd39837"
+    }
+  ]
+}

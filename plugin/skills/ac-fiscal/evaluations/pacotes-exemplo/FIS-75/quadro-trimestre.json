@@ -1,0 +1,38 @@
+{
+  "presumido": {
+    "regime": "Lucro Presumido",
+    "inicio": "2026-01-01",
+    "meses": 3,
+    "receita_periodo": "2094800.20",
+    "receita_base_mensal": "889336.41",
+    "limite_majorada_periodo": "1250000.00",
+    "excedente": "844800.20",
+    "atividades": [
+      {
+        "atividade": "servicos_em_geral",
+        "receita": "2094800.20",
+        "ate_o_limite": "1250000.00",
+        "excedente": "844800.20",
+        "presuncao_irpj": "0.32",
+        "presuncao_csll": "0.32",
+        "base_irpj": "697369.67",
+        "base_csll": "670336.06"
+      }
+    ],
+    "base_irpj": "697369.67",
+    "base_csll": "670336.06",
+    "tributos": {
+      "IRPJ": "104605.45",
+      "IRPJ adicional": "63736.97",
+      "CSLL": "60330.25",
+      "PIS": "5780.69",
+      "COFINS": "26680.09",
+      "ISS": "44466.82"
+    },
+    "total": "305600.27",
+    "avisos": [
+      "período antes de 01/04/2026: a CSLL ainda não tem o acréscimo da LC 224/2025"
+    ],
+    "natureza": "ESTIMATIVA"
+  }
+}

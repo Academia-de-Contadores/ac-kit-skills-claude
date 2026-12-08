@@ -1,0 +1,760 @@
+{
+  "gerado_em": "2026-12-01T00:21:10+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "comum:FED-13": {
+      "titulo": "Lei Complementar 123/2006 (Estatuto ME/EPP/MEI) compilada",
+      "orgao": "Presidência da República / Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "Alterada pela LC 214/2025 (CGSIM→Fazenda, enquadramento); LC 227/2026 e LC 238/2026 aparecem como 'Vide'",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial (PARCIAL (aberto, truncado no art. 17))",
+      "prioridade": "P1",
+      "pops": [
+        "DP-26",
+        "DP-29",
+        "DP-31"
+      ]
+    },
+    "contabil:ctb-004": {
+      "titulo": "NBC TG 1001 - Contabilidade para Pequenas Empresas",
+      "orgao": "Conselho Federal de Contabilidade (CFC)",
+      "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2021/NBCTG1001&arquivo=NBCTG1001.doc",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Publicada no DOU em dez/2021; vigência: exercícios iniciados a partir de 01/01/2023 (adoção antecipada 2022) - conforme notícia CFC de 04/01/2022",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-07",
+        "CON-08"
+      ]
+    },
+    "contabil:ctb-006": {
+      "titulo": "ITG 2000 (R1) - Escrituração Contábil",
+      "orgao": "Conselho Federal de Contabilidade (CFC)",
+      "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG2000(R1).pdf",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "ITG 2000 (R1) (texto consolidado; item 10b alterado pela R1); 2 de 6 páginas lidas",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-02",
+        "CON-07",
+        "CON-08"
+      ]
+    },
+    "contabil:ctb-012": {
+      "titulo": "Manual de Orientação do Leiaute 9 da ECD (jan/2026)",
+      "orgao": "RFB/Cofis (SPED)",
+      "url": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecd/manuais-e-documentos-tecnicos/manual_de_orientacao_da_ecd_leiaute_9_janeiro_2026.pdf/@@display-file/file",
+      "tipo": "manual_oficial",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Leiaute 9 (a partir do AC 2020); manual jan/2026; ADE Cofis 01/2026 | Atualizado jan/2026 (ADE Cofis 1/2026); sem mudança de leiaute no AC 2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-02"
+      ]
+    },
+    "contabil:ctb-014": {
+      "titulo": "Manual de Orientação do Leiaute 12 da ECF (PDF/Word)",
+      "orgao": "RFB/Cofis (SPED)",
+      "url": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecf/manuais-e-documentos-tecnicos/manual_ecf_leiaute_12_20_05_2026_ac_2025_sit_esp_2026.pdf/@@display-file/file",
+      "tipo": "manual_oficial",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Leiaute 12 (AC 2025 e sit. esp. 2026) | Atualização 23/07/2026 (ADE Cofis 2/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-02"
+      ]
+    },
+    "contabil:ctb-020": {
+      "titulo": "Domínio Central de Soluções 672 - leiaute de importação TXT com separador (lançamentos)",
+      "orgao": "Domínio Sistemas (Thomson Reuters)",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=672",
+      "tipo": "portal_servico",
+      "licenca": "proprietário - doc pública",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "codigo de solucao 672",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-66"
+      ]
+    },
+    "contabil:ctb-021": {
+      "titulo": "Domínio Central de Soluções 7584 - importador de lançamentos em TXT",
+      "orgao": "Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7584",
+      "tipo": "portal_servico",
+      "licenca": "proprietário - doc pública",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "codigo 7584",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-02"
+      ]
+    },
+    "contabil:ctb-022": {
+      "titulo": "Domínio Central de Soluções 4707 - importar lançamentos de planilha Excel/CSV",
+      "orgao": "Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao-onvio.html?codigo=4707",
+      "tipo": "portal_servico",
+      "licenca": "proprietário - doc pública",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "codigo 4707",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-07",
+        "CON-08"
+      ]
+    },
+    "contabil:ctb-149": {
+      "titulo": "Econet Editora",
+      "orgao": "Econet Editora",
+      "url": "https://www.econeteditora.com.br/manual_assinante.php",
+      "tipo": "portal_servico",
+      "licenca": "pago",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "não aberto",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P3",
+      "pops": [
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-001": {
+      "titulo": "CLT - Decreto-Lei 5.452/1943 (texto compilado)",
+      "orgao": "Presidência da República / Casa Civil",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; cabeçalho 'Vide Lei 15.371/2026' (licença-paternidade) e 'Vide MP 1.109/2022'",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-23"
+      ]
+    },
+    "dp:dp-008": {
+      "titulo": "Lei 8.212/1991 (custeio da Previdência) - compilada",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; última nota vista: Lei 15.363/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-28",
+        "DP-30"
+      ]
+    },
+    "dp:dp-010": {
+      "titulo": "Decreto 3.048/1999 (Regulamento da Previdência Social - RPS)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "a leitura retornou texto até o art. 357 (alterações vistas: Decreto 10.410/2020); Anexo V (RAT por CNAE) NÃO apareceu na leitura",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-014": {
+      "titulo": "Emenda Constitucional 141/2026 (fim da escala 6x1; 42h depois 40h; 2 repousos semanais)",
+      "orgao": "Congresso Nacional (Mesas da Câmara e do Senado)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "promulgada 16/10/2026 (DOU edição extra); art. 7º XIII/XV; transição: 42h após 2 meses e 40h após mais 1 ano",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-09"
+      ]
+    },
+    "dp:dp-016": {
+      "titulo": "eSocial - Leiautes S-1.3 (HTML navegável, cons. até NT 08/2026)",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/index.html",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3, cons. até NT 08/2026 (nov/2026); prod. 01/12/2026 e 14/12/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-09",
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-018": {
+      "titulo": "eSocial - Tabela 01 Categorias de Trabalhadores",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/tabelas.html#01",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3 NT 08/2026 (NT 07 alterou cód. 313)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-09",
+        "DP-26",
+        "DP-33"
+      ]
+    },
+    "dp:dp-020": {
+      "titulo": "eSocial - Tabela 04 Códigos e Alíquotas de FPAS/Terceiros",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/tabelas.html#04",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3 NT 08/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-021": {
+      "titulo": "eSocial - Tabela 18 Motivos de Afastamento",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/tabelas.html#18",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3 NT 08/2026; NT 07 rev. incluiu códigos 46-53 (licença-paternidade/maternidade) e mudou 18, 20, 47, 48, 51 em 14/12/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-23"
+      ]
+    },
+    "dp:dp-024": {
+      "titulo": "eSocial - Manual de Orientação do eSocial (MOS) S-1.3 consolidado até NO 12/2026",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-12-2026.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3, consolidação publicada em 21/10/2026; 430 páginas; vale para leiautes até NT 07",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-09"
+      ]
+    },
+    "dp:dp-027": {
+      "titulo": "FGTS Digital - Manual de Orientação v1.70 (12/06/2026)",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/manual-de-orientacao-do-fgts-digital-versao-1-70-12-06-2026.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "v1.70 de 12/06/2026; 316 páginas; Portaria MTE 240/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-16"
+      ]
+    },
+    "dp:dp-028": {
+      "titulo": "FGTS Digital - Perguntas Frequentes",
+      "orgao": "MTE / CAIXA",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/perguntas-frequentes",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "vigente; recolhimento via FGTS Digital desde competência 03/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-16"
+      ]
+    },
+    "dp:dp-043": {
+      "titulo": "TST - Livro de jurisprudência (Súmulas, OJs da SDI-1, SDI-2, SDC e Precedentes Normativos) - PDF e RTF",
+      "orgao": "Tribunal Superior do Trabalho (CJUR)",
+      "url": "https://www.tst.jus.br/en/livro-de-sumulas-ojs-e-pns",
+      "tipo": "jurisprudencia",
+      "licenca": "Decisões judiciais/compilação oficial; termos do site não lidos",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "'Última atualização: Res. 225/2025 – DEJT 30/6, 1º e 2/7/2025' (pode estar defasado em 30/11/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-23"
+      ]
+    },
+    "dp:dp-062": {
+      "titulo": "Domínio Folha: Como calcular Férias? (S-2230)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=96",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-23"
+      ]
+    },
+    "dp:dp-063": {
+      "titulo": "Domínio Folha: Como gerar arquivo GFIP?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=2",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-16"
+      ]
+    },
+    "dp:dp-064": {
+      "titulo": "Domínio Folha: 1º Cadastro de Empresa e Parametrização (Área Iniciantes)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7631",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-065": {
+      "titulo": "Domínio Folha: Como cadastrar Empregado? S-2200",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=5",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-09"
+      ]
+    },
+    "dp:dp-066": {
+      "titulo": "Domínio Folha: Como cadastrar Contribuinte? S-2300",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=4",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-26",
+        "DP-33"
+      ]
+    },
+    "dp:dp-129": {
+      "titulo": "Domínio Folha: Como configurar empresa Simples Nacional Anexos I a III e V?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=3559",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-26",
+        "DP-29",
+        "DP-31"
+      ]
+    },
+    "dp:dp-130": {
+      "titulo": "Domínio Folha: Como cadastrar sócio contribuinte com Pró-labore?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=8382",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-26"
+      ]
+    },
+    "dp:dp-131": {
+      "titulo": "Domínio Folha: Como copiar parâmetros e cadastros por perfil de empresa?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=541",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-132": {
+      "titulo": "Domínio Folha: Parametrização da Folha (PDF da Central)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/ctsfiles/parametrizaofolha.pdf?id=9416516&ds=centralSolucao",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "fiscal:FIS-KB-007": {
+      "titulo": "NFS-e Nacional: Documentacao Atual (Producao)",
+      "orgao": "CGNFS-e / Receita Federal",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "por versao (Guia Emissor v1.3 de 31/10/2026; Manual APIs ADN v1.1 de 03/11/2026)",
+      "vigencia_versao": "Guia do Emissor v1.3 (31/10/2026); Manual de APIs do ADN v1.1 (03/11/2026); XSD v1.01",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-65"
+      ]
+    },
+    "fiscal:FIS-KB-057": {
+      "titulo": "Portal NF-e: Esquemas XML (XSD)",
+      "orgao": "Receita Federal/ENCAT (Portal Nacional NF-e)",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w=",
+      "tipo": "manual_oficial",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "por pacote (atual PL 010h v1.03 de 13/11/2026)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-64"
+      ]
+    },
+    "fiscal:FIS-KB-058": {
+      "titulo": "Portal NF-e: Manuais (MOC) e Notas Tecnicas / Informes",
+      "orgao": "Receita Federal/ENCAT",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ndIjl+iEFdE=",
+      "tipo": "manual_oficial",
+      "licenca": "órgão público sem licença explícita: copiar só o texto integral, com atribuição e sem alterar (postura conservadora)",
+      "atualizacao": "por versao, 3 paginas de lista: Manuais (ndIjl+iEFdE=), Notas Tecnicas (04BIflQt1aY=)",
+      "vigencia_versao": "MOC 7.0 vigente; NT 2025.002 v1.53 (30/10/2026); NTs 2026.005 (Simples na NF-e), 2026.006 (split payment), 2026.007, 2026.008, 2026.010 (DANFE RTC)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-64"
+      ]
+    },
+    "softwares:DOM-101": {
+      "titulo": "Central de Soluções 13120 - Erro Importação NFS-e Padrão Nacional: 'Não foi encontrada relação de acumulador para Tributação ISS...'",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=13120",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-65"
+      ]
+    },
+    "softwares:DOM-130": {
+      "titulo": "Central de Soluções 9176 - Como importar as NFS-e?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=9176",
+      "tipo": "manual_oficial",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-65"
+      ]
+    },
+    "softwares:DOM-15": {
+      "titulo": "Central de Soluções 2095 - Como importar Notas Fiscais do Domínio? (todas as formas de importação da Escrita Fiscal)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=2095",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-64"
+      ]
+    },
+    "softwares:DOM-17": {
+      "titulo": "Central de Soluções 11565 - Como acessar e instalar plugin Domínio Web?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=11565",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-39"
+      ]
+    },
+    "softwares:DOM-18": {
+      "titulo": "Central de Soluções 11900 - Como lançar Rubricas via API? (sistemas de ponto)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=11900",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-09",
+        "DP-23",
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31",
+        "DP-33"
+      ]
+    },
+    "softwares:DOM-34": {
+      "titulo": "Central de Soluções 1195 - Como configurar importação NF-e Arquivo XML?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=1195",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-64"
+      ]
+    },
+    "softwares:DOM-67": {
+      "titulo": "Central de Soluções 7643 - 1º - Cadastro de Empresa e Parametrização | Área para Iniciantes em Escrita Fiscal",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7643",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-39"
+      ]
+    },
+    "softwares:DOM-68": {
+      "titulo": "Central de Soluções 7644 - 2º - Cadastro de Acumuladores, Produtos e Configuração de Importação | Área para Iniciantes da Escrita Fiscal",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7644",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-66"
+      ]
+    },
+    "softwares:DOM-71": {
+      "titulo": "Central de Soluções 7652 - 1º - Cadastro de Empresa, Parametrização e Plano de Contas | Área para Iniciantes na Contabilidade",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7652",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-39"
+      ]
+    },
+    "softwares:DOM-90": {
+      "titulo": "Central de Soluções 10758 - FGTS Digital | Como emitir guia mensal no FGTS Digital?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10758",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "DP-16"
+      ]
+    },
+    "softwares:ONV-17": {
+      "titulo": "Central de Soluções 6326 - Como habilitar empresa no Portal do Cliente?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=6326",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-41"
+      ]
+    },
+    "softwares:ONV-20": {
+      "titulo": "Central de Soluções 6602 - Como cadastrar usuário de cliente?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=6602",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-41"
+      ]
+    },
+    "softwares:ONV-35": {
+      "titulo": "Central de Soluções 10376 - Como fazer autenticação dois fatores (MFA)?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10376",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-41"
+      ]
+    },
+    "softwares:ONV-38": {
+      "titulo": "Central de Soluções 10961 - Como cadastrar usuário com e-mail já utilizado?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10961",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-41"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-26 e DP-28 a DP-31: dados do cliente para a parametrização da folha no Domínio.
+# entrada: abertura, transformacao_mei ou transferencia; inicio_cliente: AAAA-MM (na transferência, a competência de início fica um mês antes).
+cnpj;razao_social;regime;anexo;entrada;inicio_cliente;cnae_principal;porte;certificado_da_empresa;codigo_terceiros;socio;pis_socio;pro_labore
+66.777.888/0001-00;Agência Nova Fictícia Ltda;simples;III;abertura;2026-11;7311-4/00;ME;sim;0000;Sócia Fictícia D;000.00000.00-0;2000,00

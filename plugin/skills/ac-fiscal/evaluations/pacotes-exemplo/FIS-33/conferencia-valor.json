@@ -1,0 +1,27 @@
+{
+  "referencia": "valor_na_nota",
+  "tolerancia": "0.01",
+  "linhas": [
+    {
+      "item": "CSRF nota 0045",
+      "valores": {
+        "valor_na_nota": "930.00",
+        "valor_principal_darf": "930.00"
+      },
+      "diferenca_contra_valor_na_nota": {
+        "valor_principal_darf": "0.00"
+      },
+      "situacao": "OK"
+    }
+  ],
+  "totais": {
+    "valor_na_nota": "930.00",
+    "valor_principal_darf": "930.00"
+  },
+  "resumo": {
+    "OK": 1,
+    "DIVERGE": 0,
+    "FALTA": 0
+  },
+  "situacao": "BATE"
+}

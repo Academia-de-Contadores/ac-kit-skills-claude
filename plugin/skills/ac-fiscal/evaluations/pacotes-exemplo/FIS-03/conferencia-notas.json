@@ -1,0 +1,27 @@
+{
+  "referencia": "faturado_informado",
+  "tolerancia": "0.01",
+  "linhas": [
+    {
+      "item": "novembro/2026",
+      "valores": {
+        "faturado_informado": "5100.00",
+        "notas_emitidas": "4900.00"
+      },
+      "diferenca_contra_faturado_informado": {
+        "notas_emitidas": "-200.00"
+      },
+      "situacao": "DIVERGE"
+    }
+  ],
+  "totais": {
+    "faturado_informado": "5100.00",
+    "notas_emitidas": "4900.00"
+  },
+  "resumo": {
+    "OK": 0,
+    "DIVERGE": 1,
+    "FALTA": 0
+  },
+  "situacao": "NAO BATE"
+}

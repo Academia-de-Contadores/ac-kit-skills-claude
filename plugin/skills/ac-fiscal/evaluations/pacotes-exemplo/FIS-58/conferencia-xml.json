@@ -1,0 +1,113 @@
+{
+  "competencia": "2026-11",
+  "cnpj": "22333444000100",
+  "fontes_do_leiaute": [
+    "fiscal:FIS-KB-057",
+    "fiscal:FIS-KB-058"
+  ],
+  "resumo": {
+    "arquivos": 7,
+    "notas": 5,
+    "autorizadas": 4,
+    "canceladas": 1,
+    "outras": 0,
+    "eventos": 1,
+    "inutilizacoes": 1,
+    "erros_de_leitura": 0,
+    "total_autorizadas": "500.00"
+  },
+  "series": [
+    {
+      "modelo": "65",
+      "serie": "1",
+      "primeira": 101,
+      "ultima": 106,
+      "quantidade": 5,
+      "buracos": []
+    }
+  ],
+  "notas": [
+    {
+      "arquivo": "NFCe-101.xml",
+      "tipo": "nfe",
+      "chave": "41261122333444000100650010000001011000001010",
+      "modelo": "65",
+      "serie": "1",
+      "numero": "101",
+      "data_emissao": "2026-11-03",
+      "emitente": "22333444000100",
+      "destinatario": null,
+      "valor": "89.90",
+      "cstat": "100",
+      "protocolo": "141260000000101",
+      "situacao": "autorizada",
+      "motivos": []
+    },
+    {
+      "arquivo": "NFCe-102.xml",
+      "tipo": "nfe",
+      "chave": "41261122333444000100650010000001021000001020",
+      "modelo": "65",
+      "serie": "1",
+      "numero": "102",
+      "data_emissao": "2026-11-05",
+      "emitente": "22333444000100",
+      "destinatario": null,
+      "valor": "45.00",
+      "cstat": "100",
+      "protocolo": "141260000000102",
+      "situacao": "autorizada",
+      "motivos": []
+    },
+    {
+      "arquivo": "NFCe-103.xml",
+      "tipo": "nfe",
+      "chave": "41261122333444000100650010000001031000001030",
+      "modelo": "65",
+      "serie": "1",
+      "numero": "103",
+      "data_emissao": "2026-11-10",
+      "emitente": "22333444000100",
+      "destinatario": null,
+      "valor": "120.00",
+      "cstat": "100",
+      "protocolo": "141260000000103",
+      "situacao": "cancelada",
+      "motivos": []
+    },
+    {
+      "arquivo": "NFCe-104.xml",
+      "tipo": "nfe",
+      "chave": "41261122333444000100650010000001041000001040",
+      "modelo": "65",
+      "serie": "1",
+      "numero": "104",
+      "data_emissao": "2026-11-18",
+      "emitente": "22333444000100",
+      "destinatario": null,
+      "valor": "300.50",
+      "cstat": "100",
+      "protocolo": "141260000000104",
+      "situacao": "autorizada",
+      "motivos": []
+    },
+    {
+      "arquivo": "NFCe-106.xml",
+      "tipo": "nfe",
+      "chave": "41261122333444000100650010000001061000001060",
+      "modelo": "65",
+      "serie": "1",
+      "numero": "106",
+      "data_emissao": "2026-11-28",
+      "emitente": "22333444000100",
+      "destinatario": null,
+      "valor": "64.60",
+      "cstat": "100",
+      "protocolo": "141260000000106",
+      "situacao": "autorizada",
+      "motivos": []
+    }
+  ],
+  "pendencias": [],
+  "confere": true
+}

@@ -1,0 +1,1524 @@
+{
+  "versao_esquema": 2,
+  "tabela": "Preços dos serviços da JUCEPAR (natureza jurídica 206-2, Sociedade Empresária Limitada)",
+  "fonte": {
+    "id": "societario:PR-01",
+    "titulo": "JUCEPAR – Tabela de Preços dos Serviços (XLSX completo 2026)",
+    "url": "https://www.juntacomercial.pr.gov.br/Pagina/Tabela-de-precos",
+    "url_arquivo": "https://www.juntacomercial.pr.gov.br/sites/jucepar/files/documento/2026-05/taxas2026-completa.xlsx",
+    "base_legal": "societario:PR-02 (Resolução CAD 01/2026, Anexo I)"
+  },
+  "ato": "Resolução CAD JUCEPAR nº 01/2026 (reunião de 30/03/2026; publicada em 01/04/2026; reajuste INPC 4,88%)",
+  "vigencia_inicio": "2026-05-01",
+  "reverificar_em": "2027-05-01",
+  "estado": "conferido",
+  "verificado_em": "2026-11-30",
+  "arquivo_base": "societario/tabelas/jucepar-precos-2026-worksheet.csv",
+  "base_commit": "3ff73e8ab45ce70429ddcdf753d29dfdb637f95f",
+  "sha256_arquivo_base": "1b02555defbdee35a03e22f57fb2b16d30206645a77b97544b3c9f90753137d8",
+  "sha256_arquivo_oficial": "4a890eed991c44585290751a971f661a035fbc9d50c7a4d2902f17a19b91d572",
+  "moeda": "BRL",
+  "atalhos": {
+    "constituicao_ltda": {
+      "ato": "090",
+      "evento": "090"
+    },
+    "enquadramento_me_na_constituicao": {
+      "ato": "090",
+      "evento": "315"
+    },
+    "enquadramento_epp_na_constituicao": {
+      "ato": "090",
+      "evento": "316"
+    }
+  },
+  "cobranca": "a tabela não diz se a cobrança é por ato ou por evento quando o arquivamento tem vários eventos (regra na Res. CAD 01/2026, societario:PR-02, não reconferida)",
+  "gerado_por": "scripts/importar_dados_base.py",
+  "servicos": [
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "020",
+      "evento_descricao": "ALTERACAO DE NOME EMPRESARIAL",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 2
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "021",
+      "evento_descricao": "ALTERACAO DE DADOS (EXCETO NOME EMPRESARIAL)",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 9
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "022",
+      "evento_descricao": "ALTERACAO DE DADOS E DE NOME EMPRESARIAL",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 18
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "023",
+      "evento_descricao": "ABERTURA DE FILIAL NA UF DA SEDE",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 25
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "024",
+      "evento_descricao": "ALTERACAO DE FILIAL NA UF DA SEDE",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 31
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "025",
+      "evento_descricao": "EXTINCAO DE FILIAL NA UF DA SEDE",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 38
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "026",
+      "evento_descricao": "ABERTURA DE FILIAL EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 42
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "027",
+      "evento_descricao": "ALTERACAO DE FILIAL EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 49
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "028",
+      "evento_descricao": "EXTINCAO DE FILIAL EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 55
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "029",
+      "evento_descricao": "ABERTURA DE FILIAL COM SEDE EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 59
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "030",
+      "evento_descricao": "ALTERACAO DE FILIAL COM SEDE EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 60
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "032",
+      "evento_descricao": "ABERTURA DE FILIAL EM OUTRO PAIS",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 65
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "033",
+      "evento_descricao": "ALTERACAO DE FILIAL EM OUTRO PAIS",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 73
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "034",
+      "evento_descricao": "EXTINCAO DE FILIAL EM OUTRO PAIS",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 81
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "036",
+      "evento_descricao": "TRANSFERENCIA DE FILIAL PARA OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 85
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "037",
+      "evento_descricao": "INSCRICAO DE TRANSFERENCIA DE FILIAL DE OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 89
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "038",
+      "evento_descricao": "TRANSFERENCIA DE SEDE PARA OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 92
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "039",
+      "evento_descricao": "INSCRICAO DE TRANSFERENCIA DE SEDE DE OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 96
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "040",
+      "evento_descricao": "CONVERSÃO DE SOCIEDADE CIVIL/SIMPLES/TRANSFORMAÇÃO DE INOVA SIMPLES",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 100
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "041",
+      "evento_descricao": "CONVERSAO EM SOCIEDADE CIVIL/SOCIEDADE SIMPLES",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 108
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "042",
+      "evento_descricao": "INCORPORACAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 113
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "043",
+      "evento_descricao": "FUSAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 118
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "044",
+      "evento_descricao": "CISAO PARCIAL",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 126
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "045",
+      "evento_descricao": "CISAO TOTAL",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 134
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "046",
+      "evento_descricao": "TRANSFORMACAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 140
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "048",
+      "evento_descricao": "RERRATIFICAÇÃO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 142
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "050",
+      "evento_descricao": "ABSORÇÃO DE PARTE CINDIDA",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 145
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "051",
+      "evento_descricao": "CONSOLIDAÇÃO DE CONTRATO/ESTATUTO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 150
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "052",
+      "evento_descricao": "REATIVACAO - ART. 60 LEI 8.934/94",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 157
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "054",
+      "evento_descricao": "TRANSFERENCIA DE SEDE PARA OUTRO PAIS",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 163
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "055",
+      "evento_descricao": "TRANSFORMAÇÃO DE SOCIEDADE CIVIL/SIMPLES",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 167
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "056",
+      "evento_descricao": "TRANSFORMAÇÃO EM SOCIEDADE CIVIL/SIMPLES",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 168
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "059",
+      "evento_descricao": "DESISTÊNCIA DE TRANSFERÊNCIA DE SEDE",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 173
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "071",
+      "evento_descricao": "CESSÃO DE QUOTAS",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 178
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "073",
+      "evento_descricao": "DESISTÊNCIA DE CONVERSÃO EM SOCIEDADE SIMPLES",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 182
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "075",
+      "evento_descricao": "GARANTIA ENVOLVENDO DIREITOS, PARTICIPAÇÕES SOCIETÁRIAS OU OUTROS BENS, CORPÓREOS OU INCORPÓREOS",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 187
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "228",
+      "evento_descricao": "TÍT. DOAÇÃO DE BENS CLAUS. DE INCOMUNICABILIDADE OU INALIENABILIDADE",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 191
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "317",
+      "evento_descricao": "DESENQUADRAMENTO DE MICROEMPRESA",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 193
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "318",
+      "evento_descricao": "DESENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 198
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "956",
+      "evento_descricao": "TRANSFERENCIA DE PRONTUARIO DE OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 205
+    },
+    {
+      "ato": "002",
+      "ato_descricao": "ALTERAÇÃO",
+      "evento": "957",
+      "evento_descricao": "TRANSFERENCIA DE PRONTUARIO PARA OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 213
+    },
+    {
+      "ato": "003",
+      "ato_descricao": "EXTINÇÃO/DISTRATO/DESCONSTITUIÇÃO",
+      "evento": "003",
+      "evento_descricao": "EXTINÇÃO/DISTRATO/DESCONSTITUIÇÃO",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 219
+    },
+    {
+      "ato": "003",
+      "ato_descricao": "EXTINÇÃO/DISTRATO/DESCONSTITUIÇÃO",
+      "evento": "025",
+      "evento_descricao": "EXTINCAO DE FILIAL NA UF DA SEDE",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 233
+    },
+    {
+      "ato": "003",
+      "ato_descricao": "EXTINÇÃO/DISTRATO/DESCONSTITUIÇÃO",
+      "evento": "048",
+      "evento_descricao": "RERRATIFICAÇÃO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 234
+    },
+    {
+      "ato": "004",
+      "ato_descricao": "CERTIDÃO DE ESCRITURA DE CONSTITUIÇÃO",
+      "evento": "004",
+      "evento_descricao": "CERTIDAO DE ESCRITURA DE CONSTITUICAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 242
+    },
+    {
+      "ato": "004",
+      "ato_descricao": "CERTIDÃO DE ESCRITURA DE CONSTITUIÇÃO",
+      "evento": "043",
+      "evento_descricao": "FUSAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 256
+    },
+    {
+      "ato": "004",
+      "ato_descricao": "CERTIDÃO DE ESCRITURA DE CONSTITUIÇÃO",
+      "evento": "044",
+      "evento_descricao": "CISAO PARCIAL",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 264
+    },
+    {
+      "ato": "004",
+      "ato_descricao": "CERTIDÃO DE ESCRITURA DE CONSTITUIÇÃO",
+      "evento": "045",
+      "evento_descricao": "CISAO TOTAL",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 272
+    },
+    {
+      "ato": "004",
+      "ato_descricao": "CERTIDÃO DE ESCRITURA DE CONSTITUIÇÃO",
+      "evento": "050",
+      "evento_descricao": "ABSORÇÃO DE PARTE CINDIDA",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 280
+    },
+    {
+      "ato": "006",
+      "ato_descricao": "ATA DE ASSEMBLEIA GERAL ORDINÁRIA",
+      "evento": "046",
+      "evento_descricao": "TRANSFORMACAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 409
+    },
+    {
+      "ato": "006",
+      "ato_descricao": "ATA DE ASSEMBLEIA GERAL ORDINÁRIA",
+      "evento": "939",
+      "evento_descricao": "OUTROS",
+      "nj": "206-2",
+      "valor": "96.90",
+      "linha_origem": 436
+    },
+    {
+      "ato": "007",
+      "ato_descricao": "ATA DE ASSEMBLEIA GERAL EXTRAORDINÁRIA",
+      "evento": "007",
+      "evento_descricao": "ATA DE ASSEMBLEIA GERAL EXTRAORDINARIA",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 452
+    },
+    {
+      "ato": "007",
+      "ato_descricao": "ATA DE ASSEMBLEIA GERAL EXTRAORDINÁRIA",
+      "evento": "046",
+      "evento_descricao": "TRANSFORMACAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 585
+    },
+    {
+      "ato": "012",
+      "ato_descricao": "ATA DE ASSEMBLEIA GERAL DE CISÃO",
+      "evento": "043",
+      "evento_descricao": "FUSAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 794
+    },
+    {
+      "ato": "012",
+      "ato_descricao": "ATA DE ASSEMBLEIA GERAL DE CISÃO",
+      "evento": "044",
+      "evento_descricao": "CISAO PARCIAL",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 802
+    },
+    {
+      "ato": "016",
+      "ato_descricao": "ATA DE REUNIÃO DA DIRETORIA",
+      "evento": "016",
+      "evento_descricao": "ATA DE REUNIAO DA DIRETORIA",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 831
+    },
+    {
+      "ato": "016",
+      "ato_descricao": "ATA DE REUNIÃO DA DIRETORIA",
+      "evento": "026",
+      "evento_descricao": "ABERTURA DE FILIAL EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 867
+    },
+    {
+      "ato": "017",
+      "ato_descricao": "ATA DE REUNIÃO DO CONSELHO DE ADMINISTRAÇÃO",
+      "evento": "017",
+      "evento_descricao": "ATA DE REUNIAO DO CONSELHO DE ADMINISTRACAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 931
+    },
+    {
+      "ato": "020",
+      "ato_descricao": "DESISTÊNCIA DE SERVIÇO REQUERIDO",
+      "evento": "063",
+      "evento_descricao": "DESISTENCIA DE SERVICO REQUERIDO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1110
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "022",
+      "evento_descricao": "ALTERACAO DE DADOS E DE NOME EMPRESARIAL",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1119
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "023",
+      "evento_descricao": "ABERTURA DE FILIAL NA UF DA SEDE",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1120
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "024",
+      "evento_descricao": "ALTERACAO DE FILIAL NA UF DA SEDE",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1121
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "025",
+      "evento_descricao": "EXTINCAO DE FILIAL NA UF DA SEDE",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1122
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "026",
+      "evento_descricao": "ABERTURA DE FILIAL EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1123
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "027",
+      "evento_descricao": "ALTERACAO DE FILIAL EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1124
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "028",
+      "evento_descricao": "EXTINCAO DE FILIAL EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1125
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "031",
+      "evento_descricao": "EXTINCAO DE FILIAL COM SEDE EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1126
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "046",
+      "evento_descricao": "TRANSFORMACAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1128
+    },
+    {
+      "ato": "021",
+      "ato_descricao": "ATA DE REUNIÃO/ASSEMBLEIA DE SÓCIOS",
+      "evento": "985",
+      "evento_descricao": "ATA DE REUNIAO/ASSEMBLEIA DE SOCIOS",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1130
+    },
+    {
+      "ato": "022",
+      "ato_descricao": "DOCUMENTO SUBSTITUTIVO DA ATA DE REUNIÃO OU DE ASSEMBLÉIA DE SÓCIOS",
+      "evento": "986",
+      "evento_descricao": "DOCUMENTO SUBSTITUTIVO DA ATA DE REUNIÃO OU DE ASSEMBLÉIA DE SÓCIOS",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1133
+    },
+    {
+      "ato": "080",
+      "ato_descricao": "INSCRIÇÃO",
+      "evento": "315",
+      "evento_descricao": "ENQUADRAMENTO DE MICROEMPRESA",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1138
+    },
+    {
+      "ato": "090",
+      "ato_descricao": "CONTRATO",
+      "evento": "046",
+      "evento_descricao": "TRANSFORMACAO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1143
+    },
+    {
+      "ato": "090",
+      "ato_descricao": "CONTRATO",
+      "evento": "050",
+      "evento_descricao": "ABSORÇÃO DE PARTE CINDIDA",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1148
+    },
+    {
+      "ato": "090",
+      "ato_descricao": "CONTRATO",
+      "evento": "075",
+      "evento_descricao": "GARANTIA ENVOLVENDO DIREITOS, PARTICIPAÇÕES SOCIETÁRIAS OU OUTROS BENS, CORPÓREOS OU INCORPÓREOS",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1154
+    },
+    {
+      "ato": "090",
+      "ato_descricao": "CONTRATO",
+      "evento": "090",
+      "evento_descricao": "CONTRATO",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1155
+    },
+    {
+      "ato": "090",
+      "ato_descricao": "CONTRATO",
+      "evento": "102",
+      "evento_descricao": "MODIFICACOES POSTERIORES A AUTORIZACAO PARA FUNCIONAMENTO NO PAIS",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1164
+    },
+    {
+      "ato": "090",
+      "ato_descricao": "CONTRATO",
+      "evento": "315",
+      "evento_descricao": "ENQUADRAMENTO DE MICROEMPRESA",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1171
+    },
+    {
+      "ato": "090",
+      "ato_descricao": "CONTRATO",
+      "evento": "316",
+      "evento_descricao": "ENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1186
+    },
+    {
+      "ato": "092",
+      "ato_descricao": "DECISÃO DO(S) SÓCIO(S)",
+      "evento": "092",
+      "evento_descricao": "DECISÃO DO(S) SÓCIO(S)",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1196
+    },
+    {
+      "ato": "150",
+      "ato_descricao": "PROTEÇÃO DE NOME EMPRESARIAL",
+      "evento": "150",
+      "evento_descricao": "PROTECAO DE NOME EMPRESARIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1202
+    },
+    {
+      "ato": "151",
+      "ato_descricao": "ALTERAÇÃO DE PROTEÇÃO DE NOME EMPRESARIAL",
+      "evento": "151",
+      "evento_descricao": "ALTERACAO DE PROTECAO DE NOME EMPRESARIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1210
+    },
+    {
+      "ato": "152",
+      "ato_descricao": "CANCELAMENTO DE PROTEÇÃO DE NOME EMPRESARIAL",
+      "evento": "152",
+      "evento_descricao": "CANCELAMENTO DE PROTECAO DE NOME EMPRESARIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1226
+    },
+    {
+      "ato": "154",
+      "ato_descricao": "ALTERAÇÃO DE EXTENSÃO DE PROTEÇÃO DE NOME EMPRESARIAL EM OUTRA UF",
+      "evento": "154",
+      "evento_descricao": "ALTERAÇÃO DE EXTENSÃO DE PROTEÇÃO DE NOME EMPRESARIAL EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1242
+    },
+    {
+      "ato": "201",
+      "ato_descricao": "ARQUIVAMENTO DE PUBLICAÇÕES DE ATOS DE SOCIEDADE",
+      "evento": "201",
+      "evento_descricao": "ARQUIVAMENTO DE PUBLICACOES DE ATOS DE SOCIEDADES",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1258
+    },
+    {
+      "ato": "202",
+      "ato_descricao": "ANOTAÇÃO DE PUBLICAÇÕES DE ATOS DE SOCIEDADE",
+      "evento": "202",
+      "evento_descricao": "ANOTACAO DE PUBLICACOES DE ATOS DE SOCIEDADE",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1271
+    },
+    {
+      "ato": "203",
+      "ato_descricao": "DELEGAÇÃO DE GERÊNCIA",
+      "evento": "203",
+      "evento_descricao": "DELEGACAO DE GERENCIA",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1283
+    },
+    {
+      "ato": "204",
+      "ato_descricao": "CANCELAMENTO DE DELEGAÇÃO DE GERÊNCIA",
+      "evento": "204",
+      "evento_descricao": "CANCELAMENTO DE DELEGACAO DE GERENCIA",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1295
+    },
+    {
+      "ato": "205",
+      "ato_descricao": "CARTA DE RENÚNCIA",
+      "evento": "205",
+      "evento_descricao": "CARTA DE RENUNCIA",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1308
+    },
+    {
+      "ato": "206",
+      "ato_descricao": "PROCURAÇÃO (QUANDO ARQUIVADA INDIVIDUALMENTE)",
+      "evento": "206",
+      "evento_descricao": "PROCURACAO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1320
+    },
+    {
+      "ato": "207",
+      "ato_descricao": "REVOGACAO DE PROCURACAO",
+      "evento": "207",
+      "evento_descricao": "REVOGACAO DE PROCURACAO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1329
+    },
+    {
+      "ato": "208",
+      "ato_descricao": "EMANCIPAÇÃO (QUANDO ARQUIVADA INDIVIDUALMENTE)",
+      "evento": "208",
+      "evento_descricao": "EMANCIPACAO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1341
+    },
+    {
+      "ato": "209",
+      "ato_descricao": "COMUNICAÇÃO DE EXTRAVIO DE INSTRUMENTO DE ESCRITURAÇÃO",
+      "evento": "209",
+      "evento_descricao": "COMUNICACAO DE EXTRAVIO DE INSTRUMENTO DE ESCRITURACAO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1348
+    },
+    {
+      "ato": "210",
+      "ato_descricao": "COMUNICAÇÃO DE PARALISAÇÃO TEMPORARIA DE ATIVIDADES",
+      "evento": "210",
+      "evento_descricao": "COMUNICACAO DE PARALISACAO TEMPORARIA DE ATIVIDADES - SEDE",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1361
+    },
+    {
+      "ato": "210",
+      "ato_descricao": "COMUNICAÇÃO DE PARALISAÇÃO TEMPORARIA DE ATIVIDADES",
+      "evento": "221",
+      "evento_descricao": "COMUNICAÇÃO DE PARALISAÇÃO TEMPORÁRIA DE ATIVIDADES - FILIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1377
+    },
+    {
+      "ato": "211",
+      "ato_descricao": "COMUNICAÇÃO DE REINÍCIO DE ATIVIDADES PARALISADAS TEMPORARIAMENTE",
+      "evento": "211",
+      "evento_descricao": "COMUNICAÇÃO DE REINÍCIO DE ATIVIDADES PARALISADAS TEMPORARIAMENTE - SEDE",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1393
+    },
+    {
+      "ato": "211",
+      "ato_descricao": "COMUNICAÇÃO DE REINÍCIO DE ATIVIDADES PARALISADAS TEMPORARIAMENTE",
+      "evento": "222",
+      "evento_descricao": "COMUNICAÇÃO DE REINÍCIO DE ATIVIDADES PARALISADAS TEMPORARIAMENTE - FILIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1409
+    },
+    {
+      "ato": "212",
+      "ato_descricao": "COMUNICAÇÃO DE FUNCIONAMENTO",
+      "evento": "212",
+      "evento_descricao": "COMUNICACAO DE FUNCIONAMENTO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1422
+    },
+    {
+      "ato": "213",
+      "ato_descricao": "CARTA DE EXCLUSIVIDADE",
+      "evento": "213",
+      "evento_descricao": "CARTA DE EXCLUSIVIDADE",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1434
+    },
+    {
+      "ato": "214",
+      "ato_descricao": "DELIBERAÇÃO DE DIRETORIA",
+      "evento": "023",
+      "evento_descricao": "ABERTURA DE FILIAL NA UF DA SEDE",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1444
+    },
+    {
+      "ato": "214",
+      "ato_descricao": "DELIBERAÇÃO DE DIRETORIA",
+      "evento": "214",
+      "evento_descricao": "DELIBERACAO DE DIRETORIA",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1448
+    },
+    {
+      "ato": "215",
+      "ato_descricao": "DELIBERAÇÃO DE GERÊNCIA",
+      "evento": "215",
+      "evento_descricao": "DELIBERACAO DE GERENCIA",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1461
+    },
+    {
+      "ato": "216",
+      "ato_descricao": "REGULAMENTO INTERNO DE ARMAZÉM GERAL",
+      "evento": "216",
+      "evento_descricao": "REGULAMENTO INTERNO DE ARMAZEM GERAL",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1472
+    },
+    {
+      "ato": "217",
+      "ato_descricao": "DECLARAÇÕES DE ARMAZÉM GERAL/TRAPICHEIRO",
+      "evento": "217",
+      "evento_descricao": "DECLARACOES DE ARMAZEM GERAL/TRAPICHEIRO",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1478
+    },
+    {
+      "ato": "218",
+      "ato_descricao": "TARIFAS DE ARMAZÉM GERAL/TRAPICHEIRO",
+      "evento": "218",
+      "evento_descricao": "TARIFAS DE ARMAZEM GERAL / TRAPICHEIRO",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1484
+    },
+    {
+      "ato": "223",
+      "ato_descricao": "BALANÇO",
+      "evento": "223",
+      "evento_descricao": "BALANCO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1493
+    },
+    {
+      "ato": "226",
+      "ato_descricao": "DECLARAÇÃO ANTENUPCIAL",
+      "evento": "226",
+      "evento_descricao": "DECLARAÇÃO ANTENUPCIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1497
+    },
+    {
+      "ato": "227",
+      "ato_descricao": "PACTO ANTENUPCIAL",
+      "evento": "227",
+      "evento_descricao": "PACTO ANTENUPCIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1499
+    },
+    {
+      "ato": "231",
+      "ato_descricao": "SENTENÇA DE DECRETAÇÃO OU DE HOMOLOGAÇÃO DE SEPARAÇÃO JUDICIAL",
+      "evento": "231",
+      "evento_descricao": "SENTENÇA DE DECRETAÇÃO OU DE HOMOLOGAÇÃO DE SEPARAÇÃO JUDICIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1501
+    },
+    {
+      "ato": "234",
+      "ato_descricao": "AVERBAÇÃO DE NOMEAÇÃO DE ADMINISTRADOR",
+      "evento": "234",
+      "evento_descricao": "AVERBAÇÃO DE NOMEAÇÃO DE ADMINISTRADOR",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1504
+    },
+    {
+      "ato": "235",
+      "ato_descricao": "DESTITUIÇÃO DE ADMINISTRADOR ",
+      "evento": "235",
+      "evento_descricao": "DESTITUIÇÃO DE ADMINISTRADOR ",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1505
+    },
+    {
+      "ato": "303",
+      "ato_descricao": "DESENQUADRAMENTO DE MICROEMPRESA",
+      "evento": "303",
+      "evento_descricao": "DESENQUADRAMENTO DE MICROEMPRESA",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1507
+    },
+    {
+      "ato": "306",
+      "ato_descricao": "DESENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE",
+      "evento": "306",
+      "evento_descricao": "DESENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1509
+    },
+    {
+      "ato": "307",
+      "ato_descricao": "REENQUADRAMENTO DE MICROEMPRESA COMO EMPRESA DE PEQUENO PORTE",
+      "evento": "307",
+      "evento_descricao": "REENQUADRAMENTO DE MICROEMPRESA COMO EMPRESA DE PEQUENO PORTE",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1511
+    },
+    {
+      "ato": "308",
+      "ato_descricao": "REENQUADRAMENTO DE EPP COMO EMPRESA",
+      "evento": "308",
+      "evento_descricao": "REENQUADRAMENTO DE EPP COMO EMPRESA",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1513
+    },
+    {
+      "ato": "309",
+      "ato_descricao": "REENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE COMO MICROEMPRESA",
+      "evento": "309",
+      "evento_descricao": "REENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE COMO MICROEMPRESA",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1515
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "020",
+      "evento_descricao": "ALTERACAO DE NOME EMPRESARIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1517
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "027",
+      "evento_descricao": "ALTERACAO DE FILIAL EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1520
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "029",
+      "evento_descricao": "ABERTURA DE FILIAL COM SEDE EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1525
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "030",
+      "evento_descricao": "ALTERACAO DE FILIAL COM SEDE EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1535
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "031",
+      "evento_descricao": "EXTINCAO DE FILIAL COM SEDE EM OUTRA UF",
+      "nj": "206-2",
+      "valor": "134.55",
+      "linha_origem": 1544
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "036",
+      "evento_descricao": "TRANSFERENCIA DE FILIAL PARA OUTRA UF",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1551
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "037",
+      "evento_descricao": "INSCRICAO DE TRANSFERENCIA DE FILIAL DE OUTRA UF",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1556
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "048",
+      "evento_descricao": "RERRATIFICAÇÃO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1559
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "205",
+      "evento_descricao": "CARTA DE RENUNCIA",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1563
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "212",
+      "evento_descricao": "COMUNICACAO DE FUNCIONAMENTO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1573
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "213",
+      "evento_descricao": "CARTA DE EXCLUSIVIDADE",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1585
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "221",
+      "evento_descricao": "COMUNICAÇÃO DE PARALISAÇÃO TEMPORÁRIA DE ATIVIDADES - FILIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1599
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "222",
+      "evento_descricao": "COMUNICAÇÃO DE REINÍCIO DE ATIVIDADES PARALISADAS TEMPORARIAMENTE - FILIAL",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1615
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "223",
+      "evento_descricao": "BALANCO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1630
+    },
+    {
+      "ato": "310",
+      "ato_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESÁRIO",
+      "evento": "310",
+      "evento_descricao": "OUTROS DOCUMENTOS DE INTERESSE DA EMPRESA / EMPRESARIO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1638
+    },
+    {
+      "ato": "311",
+      "ato_descricao": "REENQUADRAMENTO DE MICROEMPRESA COMO EMPRESA",
+      "evento": "311",
+      "evento_descricao": "REENQUADRAMENTO DE MICROEMPRESA COMO EMPRESA",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1648
+    },
+    {
+      "ato": "315",
+      "ato_descricao": "ENQUADRAMENTO DE MICROEMPRESA",
+      "evento": "315",
+      "evento_descricao": "ENQUADRAMENTO DE MICROEMPRESA",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1650
+    },
+    {
+      "ato": "316",
+      "ato_descricao": "ENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE",
+      "evento": "316",
+      "evento_descricao": "ENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1652
+    },
+    {
+      "ato": "317",
+      "ato_descricao": "DESENQUADRAMENTO DE MICROEMPRESA",
+      "evento": "317",
+      "evento_descricao": "DESENQUADRAMENTO DE MICROEMPRESA",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1654
+    },
+    {
+      "ato": "318",
+      "ato_descricao": "DESENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE",
+      "evento": "318",
+      "evento_descricao": "DESENQUADRAMENTO DE EMPRESA DE PEQUENO PORTE",
+      "nj": "206-2",
+      "valor": "0.00",
+      "linha_origem": 1656
+    },
+    {
+      "ato": "401",
+      "ato_descricao": "MATRÍCULA DE TRADUTOR PÚBLICO E INTERPRETE COMERCIAL",
+      "evento": "401",
+      "evento_descricao": "MATRICULA DE TRADUTOR PUBLICO E INTERPRETE COMERCIAL",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1659
+    },
+    {
+      "ato": "401",
+      "ato_descricao": "MATRÍCULA DE TRADUTOR PÚBLICO E INTERPRETE COMERCIAL",
+      "evento": "421",
+      "evento_descricao": "TRANSFERENCIA DE TRADUTOR PUBLICO E INTERPRETE COMERCIAL DE OUTRA UF",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1663
+    },
+    {
+      "ato": "402",
+      "ato_descricao": "CANCELAMENTO DE MATRÍCULA DE TRADUTOR PÚBLICO E INTÉRPRETE COMERCIAL",
+      "evento": "402",
+      "evento_descricao": "CANCELAMENTO DE MATRICULA DE TRADUTOR PUBLICO E INTERPRETE COMERCIAL",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1666
+    },
+    {
+      "ato": "403",
+      "ato_descricao": "NOMEAÇÃO DE TRADUTOR E INTÉRPRETE COMERCIAL \"AD HOC\"",
+      "evento": "403",
+      "evento_descricao": "NOMEACAO 'AD HOC' DE TRADUTOR E INTERPRETE COMERCIAL",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1669
+    },
+    {
+      "ato": "404",
+      "ato_descricao": "TRANSFERÊNCIA DE TRADUTOR PUBLICO E INTÉRPRETE COMERCIAL PARA OUTRA UF",
+      "evento": "404",
+      "evento_descricao": "TRANSFERENCIA DE TRADUTOR PUBLICO E INTERPRETE COMERCIAL PARA OUTRA UF",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1672
+    },
+    {
+      "ato": "405",
+      "ato_descricao": "MATRÍCULA DE LEILOEIRO",
+      "evento": "405",
+      "evento_descricao": "MATRICULA DE LEILOEIRO",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1675
+    },
+    {
+      "ato": "406",
+      "ato_descricao": "CANCELAMENTO DE MATRÍCULA DE LEILOEIRO",
+      "evento": "406",
+      "evento_descricao": "CANCELAMENTO DE MATRICULA DE LEILOEIRO",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1678
+    },
+    {
+      "ato": "407",
+      "ato_descricao": "INDICAÇÃO DE PREPOSTO DE LEILOEIRO",
+      "evento": "407",
+      "evento_descricao": "INDICACAO DE PREPOSTO DE LEILOEIRO",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1681
+    },
+    {
+      "ato": "408",
+      "ato_descricao": "DISPENSA DE PREPOSTO DE LEILOEIRO",
+      "evento": "408",
+      "evento_descricao": "DISPENSA DE PREPOSTO DE LEILOEIRO",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1684
+    },
+    {
+      "ato": "409",
+      "ato_descricao": "MATRÍCULA DE ADMINISTRADOR DE ARMAZÉM GERAL",
+      "evento": "409",
+      "evento_descricao": "MATRICULA DE ADMINISTRADOR DE ARMAZEM GERAL",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1690
+    },
+    {
+      "ato": "410",
+      "ato_descricao": "CANCELAMENTO DE MATRÍCULA DE ADMINISTRADOR DE ARMAZÉM GERAL",
+      "evento": "410",
+      "evento_descricao": "CANCELAMENTO DE MATRICULA DE ADMINISTRADOR DE ARMAZEM GERAL",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1706
+    },
+    {
+      "ato": "411",
+      "ato_descricao": "NOMEAÇÃO DE PREPOSTO DE ADMINISTRADOR DE ARMAZÉM GERAL",
+      "evento": "411",
+      "evento_descricao": "NOMEACAO DE PREPOSTO DE ADMINISTRADOR DE ARMAZEM GERAL",
+      "nj": "206-2",
+      "valor": "86.25",
+      "linha_origem": 1719
+    },
+    {
+      "ato": "417",
+      "ato_descricao": "PUBLICAÇÕES RELATIVAS A AGENTES AUXILIARES DO COMÉRCIO",
+      "evento": "417",
+      "evento_descricao": "PUBLICACOES RELATIVAS A AGENTES AUXILIARES DO COMERCIO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1723
+    },
+    {
+      "ato": "418",
+      "ato_descricao": "NOMEAÇÃO DE FIEL DEPOSITÁRIO",
+      "evento": "420",
+      "evento_descricao": "TERMO DE COMPROMISSO DE FIEL DEPOSITARIO",
+      "nj": "206-2",
+      "valor": "102.40",
+      "linha_origem": 1730
+    },
+    {
+      "ato": "501",
+      "ato_descricao": "PEDIDO DE RECONSIDERAÇÃO",
+      "evento": "501",
+      "evento_descricao": "PEDIDO DE RECONSIDERACAO",
+      "nj": "206-2",
+      "valor": "107.85",
+      "linha_origem": 1749
+    },
+    {
+      "ato": "502",
+      "ato_descricao": "RECURSO AO PLENÁRIO",
+      "evento": "502",
+      "evento_descricao": "RECURSO AO PLENARIO",
+      "nj": "206-2",
+      "valor": "107.85",
+      "linha_origem": 1763
+    },
+    {
+      "ato": "504",
+      "ato_descricao": "Recurso ao Departamento Nacional de Registro Empresarial e Integração",
+      "evento": "504",
+      "evento_descricao": "RECURSO AO MINISTRO DE ESTADO DO DESENVOLVIMENTO, INDÚSTRIA E COMÉRCIO EXTERIOR",
+      "nj": "206-2",
+      "valor": "107.85",
+      "linha_origem": 1777
+    },
+    {
+      "ato": "505",
+      "ato_descricao": "Desistência de Recurso ao Departamento Nacional de Registro Empresarial e Integração",
+      "evento": "505",
+      "evento_descricao": "DESISTÊNCIA DE RECURSO AO MINISTRO DE ESTADO DO DESENVOLVIMENTO, INDÚSTRIA E COMÉRCIO EXTERIOR",
+      "nj": "206-2",
+      "valor": "107.85",
+      "linha_origem": 1786
+    },
+    {
+      "ato": "603",
+      "ato_descricao": "CERTIDÃO DE INTEIRO TEOR",
+      "evento": "603",
+      "evento_descricao": "CERTIDAO DE INTEIRO TEOR",
+      "nj": "206-2",
+      "valor": "40.35",
+      "linha_origem": 1795
+    },
+    {
+      "ato": "604",
+      "ato_descricao": "CERTIDÃO SIMPLIFICADA",
+      "evento": "604",
+      "evento_descricao": "CERTIDAO SIMPLIFICADA",
+      "nj": "206-2",
+      "valor": "48.55",
+      "linha_origem": 1817
+    },
+    {
+      "ato": "605",
+      "ato_descricao": "CERTIDÃO ESPECÍFICA",
+      "evento": "605",
+      "evento_descricao": "CERTIDAO ESPECIFICA",
+      "nj": "206-2",
+      "valor": "67.20",
+      "linha_origem": 1834
+    },
+    {
+      "ato": "605",
+      "ato_descricao": "CERTIDÃO ESPECÍFICA",
+      "evento": "651",
+      "evento_descricao": "EXISTÊNCIA DE EMPRESAS EM NOME DE PESSOAS FÍSICAS",
+      "nj": "206-2",
+      "valor": "67.20",
+      "linha_origem": 1845
+    },
+    {
+      "ato": "605",
+      "ato_descricao": "CERTIDÃO ESPECÍFICA",
+      "evento": "652",
+      "evento_descricao": "PARTICIPAÇÃO SOCIETÁRIA DE PESSOA JURÍDICA EM SOCIEDADE (EXCETO S.A E COOPERATIVAS)",
+      "nj": "206-2",
+      "valor": "67.20",
+      "linha_origem": 1861
+    },
+    {
+      "ato": "605",
+      "ato_descricao": "CERTIDÃO ESPECÍFICA",
+      "evento": "653",
+      "evento_descricao": "EXISTÊNCIA DE EMPRESA REGISTRADA NA JUNTA COMERCIAL (HISTÓRICO DE ATO ARQUIVADO)",
+      "nj": "206-2",
+      "valor": "67.20",
+      "linha_origem": 1877
+    },
+    {
+      "ato": "605",
+      "ato_descricao": "CERTIDÃO ESPECÍFICA",
+      "evento": "654",
+      "evento_descricao": "A DEFINIR RELATO",
+      "nj": "206-2",
+      "valor": "67.20",
+      "linha_origem": 1893
+    },
+    {
+      "ato": "704",
+      "ato_descricao": "AUTENTICAÇÃO DE LIVROS DIGITAIS",
+      "evento": "704",
+      "evento_descricao": "AUTENTICAÇÃO DE LIVROS DIGITAIS",
+      "nj": "206-2",
+      "valor": "48.55",
+      "linha_origem": 1910
+    },
+    {
+      "ato": "706",
+      "ato_descricao": "AUTENTICAÇÃO DE LIVROS DIGITAIS EM BRANCO",
+      "evento": "706",
+      "evento_descricao": "AUTENTICAÇÃO DE LIVROS DIGITAIS EM BRANCO",
+      "nj": "206-2",
+      "valor": "48.55",
+      "linha_origem": 1923
+    },
+    {
+      "ato": "904",
+      "ato_descricao": "MEDIDA ADMINISTRATIVA",
+      "evento": "939",
+      "evento_descricao": "OUTROS",
+      "nj": "206-2",
+      "valor": "96.90",
+      "linha_origem": 1930
+    },
+    {
+      "ato": "980",
+      "ato_descricao": "ESCRITURA DE EMISSÃO DE DEBENTURES",
+      "evento": "980",
+      "evento_descricao": "ESCRITURA DE EMISSÃO DE DEBENTURES",
+      "nj": "206-2",
+      "valor": "404.05",
+      "linha_origem": 1945
+    },
+    {
+      "ato": "981",
+      "ato_descricao": "ADITAMENTO DE ESCRITURA DE EMISSAO DE DEBENTURES",
+      "evento": "981",
+      "evento_descricao": "ADITAMENTO DE ESCRITURA DE EMISSAO DE DEBENTURES",
+      "nj": "206-2",
+      "valor": "404.05",
+      "linha_origem": 1961
+    }
+  ]
+}

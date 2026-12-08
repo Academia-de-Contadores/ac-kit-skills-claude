@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NF-e FICTÍCIA para testes (POP FIS-64). Não é nota real. Homologação (tpAmb 2). CNPJ com dígito inválido de propósito. -->
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe41261100000000000700550010000090011000090011" versao="4.00">
+      <ide><cUF>41</cUF><natOp>VENDA</natOp><mod>55</mod><serie>1</serie><nNF>9001</nNF><dhEmi>2026-11-05T10:00:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>00000000000700</CNPJ><xNome>FORNECEDOR FICTICIO LTDA</xNome></emit>
+      <dest><CNPJ>22333444000100</CNPJ><xNome>COMERCIO FICTICIO LTDA</xNome></dest>
+      <total><ICMSTot><vProd>3000.00</vProd><vNF>3000.00</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><chNFe>41261100000000000700550010000090011000090011</chNFe><nProt>141260000009001</nProt><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

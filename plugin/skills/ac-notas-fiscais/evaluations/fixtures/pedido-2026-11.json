@@ -1,0 +1,22 @@
+{
+  "_aviso": "Pedido FICTÍCIO de novembro/2026. Cada nota é um caso de evaluations/casos-teste.md (o número do caso está em 'caso').",
+  "cliente": "Tech Fictícia Ltda",
+  "competencia": "2026-11",
+  "recebido_de": "cliente, e-mail fictício de 28/11/2026",
+  "notas": [
+    {"id": "N1", "caso": 1, "acao": "emitir", "tomador": {"documento": "00.000.000/0002-00"}, "servico": "suporte-ti",
+     "valor": "3500.00", "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}},
+    {"id": "N2", "caso": 2, "acao": "emitir", "tomador": {"documento": "00.000.000/0002-00"}, "servico": "desenvolvimento-sob-encomenda",
+     "valor": "8000.00", "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}},
+    {"id": "N3", "caso": 3, "acao": "emitir", "tomador": {"documento": "00.000.000/0003-00"}, "servico": "suporte-ti",
+     "valor": "17500.00", "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}},
+    {"id": "N4", "caso": 4, "acao": "emitir", "tomador": {"nome": "Padaria Nova Fictícia"}, "servico": "suporte-ti",
+     "valor": "600.00", "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}},
+    {"id": "N5", "caso": 5, "acao": "emitir", "tomador": {"documento": "00.000.000/0002-00"}, "servico": "suporte-ti",
+     "valor": "3500.00", "local_prestacao": {"codigo_ibge": "3550308", "nome": "São Paulo/SP"}},
+    {"id": "N6", "caso": 6, "acao": "emitir", "tomador": {"documento": "00.000.000/0003-00"}, "servico": "suporte-ti",
+     "valor": "3500.00", "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}, "retencoes": {"iss": true}},
+    {"id": "N7", "caso": 10, "acao": "cancelar", "numero_nfse": "39", "competencia_nota": "2026-10",
+     "motivo": "serviço não prestado (fictício)"}
+  ]
+}

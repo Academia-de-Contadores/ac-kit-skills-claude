@@ -1,0 +1,19 @@
+{
+  "cnpj": "22333444000100",
+  "leiaute": "não conferido em fonte (portal municipal); contagem por nome de tag",
+  "arquivos": [
+    {
+      "arquivo": "NFSe-ISS-Online-SJP-2025-10.xml",
+      "bytes": 635,
+      "sha256": "6b8fa77621596d94c8c2e46caa437a0fc1f081a5aae69c06d9f2b03e80e9fd73",
+      "abre": true,
+      "raiz": "ListaNfse",
+      "elementos_de_nota": 2,
+      "cnpj_do_cliente": true
+    }
+  ],
+  "notas_contadas": 2,
+  "esperado": 2,
+  "pendencias": [],
+  "confere": true
+}

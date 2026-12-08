@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- XML FICTÍCIO de exemplo (ISS Curitiba). Estrutura simplificada: o leiaute real do portal municipal não está na base. CNPJ com dígito inválido de propósito. -->
+<ListaNfse>
+  <CompNfse><Nfse><InfNfse><Numero>201</Numero><Competencia>2025-10-01</Competencia><ValorServicos>3500.00</ValorServicos><Prestador><Cnpj>11222333000100</Cnpj></Prestador></InfNfse></Nfse></CompNfse>
+  <CompNfse><Nfse><InfNfse><Numero>202</Numero><Competencia>2025-10-01</Competencia><ValorServicos>2800.00</ValorServicos><Prestador><Cnpj>11222333000100</Cnpj></Prestador></InfNfse></Nfse></CompNfse>
+  <CompNfse><Nfse><InfNfse><Numero>203</Numero><Competencia>2025-10-01</Competencia><ValorServicos>1200.00</ValorServicos><Prestador><Cnpj>11222333000100</Cnpj></Prestador></InfNfse></Nfse></CompNfse>
+</ListaNfse>

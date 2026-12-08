@@ -1,0 +1,8 @@
+# Modelo da listagem de notas do mês (POP FIS-55), igual à planilha COMPETENCIA da Day: 7 colunas e a linha TOTAL.
+# Exemplo fictício: CNPJ e CPF com dígito inválido de propósito. Apague as linhas de exemplo e preencha uma linha por cliente.
+# VALOR R$ com vírgula (ex.: 3.500,00). QUER NOTA?: sim ou não. Salve como CSV (vírgula ou ponto e vírgula).
+LISTAGEM NOTAS FISCAIS,,,,,,
+CLIENTE,CPF/CNPJ,ENDEREÇO,EMAIL,DESCRIÇÃO,VALOR R$,QUER NOTA?
+Cliente Fictício Um Ltda,00.000.000/0002-00,"Rua Fictícia, 100, Curitiba/PR",financeiro@cliente-um.invalid,Suporte técnico em TI 11/2026,"3.500,00",sim
+Pessoa Fictícia Um,000.111.222-00,"Rua Modelo, 5, Curitiba/PR",pessoa.um@exemplo.invalid,Suporte remoto avulso,"300,00",não
+,,,,,TOTAL,"3.800,00"

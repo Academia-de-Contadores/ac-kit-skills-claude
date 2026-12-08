@@ -1,0 +1,31 @@
+{
+  "_origem": "listagem_notas.py (FIS-55); local da prestação fica com a sede da ficha até a contadora dizer outro",
+  "cliente": "Tech Fictícia Ltda",
+  "competencia": "2026-11",
+  "recebido_de": "listagem do mês (FIS-55)",
+  "servico_definido_por": "contadora",
+  "notas": [
+    {
+      "id": "L1",
+      "acao": "emitir",
+      "tomador": {
+        "documento": "00000000000200",
+        "nome": "Cliente Recorrente Fictício S.A."
+      },
+      "servico": "suporte-ti",
+      "valor": "3500.00",
+      "descricao": "Suporte técnico em TI 11/2026"
+    },
+    {
+      "id": "L2",
+      "acao": "emitir",
+      "tomador": {
+        "documento": "00000000000300",
+        "nome": "Varejo Fictício Ltda"
+      },
+      "servico": "suporte-ti",
+      "valor": "2800.00",
+      "descricao": "Suporte técnico em TI 11/2026"
+    }
+  ]
+}

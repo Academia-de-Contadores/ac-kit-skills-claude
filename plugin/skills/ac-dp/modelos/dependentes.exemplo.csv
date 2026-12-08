@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-03, DP-09 e DP-33: dependentes para IRRF e salário-família (sem CPF e data de nascimento não dá para cadastrar).
+titular_cpf;nome_dependente;cpf_dependente;nascimento;parentesco;irrf;salario_familia
+555.666.777-00;Filha Fictícia Nove;666.777.888-00;05/06/2020;filha;sim;conferir

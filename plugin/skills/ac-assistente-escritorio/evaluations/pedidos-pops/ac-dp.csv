@@ -1,0 +1,61 @@
+codigo,pedido,observacao
+DP-01,vai ter admissão de funcionário na Tech semana que vem,frente DP
+DP-01,o Comércio vai admitir uma vendedora nova,frente DP
+DP-02,quais documentos peço para registrar o funcionário novo?,frente DP
+DP-02,manda a lista de documentos admissionais para o cliente,frente DP
+DP-03,preciso da ficha de cadastro do funcionário novo para o cliente preencher,frente DP
+DP-04,o que o cliente precisa saber antes de admitir um empregado?,frente DP
+DP-04,posso pagar salário menor que o piso da convenção para o novo funcionário?,frente DP
+DP-05,o cliente quer fazer banco de horas com a equipe,frente DP
+DP-05,dúvida de jornada de trabalho e intervalo de almoço,frente DP
+DP-06,qual tipo de contrato de trabalho uso para um temporário de fim de ano?,frente DP
+DP-06,o cliente quer contratar sem registro como autônomo,frente DP
+DP-07,o cliente vai contratar um MEI para prestar serviço,frente DP
+DP-08,monta o contrato de estágio do estudante que vai entrar no cliente,frente DP
+DP-09,lança a admissão da funcionária nova no Domínio,frente DP
+DP-10,calcula o adiantamento salarial do dia 20,frente DP
+DP-10,vale do dia 20 dos funcionários do Comércio,frente DP
+DP-11,confere a folha de novembro da Tech,piloto
+DP-11,fecha a folha do mês do Comércio,frente DP
+DP-12,funcionário pegou empréstimo consignado e precisa descontar na folha,frente DP
+DP-13,manda os eventos periódicos do eSocial e fecha a DCTFWeb,frente DP
+DP-14,fecha o mês dos clientes que não têm funcionário,frente DP
+DP-15,fecha a folha dos clientes zerados sem movimento no DP,frente DP
+DP-16,gera a SEFIP e a GFIP da competência,frente DP
+DP-17,o cliente quer aderir ao PAT para dar vale-refeição,frente DP
+DP-18,gera o vale-transporte do mês e o recibo,frente DP
+DP-19,faz o recibo de vale-refeição e vale-alimentação dos funcionários,frente DP
+DP-20,funcionária pediu demissão grávida e quer voltar; como faço a reintegração?,frente DP
+DP-20,pedido de reintegração da gestante,frente DP
+DP-21,manda o aviso de férias da funcionária,frente DP
+DP-22,a empresa está inscrita no PAT?,frente DP
+DP-23,lança as férias da funcionária no Domínio,frente DP
+DP-24,funcionário mandou atestado médico de 20 dias,frente DP
+DP-24,lança o afastamento por atestado,frente DP
+DP-25,pede o reembolso do salário-maternidade no PER/DCOMP,frente DP
+DP-26,cadastra os parâmetros da folha do cliente novo,frente DP
+DP-27,o cliente vai começar uma obra e precisa inscrever no CNO,frente DP
+DP-28,parametriza a folha da empresa nova do Lucro Presumido,frente DP
+DP-29,parametriza a folha da empresa nova do Simples que era MEI,frente DP
+DP-30,parâmetros da folha do cliente do Presumido que veio de outra contabilidade,frente DP
+DP-31,parâmetros da folha do cliente do Simples que veio transferido de outra contabilidade,frente DP
+DP-32,explica o pró-labore para o cliente no grupo do WhatsApp,frente DP
+DP-33,cadastra o sócio como contribuinte no Domínio,frente DP
+DP-34,calcula o pró-labore pelo Fator R,frente DP
+DP-35,fecha o pró-labore fixo do sócio,frente DP
+DP-36,o que falta fazer depois da rescisão do funcionário?,frente DP
+DP-37,o cliente vai mandar um funcionário embora,frente DP
+DP-37,calcula a rescisão da vendedora demitida sem justa causa,frente DP
+DP-38,orienta o funcionário demitido sobre o saque do FGTS e o seguro-desemprego,frente DP
+DP-39,gera a guia da multa do FGTS da rescisão,frente DP
+DP-40,emite a guia rescisória no FGTS Digital,frente DP
+DP-41,emite o requerimento do seguro-desemprego do funcionário dispensado,frente DP
+DP-42,como o funcionário saca o FGTS pelo aplicativo?,frente DP
+DPE-01,quais clientes vão ser afetados pelo fim da escala 6x1?,frente DP
+DPE-01,classifica a carteira para o Raio-X 6x1,frente DP
+DPE-02,monta a proposta do Raio-X 6x1 para o cliente com 6 funcionários,frente DP
+DPE-02,qual o preço da revisão de escala do Raio-X 6x1 para 12 funcionários?,frente DP
+DPE-03,o cliente aceitou a revisão de escala; vamos entregar a consultoria,frente DP
+DPE-03,implanta a nova escala 5x2 no cliente,frente DP
+DPE-04,acompanhamento mensal do Raio-X 6x1: horas extras e banco de horas do cliente,frente DP
+DPE-04,encerra o projeto do Raio-X 6x1 e oferece o próximo serviço,frente DP

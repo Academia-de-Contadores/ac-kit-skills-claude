@@ -1,0 +1,6 @@
+# Modelo da autorização de acesso a pedir ao cliente (SOC-18): uma linha por autorização.
+# Exemplo fictício. titular: quem concede (sócio administrador ou representante legal) e o nível da conta gov.br dele.
+# servicos: os que a contadora escolheu. valida_ate: data final que a contadora definiu (o prazo máximo está no checklist).
+# Nunca escreva a senha do gov.br do cliente aqui: quem concede é o titular, na conta dele.
+cnpj;razao_social;titular;nivel_govbr_titular;representante;servicos;valida_ate
+11.222.333/0001-00;Tech Fictícia Ltda;Sócia Fictícia A;ouro;Escritório Fictício (CNPJ do cadastro do escritório);todos os serviços do Simples Nacional e da DCTFWeb;2028-11-30

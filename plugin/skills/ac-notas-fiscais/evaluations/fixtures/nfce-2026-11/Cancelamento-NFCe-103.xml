@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NFC-e FICTÍCIA para testes (POP FIS-58). Não é nota real. Homologação (tpAmb 2). CNPJ com dígito inválido de propósito. -->
+<procEventoNFe versao="1.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <evento versao="1.00"><infEvento Id="ID1101114126112233344400010065001000000103100000103001"><cOrgao>41</cOrgao><tpAmb>2</tpAmb><CNPJ>22333444000100</CNPJ><chNFe>41261122333444000100650010000001031000001030</chNFe><dhEvento>2026-11-10T10:20:00-03:00</dhEvento><tpEvento>110111</tpEvento><nSeqEvento>1</nSeqEvento><detEvento versao="1.00"><descEvento>Cancelamento</descEvento><xJust>venda desfeita pelo cliente (fictício)</xJust></detEvento></infEvento></evento>
+  <retEvento versao="1.00"><infEvento><tpAmb>2</tpAmb><cStat>135</cStat><xMotivo>Evento registrado e vinculado a NF-e</xMotivo><chNFe>41261122333444000100650010000001031000001030</chNFe><tpEvento>110111</tpEvento></infEvento></retEvento>
+</procEventoNFe>

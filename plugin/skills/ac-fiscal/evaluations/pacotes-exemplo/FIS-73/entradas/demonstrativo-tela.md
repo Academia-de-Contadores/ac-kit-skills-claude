@@ -1,0 +1,1 @@
+Leitura da contadora na tela Emissão de Darf - Lei 12.996, de 2014 (30/11/2026): parcela 145, mês 11/2026, valor do principal da parcela R$ 380,00, valor corrigido para o vencimento R$ 455,60. (exemplo fictício)

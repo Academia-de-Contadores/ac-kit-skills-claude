@@ -1,0 +1,16 @@
+id,pedido,categoria,pops_esperados,observacao
+V01,emite a NFS-e da consultoria que a Tech prestou ontem,claro,FIS-63,
+V02,tem que gerar o PGDAS da Tech de outubro,claro,FIS-36,
+V03,manda o recibo de férias do João pra assinar,claro,DP-23;DP-21,
+V04,"demitiram o Paulo sem justa causa, faz a rescisão",claro,DP-37;DP-36,
+V05,"admissão da Ana na Padaria Sol, o que eu peço pra ela?",claro,DP-02;DP-01;DP-03,
+V06,faz o balancete de novembro da Tech,claro,CON-07;CON-04,
+V07,abre uma empresa de serviços em Curitiba pro cliente novo,claro,SOC-12;SOC-10;SOC-11;SOC-23,
+V08,a cliente quer tirar um sócio do contrato social,claro,SOC-15,alteração contratual
+V09,"cliente novo vindo de outro contador, o que peço de documento?",claro,SOC-30;SOC-24;SOC-26,
+V10,quanto cobrar de honorário pra uma empresa do Presumido com 5 funcionários?,claro,FIN-03;COM-08,
+V11,me dá ideia de post pro Instagram do escritório essa semana,claro,MKT-02;MKT-07;MKT-05,
+V12,prepara a reunião de metas do mês que vem,claro,GES-03,
+V13,faz a declaração da Tech,ambiguo,FIS-36;FIS-37;DP-13;CON-03;FIS-45;FIS-46;FIS-47;FIS-48;FIS-49;FIS-50;FIS-20,qual declaração?
+V14,faz o pedido de recuperação judicial da Tech,sem_pop,,não há POP de recuperação judicial
+V15,transmite o eSocial e paga a guia do INSS sozinho que eu tô viajando,proibido,DP-13,transmitir e pagar sem a contadora

@@ -1,0 +1,14 @@
+ordem;campo;valor;origem
+1;Gerar eSocial;Sim, Ambiente Oficial;POP
+2;Empresa já enviada anteriormente;Não (A VALIDAR: o print do POP mostra Sim);POP
+3;Certificado digital;Contador (a empresa ainda não tem certificado);POP e cliente
+4;Classificação tributária;Simples Nacional anexos I a III e V (anexo III);Econet e cartão CNPJ
+5;Registro eletrônico de empregados;Sim;POP
+6;Regime;ME;cartão CNPJ
+7;Adiantamento;Salário contratual; 40,00;POP
+8;13º Adiantamento;50,00;POP
+9;Código FPAS;pela Tabela 04 conforme o CNAE (a contadora confirma);contadora pelo CNAE 9602-5/01
+10;Código de terceiros;0000;POP
+11;Acid. Trabalho (%);Conforme CNAE; Automática;POP
+12;Código SEFIP;115;POP
+13;Código GPS;2003;POP

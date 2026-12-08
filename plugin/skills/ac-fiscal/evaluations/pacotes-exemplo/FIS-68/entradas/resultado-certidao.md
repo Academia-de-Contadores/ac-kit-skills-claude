@@ -1,0 +1,1 @@
+Leitura da contadora (30/11/2026): Certidão Negativa de Débitos Relativos aos Tributos Federais e à Dívida Ativa da União, CNPJ 11.222.333/0001-00, código de controle ABCD.1234.EF56.7890, emitida em 30/11/2026, válida até 29/05/2027. (exemplo fictício)

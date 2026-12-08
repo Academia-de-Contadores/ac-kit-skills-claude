@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, CNPJ e valores inventados. Linhas que começam com # são ignoradas.
+# DP-34: folha de salários e receita bruta dos 12 meses anteriores (do Fiscal) e faturamento do mês.
+competencia;folha_12_meses;receita_12_meses;faturamento_mes
+11/2026;58000,00;200000,00;18000,00

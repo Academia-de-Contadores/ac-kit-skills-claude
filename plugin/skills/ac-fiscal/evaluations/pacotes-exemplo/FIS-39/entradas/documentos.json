@@ -1,0 +1,41 @@
+{
+  "cartao_cnpj": {
+    "cnpj": "11.222.333/0001-00",
+    "razao_social": "Tech Fictícia Ltda",
+    "nome_fantasia": "Tech Fictícia",
+    "data_abertura": "2024-02-01",
+    "natureza_juridica": "206-2 - Sociedade Empresária Limitada",
+    "cnae_principal": "6201-5/01",
+    "cnaes_secundarios": [
+      "6204-0/00"
+    ],
+    "endereco": "Rua Fictícia, 100, Centro",
+    "municipio": "Curitiba",
+    "uf": "PR"
+  },
+  "contrato": {
+    "cnpj": "11.222.333/0001-00",
+    "razao_social": "Tech Fictícia Ltda",
+    "objeto_social": "desenvolvimento de programas de computador sob encomenda e consultoria em tecnologia da informação",
+    "capital_social": "50000.00",
+    "socios": [
+      {
+        "nome": "Sócia Fictícia A",
+        "cpf": "111.222.333-00",
+        "quotas": 30000,
+        "valor_quotas": "30000.00",
+        "administrador": true,
+        "estado_civil": "casada"
+      },
+      {
+        "nome": "Sócio Fictício B",
+        "cpf": "222.333.444-00",
+        "quotas": 20000,
+        "valor_quotas": "20000.00",
+        "administrador": false,
+        "estado_civil": ""
+      }
+    ]
+  },
+  "_aviso": "dados fictícios lidos de documentos fictícios; CNPJ e CPF com dígito inválido de propósito"
+}

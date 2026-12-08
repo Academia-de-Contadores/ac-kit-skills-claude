@@ -1,0 +1,27 @@
+{
+  "referencia": "nota",
+  "tolerancia": "0.01",
+  "linhas": [
+    {
+      "item": "CNO 00.000.00000/00 nota 0102",
+      "valores": {
+        "nota": "1100.00",
+        "dominio": "1100.00"
+      },
+      "diferenca_contra_nota": {
+        "dominio": "0.00"
+      },
+      "situacao": "OK"
+    }
+  ],
+  "totais": {
+    "nota": "1100.00",
+    "dominio": "1100.00"
+  },
+  "resumo": {
+    "OK": 1,
+    "DIVERGE": 0,
+    "FALTA": 0
+  },
+  "situacao": "BATE"
+}

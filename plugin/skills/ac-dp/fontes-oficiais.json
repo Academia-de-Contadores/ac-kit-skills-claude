@@ -1,0 +1,1420 @@
+{
+  "gerado_em": "2026-12-01T00:16:23+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "comum:FED-13": {
+      "titulo": "Lei Complementar 123/2006 (Estatuto ME/EPP/MEI) compilada",
+      "orgao": "Presidência da República / Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "Alterada pela LC 214/2025 (CGSIM→Fazenda, enquadramento); LC 227/2026 e LC 238/2026 aparecem como 'Vide'",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial (PARCIAL (aberto, truncado no art. 17))",
+      "prioridade": "P1",
+      "pops": [
+        "DP-07",
+        "DP-26",
+        "DP-29",
+        "DP-31",
+        "DP-32",
+        "DP-34"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "comum:RFB-28": {
+      "titulo": "IN RFB nº 2.320/2026 — acesso a serviços digitais da RFB (autorização de acesso/procuração digital)",
+      "orgao": "Receita Federal (RFB)",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150461/visao/original",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "06/04/2026, DOU 09/04/2026; revoga IN 2.066/2022 e 2.149/2023",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-13",
+        "DP-14",
+        "DP-25",
+        "DP-27",
+        "DP-34",
+        "DP-35"
+      ]
+    },
+    "comum:dp-012": {
+      "titulo": "Lei 9.250/1995 (IRPF) com alterações da Lei 15.270/2025",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; ~99 notas 'Lei 15.270/2025'; cabeçalho cita MP 1.303/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [],
+      "dados": [
+        "dados/irrf-2026.json"
+      ]
+    },
+    "comum:dp-013": {
+      "titulo": "Lei 15.270/2025 (redução do IR mensal/anual e tributação de altas rendas)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "vale a partir de janeiro/2026: redução de IR até R$ 5.000 (zera imposto), decrescente até R$ 7.350,00; retenção 10% sobre dividendos > R$ 50.000/mês",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-11",
+        "DP-32",
+        "DP-34",
+        "DP-35"
+      ],
+      "dados": [
+        "dados/irrf-2026.json",
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "contabil:ctb-149": {
+      "titulo": "Econet Editora",
+      "orgao": "Econet Editora",
+      "url": "https://www.econeteditora.com.br/manual_assinante.php",
+      "tipo": "portal_servico",
+      "licenca": "pago",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "não aberto",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P3",
+      "pops": [
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-001": {
+      "titulo": "CLT - Decreto-Lei 5.452/1943 (texto compilado)",
+      "orgao": "Presidência da República / Casa Civil",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; cabeçalho 'Vide Lei 15.371/2026' (licença-paternidade) e 'Vide MP 1.109/2022'",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-01",
+        "DP-02",
+        "DP-04",
+        "DP-05",
+        "DP-06",
+        "DP-07",
+        "DP-21",
+        "DP-23",
+        "DP-36",
+        "DP-37",
+        "DPE-01",
+        "DPE-03",
+        "DPE-04"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-002": {
+      "titulo": "Lei 14.442/2022 (auxílio-alimentação, teletrabalho, PAT)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/L14442.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "texto original (conversão da MP 1.108/2022)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-05",
+        "DP-17",
+        "DP-19"
+      ]
+    },
+    "dp:dp-003": {
+      "titulo": "Lei 4.090/1962 (13º salário)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-004": {
+      "titulo": "Lei 4.749/1965 (pagamento do 13º salário)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4749.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-005": {
+      "titulo": "Lei 7.418/1985 (vale-transporte)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7418.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-18"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-006": {
+      "titulo": "Lei 6.321/1976 (PAT) com redação da Lei 14.442/2022",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6321.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido; sabe-se alterada pela Lei 14.442/2022",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-17",
+        "DP-19",
+        "DP-22"
+      ]
+    },
+    "dp:dp-007": {
+      "titulo": "Lei 8.036/1990 (FGTS) - texto compilado",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; últimas notas: MP 1.336/2026 e Lei 15.486/2026 (art. 9º-C, aplicações do FGTS)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-11",
+        "DP-37",
+        "DP-39",
+        "DP-40",
+        "DP-42"
+      ],
+      "dados": [
+        "dados/fgts.json",
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-008": {
+      "titulo": "Lei 8.212/1991 (custeio da Previdência) - compilada",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; última nota vista: Lei 15.363/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-28",
+        "DP-30",
+        "DP-32",
+        "DP-34",
+        "DP-35"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-009": {
+      "titulo": "Lei 8.213/1991 (benefícios) - compilada",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; muitas notas 'Incluído pela Lei 15.327/2026'",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-20",
+        "DP-24"
+      ]
+    },
+    "dp:dp-010": {
+      "titulo": "Decreto 3.048/1999 (Regulamento da Previdência Social - RPS)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "a leitura retornou texto até o art. 357 (alterações vistas: Decreto 10.410/2020); Anexo V (RAT por CNAE) NÃO apareceu na leitura",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-011": {
+      "titulo": "Lei 12.506/2011 (aviso prévio proporcional)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-37"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-014": {
+      "titulo": "Emenda Constitucional 141/2026 (fim da escala 6x1; 42h depois 40h; 2 repousos semanais)",
+      "orgao": "Congresso Nacional (Mesas da Câmara e do Senado)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "promulgada 16/10/2026 (DOU edição extra); art. 7º XIII/XV; transição: 42h após 2 meses e 40h após mais 1 ano",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-01",
+        "DP-02",
+        "DP-04",
+        "DP-05",
+        "DP-09",
+        "DP-11",
+        "DPE-01",
+        "DPE-02",
+        "DPE-03",
+        "DPE-04"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-015": {
+      "titulo": "Lei 15.371/2026 (licença-paternidade e salário-paternidade)",
+      "orgao": "Presidência da República / Congresso",
+      "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=LEI&numero=15371&ano=2026",
+      "tipo": "api",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV); API do Senado: licença não vista",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "sancionada 31/03/2026; 10 dias a partir de 1/1/2027, 15 dias em 2028, 20 dias em 2029 (segundo Agência Senado)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-24"
+      ]
+    },
+    "dp:dp-016": {
+      "titulo": "eSocial - Leiautes S-1.3 (HTML navegável, cons. até NT 08/2026)",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/index.html",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3, cons. até NT 08/2026 (nov/2026); prod. 01/12/2026 e 14/12/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-01",
+        "DP-03",
+        "DP-09",
+        "DP-13",
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-018": {
+      "titulo": "eSocial - Tabela 01 Categorias de Trabalhadores",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/tabelas.html#01",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3 NT 08/2026 (NT 07 alterou cód. 313)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-01",
+        "DP-09",
+        "DP-26",
+        "DP-33"
+      ]
+    },
+    "dp:dp-020": {
+      "titulo": "eSocial - Tabela 04 Códigos e Alíquotas de FPAS/Terceiros",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/tabelas.html#04",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3 NT 08/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-021": {
+      "titulo": "eSocial - Tabela 18 Motivos de Afastamento",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/tabelas.html#18",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3 NT 08/2026; NT 07 rev. incluiu códigos 46-53 (licença-paternidade/maternidade) e mudou 18, 20, 47, 48, 51 em 14/12/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-23",
+        "DP-24"
+      ]
+    },
+    "dp:dp-022": {
+      "titulo": "eSocial - Tabela 19 Motivos de Desligamento",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/tabelas.html#19",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3 NT 08/2026 (código 16 com redação alterada, prod. 01/12/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-36",
+        "DP-37",
+        "DP-38",
+        "DP-39",
+        "DP-40",
+        "DP-41"
+      ]
+    },
+    "dp:dp-024": {
+      "titulo": "eSocial - Manual de Orientação do eSocial (MOS) S-1.3 consolidado até NO 12/2026",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-12-2026.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3, consolidação publicada em 21/10/2026; 430 páginas; vale para leiautes até NT 07",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-09",
+        "DP-12",
+        "DP-13",
+        "DP-14",
+        "DP-15",
+        "DP-24",
+        "DP-37"
+      ]
+    },
+    "dp:dp-027": {
+      "titulo": "FGTS Digital - Manual de Orientação v1.70 (12/06/2026)",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/manual-de-orientacao-do-fgts-digital-versao-1-70-12-06-2026.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "v1.70 de 12/06/2026; 316 páginas; Portaria MTE 240/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-12",
+        "DP-16",
+        "DP-40"
+      ]
+    },
+    "dp:dp-028": {
+      "titulo": "FGTS Digital - Perguntas Frequentes",
+      "orgao": "MTE / CAIXA",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/perguntas-frequentes",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "vigente; recolhimento via FGTS Digital desde competência 03/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-16",
+        "DP-37",
+        "DP-38",
+        "DP-39",
+        "DP-40",
+        "DP-42"
+      ]
+    },
+    "dp:dp-029": {
+      "titulo": "Receita Federal - DCTFWeb (página oficial: manuais, MIT, XSD)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/DCTFWeb",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "IN RFB 2.237/2024 e IN 2.005/2021; manual de jan/2025; P&R de 23/09/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-13",
+        "DP-25"
+      ]
+    },
+    "dp:dp-031": {
+      "titulo": "DCTFWeb - Guia Rápido",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/DCTFWeb/arquivos/guia-rapido-da-dctfweb.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "8 páginas",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-13",
+        "DP-14",
+        "DP-34",
+        "DP-35"
+      ]
+    },
+    "dp:dp-033": {
+      "titulo": "INSS 2026 - faixas de contribuição do segurado, teto e salário-família (Portaria MPS/MF 13/2026)",
+      "orgao": "eSocial / MPS (notícia oficial)",
+      "url": "https://www.gov.br/esocial/pt-br/noticias/liberado-o-envio-de-eventos-de-folha-para-o-esocial-apos-publicacao-de-portaria-que-reajusta-valores-previdenciarios-em-2026-1",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "anual",
+      "vigencia_versao": "2026: 7,5% até 1.621,00; 9% até 2.902,84; 12% até 4.354,27; 14% até 8.475,55; salário-família 67,54 (remuneração até 1.980,38)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-11",
+        "DP-32",
+        "DP-34",
+        "DP-35"
+      ],
+      "dados": [
+        "dados/inss-2026.json",
+        "dados/valores-2026.json"
+      ]
+    },
+    "dp:dp-034": {
+      "titulo": "Receita Federal - Tributação de 2026 (tabela mensal do IRRF e tabela de redução da Lei 15.270)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "anual",
+      "vigencia_versao": "mensal 2026: isenta até 2.428,80; 7,5% até 2.826,65; 15% até 3.751,05; 22,5% até 4.664,68; 27,5% acima; dedução dependente 189,59; simplificado 607,20; redução até 312,89 para renda até 5.000 e linear até 7.350",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-11",
+        "DP-32",
+        "DP-34",
+        "DP-35"
+      ],
+      "dados": [
+        "dados/irrf-2026.json"
+      ]
+    },
+    "dp:dp-035": {
+      "titulo": "Decreto 12.797/2025 - salário mínimo 2026",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm",
+      "tipo": "decreto",
+      "licenca": "Ato oficial: não protegido (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "anual",
+      "vigencia_versao": "R$ 1.621,00 mensal; R$ 54,04 diário; R$ 7,37 por hora (a partir de 01/01/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-01",
+        "DP-04",
+        "DP-32",
+        "DP-34",
+        "DP-35"
+      ],
+      "dados": [
+        "dados/valores-2026.json"
+      ]
+    },
+    "dp:dp-036": {
+      "titulo": "Sistema Mediador - Consulta de Instrumentos Coletivos Registrados (v3.3.1)",
+      "orgao": "MTE / Secretaria de Relações do Trabalho",
+      "url": "https://mediador.trabalho.gov.br/sistemas/mediador/ConsultarInstColetivo",
+      "tipo": "portal_servico",
+      "licenca": "Registro público do MTE; consulta gratuita por qualquer pessoa (página gov.br). Reprodução/redistribuição do texto: verificar com jurídico",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Sistema v3.3.1 visto em 30/11/2026; filtro Vigência: Todos/Vigentes/Não vigentes",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-01",
+        "DP-04",
+        "DP-05",
+        "DP-10",
+        "DP-11",
+        "DPE-01",
+        "DPE-02",
+        "DPE-03",
+        "DPE-04"
+      ]
+    },
+    "dp:dp-038": {
+      "titulo": "CBO - Estrutura CBO (CSV)",
+      "orgao": "Ministério do Trabalho e Emprego",
+      "url": "http://www.mtecbo.gov.br/cbosite/pages/downloads.jsf",
+      "tipo": "tabela_dados",
+      "licenca": "ato oficial do MTE (domínio público)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "CBO 2002 vigente (estrutura, títulos, descrições; tábua de conversão)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-01",
+        "DP-02",
+        "DP-03",
+        "DP-04"
+      ]
+    },
+    "dp:dp-039": {
+      "titulo": "Decreto 10.854/2021 (regulamento trabalhista infralegal / consolidação de portarias)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/D10854.htm",
+      "tipo": "decreto",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "texto com notas até 'Decreto 12.712/2025'",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-18"
+      ]
+    },
+    "dp:dp-040": {
+      "titulo": "Portaria MTP 671/2021 compilada (ponto/REP-P, jornada, férias etc.)",
+      "orgao": "Ministério do Trabalho e Emprego",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/WORDPortarian671de8denovembrode2021compilada21.07.2026.pdf",
+      "tipo": "portaria",
+      "licenca": "Ato oficial (art. 8º IV); site gov.br/MTE: CC BY-ND 3.0 no rodapé",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada em 21/07/2026; última alteração: Portaria MTE 1.316/2026 (21/07/2026); 210 páginas",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-05",
+        "DPE-03"
+      ]
+    },
+    "dp:dp-043": {
+      "titulo": "TST - Livro de jurisprudência (Súmulas, OJs da SDI-1, SDI-2, SDC e Precedentes Normativos) - PDF e RTF",
+      "orgao": "Tribunal Superior do Trabalho (CJUR)",
+      "url": "https://www.tst.jus.br/en/livro-de-sumulas-ojs-e-pns",
+      "tipo": "jurisprudencia",
+      "licenca": "Decisões judiciais/compilação oficial; termos do site não lidos",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "'Última atualização: Res. 225/2025 – DEJT 30/6, 1º e 2/7/2025' (pode estar defasado em 30/11/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-20",
+        "DP-23",
+        "DP-37"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-044": {
+      "titulo": "eSocial - Nota Técnica S-1.3 nº 08/2026 (24/11/2026)",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf",
+      "tipo": "nota_tecnica",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "NT 08/2026: prod. 01/12/2026 (tpJornada 13-19, EC 141/2026) e 14/12/2026 (S-5001)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-05",
+        "DPE-03"
+      ]
+    },
+    "dp:dp-047": {
+      "titulo": "FGTS Digital - Nota Orientativa 13/2026 (FGTS do 13º e da competência de desligamento)",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/nota-orientativa-13-2026-recolhimento-fgts-no-13o-salario.pdf",
+      "tipo": "nota_tecnica",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "NO 13/2026 (19/11/2026); vencimento da folha anual em 20/01",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "DP-37",
+        "DP-40"
+      ]
+    },
+    "dp:dp-048": {
+      "titulo": "Perguntas Frequentes - Seguro-Desemprego (gov.br)",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/pt-br/temas/perguntas-frequentes-seguro-desemprego",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "vigente",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-38",
+        "DP-41"
+      ]
+    },
+    "dp:dp-049": {
+      "titulo": "PAT - Programa de Alimentação do Trabalhador (página do MTE, Novo PAT)",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/programa-de-alimentacao-do-trabalhador-pat",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "Lei 6.321/1976, Decreto 10.854/2021, Portaria MTP 672/2021; Decreto 12.712/2025 em vigor desde 10/02/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-17",
+        "DP-19",
+        "DP-22"
+      ]
+    },
+    "dp:dp-050": {
+      "titulo": "Portaria Interministerial MPS/MF nº 13, de 09/01/2026 (DOU)",
+      "orgao": "MPS / MF",
+      "url": "https://www.in.gov.br/en/web/dou/-/portaria-interministerial-mps/mf-n-13-de-9-de-janeiro-de-2026-680382603",
+      "tipo": "portaria",
+      "licenca": "Ato oficial: não protegido (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "anual",
+      "vigencia_versao": "2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "inacessível",
+      "prioridade": "P1",
+      "pops": [
+        "DP-11"
+      ],
+      "dados": [
+        "dados/inss-2026.json"
+      ]
+    },
+    "dp:dp-055": {
+      "titulo": "CCT SINDICOM x FECOMERCIO 2026/2027 - comerciários de Curitiba e região (PR001332/2026)",
+      "orgao": "Pontotel (índice de dados do Mediador/MTE)",
+      "url": "https://www.pontotel.com.br/lp/analise-cct/convencao/PR001332-2026/",
+      "tipo": "convencao_coletiva",
+      "licenca": "Site comercial de terceiro; dados do Mediador; verificar com jurídico antes de reproduzir",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "01/03/2026 a 28/02/2027, data-base 1º de março; Curitiba, São José dos Pinhais, Araucária, Colombo, Campo Largo e mais 9 municípios",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-19"
+      ]
+    },
+    "dp:dp-062": {
+      "titulo": "Domínio Folha: Como calcular Férias? (S-2230)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=96",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-21",
+        "DP-23"
+      ]
+    },
+    "dp:dp-063": {
+      "titulo": "Domínio Folha: Como gerar arquivo GFIP?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=2",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-16"
+      ]
+    },
+    "dp:dp-064": {
+      "titulo": "Domínio Folha: 1º Cadastro de Empresa e Parametrização (Área Iniciantes)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7631",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-10",
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-065": {
+      "titulo": "Domínio Folha: Como cadastrar Empregado? S-2200",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=5",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-03",
+        "DP-09"
+      ]
+    },
+    "dp:dp-066": {
+      "titulo": "Domínio Folha: Como cadastrar Contribuinte? S-2300",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=4",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-26",
+        "DP-32",
+        "DP-33",
+        "DP-34",
+        "DP-35"
+      ]
+    },
+    "dp:dp-067": {
+      "titulo": "mayconwisley/CalculosTrabalhistasTributarios",
+      "orgao": "mayconwisley",
+      "url": "https://github.com/mayconwisley/CalculosTrabalhistasTributarios",
+      "tipo": "repositorio_codigo",
+      "licenca": "MIT (QuestPDF usado no app tem licença própria: gratuito abaixo de US$ 1 mi de faturamento)",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Tabelas 2026; IRRF com Lei 15.270/2025; paternidade LC 229/2026; INSS/IRRF validados de 2019 a 2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-069": {
+      "titulo": "CaniveteMEI/tabelas-mei-clt",
+      "orgao": "CaniveteMEI",
+      "url": "https://github.com/CaniveteMEI/tabelas-mei-clt",
+      "tipo": "repositorio_codigo",
+      "licenca": "MIT",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Ano 2026: INSS, IRRF (Lei 15.191/2025 + redutor Lei 15.270/2025), 13º, FGTS, aviso prévio, hora extra com DSR, VT, doméstico",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-071": {
+      "titulo": "Banco Central SGS série 1619 (salário mínimo)",
+      "orgao": "Banco Central do Brasil",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1619/dados?formato=json",
+      "tipo": "api",
+      "licenca": "dados abertos do BCB (termos de uso não verificados)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "Série mensal do salário mínimo; valor vigente R$ 1.621,00",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [],
+      "dados": [
+        "dados/valores-2026.json"
+      ]
+    },
+    "dp:dp-075": {
+      "titulo": "Empregador Web - login do seguro-desemprego (empregador)",
+      "orgao": "MTE",
+      "url": "https://sd.maisemprego.trabalho.gov.br/sdweb/empregadorweb/login.jsf",
+      "tipo": "portal_servico",
+      "licenca": "Sistema do MTE; sem licença de reutilização declarada",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "build 20261027 v9.1.0",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-41"
+      ]
+    },
+    "dp:dp-081": {
+      "titulo": "Lei 605/1949 (repouso semanal remunerado e feriados)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l0605.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-04",
+        "DPE-01",
+        "DPE-03"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-083": {
+      "titulo": "Lei 7.998/1990 (seguro-desemprego e FAT)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7998.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-38",
+        "DP-41"
+      ]
+    },
+    "dp:dp-085": {
+      "titulo": "Lei 11.788/2008 (estágio)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-06",
+        "DP-08"
+      ]
+    },
+    "dp:dp-088": {
+      "titulo": "Instrução Normativa MTP 2/2021 (procedimentos da Auditoria-Fiscal: registro de empregados, salário, doméstico, temporário)",
+      "orgao": "Ministério do Trabalho e Previdência",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/in-2-de-8-denovembro-de-2021.pdf",
+      "tipo": "instrucao_normativa",
+      "licenca": "Ato oficial (art. 8º IV); gov.br/MTE: CC BY-ND 3.0",
+      "atualizacao": "estável",
+      "vigencia_versao": "texto 'alterado pela IN MTP 2 e 3 de dezembro/2022'; 122 páginas; só a 1ª página lida",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-01",
+        "DP-02"
+      ]
+    },
+    "dp:dp-089": {
+      "titulo": "Normas Regulamentadoras (NR-1 a NR-38) - página oficial de textos vigentes",
+      "orgao": "Ministério do Trabalho e Emprego",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/ctpp-nrs/normas-regulamentadoras-nrs",
+      "tipo": "portal_servico",
+      "licenca": "gov.br/MTE: CC BY-ND 3.0; atos: art. 8º IV",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "lista NR-1 a NR-38; NR-2 e NR-27 revogadas; página atualizada em 14/02/2023 (cabeçalho), conteúdo lista textos vigentes",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-01"
+      ]
+    },
+    "dp:dp-101": {
+      "titulo": "eSocial - Manual do Usuário WEB GERAL/SST",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/empresas/manual-web-geral",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "estável",
+      "vigencia_versao": "versão de 21/11/2023 (cita leiautes S-1.1)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-14",
+        "DP-15"
+      ]
+    },
+    "dp:dp-129": {
+      "titulo": "Domínio Folha: Como configurar empresa Simples Nacional Anexos I a III e V?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=3559",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-26",
+        "DP-29",
+        "DP-31"
+      ]
+    },
+    "dp:dp-130": {
+      "titulo": "Domínio Folha: Como cadastrar sócio contribuinte com Pró-labore?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=8382",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-26"
+      ]
+    },
+    "dp:dp-131": {
+      "titulo": "Domínio Folha: Como copiar parâmetros e cadastros por perfil de empresa?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=541",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-132": {
+      "titulo": "Domínio Folha: Parametrização da Folha (PDF da Central)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/ctsfiles/parametrizaofolha.pdf?id=9416516&ds=centralSolucao",
+      "tipo": "artigo",
+      "licenca": "Proprietário (Thomson Reuters); sem licença de reuso declarada nas páginas abertas",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "artigo sem data visível",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
+      ]
+    },
+    "dp:dp-148": {
+      "titulo": "brazilian-utils/brutils-python",
+      "orgao": "Brazilian Utils",
+      "url": "https://pypi.org/project/brutils/",
+      "tipo": "repositorio_codigo",
+      "licenca": "MIT",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "CPF e outros documentos; PIS/NIS não confirmado",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-02",
+        "DP-03"
+      ]
+    },
+    "dp:dp-150": {
+      "titulo": "CNO - Cadastro Nacional de Obras (página da Receita)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/construcao-civil/cno",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "inscrição em até 30 dias do início da obra",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-27"
+      ]
+    },
+    "dp:dp-151": {
+      "titulo": "PER/DCOMP - Restituição de contribuições previdenciárias federais",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/restituicao/contribuicoes-previdenciarias-federais",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "vigente",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-25"
+      ]
+    },
+    "dp:dp-152": {
+      "titulo": "Lei 13.467/2017 (Reforma Trabalhista)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "texto original com 'Vide MP 808/2017' (MP caducou)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P3",
+      "pops": [
+        "DP-06"
+      ]
+    },
+    "dp:dp-153": {
+      "titulo": "Lei 13.429/2017 (trabalho temporário e terceirização)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13429.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P3",
+      "pops": [
+        "DP-06"
+      ]
+    },
+    "dp:dp-166": {
+      "titulo": "FGTS Digital - Leiaute do arquivo de importação de remunerações rescisórias v1.2",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/arquivo-de-leiaute-versao-1-2.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "v1.2 de 03/10/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P3",
+      "pops": [
+        "DP-40"
+      ]
+    },
+    "dp:dp-168": {
+      "titulo": "GRRF / Conectividade Social - Manual GRRF v1.0 (LEGADO)",
+      "orgao": "CAIXA / eSocial",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/manual_grfgts_v1_0.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "legado; competências até 02/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P3",
+      "pops": [
+        "DP-39"
+      ]
+    },
+    "societario:FED-09": {
+      "titulo": "Lei 13.874/2019 (Liberdade Econômica)",
+      "orgao": "Presidência da República / Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13874.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Compilado; Lei 14.195/2021 incluiu art. 4-A (dupla visita)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-05"
+      ]
+    },
+    "softwares:DOM-03": {
+      "titulo": "Central de Soluções - índice do módulo Folha (moduloSolucao=13)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/central-solucoes-resultados.html?moduloSolucao=13&novaPesquisa=1&pagina=1",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Domínio 10.6A-11 (nov/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-10",
+        "DP-11",
+        "DP-12",
+        "DP-18"
+      ]
+    },
+    "softwares:DOM-102": {
+      "titulo": "Central de Soluções 37 - Como calcular folha Sempre 30 dias ou Conforme dias do mês?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=37",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-11"
+      ]
+    },
+    "softwares:DOM-115": {
+      "titulo": "Central de Soluções 5015 - Como transmitir DCTFWeb?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=5015",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-13"
+      ]
+    },
+    "softwares:DOM-118": {
+      "titulo": "Central de Soluções 5483 - Como identificar diferenças da Folha na DCTFWeb?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=5483",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-13"
+      ]
+    },
+    "softwares:DOM-119": {
+      "titulo": "Central de Soluções 5690 - Como enviar Eventos Periódicos ao eSocial (Fase 3)?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=5690",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-13",
+        "DP-35"
+      ]
+    },
+    "softwares:DOM-127": {
+      "titulo": "Central de Soluções 8406 - Como gerar DCTFWeb sem movimento?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=8406",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "DP-14"
+      ]
+    },
+    "softwares:DOM-18": {
+      "titulo": "Central de Soluções 11900 - Como lançar Rubricas via API? (sistemas de ponto)",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=11900",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-09",
+        "DP-23",
+        "DP-26",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31",
+        "DP-33"
+      ]
+    },
+    "softwares:DOM-57": {
+      "titulo": "Central de Soluções 5470 - Como enviar eSocial Sem Movimento?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=5470",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "DP-14",
+        "DP-15"
+      ]
+    },
+    "softwares:DOM-90": {
+      "titulo": "Central de Soluções 10758 - FGTS Digital | Como emitir guia mensal no FGTS Digital?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10758",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "DP-16"
+      ]
+    },
+    "softwares:DOM-91": {
+      "titulo": "Central de Soluções 10764 - FGTS Digital | Como emitir guia de rescisão com saldo incompleto no FGTS Digital?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10764",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "DP-40"
+      ]
+    },
+    "softwares:DOM-92": {
+      "titulo": "Central de Soluções 10765 - Como emitir guia de rescisão com saldo completo no FGTS Digital?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10765",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "DP-40"
+      ]
+    }
+  }
+}

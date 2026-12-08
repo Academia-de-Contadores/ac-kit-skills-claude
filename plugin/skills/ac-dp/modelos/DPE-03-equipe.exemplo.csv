@@ -1,0 +1,5 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DPE-03: diagnóstico da equipe. tipo: CLT, aprendiz, estagiario, parcial, horista, intermitente; marque sim nos casos especiais.
+nome;funcao;tipo;escala_atual;menor_18;gestante;noturno;cargo_confianca
+Funcionária Fictícia Três;Vendedora;CLT;seg-sex=09:00-12:00,13:00-17:00 sab=09:00-13:00;não;não;não;não
+Funcionária Fictícia Oito;Aprendiz;aprendiz;seg-sex=13:00-17:00;sim;não;não;não

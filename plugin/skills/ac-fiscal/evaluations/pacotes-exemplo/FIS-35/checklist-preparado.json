@@ -1,0 +1,138 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-12-01T00:09:51+00:00",
+  "modo": "preparar",
+  "pop": "FIS-35",
+  "checklist": {
+    "arquivo": "FIS-35.md",
+    "sha256": "4fab0d1eb127ed2b239c779a0711754c23963d1b51c9f6d09e4014a5528b3bd2"
+  },
+  "cliente": {
+    "id": "comercio-ficticio",
+    "razao_social": "Comércio Fictício de Utilidades Ltda",
+    "cnpj": "22.333.444/0001-00",
+    "regime": "presumido"
+  },
+  "competencia": "2026-11",
+  "dados": {},
+  "esperado": {
+    "cnpj": "22333444000100",
+    "periodo": "2026-11",
+    "valor": null,
+    "vencimento": null
+  },
+  "integra": null,
+  "passos": [
+    {
+      "ordem": 1,
+      "texto": "**Contadora:** entra no e-CAC com o certificado dela e troca o perfil para **Procurador de pessoa jurídica - CNPJ** 22.333.444/0001-00.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "cliente.cnpj"
+      ]
+    },
+    {
+      "ordem": 2,
+      "texto": "**Contadora:** abre **Declarações e Demonstrativos** → **SPED** → **Acessar EFD-Reinf**.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 3,
+      "texto": "**Contadora (ato externo, gate), só se o tomador ainda não tem cadastro na Reinf:** **Informações Cadastrais** → **Cadastro do Contribuinte** → **Incluir**, com os dados do quadro (classificação tributária, situação, escrituração contábil, CPRB, acordo internacional) e o administrador do modelo `modelos/FIS-35-cadastro-reinf.exemplo.csv`; com o ok, **Concluir e enviar** → **Assinar**.",
+      "detalhes": [],
+      "ato_externo": true,
+      "origem_dados": []
+    },
+    {
+      "ordem": 4,
+      "texto": "**Contadora:** abre **Eventos Periódicos** → **Retenção Contribuição Previdenciária - Serviços Tomados**, competência 11/2026.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "competencia"
+      ]
+    },
+    {
+      "ordem": 5,
+      "texto": "**Contadora:** para cada prestador do quadro, **Tipo de Inscrição** 1 - CNPJ, CNPJ do prestador, **Indicativo de obra** e **Prestador é contribuinte da CPRB** como no quadro.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 6,
+      "texto": "**Contadora:** **Incluir Nota Fiscal** com série, número, data de emissão e valor bruto de cada nota do quadro.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 7,
+      "texto": "**Contadora:** **Incluir Tipo de Serviço** com o tipo de serviço (ela escolhe na tabela da Reinf; LACUNA DE FONTE OFICIAL na base), a base de cálculo e o valor da retenção do quadro → **Salvar**.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 8,
+      "texto": "**IA:** mostra o resumo (tomador, prestador, notas, base, retenção total) e confere com o que a contadora lê na tela.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 9,
+      "texto": "**Contadora (ato externo, gate):** com o ok, clica **Assinar e enviar** no evento do mês.",
+      "detalhes": [],
+      "ato_externo": true,
+      "origem_dados": []
+    },
+    {
+      "ordem": 10,
+      "texto": "**Contadora (ato externo, gate):** abre **Fechamento/Reabertura dos Eventos Periódicos**, ano 2026 → **Pesquisar** → **Fechar**; responsável pelas informações; \"contratou serviços sujeitos à retenção\" = Sim e as demais conforme o mês; com o ok, **Concluir e Enviar**.",
+      "detalhes": [],
+      "ato_externo": true,
+      "origem_dados": [
+        "competencia"
+      ]
+    },
+    {
+      "ordem": 11,
+      "texto": "**Contadora:** abre o menu **DCTF** (item da assinatura e transmissão da DCTFWeb), resolve a verificação **Sou humano** e abre a declaração **Em andamento** da competência 11/2026.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "competencia"
+      ]
+    },
+    {
+      "ordem": 12,
+      "texto": "**IA:** confere com ela que o débito vinculado é só o INSS retido do quadro. Débito diferente: parar.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": []
+    },
+    {
+      "ordem": 13,
+      "texto": "**Contadora (ato externo, gate):** com novo ok, transmite, seleciona só a guia no valor da retenção e clica **Emitir DARF**.",
+      "detalhes": [],
+      "ato_externo": true,
+      "origem_dados": []
+    },
+    {
+      "ordem": 14,
+      "texto": "**IA, depois do ato:** confere o valor do DARF com o quadro e guarda o recibo da Reinf, o recibo da DCTFWeb e o DARF que a contadora salvou em `Clientes/<cliente>/2026-11/FIS-35/`.",
+      "detalhes": [],
+      "ato_externo": false,
+      "origem_dados": [
+        "competencia"
+      ]
+    }
+  ],
+  "pendencias": [],
+  "aprovacao": null,
+  "registros": []
+}

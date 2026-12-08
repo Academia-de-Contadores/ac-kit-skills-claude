@@ -1,0 +1,474 @@
+{
+  "pop": "SOC-10",
+  "cliente": "Tech Fictícia Ltda",
+  "competencia": "2026-11",
+  "gerado_em": "2026-11-30",
+  "ficticio": true,
+  "pop_conferido_por": "pendente",
+  "estado_sugerido": "COM RESSALVA",
+  "bloqueios": [],
+  "ressalvas": [
+    "baixo risco com condição a confirmar: estadual: art. 14, I a III, do Decreto 3.434/2023 (ambiental, área protegida e uso de água), cumulativos para todos os CNAEs do anexo (§ 1º); declarados na consulta prévia",
+    "taxa da JUCEPAR calculada pela soma dos eventos (R$ 134,55); a tabela não diz se a cobrança é por ato ou por evento quando o arquivamento tem vários eventos (regra na Res. CAD 01/2026, societario:PR-02, não reconferida). Tratamento: conferir o valor da guia gerada no Empresa Fácil antes de pagar."
+  ],
+  "avisos": [
+    "CPF de Ana Fictícia Teste com dígito verificador inválido (ficha fictícia, de propósito)",
+    "CPF de Bruno Fictício Exemplo com dígito verificador inválido (ficha fictícia, de propósito)"
+  ],
+  "motivos_ressalva_pop": [
+    "POP SOC-10 ainda não conferido pela Day",
+    "fonte sem verificado_em (catálogo parcial ou inacessível): comum:FED-01, comum:FED-13, societario:FED-14, societario:PR-02, societario:PR-16, societario:PR-21"
+  ],
+  "checklist": [
+    {
+      "grupo": "Sócio: Ana Fictícia Teste",
+      "item": "documento de identidade (CNH ou RG), frente e verso",
+      "situacao": "recebido",
+      "arquivo": "cnh-ana.pdf",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Ana Fictícia Teste",
+      "item": "CPF (pode estar na CNH ou no RG)",
+      "situacao": "recebido",
+      "arquivo": "cnh-ana.pdf",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Ana Fictícia Teste",
+      "item": "endereço residencial completo, com complemento",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Ana Fictícia Teste",
+      "item": "cidade de nascimento",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Ana Fictícia Teste",
+      "item": "profissão",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Ana Fictícia Teste",
+      "item": "estado civil",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Bruno Fictício Exemplo",
+      "item": "documento de identidade (CNH ou RG), frente e verso",
+      "situacao": "recebido",
+      "arquivo": "rg-bruno.pdf",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Bruno Fictício Exemplo",
+      "item": "CPF (pode estar na CNH ou no RG)",
+      "situacao": "recebido",
+      "arquivo": "rg-bruno.pdf",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Bruno Fictício Exemplo",
+      "item": "endereço residencial completo, com complemento",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Bruno Fictício Exemplo",
+      "item": "cidade de nascimento",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Bruno Fictício Exemplo",
+      "item": "profissão",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Sócio: Bruno Fictício Exemplo",
+      "item": "estado civil",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Empresa",
+      "item": "nome da empresa (opções para a viabilidade)",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Empresa",
+      "item": "capital social",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Empresa",
+      "item": "atividades (CNAEs)",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Endereço da empresa",
+      "item": "endereço completo, com complemento",
+      "situacao": "informado",
+      "arquivo": "",
+      "origem": "cliente"
+    },
+    {
+      "grupo": "Endereço da empresa",
+      "item": "indicação fiscal ou inscrição imobiliária (carnê do IPTU)",
+      "situacao": "informado",
+      "arquivo": "carne-iptu.pdf",
+      "origem": "cliente"
+    }
+  ],
+  "faltas": [],
+  "entrevista": {
+    "agora": [],
+    "depois": []
+  },
+  "decisoes_contadora": [],
+  "taxa": {
+    "servicos": [
+      "constituicao_ltda",
+      "enquadramento_me_na_constituicao"
+    ],
+    "fonte": "societario:PR-01",
+    "vigencia_inicio": "2026-05-01",
+    "reverificar_em": "2027-05-01",
+    "verificado_em": "2026-11-30",
+    "arquivo_base": "societario/tabelas/jucepar-precos-2026-worksheet.csv",
+    "base_commit": "3ff73e8ab45ce70429ddcdf753d29dfdb637f95f",
+    "cobranca": "a tabela não diz se a cobrança é por ato ou por evento quando o arquivamento tem vários eventos (regra na Res. CAD 01/2026, societario:PR-02, não reconferida)",
+    "itens": [
+      {
+        "ato": "090",
+        "evento": "090",
+        "descricao": "CONTRATO",
+        "valor": "134.55",
+        "linha_origem": 1155
+      },
+      {
+        "ato": "090",
+        "evento": "315",
+        "descricao": "ENQUADRAMENTO DE MICROEMPRESA",
+        "valor": "0.00",
+        "linha_origem": 1171
+      }
+    ],
+    "valor": "134.55",
+    "estado": "conferido",
+    "texto": "R$ 134,55 (090/090 contrato R$ 134,55 + 090/315 enquadramento de microempresa R$ 0,00; societario:PR-01, vigente desde 01/05/2026)"
+  },
+  "risco": {
+    "municipio": "Curitiba",
+    "uf": "PR",
+    "gerado_em": "2026-11-30",
+    "tabela_ficticia": false,
+    "cnaes": [
+      {
+        "cnae": "8599-6/03",
+        "estadual": {
+          "nivel": "baixo",
+          "motivo": "Anexo Único, sem condicionante",
+          "anexo": "Anexo Único (Dec. 11.063/2025)"
+        },
+        "municipal": {
+          "anexo": "I",
+          "cnae_detalhe": "8599-6/03-00",
+          "descricao": "Treinamento em informática",
+          "artigo": "art. 7º, I (Anexos I e II: unidade produtiva e unidades auxiliares listadas no art. 7º, I)",
+          "nivel": "baixo",
+          "motivo": "Anexo I nas condições do art. 7º, I"
+        },
+        "descricao": "Treinamento em informática"
+      },
+      {
+        "cnae": "8599-6/04",
+        "estadual": {
+          "nivel": "baixo",
+          "motivo": "Anexo Único, sem condicionante",
+          "anexo": "Anexo Único (Dec. 11.063/2025)"
+        },
+        "municipal": {
+          "anexo": "I",
+          "cnae_detalhe": "8599-6/04-00",
+          "descricao": "Treinamento em desenvolvimento profissional e gerencial",
+          "artigo": "art. 7º, I (Anexos I e II: unidade produtiva e unidades auxiliares listadas no art. 7º, I)",
+          "nivel": "baixo",
+          "motivo": "Anexo I nas condições do art. 7º, I"
+        },
+        "descricao": "Treinamento em desenvolvimento profissional e gerencial"
+      }
+    ],
+    "consolidado": {
+      "estadual": "baixo",
+      "municipal": "baixo"
+    },
+    "lacunas": [],
+    "condicoes": [
+      "estadual: art. 14, I a III, do Decreto 3.434/2023 (ambiental, área protegida e uso de água), cumulativos para todos os CNAEs do anexo (§ 1º); declarados na consulta prévia"
+    ],
+    "perguntas": [],
+    "confirmar": [],
+    "efeitos": [
+      "Curitiba, risco baixo: dispensa de Alvará de Licença para Localização e de licenciamento sanitário e ambiental (art. 16, I); inscrição no Cadastro Fiscal continua obrigatória, depois da Consulta Prévia de Viabilidade (art. 8º); a Consulta de Dados Cadastrais substitui o alvará (art. 19) (societario:PR-17)"
+    ],
+    "avisos": [],
+    "fontes": [
+      {
+        "id": "societario:PR-14",
+        "ato": "Decreto Estadual PR 3.434/2023, Anexo Único na redação do Decreto 11.063/2025",
+        "estado": "conferido",
+        "vigencia": "2024-01-31",
+        "verificado_em": "2026-11-30",
+        "reverificar_em": "2027-02-28",
+        "arquivo_base": "societario/tabelas/pr-baixo-risco-anexo-unico.csv"
+      },
+      {
+        "id": "societario:PR-17",
+        "ato": "Decreto Municipal 2.350/2025 de Curitiba (Facilita Mais), Anexos I a VII",
+        "estado": "conferido",
+        "vigencia": "2026-02-09",
+        "verificado_em": "2026-11-30",
+        "reverificar_em": "2027-05-30",
+        "arquivo_base": "societario/tabelas/curitiba-risco-cnae.csv"
+      }
+    ],
+    "regra_consolidacao": "art. 8º: o estabelecimento é enquadrado pela atividade de maior grau de risco, principal ou secundária; art. 4º: vale sempre a atividade de maior grau de risco, principal ou secundária"
+  },
+  "quotas": {
+    "capital": "10000.00",
+    "valor_quota": "1.00",
+    "total_quotas": 10000,
+    "socios": [
+      {
+        "socio": "Ana Fictícia Teste",
+        "quotas": 6000,
+        "valor": "6000.00",
+        "percentual": "60.00"
+      },
+      {
+        "socio": "Bruno Fictício Exemplo",
+        "quotas": 4000,
+        "valor": "4000.00",
+        "percentual": "40.00"
+      }
+    ]
+  },
+  "campos_minuta": [
+    "data de assinatura"
+  ],
+  "clausulas_obrigatorias": [
+    {
+      "inciso": "I",
+      "clausula": "nome empresarial",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "ok",
+      "detalhe": "CLÁUSULA PRIMEIRA · DO NOME EMPRESARIAL"
+    },
+    {
+      "inciso": "II",
+      "clausula": "capital em moeda corrente, quota de cada sócio, forma e prazo de integralização",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "ok",
+      "detalhe": "CLÁUSULA QUINTA · DO CAPITAL SOCIAL"
+    },
+    {
+      "inciso": "III",
+      "clausula": "endereço completo da sede (e das filiais, quando houver)",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "ok",
+      "detalhe": "CLÁUSULA SEGUNDA · DA SEDE"
+    },
+    {
+      "inciso": "IV",
+      "clausula": "objeto social",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "ok",
+      "detalhe": "CLÁUSULA TERCEIRA · DO OBJETO SOCIAL"
+    },
+    {
+      "inciso": "V",
+      "clausula": "prazo de duração da sociedade",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "ok",
+      "detalhe": "CLÁUSULA QUARTA · DO INÍCIO DAS ATIVIDADES E DO PRAZO"
+    },
+    {
+      "inciso": "VI",
+      "clausula": "data de encerramento do exercício social, quando não coincide com o ano civil",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "ok",
+      "detalhe": "CLÁUSULA OITAVA · DO BALANÇO PATRIMONIAL E DOS LUCROS (coincide com o ano civil; cláusula mantida como no modelo)"
+    },
+    {
+      "inciso": "VII",
+      "clausula": "pessoa(s) natural(is) incumbida(s) da administração, com poderes e atribuições",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "ok",
+      "detalhe": "CLÁUSULA SÉTIMA · DA ADMINISTRAÇÃO"
+    },
+    {
+      "inciso": "VIII",
+      "clausula": "qualificação do administrador não sócio designado no contrato",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "não se aplica",
+      "detalhe": "nenhum administrador não sócio"
+    },
+    {
+      "inciso": "IX",
+      "clausula": "participação de cada sócio nos lucros e nas perdas",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "ok",
+      "detalhe": "CLÁUSULA OITAVA · DO BALANÇO PATRIMONIAL E DOS LUCROS"
+    },
+    {
+      "inciso": "X",
+      "clausula": "foro ou cláusula arbitral",
+      "fonte": "FED-15, Cap. II, Seção I, item 4",
+      "situacao": "ok",
+      "detalhe": "CLÁUSULA DÉCIMA QUINTA · DO FORO"
+    }
+  ],
+  "fontes": [
+    {
+      "id": "comum:FED-01",
+      "nome": "Código Civil, Livro II (arts. 966 a 1.195)",
+      "vigencia": "compilado Planalto; sem alteração no Livro II em 2025-2026 encontrada",
+      "verificado_em": null,
+      "nota": "catálogo: aberto, mas truncado antes do Livro II; conferir os artigos citados na minuta"
+    },
+    {
+      "id": "comum:FED-13",
+      "nome": "Lei Complementar 123/2006 (enquadramento ME e EPP)",
+      "vigencia": "alterada pela LC 214/2025",
+      "verificado_em": null,
+      "nota": "catálogo: parcial (truncado no art. 17)"
+    },
+    {
+      "id": "comum:RFB-17",
+      "nome": "CNAE-Subclasses 2.3 (IBGE/CONCLA)",
+      "vigencia": "versão 2.3, em vigor desde 01/01/2019",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "comum:RFB-28",
+      "nome": "IN RFB 2.320/2026, art. 13 (acesso intermediado vedado)",
+      "vigencia": "DOU 09/04/2026",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "societario:FED-14",
+      "nome": "IN DREI 81/2020 consolidada (jan/2025)",
+      "vigencia": "consolidada até IN DREI/MEMP 01/2025",
+      "verificado_em": null,
+      "nota": "catálogo: parcial"
+    },
+    {
+      "id": "societario:FED-15",
+      "nome": "Manual de Registro de Sociedade Limitada (IN DREI 81/2020, Anexo IV): modelo de contrato do Cap. III e cláusulas obrigatórias do Cap. II, Seção I, item 4",
+      "vigencia": "compilado até a IN DREI 01/2024; vigente em 30/11/2026",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "societario:PR-01",
+      "nome": "JUCEPAR: tabela de preços 2026",
+      "vigencia": "Res. CAD 01/2026, desde 01/05/2026",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "societario:PR-02",
+      "nome": "JUCEPAR: Resolução CAD 01/2026 (tabela de preços, Anexo I)",
+      "vigencia": "desde 01/05/2026",
+      "verificado_em": null,
+      "nota": "catálogo: parcial; regra de cobrança por ato ou por evento não reconferida"
+    },
+    {
+      "id": "societario:PR-03",
+      "nome": "JUCEPAR: Resolução Plenária 01/2023 (natodigital, assinatura, foro, endereço no preâmbulo)",
+      "vigencia": "alterada pelas RP 1/2024 e 2/2025",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "societario:PR-07",
+      "nome": "JUCEPAR: manual de protocolo no Empresa Fácil (assinatura eletrônica)",
+      "vigencia": "sistema até fev/2026",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "societario:PR-14",
+      "nome": "Decreto PR 3.434/2023, Anexo Único (baixo risco estadual)",
+      "vigencia": "alterado pelos Decretos 10.590/2025 e 11.063/2025",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "societario:PR-16",
+      "nome": "Empresa Fácil Paraná (viabilidade, FCN, taxa, assinatura e protocolo)",
+      "vigencia": "portal",
+      "verificado_em": null,
+      "nota": "catálogo: parcial; portal com login, receita de navegação a validar com a contadora"
+    },
+    {
+      "id": "societario:PR-17",
+      "nome": "Curitiba: Decreto 2.350/2025, Anexos I a VII (Facilita Mais)",
+      "vigencia": "desde 09/02/2026",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "societario:PR-19",
+      "nome": "Curitiba: Consulta Prévia de Viabilidade (CPV)",
+      "vigencia": "página sem data",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "societario:PR-21",
+      "nome": "Curitiba: Lei 15.511/2019 (zoneamento e uso do solo)",
+      "vigencia": "em vigor desde 08/2020",
+      "verificado_em": null,
+      "nota": "catálogo: parcial"
+    },
+    {
+      "id": "societario:PR-29",
+      "nome": "CBMPR: NPA 001 versão 02 (Portaria 199/2026), vistoria e licenciamento",
+      "vigencia": "desde 18/04/2026",
+      "verificado_em": "2026-11-30",
+      "nota": "risco de incêndio (condição do baixo risco em Curitiba, art. 6º, I) e licenciamento dos Bombeiros"
+    },
+    {
+      "id": "societario:RFB-11",
+      "nome": "Boletim do Módulo Administração Tributária (regime antes do CNPJ)",
+      "vigencia": "novembro/2025",
+      "verificado_em": "2026-11-30"
+    },
+    {
+      "id": "softwares:ECAC-06",
+      "nome": "Termo de Uso da Receita Federal, item 7.2.2 (sem robô nos portais da RFB sem autorização expressa)",
+      "vigencia": "página atualizada em 11/06/2026",
+      "verificado_em": "2026-11-30",
+      "nota": "CC BY-ND: citado por id e link, sem copiar o texto"
+    }
+  ],
+  "reverificar_em": "2027-02-28",
+  "atos_da_contadora": [
+    "Aprovar e enviar a mensagem ao cliente (a IA não envia)"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "gerado_em": "2026-12-01T00:06:24+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "contabil:ctb-004": {
+      "titulo": "NBC TG 1001 - Contabilidade para Pequenas Empresas",
+      "orgao": "Conselho Federal de Contabilidade (CFC)",
+      "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2021/NBCTG1001&arquivo=NBCTG1001.doc",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Publicada no DOU em dez/2021; vigência: exercícios iniciados a partir de 01/01/2023 (adoção antecipada 2022) - conforme notícia CFC de 04/01/2022",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-04"
+      ]
+    },
+    "contabil:ctb-006": {
+      "titulo": "ITG 2000 (R1) - Escrituração Contábil",
+      "orgao": "Conselho Federal de Contabilidade (CFC)",
+      "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG2000(R1).pdf",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "ITG 2000 (R1) (texto consolidado; item 10b alterado pela R1); 2 de 6 páginas lidas",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-04"
+      ]
+    },
+    "contabil:ctb-026": {
+      "titulo": "IN RFB 1.700/2017 com Anexo III (taxas anuais de depreciação) - texto oficial",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=81268&visao=anotado",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Multivigente; Anexo III extraído da página (tabela com colunas NCM, bens, vida útil, taxa) | Publicada 16/03/2017; última alteração listada: IN RFB 2.343 de 17/09/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-04"
+      ]
+    }
+  }
+}

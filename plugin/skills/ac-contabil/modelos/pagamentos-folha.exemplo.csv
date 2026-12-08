@@ -1,0 +1,7 @@
+# Exemplo fictício (Tech Fictícia Ltda, competência 2026-11) para o quadro de pagamentos do CON-06
+# valor_calculado: o que a folha fechada do Domínio mostra; valor_pago e data_pagamento: do comprovante
+# fonte: de onde veio o valor pago (comprovante salvo pela contadora; INSS e FGTS ela consulta no e-CAC e no FGTS Digital)
+competencia;pagamento;valor_calculado;valor_pago;data_pagamento;fonte
+2026-11;Folha (Empregador Mensal);12.480,00;12.480,00;05/12/2026;comprovante do banco
+2026-11;INSS Mensal;4.215,60;4.215,60;19/12/2026;comprovante de arrecadação consultado pela contadora no e-CAC
+2026-11;FGTS;1.120,00;1.120,00;19/12/2026;guia do FGTS Digital paga, salva pela contadora

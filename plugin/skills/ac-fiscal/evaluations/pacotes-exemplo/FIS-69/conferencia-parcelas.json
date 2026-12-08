@@ -1,0 +1,16 @@
+{
+  "negociacao": "9990001",
+  "modalidade": "Parcelamento simplificado DAU (fictício)",
+  "mes": "2026-11",
+  "hoje": "2026-11-20",
+  "situacao_conta": "Deferida",
+  "parcelas_pagas": 3,
+  "em_atraso": [],
+  "parcela_do_mes": null,
+  "pendencias": [],
+  "avisos": [
+    "a parcela de 2026-11 ainda não está na tabela: a próxima esperada é a 4; registrar depois de emitir"
+  ],
+  "situacao": "ok",
+  "proxima_parcela": 4
+}

@@ -1,0 +1,4 @@
+data,numero,valor,cliente,documento_cliente,descricao,tipo
+2026-11-06,15,300.00,Cliente Avulso Fictício Um,000.111.222-00,suporte técnico avulso,servico
+2026-11-19,16,450.00,Cliente Avulso Fictício Dois,00.000.000/0006-00,configuração de rede,servico
+2026-11-27,17,500.00,Cliente Avulso Fictício Três,,manutenção de computador,servico

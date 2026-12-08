@@ -1,0 +1,27 @@
+{
+  "referencia": "xml",
+  "tolerancia": "0.01",
+  "linhas": [
+    {
+      "item": "receita do mês",
+      "valores": {
+        "xml": "17710.00",
+        "dominio": "17710.00"
+      },
+      "diferenca_contra_xml": {
+        "dominio": "0.00"
+      },
+      "situacao": "OK"
+    }
+  ],
+  "totais": {
+    "xml": "17710.00",
+    "dominio": "17710.00"
+  },
+  "resumo": {
+    "OK": 1,
+    "DIVERGE": 0,
+    "FALTA": 0
+  },
+  "situacao": "BATE"
+}

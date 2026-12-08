@@ -1,3 +1,20 @@
+Pacote 1.5.0 — 08/12/2026
+
+NOVO: lancamentos-contabeis (beta), conciliação de extrato e OFX para o Domínio.
+ATUALIZADO: ac-fiscal, ac-dp e ac-societario passam a levar os POPs do escritório (passo a passo da Day) e as fontes oficiais por id, exportados do repositório de desenvolvimento pelo exportador de produção.
+NOVO (beta, validadas pela Day em dezembro de 2026): ac-notas-fiscais, ac-contabil, ac-assistente-escritorio, ac-coleta-documentos, ac-portais-governo, ac-dominio-operador, ac-integra-contador e ac-irpf. Estão com as alunas para achar os gargalos; o que travar volta pela ac-feedback. Todo ato em portal ou no Domínio só acontece depois do ok da contadora.
+VALIDADO: testes automatizados e build com vinte skills.
+
+---
+
+Pacote 1.4.4 — 08/12/2026
+
+NOVO: ac-feedback (beta), criada para este kit. A aluna pede "manda feedback pra Academia" e o Claude monta um relato curto, sem dados de clientes, para ela enviar pelo WhatsApp. A skill não envia nada sozinha.
+DEFINIDO em 08/12: o número do WhatsApp do suporte das alunas está em plugin/skills/ac-feedback/references/canal.md.
+VALIDADO: testes automatizados e build com onze skills.
+
+---
+
 Pacote 1.4.3 — 27/11/2026
 
 ORGANIZADO: catálogo das dez skills por departamento (catalogo/departamentos.json), README com o catálogo gerado a partir dele, SCOPE.md e CONTRIBUTING.md com o padrão de qualidade.

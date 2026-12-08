@@ -1,0 +1,23 @@
+{
+  "leiaute": "CON-08-lancamentos-planilha.md",
+  "codigo_pop": "CON-08",
+  "dados": "dados-4707.json",
+  "saida_prevista": "lancamentos-4707.csv",
+  "gerado_em": "2026-12-01T00:06:59+00:00",
+  "arquivo": {
+    "caminho": "lancamentos-4707.csv",
+    "sha256": "0d8908c27b8cf90acb421baf6acaabc7a9dc18ce76f13bcfd808db197bbef4c8",
+    "bytes": 730,
+    "linhas_no_arquivo": 9,
+    "cabecalho": true
+  },
+  "quantidade": 8,
+  "totais": {
+    "Valor": "15860.00"
+  },
+  "erros": [],
+  "avisos": [],
+  "encoding": "windows-1252",
+  "quebra_linha": "crlf",
+  "status": "ok"
+}

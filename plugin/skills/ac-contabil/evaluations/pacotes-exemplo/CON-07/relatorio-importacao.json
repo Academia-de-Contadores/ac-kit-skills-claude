@@ -1,0 +1,23 @@
+{
+  "leiaute": "CON-07-lancamentos-planilha.md",
+  "codigo_pop": "CON-07",
+  "dados": "dados-4707.json",
+  "saida_prevista": "lancamentos-4707.csv",
+  "gerado_em": "2026-12-01T00:07:11+00:00",
+  "arquivo": {
+    "caminho": "lancamentos-4707.csv",
+    "sha256": "9cd7653e1369bc9313f748ce269e66a6d9cedff99725002ab879f0bc74d9d04f",
+    "bytes": 478,
+    "linhas_no_arquivo": 5,
+    "cabecalho": true
+  },
+  "quantidade": 4,
+  "totais": {
+    "Valor": "4800.00"
+  },
+  "erros": [],
+  "avisos": [],
+  "encoding": "windows-1252",
+  "quebra_linha": "crlf",
+  "status": "ok"
+}

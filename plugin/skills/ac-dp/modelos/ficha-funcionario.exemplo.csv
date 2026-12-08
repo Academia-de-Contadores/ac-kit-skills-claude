@@ -1,0 +1,4 @@
+# Exemplo fictício: nomes, CPF, PIS, CNPJ e valores inventados (CPF e CNPJ com dígito inválido de propósito). Linhas que começam com # são ignoradas.
+# DP-03 e DP-09: dados pessoais do funcionário, lidos dos documentos (um funcionário por linha).
+nome;cpf;nascimento;nacionalidade;municipio_nascimento;uf;escolaridade;estado_civil;ctps;serie;pis;rg;rg_emissao;rg_orgao;mae;pai;cep;rua;numero;bairro;cidade;uf_endereco
+Funcionário Fictício Nove;555.666.777-00;10/04/1998;brasileira;Curitiba;PR;médio completo;solteiro;0000000;000;000.00000.00-0;0.000.000-0;02/03/2016;SESP;Mãe Fictícia Nove;Pai Fictício Nove;83000-000;Rua Fictícia;100;Centro;São José dos Pinhais;PR

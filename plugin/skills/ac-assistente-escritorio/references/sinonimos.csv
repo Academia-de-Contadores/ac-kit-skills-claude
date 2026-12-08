@@ -1,0 +1,80 @@
+grupo,tipo,departamento,termos
+simples,assunto,ac-fiscal,DAS|pgdas|pgdasd|pgdas d|simples nacional|simples|guia do simples|apuracao do simples
+nota,assunto,ac-fiscal,nota|notas|nota fiscal|notas fiscais|nf|nfs|nfse|nfe|nota de servico|notas de servico|danfse
+nfse,assunto,ac-fiscal,nfse|nota de servico|notas de servico|nota fiscal de servico|notas fiscais de servico|danfse|emissor nacional|portal nacional
+nfe,assunto,ac-fiscal,nfe|nota de compra|notas de compra|nota de entrada|notas de entrada|nota de mercadoria|notas de mercadoria|nota de venda|notas de venda|danfe
+xml,assunto,ac-fiscal,xml|xmls|arquivo da nota|arquivos das notas
+guia,amplo,,guia|guias|boleto|boletos|darf|DAS|dam|gps|gnre|guia de pagamento
+cnd,assunto,ac-fiscal,cnd|certidao negativa|certidao negativa de debitos
+iss,assunto,ac-fiscal,iss|issqn|imposto sobre servico
+retencao,assunto,ac-fiscal,retencao|retencoes|retido|retida|reter|retem|inss retido|iss retido
+dctfweb,assunto,ac-dp,dctfweb|dctf web|mit
+esocial,assunto,ac-dp,esocial|eventos periodicos|s1200|s1299|fechamento do esocial
+fgts,amplo,,fgts|fgts digital|guia do fgts|gfd
+folha,assunto,ac-dp,folha|folhas|folha de pagamento|holerite|holerites|contracheque|contracheques|recibo de salario
+dp,assunto,ac-dp,dp|departamento pessoal|pessoal
+prolabore,assunto,ac-dp,prolabore|pro labore|retirada dos socios|retirada do socio
+ferias,assunto,ac-dp,ferias|aviso de ferias|recibo de ferias
+rescisao,assunto,ac-dp,rescisao|rescisoes|rescisoria|rescindir|demissao|demitir|demitiu|demitiram|desligamento|desligar|desligado|dispensa|dispensado|pediu as contas|pediu demissao|mandar embora|mandou embora|mandaram embora|mandado embora|trct
+admissao,assunto,ac-dp,admissao|admissoes|admissional|admissionais|admitir|funcionario novo|funcionaria nova|novo funcionario|nova funcionaria|empregado novo|novo empregado|colaborador novo|novo colaborador|registrar funcionario|registro de funcionario
+afastamento,assunto,ac-dp,atestado|atestados|afastamento|afastado|afastada|licenca medica
+estagio,assunto,ac-dp,estagio|estagiario|estagiaria|estagiarios
+valetransporte,assunto,ac-dp,valetransporte|vale transporte|vt
+abertura,assunto,ac-societario,abertura|abr* empresa|abr* cnpj|abr* ltda|abr* firma|constituicao|constituir|nova empresa
+ltda,assunto,ac-societario,ltda|limitada|sociedade limitada|slu
+alteracao,assunto,ac-societario,alteracao contratual|alteracoes contratuais|alterar o contrato social|alterar contrato social|mudar de endereco|mudar o endereco|mudanca de endereco|tirar um socio|tirar socio|tirar o socio|entrar um socio|entrada de socio|saida de socio|incluir socio|aumento de capital|alterar o cnae|alterar cnae
+contratosocial,assunto,ac-societario,contrato social|contratos sociais
+baixaempresa,assunto,ac-societario,baixa de empresa|baixa da empresa|baixar a empresa|baixar empresa|fech* empresa|fech* cnpj|encerr* empresa|encerramento da empresa|fech* firma|dar baixa no cnpj
+desenquadramento,assunto,ac-societario,desenquadramento|desenquadrar|desenquadra|estourou o limite|passou do limite|excesso de receita do mei
+junta,assunto,ac-societario,junta comercial|junta|jucepar|empresa facil
+balancete,assunto,ac-contabil,balancete|balancetes|balanco|demonstracoes contabeis|lancamento contabil|lancamentos contabeis
+conciliacao,assunto,ac-contabil,conciliacao|conciliacoes|conciliar|conciliacao bancaria|extrato bancario|extratos bancarios|fechamento contabil
+ecd,assunto,ac-contabil,ecd|sped contabil
+honorarios,assunto,ac-financeiro-bpo,honorario|honorarios|mensalidade do cliente|mensalidades
+cobranca,assunto,ac-financeiro-bpo,cobranca|cobrancas|cobrar|inadimplencia|inadimplente|inadimplentes|atrasado|atrasados|em atraso|regua de cobranca
+precificacao,assunto,ac-financeiro-bpo,precificacao|precificar|quanto cobrar|preco do honorario|tabela de honorarios|custo por cliente|markup
+numerosescritorio,assunto,ac-financeiro-bpo,numeros do escritorio|fechamento mensal dos numeros|faturamento do escritorio|lucro do escritorio|caixa do escritorio
+orcamento,assunto,ac-comercial,orcamento|orcamentos|pedido de orcamento|pediu orcamento|cotacao|lead|leads
+objecao,assunto,ac-comercial,objecao|objecoes|achou caro|esta caro|ta caro|muito caro|pediu desconto|desconto|descontos
+proposta,assunto,ac-comercial,proposta comercial|proposta|propostas
+contratoservico,assunto,ac-comercial,contrato de prestacao de servicos|contrato de prestacao de servicos contabeis|contrato de honorarios|contrato com o cliente
+instagram,assunto,ac-conteudo-dai,instagram|insta|perfil do instagram|perfil do escritorio
+anuncio,assunto,ac-conteudo-dai,anuncio|anuncios|anunciar|trafego pago|impulsionar|campanha paga
+google,assunto,ac-conteudo-dai,google meu negocio|perfil da empresa no google|avaliacao no google|avaliacoes no google
+boasvindas,assunto,ac-entrada-clientes,boasvindas|boas vindas|bem vindo|bem vinda|onboarding
+transferencia,qualificador,,transferencia de contabilidade|transferencia|outra contabilidade|outro contador|outro escritorio|troca de contador|mudanca de contador|mudar de contador|contador antigo
+demandasmensais,assunto,ac-entrada-clientes,o que a gente pede e entrega|pede e entrega|demandas mensais|obrigacoes do mes|o que entregar todo mes
+pop,assunto,ac-gestao-ceo,pop|pops|procedimento|processo do escritorio|virar processo
+selecao,assunto,ac-gestao-ceo,entrevista|entrevistar|processo seletivo|vaga|contratar uma assistente|contratar um assistente|contratar alguem|candidata|candidato
+reuniaoequipe,assunto,ac-gestao-ceo,reuniao com a equipe|reuniao semanal|reuniao da equipe|reuniao do time|reuniao com o time
+reuniaometas,assunto,ac-gestao-ceo,reuniao de metas|metas do mes|reuniao mensal|planejamento mensal|planejamento do mes
+planejamento,assunto,ac-gestao-ceo,planejamento|planejar|plano do ano|metas do ano
+irpf,qualificador,ac-fiscal,irpf|imposto de renda pessoa fisica|declaracao de imposto de renda|declaracao do ir|imposto de renda do socio|imposto de renda
+parcelamento,qualificador;amplo,ac-fiscal,parcelamento|parcelamentos|parcela|parcelas|parcelar|refis|transacao
+mei,qualificador,,mei|microempreendedor|microempreendedor individual|dasn simei
+curitiba,qualificador,,curitiba
+sjp,qualificador,,sao jose dos pinhais|sjp
+bling,qualificador,ac-fiscal,bling|nfce|cupom fiscal
+nfae,qualificador,ac-fiscal,nfae|nota avulsa|receita estadual
+semmovimento,qualificador,,sem movimento|sem movimentacao|zerado|zerada|zerados|zeradas|sem colaborador|sem colaboradores|sem funcionario|sem funcionarios|nao tem funcionario|nao tem funcionarios|nao tem empregado|sem empregado|nao faturou|nao teve faturamento|sem faturamento|faturamento zero|nao teve movimento|nao teve nota
+empresanova,qualificador,,empresa nova|empresa aberta agora|acabou de abrir|recem aberta
+lucropresumido,qualificador,ac-fiscal,lucro presumido|presumido
+lucroreal,qualificador,ac-fiscal,lucro real
+fatorr,qualificador,ac-fiscal,fator r
+gestante,qualificador,ac-dp,gestante|gestantes|gravida|gestacao|gravidez|engravid*
+construcaocivil,qualificador,,construcao civil|obra|obras|cno|empreiteira
+seisporum,qualificador,ac-dp,6x1|escala 6x1|seis por um|raiox
+reforma,qualificador,ac-fiscal,reforma tributaria|reforma|ibs|cbs|split payment|simples 2027|imposto seletivo
+icmsst,qualificador,ac-fiscal,icmsst|icms st|substituicao tributaria|gnre
+dividaativa,qualificador,ac-fiscal,divida ativa|pgfn
+consignado,qualificador,ac-dp,consignado|emprestimo consignado
+pat,qualificador,ac-dp,pat|programa de alimentacao do trabalhador
+reintegracao,qualificador,ac-dp,reintegracao|reintegrar
+certidao,amplo,,certidao|certidoes|certidao de regularidade
+cadastro,amplo,,cadastro|cadastros|cadastrar|cadastra|cadastre
+declaracao,amplo,,declaracao|declaracoes|declarar|declara|obrigacao acessoria|obrigacoes acessorias|pgdas|dctf|dctfweb|ecd|ecf|efd|sped|dirbi|defis|dasn|reinf|esocial
+sistema,amplo,,sistema|sistemas|software do escritorio
+imposto,amplo,,imposto|impostos|tributo|tributos
+softwares,sistema,ac-softwares-escritorio,dominio|onvio|alterdata|questor|sci|contmatic|prosoft|fortes|calima|gclick|g click|acessorias|omie|bling|tiny|olist|conta azul|emissor nacional|ecac|e cac|portal do simples|pgmei|integra contador|iob|tron
+conteudo,assunto,ac-conteudo-dai,conteudo|conteudos|post|posts|postagem|postagens|pauta|ideia de post|ideias de post|carrossel|reels|stories|story|planner
+documentos,assunto,,documentos|documentacao|quais documentos|lista de documentos|o que peco|o que eu peco|o que pedir|o que pede

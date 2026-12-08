@@ -1,0 +1,1 @@
+Oi! A rescisão da Funcionária Fictícia Três ficou em R$ 7.900,00, com pagamento até 2026-11-20. Para assinar: recibo de rescisão e termo de quitação. Pode nos avisar quando pagar e mandar os documentos assinados?

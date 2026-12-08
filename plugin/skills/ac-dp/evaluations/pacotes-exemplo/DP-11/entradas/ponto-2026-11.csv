@@ -1,0 +1,8 @@
+# Exemplo fictício: planilha de ponto da Tech Fictícia Ltda, competência 11/2026.
+# Pessoas e valores inventados (Fulano de Tal e Beltrana vêm do caso fictício do PR #33).
+codigo;nome;horas_extras_50;faltas_dias;bonificacao;observacao
+001;Ana;0;0;0,00;
+002;Bruno;0;0;0,00;
+003;Fulano de Tal;8;1;0,00;8 horas extras e 1 falta no mês
+004;Beltrana;0;0;300,00;bonificação de R$ 300,00
+005;Carla;0;0;0,00;

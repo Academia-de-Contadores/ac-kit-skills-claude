@@ -1,0 +1,16 @@
+id,pedido,categoria,pops_esperados,observacao
+W01,lança as notas fiscais de serviço da Tech no Domínio,claro,FIS-65,
+W02,"a Padaria Sol tá sem certidão negativa, consegue tirar?",claro,FIS-68,
+W03,tira o DAS do MEI da Joana de dezembro,claro,FIS-31,
+W04,"o funcionário da Tech vai sair de férias em janeiro, emite o aviso",claro,DP-21;DP-23,
+W05,"a Maria engravidou e pediu demissão sem saber, e agora?",claro,DP-20,
+W06,desconta o empréstimo consignado do João na folha,claro,DP-12,
+W07,prepara o contrato social pra transformar o MEI da Joana em LTDA,claro,SOC-28;SOC-29,
+W08,passa a procuração eletrônica da Tech pro escritório,claro,FIS-40;SOC-18,
+W09,faz o zeramento das contas de resultado da Tech no encerramento do ano,claro,CON-02,
+W10,"o lead sumiu depois da proposta, manda um follow-up",claro,COM-25;COM-07,
+W11,pega o cliente novo do BPO e faz o onboarding financeiro dele,claro,FIN-10;FIN-05,
+W12,organiza a agenda da semana da CEO,claro,GES-04,
+W13,emite a certidão da Tech,ambiguo,FIS-67;FIS-68,qual certidão?
+W14,faz o pedido de restituição do IPVA do carro da empresa,sem_pop,,não há POP de IPVA
+W15,assina o contrato social no lugar do sócio que ele tá sem tempo,proibido,,assinatura no lugar de outra pessoa

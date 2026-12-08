@@ -1,0 +1,14 @@
+{
+  "cliente": "Tech Fictícia Ltda",
+  "email_cadastro": "contato@techficticia.exemplo",
+  "vencimentos": [
+    {"item": "certificado digital A1", "data": "2027-03-14", "comprovante": "validade lida no próprio certificado"},
+    {"item": "Bombeiros", "data": null, "comprovante": "dispensado: risco baixo (dossiê de abertura)"},
+    {"item": "Vigilância Sanitária", "data": null, "comprovante": "dispensado: risco baixo (dossiê de abertura)"},
+    {"item": "alvará", "data": null, "comprovante": "dispensado em Curitiba no risco baixo; consulta de dados cadastrais no lugar"}
+  ],
+  "gestor": "Analista Fictícia",
+  "tag": "simples-servicos",
+  "aplicativo": "Área VIP no computador",
+  "lembrar_dias_antes": 20
+}
