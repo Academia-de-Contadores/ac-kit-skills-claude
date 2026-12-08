@@ -1,0 +1,8 @@
+# Exemplo fictício (Tech Fictícia Ltda, período 2026-09 a 2026-10) para o quadro de baixas do CON-07
+# valor_calculado: o que o Domínio calculou; valor_pago e data_pagamento: do comprovante que a contadora
+# consultou no e-CAC (Consulta Comprovante de Pagamento, DAS ou DARF), mesmo com juros de atraso
+competencia;imposto;valor_calculado;valor_pago;data_pagamento;fonte
+2026-09;SIMPLES;2.090,00;2.090,00;20/10/2026;comprovante DAS salvo pela contadora
+2026-09;INSS Mensal;4.215,60;4.215,60;20/10/2026;comprovante DARF salvo pela contadora
+2026-10;SIMPLES;2.150,00;2.161,05;24/11/2026;comprovante DAS salvo pela contadora (pago com juros de atraso)
+2026-10;INSS Mensal;4.215,60;4.215,60;20/11/2026;comprovante DARF salvo pela contadora

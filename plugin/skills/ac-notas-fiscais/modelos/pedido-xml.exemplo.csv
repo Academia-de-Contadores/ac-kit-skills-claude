@@ -1,0 +1,6 @@
+# Modelo do pedido de XML (POPs FIS-56, FIS-57 e FIS-58): uma linha por cliente e competência.
+# Exemplo fictício: CNPJ com dígito inválido de propósito. origem: bling, iss_curitiba ou iss_sjp.
+# modelo_nota: nfce, nfe ou nfse. quantidade_esperada: quantas notas o cliente diz que emitiu (pode ficar em branco).
+cliente;cnpj;origem;competencia;loja;modelo_nota;quantidade_esperada;motivo
+Comércio Fictício Ltda;22.333.444/0001-00;bling;2026-11;Loja principal;nfce;5;importação no Domínio e apuração do mês
+Tech Fictícia Ltda;11.222.333/0001-00;iss_curitiba;2025-10;;nfse;3;retificação da apuração de 10/2025

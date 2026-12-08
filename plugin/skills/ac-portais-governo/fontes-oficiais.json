@@ -1,0 +1,671 @@
+{
+  "gerado_em": "2026-12-01T00:21:08+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "comum:FED-01": {
+      "titulo": "Código Civil (Lei 10.406/2002) texto compilado — Livro II Direito de Empresa (arts. 966-1.195)",
+      "orgao": "Presidência da República / Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "Compilado Planalto; alterações até Lei 15.068/2024 vistas; nenhuma alteração de 2025-2026 encontrada nos arts. 966-1.195 (ver FED-02)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial (PARCIAL (aberto, truncado antes do Livro II))",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "comum:FED-13": {
+      "titulo": "Lei Complementar 123/2006 (Estatuto ME/EPP/MEI) compilada",
+      "orgao": "Presidência da República / Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "Alterada pela LC 214/2025 (CGSIM→Fazenda, enquadramento); LC 227/2026 e LC 238/2026 aparecem como 'Vide'",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial (PARCIAL (aberto, truncado no art. 17))",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "comum:RFB-17": {
+      "titulo": "CNAE-Subclasses 2.3 (IBGE/CONCLA) — tabelas XLS/ODS e correspondência 2.2",
+      "orgao": "IBGE / CONCLA",
+      "url": "https://www.ibge.gov.br/estatisticas/metodos-e-classificacoes/classificacoes-e-listas-estatisticas/9078-classificacao-nacional-de-atividades-economicas.html",
+      "tipo": "tabela_dados",
+      "licenca": "verificar (IBGE não declara termos na página)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Versão 2.3 em vigor desde 01/01/2019 (Res. CONCLA 02/2018; publicada em 2020); 1.332 subclasses",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "comum:RFB-28": {
+      "titulo": "IN RFB nº 2.320/2026 — acesso a serviços digitais da RFB (autorização de acesso/procuração digital)",
+      "orgao": "Receita Federal (RFB)",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150461/visao/original",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "06/04/2026, DOU 09/04/2026; revoga IN 2.066/2022 e 2.149/2023",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-69",
+        "FIS-72",
+        "SOC-12"
+      ]
+    },
+    "dp:dp-006": {
+      "titulo": "Lei 6.321/1976 (PAT) com redação da Lei 14.442/2022",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6321.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido; sabe-se alterada pela Lei 14.442/2022",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-22"
+      ]
+    },
+    "dp:dp-007": {
+      "titulo": "Lei 8.036/1990 (FGTS) - texto compilado",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; últimas notas: MP 1.336/2026 e Lei 15.486/2026 (art. 9º-C, aplicações do FGTS)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-39",
+        "DP-40",
+        "FIS-67"
+      ]
+    },
+    "dp:dp-022": {
+      "titulo": "eSocial - Tabela 19 Motivos de Desligamento",
+      "orgao": "Receita Federal/MPS/MTE (eSocial)",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-08-2026/tabelas.html#19",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "S-1.3 NT 08/2026 (código 16 com redação alterada, prod. 01/12/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-39",
+        "DP-40",
+        "DP-41"
+      ]
+    },
+    "dp:dp-027": {
+      "titulo": "FGTS Digital - Manual de Orientação v1.70 (12/06/2026)",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/manual-de-orientacao-do-fgts-digital-versao-1-70-12-06-2026.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "v1.70 de 12/06/2026; 316 páginas; Portaria MTE 240/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-40"
+      ]
+    },
+    "dp:dp-028": {
+      "titulo": "FGTS Digital - Perguntas Frequentes",
+      "orgao": "MTE / CAIXA",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/perguntas-frequentes",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "vigente; recolhimento via FGTS Digital desde competência 03/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-39",
+        "DP-40"
+      ]
+    },
+    "dp:dp-047": {
+      "titulo": "FGTS Digital - Nota Orientativa 13/2026 (FGTS do 13º e da competência de desligamento)",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/nota-orientativa-13-2026-recolhimento-fgts-no-13o-salario.pdf",
+      "tipo": "nota_tecnica",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "NO 13/2026 (19/11/2026); vencimento da folha anual em 20/01",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "DP-40"
+      ]
+    },
+    "dp:dp-048": {
+      "titulo": "Perguntas Frequentes - Seguro-Desemprego (gov.br)",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/pt-br/temas/perguntas-frequentes-seguro-desemprego",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "vigente",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-41"
+      ]
+    },
+    "dp:dp-049": {
+      "titulo": "PAT - Programa de Alimentação do Trabalhador (página do MTE, Novo PAT)",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/programa-de-alimentacao-do-trabalhador-pat",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "Lei 6.321/1976, Decreto 10.854/2021, Portaria MTP 672/2021; Decreto 12.712/2025 em vigor desde 10/02/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-22"
+      ]
+    },
+    "dp:dp-075": {
+      "titulo": "Empregador Web - login do seguro-desemprego (empregador)",
+      "orgao": "MTE",
+      "url": "https://sd.maisemprego.trabalho.gov.br/sdweb/empregadorweb/login.jsf",
+      "tipo": "portal_servico",
+      "licenca": "Sistema do MTE; sem licença de reutilização declarada",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "build 20261027 v9.1.0",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-41"
+      ]
+    },
+    "dp:dp-083": {
+      "titulo": "Lei 7.998/1990 (seguro-desemprego e FAT)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7998.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "URL respondeu 200; cabeçalho não lido",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "DP-41"
+      ]
+    },
+    "dp:dp-166": {
+      "titulo": "FGTS Digital - Leiaute do arquivo de importação de remunerações rescisórias v1.2",
+      "orgao": "MTE",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/arquivo-de-leiaute-versao-1-2.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "v1.2 de 03/10/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P3",
+      "pops": [
+        "DP-40"
+      ]
+    },
+    "dp:dp-168": {
+      "titulo": "GRRF / Conectividade Social - Manual GRRF v1.0 (LEGADO)",
+      "orgao": "CAIXA / eSocial",
+      "url": "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/manual_grfgts_v1_0.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "legado; competências até 02/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P3",
+      "pops": [
+        "DP-39"
+      ]
+    },
+    "fiscal:FIS-KB-001": {
+      "titulo": "LC 123/2006 Simples Nacional (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compilada (1,6 MB; 124 trechos tachados). Conferir se a compilação já traz a LC 238/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-34"
+      ]
+    },
+    "fiscal:FIS-KB-010": {
+      "titulo": "Curitiba: página Legislação Tributária (Finanças), índice de ISS, NFS-e e ME/EPP",
+      "orgao": "Prefeitura de Curitiba SMF",
+      "url": "https://financas.curitiba.pr.gov.br/Conteudo/legislao-tributria/18",
+      "tipo": "portal_servico",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-34"
+      ]
+    },
+    "fiscal:FIS-KB-021": {
+      "titulo": "Curitiba: LC 40/2001 (Codigo Tributario Municipal) PDF",
+      "orgao": "Prefeitura de Curitiba",
+      "url": "https://mid.curitiba.pr.gov.br/2020/00293800.pdf",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "por alteracao (nao confirmei se e consolidado)",
+      "vigencia_versao": "PDF de 79 páginas gerado em 06/11/2019 (servidor: 05/03/2020); não traz alterações posteriores",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-34"
+      ]
+    },
+    "fiscal:FIS-KB-048": {
+      "titulo": "RICMS/PR Decreto 7.871/2017 (PDF consolidado oficial)",
+      "orgao": "SEFA-PR / Receita Estadual PR",
+      "url": "https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/106201707871.pdf",
+      "tipo": "decreto",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada alteracao (consolidado pode atrasar vs DOE)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-42",
+        "FIS-44"
+      ]
+    },
+    "fiscal:FIS-KB-053": {
+      "titulo": "Curitiba: ISS Manuais e Orientacoes",
+      "orgao": "Prefeitura de Curitiba",
+      "url": "https://www.curitiba.pr.gov.br/conteudo/iss-manuais-e-orientacoes/3094",
+      "tipo": "manual_oficial",
+      "licenca": "página de órgão público sem licença explícita; licença a verificar",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-34"
+      ]
+    },
+    "fiscal:FIS-KB-131": {
+      "titulo": "NFC-e PR / NFA-e PR / CT-e / MDF-e / PER-DCOMP",
+      "orgao": "SEFA-PR / Receita Federal",
+      "url": "https://sped.fazenda.pr.gov.br/",
+      "tipo": "manual_oficial",
+      "licenca": "desconhecida; licença a verificar",
+      "atualizacao": "continua",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-44"
+      ]
+    },
+    "societario:FED-10": {
+      "titulo": "Lei 11.598/2007 (Redesim)",
+      "orgao": "Presidência da República / Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11598.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Texto visto traz alterações até Lei 14.195/2021; não confirmei alteração 2022-2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "SOC-17"
+      ]
+    },
+    "societario:FED-14": {
+      "titulo": "IN DREI 81/2020 versão consolidada (jan/2025) — normas gerais do Registro Público de Empresas",
+      "orgao": "DREI / Ministério do Empreendedorismo (MEMP)",
+      "url": "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/INDREI81_Atualizada_in0125.pdf",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610): IN e anexos são norma; a página do portal é CC BY-ND 3.0",
+      "atualizacao": "anual",
+      "vigencia_versao": "Consolidada até IN DREI/MEMP 01/2025 (05/01/2025); incorpora 55/2021, 112/2022, 11/2022, 88/2022, 01/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial (SIM (parcial))",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "societario:FED-15": {
+      "titulo": "Manual de Registro de Sociedade Limitada (Anexo IV da IN 81)",
+      "orgao": "DREI / MEMP",
+      "url": "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/anexo-iv-limitada_link.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610): IN e anexos são norma; a página do portal é CC BY-ND 3.0",
+      "atualizacao": "anual",
+      "vigencia_versao": "Incorpora INs 55/2021, 112/2022, 88/2022 e 01/2024; mais de 150 págs",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "societario:PR-01": {
+      "titulo": "JUCEPAR – Tabela de Preços dos Serviços (página + XLSX completo 2026)",
+      "orgao": "JUCEPAR (Junta Comercial do Paraná)",
+      "url": "https://www.juntacomercial.pr.gov.br/Pagina/Tabela-de-precos",
+      "tipo": "tabela_dados",
+      "licenca": "verificar — portal do Governo do PR/município sem termo de uso lido; conteúdo institucional, citar fonte (valores derivam de ato oficial)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Res. CAD 01/2026 (reunião 30/03/2026, publ. 01/04/2026); vigência 01/05/2026; reajuste INPC 4,88%",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "societario:PR-02": {
+      "titulo": "JUCEPAR – Resolução CAD nº 1/2026 (nova tabela de preços, Anexo I)",
+      "orgao": "JUCEPAR – Conselho de Administração",
+      "url": "https://www.juntacomercial.pr.gov.br/sites/jucepar/files/documento/2026-04/resolucao_cad_01_2026_novatabeladeprecos.pdf",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Publicada 01/04/2026; vale desde 01/05/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial (ABERTO_PARCIAL)",
+      "prioridade": "P2",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "societario:PR-03": {
+      "titulo": "JUCEPAR – Resolução Plenária nº 01/2023 (consolida o registro empresarial no PR) com alterações RP 01/2024 e 02/2025",
+      "orgao": "JUCEPAR – Plenário",
+      "url": "https://www.juntacomercial.pr.gov.br/Pagina/RESOLUCAO-PLENARIA-No-012023",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "66 arts. em 12 capítulos; publ. DOE 12/04/2023; alterada por RP 1/2024 (02/04/2024) e RP 2/2025 (22/08/2025)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12",
+        "SOC-13"
+      ]
+    },
+    "societario:PR-06": {
+      "titulo": "JUCEPAR – Guia 'Extinção de Empresas – LTDA' (baixa no Empresa Fácil)",
+      "orgao": "JUCEPAR",
+      "url": "https://www.juntacomercial.pr.gov.br/sites/jucepar/files/documento/2022-07/Extinção%20-%20LTDA_alt.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "verificar — portal do Governo do PR/município sem termo de uso lido; conteúdo institucional, citar fonte",
+      "atualizacao": "desconhecida",
+      "vigencia_versao": "Guia de 2022-07; texto diz baseado no sistema até jul/2021",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "SOC-17"
+      ]
+    },
+    "societario:PR-07": {
+      "titulo": "JUCEPAR – Manual de protocolo de processos no Empresa Fácil (assinatura eletrônica)",
+      "orgao": "JUCEPAR",
+      "url": "https://www.juntacomercial.pr.gov.br/Pagina/MANUAL-DE-PROTOCOLO-DE-PROCESSOS-NO-EMPRESA-FACIL",
+      "tipo": "manual_oficial",
+      "licenca": "verificar — portal do Governo do PR/município sem termo de uso lido; conteúdo institucional, citar fonte",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "Reflete sistema até fev/2026 (imagens 2026-02/03); cita RP 01/2023 atualizada pela 02/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12",
+        "SOC-13",
+        "SOC-17"
+      ]
+    },
+    "societario:PR-14": {
+      "titulo": "Decreto Estadual PR 3.434/2023 (baixo risco) + alterações Decretos 10.590/2025 e 11.063/2025 (Anexo Único)",
+      "orgao": "Governo do Estado do Paraná",
+      "url": "https://www.legisweb.com.br/legislacao/?id=449685",
+      "tipo": "decreto",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Decreto 3.434 de 14/09/2023; efeitos 31/01/2024; Dec. 10.590 de 14/07/2025 efeitos 01/10/2025; lista 771→975 atividades",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "societario:PR-16": {
+      "titulo": "Empresa Fácil Paraná – portal (SigFácil) para viabilidade, abertura, alteração, baixa, taxas",
+      "orgao": "JUCEPAR / REDESIM-PR (Vox Tecnologia)",
+      "url": "https://www.empresafacil.pr.gov.br/",
+      "tipo": "portal_servico",
+      "licenca": "verificar — portal transacional; sem corpus a copiar",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Sistema com manual vigente até fev/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial (ABERTO_PARCIAL)",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12",
+        "SOC-13",
+        "SOC-17"
+      ]
+    },
+    "societario:PR-17": {
+      "titulo": "Curitiba – Decreto Municipal 2.350/2025 (classificação de risco; 'Facilita Mais')",
+      "orgao": "Prefeitura Municipal de Curitiba",
+      "url": "https://mid.curitiba.pr.gov.br/2025/00462198.pdf",
+      "tipo": "decreto",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Assinado 11/11/2025 (DOM nº 214); vigência 09/02/2026; revoga Decreto 360/2022",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "societario:PR-19": {
+      "titulo": "Curitiba – Consulta Prévia de Viabilidade (CPV) e Consulta Comercial (SMU)",
+      "orgao": "Prefeitura de Curitiba – Secretaria Municipal do Urbanismo",
+      "url": "https://www.curitiba.pr.gov.br/conteudo/consulta-previa-de-viabilidade/3278",
+      "tipo": "portal_servico",
+      "licenca": "verificar — portal do Governo do PR/município sem termo de uso lido; conteúdo institucional, citar fonte",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Página sem data",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "societario:PR-21": {
+      "titulo": "Curitiba – Lei 15.511/2019 (Zoneamento, Uso e Ocupação do Solo)",
+      "orgao": "Prefeitura de Curitiba / IPPUC / Câmara",
+      "url": "https://mid.curitiba.pr.gov.br/2020/00304861.pdf",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Lei de 10/10/2019, em vigor desde 04-05/08/2020; ref. 'Vide Lei 15.626/2020'",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial (ABERTO_PARCIAL)",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "societario:PR-29": {
+      "titulo": "CBMPR – NPA 001 versão 02 (Portaria 199/2026): processos de vistoria, licenciamento, fiscalização e recursos",
+      "orgao": "Corpo de Bombeiros Militar do Paraná",
+      "url": "https://www.bombeiros.pr.gov.br/sites/bombeiros/arquivos_restritos/files/documento/2026-04/npa001_portaria199.pdf",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "Portaria 199 de 16/04/2026; vigor 18/04/2026; revoga versão 01 (dez/2018); base Lei 19.449/2018 alterada pela Lei 22.367/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "societario:PR-35": {
+      "titulo": "Receita Estadual PR – Cadastro Eletrônico / CAD-ICMS (inscrição estadual) — handoff",
+      "orgao": "Secretaria da Fazenda do Paraná (SEFA)",
+      "url": "https://www.fazenda.pr.gov.br/servicos/Empresa/Cadastro-de-Contribuintes-do-ICMS/Conhecer-o-Cadastro-Eletronico-da-Receita-Estadual-PlNa15NO",
+      "tipo": "portal_servico",
+      "licenca": "verificar — portal do Governo do PR/município sem termo de uso lido; conteúdo institucional, citar fonte",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Sem data; cita NPF 092/2017 (CAD/ICMS)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-42"
+      ]
+    },
+    "societario:RFB-10": {
+      "titulo": "Orientações gerais para solicitação de atos perante o CNPJ pela internet (Coletor Nacional 4.8 / DBE)",
+      "orgao": "Receita Federal (RFB)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cnpj/solicitacao-de-atos-perante-o-cnpj-por-meio-da-internet/orientacoes-gerais",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; sem derivações — usar como consulta interna/RAG com link e citação da fonte, não republicar)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Atualizada em 02/04/2025; página do Coletor atualizada em 23/04/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "SOC-17"
+      ]
+    },
+    "societario:RFB-11": {
+      "titulo": "Boletim Informativo do Módulo Administração Tributária (MAT) — CNPJ + enquadramento Simples no mesmo fluxo",
+      "orgao": "Receita Federal (SUARA/COCAD/DICAJ)",
+      "url": "https://www.gov.br/empresas-e-negocios/pt-br/drei/arquivos/BoletimCNPJMAT.pdf/@@display-file/file",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; sem derivações — usar como consulta interna/RAG com link e citação da fonte, não republicar)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Novembro/2025; sem número de versão",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12"
+      ]
+    },
+    "softwares:DOM-91": {
+      "titulo": "Central de Soluções 10764 - FGTS Digital | Como emitir guia de rescisão com saldo incompleto no FGTS Digital?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10764",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "DP-40"
+      ]
+    },
+    "softwares:DOM-92": {
+      "titulo": "Central de Soluções 10765 - Como emitir guia de rescisão com saldo completo no FGTS Digital?",
+      "orgao": "Thomson Reuters - Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=10765",
+      "tipo": "portal_servico",
+      "licenca": "proprietário (Thomson Reuters / Domínio Sistemas) — só link e resumo próprio",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "n/d",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "DP-40"
+      ]
+    },
+    "softwares:ECAC-04": {
+      "titulo": "Serviços Disponíveis no Portal e-CAC (lista por tema: cadastros, situação fiscal, parcelamento, PER/DCOMP, Simples, SPED…)",
+      "orgao": "Receita Federal",
+      "url": "https://servicos.receita.fazenda.gov.br/servicos/servicos-ecac/default.aspx",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) presumido — confirmar no rodapé",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "lido em 30/11/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-69",
+        "FIS-72"
+      ]
+    },
+    "softwares:ECAC-06": {
+      "titulo": "Termo de Uso e Política de Privacidade Geral da Receita Federal (item 7.2: condutas vedadas, inclui bots/scrapers e contornar procuração)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/lgpd/termo-de-uso",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Atualizado 11/06/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-69",
+        "FIS-72",
+        "SOC-12",
+        "SOC-17"
+      ]
+    }
+  }
+}

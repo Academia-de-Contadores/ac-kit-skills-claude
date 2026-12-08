@@ -1,0 +1,51 @@
+{
+  "_aviso": "EXEMPLO FICTÍCIO. Nenhum dado real. Os CNPJs têm dígito verificador inválido de propósito. Código de tributação, NBS, alíquota e retenções são ilustrativos: na carteira real, quem define é a contadora (ou a ac-fiscal), nunca a skill.",
+  "versao_ficha": 1,
+  "cliente": "Tech Fictícia Ltda",
+  "cnpj": "00.000.000/0001-00",
+  "regime": "simples_me_epp",
+  "portal": "emissor_nacional",
+  "municipio_sede": {
+    "nome": "Curitiba/PR",
+    "codigo_ibge": "4106902"
+  },
+  "aliquota_iss_simples": {
+    "percentual": "2.01",
+    "competencia": "2026-11",
+    "origem": "apuração do Simples de 11/2026 (fictícia)"
+  },
+  "servicos": {
+    "suporte-ti": {
+      "codigo_tributacao_nacional": "01.07.01",
+      "nbs": "1.1501.30.00",
+      "descricao_padrao": "Serviço de suporte técnico em TI, competência {MM/AAAA}",
+      "definido_por": "contadora (exemplo)"
+    },
+    "desenvolvimento-sob-encomenda": {
+      "codigo_tributacao_nacional": "01.01.01",
+      "nbs": null,
+      "descricao_padrao": "Desenvolvimento de sistema sob encomenda, competência {MM/AAAA}",
+      "definido_por": "contadora (exemplo); NBS ainda não definido"
+    }
+  },
+  "tomadores": {
+    "00.000.000/0002-00": {
+      "nome": "Cliente Recorrente Fictício S.A.",
+      "email": "financeiro@cliente-recorrente.invalid",
+      "retencoes": {"iss": false},
+      "iss_por_local": {}
+    },
+    "00.000.000/0003-00": {
+      "nome": "Varejo Fictício Ltda",
+      "email": "contas@varejo-ficticio.invalid",
+      "retencoes": {"iss": false},
+      "iss_por_local": {}
+    }
+  },
+  "conferencia": {
+    "multiplo_da_media_para_perguntar": "3",
+    "_nota": "parâmetro de conferência da AC (não é regra tributária); conferir com a Day"
+  },
+  "pasta_evidencia": "Clientes/Tech Fictícia Ltda/{AAAA-MM}/FIS-63/",
+  "conferido_por": "pendente"
+}

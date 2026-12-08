@@ -1,5 +1,5 @@
 Abra o Claude ou o Codex e cole este comando inteiro:
 
-Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as doze skills ao terminar.
+Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte skills ao terminar.
 
 No Claude, conclua os cliques de instalação que o aplicativo exigir. Depois abra uma conversa nova e faça o teste do arquivo 03.

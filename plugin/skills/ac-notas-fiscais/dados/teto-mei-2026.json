@@ -1,0 +1,36 @@
+{
+  "arquivo": "teto-mei-2026",
+  "descricao": "Teto anual de receita bruta do MEI e limite mensal no ano de início de atividade, por ano-calendário (2026 a 2028). Usado por nota_mei.py (POP FIS-59) para o alerta de desenquadramento antes de emitir a NFS-e.",
+  "fontes": [
+    {
+      "id": "fiscal:FIS-KB-001",
+      "titulo": "LC 123/2006 (compilada), art. 18-A, §§ 1º e 2º",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "sustenta": "teto de R$ 81.000,00 por ano-calendário e R$ 6.750,00 por mês no ano de início de atividade (frações de mês contam como mês inteiro), vigentes em 2026",
+      "verificado_em": "2026-11-30",
+      "observacao": "valores de 2026 conforme a redação do art. 18-A dada pela LC 155/2016; a compilação guardada na base não foi relida para este número. A Day confere no Planalto."
+    },
+    {
+      "id": "fiscal:FIS-KB-005",
+      "titulo": "LC 238/2026 (altera a LC 123): novo teto do MEI",
+      "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+      "sustenta": "teto de R$ 110.000,00 em 2027 e R$ 140.000,00 a partir de 01/01/2028; limite mensal no início de atividade de R$ 9.166,67 (2027) e R$ 11.666,67 (2028)",
+      "verificado_em": "2026-11-30",
+      "observacao": "números do catálogo da base (fiscal/CATALOGO.csv e comum:RFB-24), lidos do ato publicado em 21/10/2026"
+    }
+  ],
+  "vigencia": {
+    "inicio": "2026-01-01",
+    "fim": null,
+    "nota": "A tabela vale por ano da nota. Ano sem linha aqui: nota_mei.py para e pede a tabela nova."
+  },
+  "verificado_em": "2026-11-30",
+  "ressalvas": [
+    "O efeito de passar do teto (desenquadramento no ano seguinte ou retroativo, conforme o tamanho do excesso) não está nesta tabela: o script só avisa e a contadora decide com a LC 123, art. 18-A."
+  ],
+  "anos": {
+    "2026": {"teto_anual": "81000.00", "limite_mensal_inicio_atividade": "6750.00", "fonte": "fiscal:FIS-KB-001"},
+    "2027": {"teto_anual": "110000.00", "limite_mensal_inicio_atividade": "9166.67", "fonte": "fiscal:FIS-KB-005"},
+    "2028": {"teto_anual": "140000.00", "limite_mensal_inicio_atividade": "11666.67", "fonte": "fiscal:FIS-KB-005"}
+  }
+}

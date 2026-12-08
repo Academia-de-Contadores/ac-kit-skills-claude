@@ -1,6 +1,6 @@
 # Academia — Skills Contábeis
 
-Doze skills: dez especialistas, ac-instalar-skills e ac-feedback, com seus arquivos de apoio. Consulte .claude-plugin/plugin.json para a versão do pacote e VERSION.json no ZIP publicado para o commit da distribuição.
+Vinte skills: dezoito especialistas, ac-instalar-skills e ac-feedback, com seus arquivos de apoio. Consulte .claude-plugin/plugin.json para a versão do pacote e VERSION.json no ZIP publicado para o commit da distribuição.
 
 | Especialista | Nome da skill | Para que usar |
 |---|---|---|
@@ -20,7 +20,7 @@ Adaptações: menções de ambiente Codex no SKILL.md foram ajustadas para Claud
 
 ## Futuras instalações
 
-Inclui também ac-instalar-skills, assistente de instalação e atualização por link, e ac-feedback, que prepara o relato de feedback para a aluna enviar à Academia. Total: doze skills. Não altera permissões automaticamente nem dispensa consentimentos da conta.
+Inclui também ac-instalar-skills, assistente de instalação e atualização por link, e ac-feedback, que prepara o relato de feedback para a aluna enviar à Academia. Total: vinte skills. Não altera permissões automaticamente nem dispensa consentimentos da conta.
 
 ## Instalação por link
 

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NFS-e FICTÍCIA para testes da ac-notas-fiscais. Não é nota real. Ambiente de homologação (tpAmb 2).
+     Estrutura do leiaute nacional v1.01 (ver scripts/ler_nfse_nacional.py, LEIAUTE). Assinatura fictícia. -->
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+  <infNFSe Id="NFS41069022200000000000100000000000004426110000000440">
+    <xLocEmi>Curitiba</xLocEmi>
+    <xLocPrestacao>Curitiba</xLocPrestacao>
+    <nNFSe>44</nNFSe>
+    <cLocIncid>4106902</cLocIncid>
+    <xLocIncid>Curitiba</xLocIncid>
+    <xTribNac>Suporte técnico em informática (descrição fictícia)</xTribNac>
+    <xNBS>Descrição NBS fictícia</xNBS>
+    <verAplic>EmissorWeb_ficticio</verAplic>
+    <ambGer>2</ambGer>
+    <tpEmis>1</tpEmis>
+    <procEmi>2</procEmi>
+    <cStat>100</cStat>
+    <dhProc>2026-11-30T10:30:00-03:00</dhProc>
+    <nDFSe>44</nDFSe>
+    <emit>
+      <CNPJ>00000000000100</CNPJ>
+      <IM>0000000</IM>
+      <xNome>TECH FICTICIA LTDA</xNome>
+      <enderNac>
+        <xLgr>RUA FICTICIA</xLgr>
+        <nro>100</nro>
+        <xBairro>CENTRO</xBairro>
+        <cMun>4106902</cMun>
+        <UF>PR</UF>
+        <CEP>00000000</CEP>
+      </enderNac>
+    </emit>
+    <valores>
+      <vBC>900.00</vBC>
+      <vLiq>900.00</vLiq>
+    </valores>
+    <DPS versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+      <infDPS Id="DPS410690220000000000010000900000000000000044">
+        <tpAmb>2</tpAmb>
+        <dhEmi>2026-11-30T10:29:00-03:00</dhEmi>
+        <verAplic>EmissorWeb_ficticio</verAplic>
+        <serie>900</serie>
+        <nDPS>44</nDPS>
+        <dCompet>2026-11-30</dCompet>
+        <tpEmit>1</tpEmit>
+        <cLocEmi>4106902</cLocEmi>
+        <prest>
+          <CNPJ>00000000000100</CNPJ>
+          <IM>0000000</IM>
+          <regTrib>
+            <opSimpNac>3</opSimpNac>
+            <regApTribSN>1</regApTribSN>
+            <regEspTrib>0</regEspTrib>
+          </regTrib>
+        </prest>
+        <toma>
+          <CNPJ>00000000000300</CNPJ>
+          <xNome>VAREJO FICTICIO LTDA</xNome>
+          <end>
+            <endNac>
+              <cMun>4106902</cMun>
+              <CEP>00000000</CEP>
+            </endNac>
+            <xLgr>RUA DO TOMADOR FICTICIO</xLgr>
+            <nro>200</nro>
+            <xBairro>CENTRO</xBairro>
+          </end>
+        </toma>
+        <serv>
+          <locPrest>
+            <cLocPrestacao>4106902</cLocPrestacao>
+          </locPrest>
+          <cServ>
+            <cTribNac>010701</cTribNac>
+            <xDescServ>Serviço de suporte técnico em TI, competência 11/2026</xDescServ>
+            <cNBS>115013000</cNBS>
+          </cServ>
+        </serv>
+        <valores>
+          <vServPrest>
+            <vServ>900.00</vServ>
+          </vServPrest>
+          <trib>
+            <tribMun>
+              <tribISSQN>1</tribISSQN>
+              <tpRetISSQN>1</tpRetISSQN>
+            </tribMun>
+            <totTrib>
+              <pTotTribSN>6.00</pTotTribSN>
+            </totTrib>
+          </trib>
+        </valores>
+      </infDPS>
+    </DPS>
+  </infNFSe>
+  <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+    <SignedInfo>
+      <CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#WithComments" />
+      <SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" />
+      <Reference URI="#NFS41069022200000000000100000000000004426110000000440">
+        <DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+        <DigestValue>FICTICIO</DigestValue>
+      </Reference>
+    </SignedInfo>
+    <SignatureValue>FICTICIO</SignatureValue>
+  </Signature>
+</NFSe>

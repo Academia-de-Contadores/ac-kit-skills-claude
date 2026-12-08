@@ -1,0 +1,10 @@
+{
+  "bruto": "1.320,00",
+  "inss": "145,20",
+  "irrf": "0,00",
+  "liquido": "1.174,80",
+  "conta": "líquido = bruto - INSS - IRRF",
+  "situacao": "OK",
+  "liquido_informado": "1.174,80",
+  "diferenca": "0,00"
+}

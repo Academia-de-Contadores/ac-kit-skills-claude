@@ -1,0 +1,78 @@
+{
+  "lote": {
+    "cliente": "Tech Fictícia Ltda",
+    "competencia": "2026-11"
+  },
+  "leiaute": {
+    "namespace": "http://www.sped.fazenda.gov.br/nfse",
+    "raiz": "NFSe",
+    "versoes_aceitas": [
+      "1.00",
+      "1.01"
+    ],
+    "fonte": "fiscal:FIS-KB-007",
+    "base_commit": "d272223a355c7ca4ad6b8c0613340a91cbe54008",
+    "xsd_conferidos": [
+      {
+        "arquivo": "fiscal/tabelas/nfse-xsd/producao-v1.01-20260209/tiposComplexos_v1.01.xsd",
+        "sha256": "e8e09d525574cc224ca6d1f8d8eb0366043ab2a3aa8d0d234058e6244d60e371",
+        "uso": "produção (leiaute 1.01)"
+      },
+      {
+        "arquivo": "fiscal/tabelas/nfse-xsd/producao-restrita-v1.01-20261124/tiposComplexos_v1.01.xsd",
+        "sha256": "3e72f4d443dfefb6c9eb97c97719261e2c0bba7a1542193729a1799ac3abdb96",
+        "uso": "produção restrita com a NT 009 v1.01 (produção em 07/12/2026)"
+      }
+    ],
+    "verificado_em": "2026-11-30",
+    "reverificar_em": "2026-12-07"
+  },
+  "lacunas": [
+    "assinatura digital não é verificada; a prova de autenticidade é a consulta pela chave no portal",
+    "eventos (cancelamento, substituição) vêm em XML próprio e não são lidos aqui",
+    "a alíquota do Simples informada na tela não é comparada: a tag que a guarda não foi confirmada (candidatas: tribMun/pAliq e totTrib/pTotTribSN)",
+    "valor do ISS não é comparado: o lote não calcula ISS"
+  ],
+  "resumo": {
+    "notas_lidas": 2,
+    "ok": 1,
+    "diverge": 1,
+    "linhas_aprovadas_sem_xml": 0,
+    "xml_com_erro": 0
+  },
+  "notas": [
+    {
+      "arquivo": "NFSe-42-P1.xml",
+      "sha256": "26d2aac7cb1719a5762052faf9c26d0988b853b9856ed6620180ec083fac5155",
+      "numero": "42",
+      "chave": "41069022200000000000100000000000004226110000000420",
+      "valor_servico": "3500.00",
+      "linha_lote": "P1",
+      "situacao": "OK",
+      "divergencias": [],
+      "nao_conferidos": [],
+      "lacunas": []
+    },
+    {
+      "arquivo": "NFSe-43-P3.xml",
+      "sha256": "b2299a477ea2d5eece8154f56d35a6917f23c2b69222a5140be6a96ed4bca4cd",
+      "numero": "43",
+      "chave": "41069022200000000000100000000000004326110000000430",
+      "valor_servico": "2800.00",
+      "linha_lote": "P3",
+      "situacao": "DIVERGE",
+      "divergencias": [
+        {
+          "campo": "competencia",
+          "lote": "2026-11",
+          "xml": "2026-12",
+          "motivo": "a data de competência da nota cai em outro mês: muda a apuração"
+        }
+      ],
+      "nao_conferidos": [],
+      "lacunas": []
+    }
+  ],
+  "linhas_aprovadas_sem_xml": [],
+  "erros": []
+}

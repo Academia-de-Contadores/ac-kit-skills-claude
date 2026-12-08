@@ -1,0 +1,158 @@
+{
+  "versao_lote": 1,
+  "pop": "FIS-63",
+  "gerado_por": "scripts/montar_lote.py",
+  "gerado_em": "2026-10-29T09:00:00-03:00",
+  "cliente": "Tech Fictícia Ltda",
+  "cnpj_prestador": "00000000000100",
+  "regime": "simples_me_epp",
+  "portal": "emissor_nacional",
+  "municipio_sede": {
+    "nome": "Curitiba/PR",
+    "codigo_ibge": "4106902"
+  },
+  "competencia": "2026-10",
+  "ambiente_esperado": null,
+  "pedido_recebido_de": "cliente, e-mail fictício de 28/10/2026",
+  "media_historica": null,
+  "notas_no_historico": 0,
+  "anexo_viii_conferido": false,
+  "gate": "a contadora aprova antes de qualquer emissão; cancelar ou substituir: uma nota por vez",
+  "avisos": [
+    "sem histórico do cliente: valores e retenções não foram comparados com meses anteriores"
+  ],
+  "resumo": {
+    "pronta": 2,
+    "pergunta": 0,
+    "fora": 0
+  },
+  "linhas": [
+    {
+      "id": "N1",
+      "acao": "emitir",
+      "estado": "pronta",
+      "motivos_fora": [],
+      "perguntas": [
+        {
+          "codigo": "aliquota_de_outra_competencia",
+          "texto": "A alíquota do Simples na ficha (2.01%) é da competência 2026-11, não de 2026-10. Confirmar a alíquota do mês na apuração.",
+          "respondida": true,
+          "resposta": "conferida na apuração de 10/2026 (fictícia): 2,01%"
+        }
+      ],
+      "avisos": [],
+      "fonte_dos_dados": {
+        "codigo_tributacao_nacional": "ficha",
+        "nbs": "ficha",
+        "aliquota_iss_simples": "ficha: apuração do Simples de 11/2026 (fictícia)",
+        "descricao": "ficha (descrição padrão)",
+        "retencoes.iss": "ficha (tomador)"
+      },
+      "aprovacao": {
+        "por": "Contadora Fictícia",
+        "texto": "ok, pode emitir as duas",
+        "em": "2026-10-29T10:00:00-03:00"
+      },
+      "execucao": {
+        "situacao": "emitida",
+        "em": "2026-10-29T10:10:00-03:00",
+        "numero": "38"
+      },
+      "servico": "suporte-ti",
+      "codigo_tributacao_nacional": "010701",
+      "nbs": "115013000",
+      "aliquota_iss_simples": "2.01",
+      "valor_servico": "3500.00",
+      "desconto_incondicionado": "0.00",
+      "descricao": "Serviço de suporte técnico em TI, competência 10/2026",
+      "tomador": {
+        "documento": "00000000000200",
+        "tipo": "CNPJ",
+        "nome": "Cliente Recorrente Fictício S.A.",
+        "na_ficha": true
+      },
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "retencoes": {
+        "iss": false
+      }
+    },
+    {
+      "id": "N2",
+      "acao": "emitir",
+      "estado": "pronta",
+      "motivos_fora": [],
+      "perguntas": [
+        {
+          "codigo": "aliquota_de_outra_competencia",
+          "texto": "A alíquota do Simples na ficha (2.01%) é da competência 2026-11, não de 2026-10. Confirmar a alíquota do mês na apuração.",
+          "respondida": true,
+          "resposta": "conferida na apuração de 10/2026 (fictícia): 2,01%"
+        }
+      ],
+      "avisos": [],
+      "fonte_dos_dados": {
+        "codigo_tributacao_nacional": "ficha",
+        "nbs": "ficha",
+        "aliquota_iss_simples": "ficha: apuração do Simples de 11/2026 (fictícia)",
+        "descricao": "ficha (descrição padrão)",
+        "retencoes.iss": "ficha (tomador)"
+      },
+      "aprovacao": {
+        "por": "Contadora Fictícia",
+        "texto": "ok, pode emitir as duas",
+        "em": "2026-10-29T10:00:00-03:00"
+      },
+      "execucao": {
+        "situacao": "emitida",
+        "em": "2026-10-29T10:15:00-03:00",
+        "numero": "39"
+      },
+      "servico": "suporte-ti",
+      "codigo_tributacao_nacional": "010701",
+      "nbs": "115013000",
+      "aliquota_iss_simples": "2.01",
+      "valor_servico": "3500.00",
+      "desconto_incondicionado": "0.00",
+      "descricao": "Serviço de suporte técnico em TI, competência 10/2026",
+      "tomador": {
+        "documento": "00000000000300",
+        "tipo": "CNPJ",
+        "nome": "Varejo Fictício Ltda",
+        "na_ficha": true
+      },
+      "local_prestacao": {
+        "codigo_ibge": "4106902",
+        "nome": "Curitiba/PR"
+      },
+      "retencoes": {
+        "iss": false
+      }
+    }
+  ],
+  "aprovacoes": [
+    {
+      "ids": [
+        "N1",
+        "N2"
+      ],
+      "por": "Contadora Fictícia",
+      "texto": "ok, pode emitir as duas",
+      "em": "2026-10-29T10:00:00-03:00"
+    }
+  ],
+  "entradas": [
+    {
+      "papel": "ficha",
+      "arquivo": "ficha-cliente.exemplo.json",
+      "sha256": "875c30b284305f5265af452202ab431c1d82ec89319dccce34907202551eff8c"
+    },
+    {
+      "papel": "pedido",
+      "arquivo": "pedido-2026-10.json",
+      "sha256": "1a58eea0840ddc63332075ee63fa55a21c7df119af01c0b74be3b0758aae2f94"
+    }
+  ]
+}

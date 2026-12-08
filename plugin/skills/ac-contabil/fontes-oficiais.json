@@ -1,0 +1,229 @@
+{
+  "gerado_em": "2026-12-01T00:06:22+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "contabil:ctb-004": {
+      "titulo": "NBC TG 1001 - Contabilidade para Pequenas Empresas",
+      "orgao": "Conselho Federal de Contabilidade (CFC)",
+      "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2021/NBCTG1001&arquivo=NBCTG1001.doc",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Publicada no DOU em dez/2021; vigência: exercícios iniciados a partir de 01/01/2023 (adoção antecipada 2022) - conforme notícia CFC de 04/01/2022",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-04",
+        "CON-05",
+        "CON-07",
+        "CON-08"
+      ]
+    },
+    "contabil:ctb-005": {
+      "titulo": "ITG 1000 (nova, de 15/12/2022) - Normas aplicáveis e modelos de plano de contas e demonstrações contábeis para microentidade e pequena empresa",
+      "orgao": "Conselho Federal de Contabilidade (CFC)",
+      "url": "https://cfc.org.br/wp-content/uploads/2023/01/ITG-1000.pdf",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "'Norma Brasileira de Contabilidade, ITG 1000, de 15 de dezembro de 2022' (Ata CFC nº 1.093); aplicar junto com NBC TG 1001/1002 em exercícios iniciados a partir de 01/01/2023 (antecipação 2022)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-01"
+      ]
+    },
+    "contabil:ctb-006": {
+      "titulo": "ITG 2000 (R1) - Escrituração Contábil",
+      "orgao": "Conselho Federal de Contabilidade (CFC)",
+      "url": "https://www1.cfc.org.br/sisweb/SRE/docs/ITG2000(R1).pdf",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "ITG 2000 (R1) (texto consolidado; item 10b alterado pela R1); 2 de 6 páginas lidas",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-02",
+        "CON-04",
+        "CON-05",
+        "CON-06",
+        "CON-07",
+        "CON-08"
+      ]
+    },
+    "contabil:ctb-012": {
+      "titulo": "Manual de Orientação do Leiaute 9 da ECD (jan/2026)",
+      "orgao": "RFB/Cofis (SPED)",
+      "url": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecd/manuais-e-documentos-tecnicos/manual_de_orientacao_da_ecd_leiaute_9_janeiro_2026.pdf/@@display-file/file",
+      "tipo": "manual_oficial",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Leiaute 9 (a partir do AC 2020); manual jan/2026; ADE Cofis 01/2026 | Atualizado jan/2026 (ADE Cofis 1/2026); sem mudança de leiaute no AC 2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-02",
+        "CON-03"
+      ]
+    },
+    "contabil:ctb-014": {
+      "titulo": "Manual de Orientação do Leiaute 12 da ECF (PDF/Word)",
+      "orgao": "RFB/Cofis (SPED)",
+      "url": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecf/manuais-e-documentos-tecnicos/manual_ecf_leiaute_12_20_05_2026_ac_2025_sit_esp_2026.pdf/@@display-file/file",
+      "tipo": "manual_oficial",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "anual",
+      "vigencia_versao": "Leiaute 12 (AC 2025 e sit. esp. 2026) | Atualização 23/07/2026 (ADE Cofis 2/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-02"
+      ]
+    },
+    "contabil:ctb-021": {
+      "titulo": "Domínio Central de Soluções 7584 - importador de lançamentos em TXT",
+      "orgao": "Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=7584",
+      "tipo": "portal_servico",
+      "licenca": "proprietário - doc pública",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "codigo 7584",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-02"
+      ]
+    },
+    "contabil:ctb-022": {
+      "titulo": "Domínio Central de Soluções 4707 - importar lançamentos de planilha Excel/CSV",
+      "orgao": "Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao-onvio.html?codigo=4707",
+      "tipo": "portal_servico",
+      "licenca": "proprietário - doc pública",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "codigo 4707",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-07",
+        "CON-08"
+      ]
+    },
+    "contabil:ctb-024": {
+      "titulo": "Resolução CFC 1.590/2020 - contrato de prestação de serviços contábeis obrigatório",
+      "orgao": "CFC (texto via LegisWeb)",
+      "url": "https://www.legisweb.com.br/legislacao/?id=449491",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Art. 11 revogado pela Res CFC 1.703/2023 | Aprovada 19/03/2020; DOU 26/03/2020; vigência 01/07/2020",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-01"
+      ]
+    },
+    "contabil:ctb-026": {
+      "titulo": "IN RFB 1.700/2017 com Anexo III (taxas anuais de depreciação) - texto oficial",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=81268&visao=anotado",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Multivigente; Anexo III extraído da página (tabela com colunas NCM, bens, vida útil, taxa) | Publicada 16/03/2017; última alteração listada: IN RFB 2.343 de 17/09/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-04"
+      ]
+    },
+    "contabil:ctb-027": {
+      "titulo": "Domínio (Thomson Reuters) - Como configurar e gerar Integração Contábil (folha)",
+      "orgao": "Thomson Reuters / Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=822",
+      "tipo": "portal_servico",
+      "licenca": "copyright - só referência",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Central de Soluções, código 822, acessada 30/11/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-06"
+      ]
+    },
+    "contabil:ctb-028": {
+      "titulo": "Domínio - Como configurar e gerar SPED ECD",
+      "orgao": "Thomson Reuters / Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=357",
+      "tipo": "portal_servico",
+      "licenca": "copyright - só referência",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Central de Soluções, código 357, acessada 30/11/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-03"
+      ]
+    },
+    "contabil:ctb-029": {
+      "titulo": "Domínio - Checklist SPED ECD",
+      "orgao": "Thomson Reuters / Domínio Sistemas",
+      "url": "https://suporte.dominioatendimento.com/central/faces/solucao.html?codigo=6973",
+      "tipo": "portal_servico",
+      "licenca": "copyright - só referência",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Central de Soluções, código 6973, acessada 30/11/2026 (conteúdo dos itens não detalhado na leitura)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-03"
+      ]
+    },
+    "contabil:ctb-048": {
+      "titulo": "Perguntas Frequentes da ECD (portal SPED)",
+      "orgao": "RFB (SPED)",
+      "url": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecd/perguntas-frequentes",
+      "tipo": "portal_servico",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "7 perguntas | Publicada 31/10/2025; atualizada 09/09/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "CON-03"
+      ]
+    },
+    "contabil:ctb-049": {
+      "titulo": "IN RFB nº 2.003/2021 (ECD)",
+      "orgao": "RFB",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/114965",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "IN RFB 2.003 de 18/01/2021 | 18/01/2021; alterações não confirmadas",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "CON-03"
+      ]
+    }
+  }
+}

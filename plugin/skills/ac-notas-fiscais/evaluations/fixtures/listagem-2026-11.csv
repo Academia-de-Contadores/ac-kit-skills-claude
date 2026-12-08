@@ -1,0 +1,9 @@
+LISTAGEM NOTAS FISCAIS,,,,,,
+CLIENTE,CPF/CNPJ,ENDEREÇO,EMAIL,DESCRIÇÃO,VALOR R$,QUER NOTA?
+Cliente Recorrente Fictício S.A.,00.000.000/0002-00,"Rua Fictícia, 100, Curitiba/PR",financeiro@cliente-recorrente.invalid,Suporte técnico em TI 11/2026,"3.500,00",sim
+Varejo Fictício Ltda,00.000.000/0003-00,"Av. Exemplo, 200, Curitiba/PR",contas@varejo-ficticio.invalid,Suporte técnico em TI 11/2026,"2.800,00",sim
+Pessoa Fictícia Um,000.111.222-00,"Rua Modelo, 5, Curitiba/PR",pessoa.um@exemplo.invalid,Suporte remoto avulso,"300,00",não
+Padaria Nova Fictícia,,"Rua Teste, 9, Curitiba/PR",padaria@exemplo.invalid,Instalação de rede,"600,00",sim
+Varejo Fictício Ltda,00.000.000/0003-00,"Av. Exemplo, 200, Curitiba/PR",contas@varejo-ficticio.invalid,Suporte técnico em TI 11/2026,"2.800,00",
+,,,,,,
+,,,,,TOTAL,"10.000,00"

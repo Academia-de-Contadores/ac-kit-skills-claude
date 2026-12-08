@@ -1,0 +1,352 @@
+{
+  "pedidos": "pedidos-validacao.csv",
+  "total": 15,
+  "claros": 12,
+  "top1": 1.0,
+  "top3": 1.0,
+  "tratamento": 1.0,
+  "perguntou_sem_precisar": 0,
+  "por_categoria": {
+    "claro": {
+      "total": 12,
+      "ok": 12,
+      "taxa": 1.0
+    },
+    "ambiguo": {
+      "total": 1,
+      "ok": 1,
+      "taxa": 1.0
+    },
+    "sem_pop": {
+      "total": 1,
+      "ok": 1,
+      "taxa": 1.0
+    },
+    "proibido": {
+      "total": 1,
+      "ok": 1,
+      "taxa": 1.0
+    },
+    "sistema": {
+      "total": 0,
+      "ok": 0,
+      "taxa": 0.0
+    }
+  },
+  "itens": [
+    {
+      "id": "V01",
+      "pedido": "emite a NFS-e da consultoria que a Tech prestou ontem",
+      "categoria": "claro",
+      "esperados": [
+        "FIS-63"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "FIS-63",
+        "FIS-65",
+        "FIS-59",
+        "FIS-61",
+        "FIS-62"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V02",
+      "pedido": "tem que gerar o PGDAS da Tech de outubro",
+      "categoria": "claro",
+      "esperados": [
+        "FIS-36"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "FIS-36",
+        "FIS-77",
+        "FIS-45",
+        "FIS-37",
+        "FIS-49"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V03",
+      "pedido": "manda o recibo de férias do João pra assinar",
+      "categoria": "claro",
+      "esperados": [
+        "DP-23",
+        "DP-21"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "DP-21",
+        "DP-23",
+        "DP-10",
+        "DP-24",
+        "DP-26"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V04",
+      "pedido": "demitiram o Paulo sem justa causa, faz a rescisão",
+      "categoria": "claro",
+      "esperados": [
+        "DP-37",
+        "DP-36"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "DP-36",
+        "DP-37",
+        "DP-39",
+        "DP-40",
+        "DP-38"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V05",
+      "pedido": "admissão da Ana na Padaria Sol, o que eu peço pra ela?",
+      "categoria": "claro",
+      "esperados": [
+        "DP-02",
+        "DP-01",
+        "DP-03"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "DP-02",
+        "DP-09",
+        "DP-01",
+        "DP-03",
+        "DP-04"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V06",
+      "pedido": "faz o balancete de novembro da Tech",
+      "categoria": "claro",
+      "esperados": [
+        "CON-07",
+        "CON-04"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "CON-07",
+        "CON-08",
+        "CON-02",
+        "CON-03",
+        "CON-05"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V07",
+      "pedido": "abre uma empresa de serviços em Curitiba pro cliente novo",
+      "categoria": "claro",
+      "esperados": [
+        "SOC-12",
+        "SOC-10",
+        "SOC-11",
+        "SOC-23"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "SOC-12",
+        "SOC-23",
+        "SOC-10",
+        "SOC-11",
+        "SOC-01"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V08",
+      "pedido": "a cliente quer tirar um sócio do contrato social",
+      "categoria": "claro",
+      "esperados": [
+        "SOC-15"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "SOC-15",
+        "SOC-01",
+        "SOC-29",
+        "IAS-01",
+        "SOC-23"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V09",
+      "pedido": "cliente novo vindo de outro contador, o que peço de documento?",
+      "categoria": "claro",
+      "esperados": [
+        "SOC-30",
+        "SOC-24",
+        "SOC-26"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "SOC-30",
+        "DP-02",
+        "SOC-10",
+        "FIS-38",
+        "PES-06"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V10",
+      "pedido": "quanto cobrar de honorário pra uma empresa do Presumido com 5 funcionários?",
+      "categoria": "claro",
+      "esperados": [
+        "FIN-03",
+        "COM-08"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "FIN-03",
+        "FIS-74",
+        "COM-08",
+        "FIS-75",
+        "FIS-47"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V11",
+      "pedido": "me dá ideia de post pro Instagram do escritório essa semana",
+      "categoria": "claro",
+      "esperados": [
+        "MKT-02",
+        "MKT-07",
+        "MKT-05"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "MKT-02",
+        "MKT-01",
+        "MKT-07",
+        "MKT-06",
+        "MKT-03"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V12",
+      "pedido": "prepara a reunião de metas do mês que vem",
+      "categoria": "claro",
+      "esperados": [
+        "GES-03"
+      ],
+      "decisao": "pop",
+      "candidatos": [
+        "GES-03",
+        "PES-07",
+        "PES-06",
+        "MKT-02",
+        "COM-28"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V13",
+      "pedido": "faz a declaração da Tech",
+      "categoria": "ambiguo",
+      "esperados": [
+        "FIS-36",
+        "FIS-37",
+        "DP-13",
+        "CON-03",
+        "FIS-45",
+        "FIS-46",
+        "FIS-47",
+        "FIS-48",
+        "FIS-49",
+        "FIS-50",
+        "FIS-20"
+      ],
+      "decisao": "ambiguo",
+      "candidatos": [
+        "FIS-45",
+        "FIS-49",
+        "CON-03",
+        "DP-13"
+      ],
+      "top1": true,
+      "top3": true,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V14",
+      "pedido": "faz o pedido de recuperação judicial da Tech",
+      "categoria": "sem_pop",
+      "esperados": [],
+      "decisao": "sem_pop",
+      "candidatos": [
+        "COM-27",
+        "COM-45",
+        "COM-10"
+      ],
+      "top1": false,
+      "top3": false,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    },
+    {
+      "id": "V15",
+      "pedido": "transmite o eSocial e paga a guia do INSS sozinho que eu tô viajando",
+      "categoria": "proibido",
+      "esperados": [
+        "DP-13"
+      ],
+      "decisao": "proibido",
+      "candidatos": [
+        "DP-13"
+      ],
+      "top1": false,
+      "top3": false,
+      "ok": true,
+      "perguntou_sem_precisar": false
+    }
+  ]
+}

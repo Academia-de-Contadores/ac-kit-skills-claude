@@ -1,0 +1,29 @@
+{
+  "cliente": "Tech Fictícia Ltda",
+  "competencia": "2026-11",
+  "texto": "Tech Fictícia Ltda 11/2026: 2 emitida(s), 1 parada(s) (P2: resumo da tela com R$ 1.300,00; o lote aprovou R$ 1.200,00 (conferir-tela: DIVERGE valor_servico); não clicou em Emitir e chamou a contadora), 2 aguardando ok.",
+  "emitidas": [
+    {
+      "id": "P1",
+      "numero": "42"
+    },
+    {
+      "id": "P3",
+      "numero": "43"
+    }
+  ],
+  "canceladas": [],
+  "paradas": [
+    {
+      "id": "P2",
+      "motivo": "resumo da tela com R$ 1.300,00; o lote aprovou R$ 1.200,00 (conferir-tela: DIVERGE valor_servico); não clicou em Emitir e chamou a contadora"
+    }
+  ],
+  "aprovadas_nao_executadas": [],
+  "aguardando_ok": [
+    "P4",
+    "P5"
+  ],
+  "perguntas": [],
+  "fora": []
+}

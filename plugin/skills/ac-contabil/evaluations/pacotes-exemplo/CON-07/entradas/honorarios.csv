@@ -1,0 +1,6 @@
+# Honorários fictícios da Tech Fictícia Ltda (caso CON-07): a pagar no último dia do mês e pagamento na data do comprovante
+lote;data;debito;credito;valor;cod_historico;historico
+1;30/09/2026;361;510;1.200,00;;VALOR REFERENTE HONORARIO CONTABIL 09/2026
+2;10/10/2026;510;5;1.200,00;;PAGAMENTO REFERENTE HONORARIO CONTABIL 09/2026
+3;31/10/2026;361;510;1.200,00;;VALOR REFERENTE HONORARIO CONTABIL 10/2026
+4;10/11/2026;510;5;1.200,00;;PAGAMENTO REFERENTE HONORARIO CONTABIL 10/2026

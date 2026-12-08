@@ -1,0 +1,19 @@
+{
+  "descricao": "Constantes da linha digitável de boleto bancário (47 dígitos) e de guia de arrecadação (48 dígitos, começa com 8), usadas por scripts/conferir_guia.py.",
+  "fonte": "LACUNA DE FONTE OFICIAL (especificação FEBRABAN de cobrança e de arrecadação de convênios não está na base; regra técnica pública)",
+  "vigencia": "fator de vencimento em dois ciclos: 07/10/1997 (fator 0) até 21/02/2025 (fator 9999) e, desde 22/02/2025, de novo a partir do fator 1000",
+  "verificado_em": "2026-11-30",
+  "fator_vencimento": {
+    "base_ciclo_1": "1997-10-07",
+    "fator_maximo": 9999,
+    "inicio_ciclo_2": "2025-02-22",
+    "fator_inicio_ciclo_2": 1000
+  },
+  "arrecadacao": {
+    "produto": "8",
+    "modulo_10": ["6", "7"],
+    "modulo_11": ["8", "9"],
+    "valor_efetivo": ["6", "8"],
+    "valor_referencia": ["7", "9"]
+  }
+}

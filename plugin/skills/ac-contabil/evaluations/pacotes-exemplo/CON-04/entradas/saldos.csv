@@ -1,0 +1,8 @@
+# Exemplo fictício (Tech Fictícia Ltda, competência 2026-11) para scripts/conferir_saldos.py
+# saldo_extrato: saldo final do extrato do banco no último dia do mês (vazio = extrato que falta)
+# saldo_contabil: saldo da conta no balancete do Domínio no mesmo dia
+# explicacao: só quando a diferença tem motivo conhecido (a contadora decide o ajuste)
+conta_contabil;descricao;saldo_extrato;saldo_contabil;explicacao
+7;Banco Fictício conta movimento;18.450,32;18.450,32;
+8;Banco Fictício aplicação;25.000,00;24.910,15;rendimento de 11/2026 sem lançamento (informe do investimento)
+9;Banco Fictício 2 conta movimento;3.120,00;3.120,00;

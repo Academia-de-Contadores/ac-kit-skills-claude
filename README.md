@@ -1,10 +1,10 @@
 # Kit da Academia de Contadores — Claude e Codex
 
-Doze skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
+Vinte skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
 
 ## Copie e cole no aplicativo em que deseja instalar
 
-> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as doze skills ao terminar.
+> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte skills ao terminar.
 
 Cole o endereço inteiro, sem inserir espaço ou quebra de linha depois de `Academia-de-`.
 
@@ -53,10 +53,17 @@ Notas, XML, conferências e pré-apuração revisável.
 | Skill | Para que usar | Precisa de |
 |---|---|---|
 | `ac-fiscal` · Fiscal | Triagem fiscal, notas/XML, matriz de conferência e pré-apuração revisável. | — |
+| `ac-notas-fiscais` · Notas fiscais (NFS-e) (beta) | Prepara o lote de NFS-e no Emissor Nacional ou do MEI, confere com a ficha do cliente e guarda número, PDF e XML como evidência. A emissão só acontece depois do ok da contadora. | navegador da contadora com o portal já aberto (Claude in Chrome) |
 
 <details><summary>Exemplo de pedido para <code>ac-fiscal</code></summary>
 
 > Use a skill ac-fiscal para montar um checklist de pré-apuração mensal. Liste documentos, conferências e pendências; não calcule imposto sem dados.
+
+</details>
+
+<details><summary>Exemplo de pedido para <code>ac-notas-fiscais</code></summary>
+
+> Use a skill ac-notas-fiscais para montar o lote de NFS-e de novembro da Tech Fictícia Ltda (CNPJ fictício). Mostre a tabela para eu conferir e não emita nada.
 
 </details>
 
@@ -178,11 +185,67 @@ Lançamentos, conciliação bancária, OFX para o Domínio e fechamento.
 
 | Skill | Para que usar | Precisa de |
 |---|---|---|
+| `ac-contabil` · Contábil (beta) | Fechamento contábil, lançamentos, ECD e integração da folha a partir dos POPs do escritório, com o que conferir no fim. | — |
 | `lancamentos-contabeis` · Lançamentos e OFX (beta) | Concilia extrato bancário, normaliza PDF ou planilha, sugere contas pelo plano de contas enviado e gera XLSX auditável e OFX para importar no Domínio. | execução de código ligada |
+
+<details><summary>Exemplo de pedido para <code>ac-contabil</code></summary>
+
+> Use a skill ac-contabil para listar o que conferir no fechamento contábil de novembro de uma empresa fictícia do Simples. Não lance nada.
+
+</details>
 
 <details><summary>Exemplo de pedido para <code>lancamentos-contabeis</code></summary>
 
 > Use a skill lancamentos-contabeis com este extrato fictício em CSV e este plano de contas. Gere a planilha conferível e o OFX, e liste o que ficou sem conta.
+
+</details>
+
+### 🏢 Escritório e execução
+
+Gerente que acha o processo certo e executoras que preparam o serviço no sistema, sempre com o ok da contadora.
+
+| Skill | Para que usar | Precisa de |
+|---|---|---|
+| `ac-assistente-escritorio` · Gerente do escritório (beta) | Acha o POP certo para o pedido, monta o calendário do mês do cliente e chama o departamento e a executora. | — |
+| `ac-coleta-documentos` · Coleta de documentos (beta) | Monta um pedido único ao cliente com o que cada POP precisa e confere o que chegou. | — |
+| `ac-dominio-operador` · Domínio (beta) | Gera e confere o arquivo de importação do Domínio e organiza XML para importar. | execução de código ligada |
+| `ac-integra-contador` · Integra Contador (beta) | Prepara o checklist do serviço da Receita para a contadora fazer no portal. | — |
+| `ac-irpf` · IRPF (beta) | Triagem da declaração, conferência dos informes contra malha e registro do recibo. | execução de código ligada |
+| `ac-portais-governo` · Portais do governo (beta) | Prepara e guia o preenchimento nos portais; Receita, PGFN e procuração só no modo guiado, a contadora clica. | navegador da contadora com o portal já aberto (Claude in Chrome) |
+
+<details><summary>Exemplo de pedido para <code>ac-assistente-escritorio</code></summary>
+
+> Use a skill ac-assistente-escritorio para dizer qual POP cobre a abertura de uma empresa fictícia e o que pedir ao cliente.
+
+</details>
+
+<details><summary>Exemplo de pedido para <code>ac-coleta-documentos</code></summary>
+
+> Use a skill ac-coleta-documentos para montar o pedido de documentos do fechamento de novembro da Tech Fictícia Ltda.
+
+</details>
+
+<details><summary>Exemplo de pedido para <code>ac-dominio-operador</code></summary>
+
+> Use a skill ac-dominio-operador para organizar estes XML fictícios num lote para importar no Domínio.
+
+</details>
+
+<details><summary>Exemplo de pedido para <code>ac-integra-contador</code></summary>
+
+> Use a skill ac-integra-contador para preparar o checklist do PGDAS-D de uma empresa fictícia do Simples.
+
+</details>
+
+<details><summary>Exemplo de pedido para <code>ac-irpf</code></summary>
+
+> Use a skill ac-irpf para fazer a triagem de um contribuinte fictício com salário e aluguel.
+
+</details>
+
+<details><summary>Exemplo de pedido para <code>ac-portais-governo</code></summary>
+
+> Use a skill ac-portais-governo para montar o roteiro de emissão da guia do FGTS de uma empresa fictícia. Não envie nada.
 
 </details>
 
@@ -195,7 +258,7 @@ Veja [o guia detalhado e exemplos de pedidos](docs/01-GUIA-DA-ALUNA.md). As skil
 
 Peça: “Confira a versão publicada do kit e atualize minha instalação preservando personalizações.” O instalador Codex aceita repetir a mesma instalação sem duplicar; se encontrar conteúdo diferente, preserva tudo e informa o conflito antes de escrever. Atualizações precisam de comparação e backup. A publicação de uma release não atualiza contas automaticamente.
 
-Confira as doze skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
+Confira as vinte skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
 
 ## Padrão de qualidade
 

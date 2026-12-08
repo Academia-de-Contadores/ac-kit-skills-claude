@@ -1,0 +1,327 @@
+{
+  "gerado_em": "2026-11-30T23:50:15+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "comum:RFB-24": {
+      "titulo": "Lei Complementar nº 238/2026 — novo teto e empregados do MEI + remissão de dívidas",
+      "orgao": "Presidência da República",
+      "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "21/10/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-70"
+      ]
+    },
+    "comum:RFB-28": {
+      "titulo": "IN RFB nº 2.320/2026 — acesso a serviços digitais da RFB (autorização de acesso/procuração digital)",
+      "orgao": "Receita Federal (RFB)",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150461/visao/original",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "06/04/2026, DOU 09/04/2026; revoga IN 2.066/2022 e 2.149/2023",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-33",
+        "FIS-36",
+        "FIS-37",
+        "FIS-45",
+        "FIS-46",
+        "FIS-54",
+        "FIS-70",
+        "FIS-71"
+      ]
+    },
+    "dp:dp-169": {
+      "titulo": "MIT - Manual de Orientação (Módulo de Inclusão de Tributos) e leiaute JSON",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/DCTFWeb/arquivos/manual-mit-1-0-14-02.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "MIT 1.0; leiaute retificado em 20/02/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-45",
+        "FIS-46"
+      ]
+    },
+    "fiscal:FIS-KB-001": {
+      "titulo": "LC 123/2006 Simples Nacional (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compilada (1,6 MB; 124 trechos tachados). Conferir se a compilação já traz a LC 238/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-36",
+        "FIS-37"
+      ]
+    },
+    "fiscal:FIS-KB-002": {
+      "titulo": "Resolução CGSN 140/2018 multivigente (API do Normas, idAto 92278)",
+      "orgao": "CGSN / Receita Federal",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/92278/visao/multivigente",
+      "tipo": "resolucao",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada resolução",
+      "vigencia_versao": "Multivigente; histórico vai até a Res. CGSN 198 de 16/11/2026 (inclui 182, 183, 184, 187, 190, 191, 194, 195, 196, 198)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-36",
+        "FIS-37",
+        "FIS-70",
+        "FIS-71"
+      ]
+    },
+    "fiscal:FIS-KB-003": {
+      "titulo": "Manuais do Simples Nacional (PGDAS-D e DEFIS; MEI; Pert; Relp; Exclusão)",
+      "orgao": "Receita Federal / CGSN",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Manuais/TelaManuais.aspx",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "irregular (PGDAS-D v4 de 2018)",
+      "vigencia_versao": "Datas dos PDFs (HEAD): PGDAS-D 14/11/2026; PGMEI 20/10/2026; Roteiro opção 2027 07/10/2026; Manual opção regime regular IBS/CBS 07/10/2026; DASN-SIMEI 28/05/2026; Parcelamento 09/08/2025; Parcelamento MEI 02/09/2025; Restituição 20/10/2025; Exclusão 17/10/2024; PERT 27/12/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-36",
+        "FIS-37",
+        "FIS-70",
+        "FIS-71"
+      ]
+    },
+    "fiscal:FIS-KB-004": {
+      "titulo": "Perguntão Simples Nacional e Perguntão MEI (PDF)",
+      "orgao": "Receita Federal / CGSN",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/PerguntaoSN.pdf",
+      "tipo": "interpretacao_oficial",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "irregular",
+      "vigencia_versao": "Perguntão SN atualizado em 09/10/2026; Perguntão MEI de 29/04/2025 (anterior à LC 238/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-36",
+        "FIS-37"
+      ]
+    },
+    "fiscal:FIS-KB-005": {
+      "titulo": "LC 238/2026 MEI (altera LC 123)",
+      "orgao": "Presidência da República",
+      "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "estático (ato publicado 21/10/2026)",
+      "vigencia_versao": "Só o ato publicado (não há versão compilada própria; as mudanças entram na LC 123)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-70"
+      ]
+    },
+    "fiscal:FIS-KB-011": {
+      "titulo": "Agenda Tributaria RFB (mensal)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "mensal",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-33",
+        "FIS-36",
+        "FIS-45",
+        "FIS-54"
+      ]
+    },
+    "fiscal:FIS-KB-012": {
+      "titulo": "DCTFWeb: Manual de Orientacao (jan/2025, inclui MIT?)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/manual-dctfweb/manual-dctfweb-atualizacao-janeiro2025_versao_final.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): cópia integral com atribuição, sem versão adaptada",
+      "atualizacao": "pagina atualizada 08/07/2026; PDF de jan/2025",
+      "vigencia_versao": "PDF de jan/2025; página atualizada em 08/07/2026; MIT sem manual confirmado",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-33",
+        "FIS-45",
+        "FIS-46"
+      ]
+    },
+    "fiscal:FIS-KB-013": {
+      "titulo": "Perguntas e Respostas Pessoa Jurídica 2026 (Perguntão PJ)",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/ecf/perguntas-e-respostas-da-pessoa-juridica-2026/view",
+      "tipo": "interpretacao_oficial",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "anual (2026 publicada 31/07/2026; cap. XVIII atualizado 11/09/2026)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-33",
+        "FIS-45",
+        "FIS-46"
+      ]
+    },
+    "fiscal:FIS-KB-019": {
+      "titulo": "API Integra Contador (Serpro): documentação e cenários por serviço",
+      "orgao": "Serpro / Receita Federal",
+      "url": "https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/",
+      "tipo": "api",
+      "licenca": "documentação pública de contrato pago; licença não declarada: só resumo próprio e links",
+      "atualizacao": "por versão da API",
+      "vigencia_versao": "Serviços listados em 30/11/2026: PGDASD, PGMEI, CCMEI, DEFIS, DCTFWEB, MIT, SITFIS, PARCSN, PARCMEI, PERTSN, RELPSN, PAGTOWEB, SICALC, PROCURACOES, CAIXAPOSTAL, DTE, REGIMEAPURACAO, entre outros",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-33",
+        "FIS-36",
+        "FIS-37",
+        "FIS-45",
+        "FIS-46",
+        "FIS-54",
+        "FIS-70",
+        "FIS-71"
+      ]
+    },
+    "fiscal:FIS-KB-022": {
+      "titulo": "Leis 9.250/1995 (IRPF) e 9.249/1995 (IRPJ/CSLL), textos compilados",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9250.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compiladas; ambas já citam a Lei 15.270/2025 (9.250: 192 trechos tachados; 9.249: 45)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-54"
+      ]
+    },
+    "softwares:ECAC-06": {
+      "titulo": "Termo de Uso e Política de Privacidade Geral da Receita Federal (item 7.2: condutas vedadas, inclui bots/scrapers e contornar procuração)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/lgpd/termo-de-uso",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "contínua (portal)",
+      "vigencia_versao": "Atualizado 11/06/2026",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-33",
+        "FIS-36",
+        "FIS-37",
+        "FIS-45",
+        "FIS-46",
+        "FIS-54",
+        "FIS-70",
+        "FIS-71"
+      ]
+    },
+    "softwares:IC-01": {
+      "titulo": "Integra Contador — Catálogo de Serviços (idSistema/idServico, tipo, data de implantação)",
+      "orgao": "Serpro / Receita Federal",
+      "url": "https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/catalogo_de_servicos",
+      "tipo": "api",
+      "licenca": "documentação pública de produto pago; licença não declarada — só link e resumo próprio",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "15/10/2026 (rodapé da página)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-33",
+        "FIS-36",
+        "FIS-37",
+        "FIS-54",
+        "FIS-70",
+        "FIS-71"
+      ],
+      "dados": [
+        "dados/servicos-integra.json"
+      ]
+    },
+    "softwares:IC-02": {
+      "titulo": "Integra Contador — Serviços x Procurações (código de procuração do e-CAC exigido por serviço)",
+      "orgao": "Serpro / Receita Federal",
+      "url": "https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/servicos_vs_procuracoes",
+      "tipo": "api",
+      "licenca": "documentação pública de produto pago; licença não declarada — só link e resumo próprio",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "1 de junho de 2026 (rodapé)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-31",
+        "FIS-36",
+        "FIS-37",
+        "FIS-70",
+        "FIS-71"
+      ],
+      "dados": [
+        "dados/servicos-integra.json"
+      ]
+    },
+    "softwares:IC-04": {
+      "titulo": "Integra Contador — Visão geral da API (base URL, caminhos Consultar/Declarar/Emitir/Apoiar/Monitorar, corpo do pedido)",
+      "orgao": "Serpro",
+      "url": "https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/integra_contador",
+      "tipo": "api",
+      "licenca": "documentação pública de produto pago; licença não declarada — só link e resumo próprio",
+      "atualizacao": "estável",
+      "vigencia_versao": "10 de abril de 2026 (rodapé)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [],
+      "dados": [
+        "dados/servicos-integra.json"
+      ]
+    }
+  }
+}

@@ -2,8 +2,8 @@ Pacote 1.5.0 — 08/12/2026
 
 NOVO: lancamentos-contabeis (beta), conciliação de extrato e OFX para o Domínio.
 ATUALIZADO: ac-fiscal, ac-dp e ac-societario passam a levar os POPs do escritório (passo a passo da Day) e as fontes oficiais por id, exportados do repositório de desenvolvimento pelo exportador de produção.
-FICA PARA A PRÓXIMA LEVA: as executoras (notas fiscais, contábil, assistente do escritório, coleta de documentos, portais, Domínio, Integra Contador e IRPF) entram depois do teste de cada uma.
-VALIDADO: testes automatizados e build com doze skills.
+NOVO (beta, validadas pela Day em dezembro de 2026): ac-notas-fiscais, ac-contabil, ac-assistente-escritorio, ac-coleta-documentos, ac-portais-governo, ac-dominio-operador, ac-integra-contador e ac-irpf. Estão com as alunas para achar os gargalos; o que travar volta pela ac-feedback. Todo ato em portal ou no Domínio só acontece depois do ok da contadora.
+VALIDADO: testes automatizados e build com vinte skills.
 
 ---
 

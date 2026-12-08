@@ -1,0 +1,169 @@
+{
+  "versao": 1,
+  "descricao": "Catálogo da preparação guiada: o que a skill confere antes de executar um POP e como orienta a contadora quando falta. Cada POP lista em ficha.preparo os itens que usa (campo item), para que serve no POP (campo para) e, quando falta dado, o modelo de exemplo (campo modelo). Fonte canônica em escritorio/comum/preparacao.json no ac-skills; as skills levam uma cópia em references/.",
+  "regras": [
+    "Confira todos os itens antes de começar e peça o que falta de uma vez só, numa lista numerada, na ordem da ficha.",
+    "Nunca peça, leia, digite, guarde ou repita senha, PIN, token, código de dois fatores ou o arquivo do certificado digital. Login é sempre da contadora.",
+    "Se um item obrigatório não puder ser atendido, siga pelo caminho de reserva (se_nao_der) e diga isso na entrega; sem caminho de reserva, pare e registre como BLOQUEADO.",
+    "Quando faltar dado, ofereça o modelo de exemplo para preencher. Nunca siga com dado inventado."
+  ],
+  "itens": {
+    "uso_do_computador": {
+      "titulo": "Uso do computador",
+      "para_que_serve": "operar um programa instalado no computador da contadora (Domínio, emissor desktop, leitor do certificado)",
+      "como_conferir": "Veja se nesta conversa você tem ferramentas de uso do computador (computer use). Se não tiver, o item está faltando.",
+      "orientar": [
+        "Esse recurso existe no app do Claude para computador (Mac ou Windows), não no Claude pelo navegador nem no celular.",
+        "Abra o app do Claude no computador, ligue o uso do computador quando ele pedir permissão e deixe o programa aberto na tela.",
+        "Me avise com \"pronto\" que eu confiro pela tela antes de mexer em qualquer coisa."
+      ],
+      "se_nao_der": "Eu preparo tudo (arquivo, roteiro campo a campo) e você faz os cliques no programa.",
+      "nunca": "Não clique em botão que transmite, emite, paga ou apaga sem o ok da contadora naquele momento."
+    },
+    "navegador": {
+      "titulo": "Navegador que eu possa usar",
+      "para_que_serve": "abrir o portal e preencher as telas no navegador da contadora, com o login dela",
+      "como_conferir": "Veja se nesta conversa você tem ferramentas de navegador: o navegador integrado do app do Claude ou a extensão Claude in Chrome. Se não tiver, o item está faltando.",
+      "orientar": [
+        "Opção 1: use o app do Claude para computador, que tem navegador integrado.",
+        "Opção 2: no Google Chrome, instale a extensão Claude in Chrome pela Chrome Web Store, entre com a mesma conta do Claude e deixe o Chrome aberto.",
+        "Me avise com \"pronto\". Eu abro o portal numa aba nova e paro na tela de login para você entrar."
+      ],
+      "se_nao_der": "Eu gero o roteiro campo a campo com os valores aprovados e você preenche no portal.",
+      "nunca": "Não use um navegador sem o login da contadora nem crie conta em portal."
+    },
+    "drive": {
+      "titulo": "Google Drive do escritório",
+      "para_que_serve": "ler os documentos que o cliente mandou e guardar a entrega na pasta do cliente no Drive",
+      "como_conferir": "Veja se nesta conversa há ferramentas do conector do Google Drive e se você acha a pasta do cliente. Se não houver, o item está faltando.",
+      "orientar": [
+        "Nas configurações do Claude, em Conectores, conecte o Google Drive com a conta do escritório.",
+        "Me diga o nome da pasta do cliente no Drive (ou cole o link dela aqui).",
+        "Se o Drive não aparecer, confira com quem administra a conta do Claude se o conector está liberado."
+      ],
+      "se_nao_der": "Anexe os arquivos aqui na conversa ou use a pasta do escritório no computador.",
+      "nunca": "Não mude permissões de compartilhamento nem apague arquivos do Drive."
+    },
+    "pasta_escritorio": {
+      "titulo": "Pasta do escritório",
+      "para_que_serve": "guardar o pacote de entrega em Clientes/<cliente>/<AAAA-MM>/<CÓDIGO>/ e ler o cadastro do cliente",
+      "como_conferir": "Tente listar a pasta Clientes/ do escritório. Se não conseguir ler e gravar, o item está faltando.",
+      "orientar": [
+        "No Cowork ou no app do Claude para computador, escolha a pasta do escritório quando o app pedir acesso a uma pasta (a pasta que tem Clientes/ dentro).",
+        "No Claude Code, abra o terminal dentro da pasta do escritório antes de começar.",
+        "Se a pasta ainda não existe, crie uma pasta Escritório com uma subpasta Clientes e me dê acesso a ela."
+      ],
+      "se_nao_der": "Eu gero os arquivos aqui e você salva em Clientes/<cliente>/<AAAA-MM>/<CÓDIGO>/.",
+      "nunca": "Não grave pacote de cliente real em repositório do GitHub."
+    },
+    "pasta_downloads": {
+      "titulo": "Pasta onde o navegador salva os downloads",
+      "para_que_serve": "pegar o arquivo que o portal baixa (XML, guia em PDF, recibo, relatório) e guardar no pacote",
+      "como_conferir": "Depois de um download de teste, tente listar o arquivo na pasta de downloads. Se não conseguir ler, o item está faltando.",
+      "orientar": [
+        "Me diga qual é a pasta onde o seu navegador salva os downloads (no Mac e no Windows costuma ser Downloads).",
+        "No Cowork ou no app do Claude para computador, dê acesso também a essa pasta, ou mude o navegador para salvar direto na pasta do escritório.",
+        "Se o navegador perguntar onde salvar a cada download, escolha a pasta do pacote que eu indicar."
+      ],
+      "se_nao_der": "Você mesma move o arquivo baixado para a pasta do pacote e me avisa o nome dele.",
+      "nunca": "Não abra nem leia outros arquivos da pasta de downloads além dos que o POP baixou."
+    },
+    "cadastro_cliente": {
+      "titulo": "Cadastro do cliente",
+      "para_que_serve": "saber regime, CNPJ, município, perfil e sistemas do cliente sem perguntar de novo",
+      "como_conferir": "Procure Clientes/<cliente>/cliente.json e rode: python3 scripts/cliente.py validar Clientes/<cliente>/cliente.json. Arquivo ausente ou com erro: o item está faltando.",
+      "orientar": [
+        "Se o cliente ainda não tem cadastro, eu monto com você a partir do modelo (references/cliente.modelo.json): é a mesma ficha que todas as skills leem.",
+        "Tenha à mão o cartão CNPJ, o regime, os CNAEs, os sócios e quem são os funcionários.",
+        "Senha e token não entram no cadastro: só diga onde ficam (por exemplo, no cofre do escritório)."
+      ],
+      "modelo": "references/cliente.modelo.json",
+      "se_nao_der": "Sigo só com o que você me disser nesta conversa e marco a entrega COM RESSALVA.",
+      "nunca": "Não grave senha, token ou certificado no cadastro."
+    },
+    "certificado_login": {
+      "titulo": "Login com o certificado digital",
+      "para_que_serve": "entrar no portal com o certificado digital (e-CNPJ ou e-CPF) e deixar a sessão aberta para eu trabalhar",
+      "como_conferir": "Abra a página do portal e confira na tela que a sessão está logada no CNPJ ou CPF certo. Se a tela pedir certificado, PIN ou senha, o item está faltando.",
+      "orientar": [
+        "Conecte o certificado: A1 instalado no computador, ou A3 no token ou no leitor de cartão.",
+        "No navegador que eu vou usar, entre no portal escolhendo o certificado do cliente (ou o do escritório, se houver procuração).",
+        "Se pedir o PIN, você digita. Deixe a sessão aberta na tela inicial do portal e me diga \"pronto\"."
+      ],
+      "se_nao_der": "Eu gero o roteiro campo a campo e você faz no portal com o seu login.",
+      "nunca": "Não peça, leia, digite nem guarde PIN, senha ou o arquivo do certificado. Não faça procuração nem autorização de acesso no e-CAC (IN RFB 2.320/2026, art. 13)."
+    },
+    "login_portal": {
+      "titulo": "Login no portal com usuário e senha",
+      "para_que_serve": "entrar no portal ou no sistema com o usuário e a senha da contadora e deixar a sessão aberta para eu trabalhar",
+      "como_conferir": "Abra a página e confira na tela que a sessão está logada no cliente certo. Se a tela pedir usuário, senha ou código, o item está faltando.",
+      "orientar": [
+        "No navegador que eu vou usar, entre no portal com o seu usuário e senha.",
+        "Se chegar código por SMS, e-mail ou aplicativo, você digita.",
+        "Deixe a sessão aberta na tela inicial e me diga \"pronto\"."
+      ],
+      "se_nao_der": "Eu gero o roteiro campo a campo e você faz no portal com o seu login.",
+      "nunca": "Não peça, leia, digite nem guarde senha ou código de verificação."
+    },
+    "login_govbr": {
+      "titulo": "Login com a conta gov.br",
+      "para_que_serve": "entrar no serviço do governo com a conta gov.br da contadora ou do cliente e deixar a sessão aberta",
+      "como_conferir": "Abra a página do serviço e confira na tela que a sessão está logada no CPF ou CNPJ certo e que o nível da conta basta para o serviço. Se a tela pedir login gov.br, o item está faltando.",
+      "orientar": [
+        "No navegador que eu vou usar, clique em Entrar com gov.br e entre com o seu CPF (pelo aplicativo gov.br, certificado digital ou senha).",
+        "Alguns serviços pedem conta nível prata ou ouro: se a tela disser que o nível não basta, o aumento de nível é feito por você no aplicativo gov.br.",
+        "Se o serviço for de uma empresa, confira se o CPF está vinculado ao CNPJ (procuração ou vínculo de responsável). Depois me diga \"pronto\"."
+      ],
+      "se_nao_der": "Eu gero o roteiro campo a campo e você faz no portal com o seu login.",
+      "nunca": "Não peça, leia, digite nem guarde senha ou código do gov.br. Não faça procuração nem autorização de acesso (IN RFB 2.320/2026, art. 13)."
+    },
+    "dominio_aberto": {
+      "titulo": "Domínio aberto na empresa do cliente",
+      "para_que_serve": "importar o arquivo que eu gero ou conferir o resultado no Domínio",
+      "como_conferir": "Pergunte se o Domínio está aberto no módulo e na empresa certa; com uso do computador, confira pela tela.",
+      "orientar": [
+        "Abra o Domínio no módulo certo (Escrita Fiscal, Folha ou Contabilidade) e selecione a empresa do cliente e a competência.",
+        "Deixe aberta a tela de importação que o roteiro deste POP indica.",
+        "Me diga \"pronto\". O arquivo de importação fica na pasta do pacote."
+      ],
+      "se_nao_der": "Eu entrego o arquivo e o passo a passo da importação e você importa.",
+      "nunca": "Não apague nem reprocesse lançamento já existente sem o ok da contadora."
+    },
+    "onvio": {
+      "titulo": "Onvio aberto com o login do escritório",
+      "para_que_serve": "usar o Onvio (Portal do Cliente, Processos ou Documentos) para publicar a entrega, ler documentos do cliente ou acompanhar a tarefa",
+      "como_conferir": "Abra o Onvio no navegador que eu vou usar e confira na tela que está logado no escritório e que o cliente aparece na lista. Se pedir login, o item está faltando.",
+      "orientar": [
+        "No navegador que eu vou usar, entre no Onvio com o seu usuário do escritório.",
+        "Deixe aberta a área que o POP usa (Portal do Cliente, Processos ou Documentos) e selecione o cliente.",
+        "Me diga \"pronto\"."
+      ],
+      "se_nao_der": "Eu deixo os arquivos e o texto prontos e você publica no Onvio.",
+      "nunca": "Não publique nada para o cliente nem conclua tarefa sem o ok da contadora."
+    },
+    "email": {
+      "titulo": "E-mail do escritório",
+      "para_que_serve": "ler os documentos que o cliente mandou por e-mail e deixar pronto o rascunho da resposta",
+      "como_conferir": "Veja se nesta conversa há ferramentas de um conector de e-mail (Gmail ou Outlook) e se você acha a conversa com o cliente. Se não houver, o item está faltando.",
+      "orientar": [
+        "Nas configurações do Claude, em Conectores, conecte o e-mail do escritório (Gmail ou Outlook).",
+        "Me diga o assunto ou o remetente da mensagem do cliente.",
+        "Eu leio e deixo o rascunho da resposta; quem envia é você."
+      ],
+      "se_nao_der": "Anexe aqui os arquivos do e-mail e eu escrevo o texto da resposta para você copiar.",
+      "nunca": "Não envie e-mail ao cliente nem a terceiros sem o ok da contadora naquela mensagem."
+    },
+    "dado": {
+      "titulo": "Dado ou documento que falta",
+      "para_que_serve": "ter a informação do mês que o POP usa, no formato que o script ou o modelo espera",
+      "como_conferir": "Veja se o documento já está na pasta do pacote, no Drive ou nesta conversa. Se não estiver, o item está faltando.",
+      "orientar": [
+        "Peça o documento descrito em \"para\", dizendo de quem ele vem (cliente, escritório ou sistema).",
+        "Ofereça o modelo de exemplo indicado em \"modelo\" para a contadora ou o cliente preencher e devolver; sem modelo, diga onde conseguir (\"como_obter\").",
+        "Quando o arquivo chegar, registre no pacote com pacote_entrega.py registrar-entrada."
+      ],
+      "se_nao_der": "Pare e registre o pacote como BLOQUEADO, dizendo o que falta.",
+      "nunca": "Não siga com dado inventado, estimado ou de outro cliente."
+    }
+  }
+}

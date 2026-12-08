@@ -1,0 +1,8 @@
+# Modelo do pedido de notas do mês (FIS-63): uma linha por nota a emitir, cancelar ou substituir.
+# Exemplo fictício: CNPJs com dígito verificador inválido de propósito. Linhas que começam com # são ignoradas.
+# acao: emitir, cancelar ou substituir. servico: a chave do serviço na ficha do cliente (modelos/ficha-cliente.exemplo.json).
+# valor e desconto em reais (ex.: 3500,00). local_prestacao_ibge: código IBGE do município onde o serviço foi feito.
+# Para cancelar ou substituir, preencha numero_nota e motivo. A skill grava este pedido em pedido.json.
+acao;tomador_documento;tomador_nome;servico;valor;desconto_incondicionado;local_prestacao_ibge;local_prestacao_nome;descricao;numero_nota;motivo
+emitir;00.000.000/0002-00;Cliente Fictício Um Ltda;suporte-ti;3500,00;0,00;4106902;Curitiba/PR;Suporte técnico em TI, novembro de 2026;;
+emitir;00.000.000/0003-00;Cliente Fictício Dois Ltda;suporte-ti;1200,00;0,00;4106902;Curitiba/PR;Suporte técnico em TI, novembro de 2026;;

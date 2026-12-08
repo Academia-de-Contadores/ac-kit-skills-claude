@@ -1,0 +1,253 @@
+{
+  "descricao": "POP para idSistema e idServico do Integra Contador. Só entra o que o catálogo de serviços (softwares:IC-01) e a tabela de procurações (softwares:IC-02) comprovam, lidos pela base em 2026-11-30. O resto fica null com LACUNA DE FONTE OFICIAL. Esta tabela não afirma que o serviço está em produção: o catálogo marca a situação por cor e a base não a preservou.",
+  "fonte": ["softwares:IC-01", "softwares:IC-02", "softwares:IC-04"],
+  "verificado_em": "2026-11-30",
+  "vigencia": "catálogo de serviços de 15/10/2026 (rodapé da página IC-01); procurações de 01/06/2026 (rodapé da página IC-02). Conferir os dois rodapés antes de ligar o modo api.",
+  "versao_sistema": {
+    "valor": null,
+    "situacao": "LACUNA DE FONTE OFICIAL: a base não traz o valor de versaoSistema por serviço (softwares:IC-01 manda conferir o campo de versão na página). Configure em versao_sistema no arquivo de configuração."
+  },
+  "pops": {
+    "FIS-31": {
+      "titulo": "Emissão da guia mensal do MEI",
+      "servicos": [
+        {
+          "id_sistema": "PGMEI",
+          "id_servico": "GERARDASPDF21",
+          "tipo": null,
+          "descricao": "DAS do MEI em PDF",
+          "procuracao": null,
+          "procuracao_nota": "Sem procuração (n/a) na tabela IC-02.",
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": ["tipo (caminho) deste serviço: LACUNA DE FONTE OFICIAL"]
+        },
+        {
+          "id_sistema": "PGMEI",
+          "id_servico": "GERARDASCODBARRA22",
+          "tipo": null,
+          "descricao": "DAS do MEI com código de barras",
+          "procuracao": null,
+          "procuracao_nota": "Sem procuração (n/a) na tabela IC-02.",
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": ["tipo (caminho) deste serviço: LACUNA DE FONTE OFICIAL"]
+        }
+      ]
+    },
+    "FIS-33": {
+      "titulo": "Guias de PIS, COFINS, CSLL, IRPJ e contribuições de PJ a PJ",
+      "servicos": [
+        {
+          "id_sistema": "SICALC",
+          "id_servico": null,
+          "tipo": null,
+          "descricao": "DARF: consolidar, código de barras e receitas de apoio (números 51, 52 e 53 no catálogo)",
+          "procuracao": null,
+          "procuracao_nota": "n/a na tabela IC-02.",
+          "fonte": ["softwares:IC-01"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": [
+            "id_servico: a base guarda só os números 51, 52 e 53, sem o nome do serviço. LACUNA DE FONTE OFICIAL",
+            "tipo (caminho): LACUNA DE FONTE OFICIAL",
+            "se o Sicalc do Integra Contador atende cada receita de PIS, COFINS, CSLL e IRPJ: LACUNA DE FONTE OFICIAL"
+          ]
+        }
+      ]
+    },
+    "FIS-36": {
+      "titulo": "Simples Nacional com movimento",
+      "servicos": [
+        {
+          "id_sistema": "PGDASD",
+          "id_servico": "TRANSDECLARACAO11",
+          "tipo": "Declarar",
+          "descricao": "Entregar a declaração mensal do PGDAS-D",
+          "procuracao": "00146",
+          "procuracao_nota": null,
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026; serviço implantado em 23/09/2022 segundo o catálogo",
+          "lacunas": ["formato do campo dados deste serviço: LACUNA DE FONTE OFICIAL (exemplos de cada solução não foram abertos)"]
+        },
+        {
+          "id_sistema": "PGDASD",
+          "id_servico": "GERARDAS12",
+          "tipo": "Emitir",
+          "descricao": "Gerar o DAS normal",
+          "procuracao": "00146",
+          "procuracao_nota": "O catálogo também lista os números 17, 18 e 19 (cobrança, processo, avulso) sem o nome completo: LACUNA DE FONTE OFICIAL para esses três.",
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": ["formato do campo dados deste serviço: LACUNA DE FONTE OFICIAL"]
+        },
+        {
+          "id_sistema": "PGDASD",
+          "id_servico": "CONSEXTRATO16",
+          "tipo": null,
+          "descricao": "Consultar o extrato do DAS (conferência depois da guia)",
+          "procuracao": "00146",
+          "procuracao_nota": null,
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": ["tipo (caminho) deste serviço: LACUNA DE FONTE OFICIAL"]
+        }
+      ]
+    },
+    "FIS-37": {
+      "titulo": "Simples Nacional sem movimento",
+      "servicos": [
+        {
+          "id_sistema": "PGDASD",
+          "id_servico": "TRANSDECLARACAO11",
+          "tipo": "Declarar",
+          "descricao": "Entregar a declaração mensal do PGDAS-D",
+          "procuracao": "00146",
+          "procuracao_nota": null,
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026; serviço implantado em 23/09/2022 segundo o catálogo",
+          "lacunas": ["como o pedido sem movimento é expresso no campo dados: LACUNA DE FONTE OFICIAL"]
+        }
+      ]
+    },
+    "FIS-45": {
+      "titulo": "DCTF com movimento",
+      "servicos": [
+        {
+          "id_sistema": "DCTFWEB",
+          "id_servico": "TRANSDECLARACAO310",
+          "tipo": null,
+          "descricao": "Transmitir a DCTFWeb",
+          "procuracao": "00103",
+          "procuracao_nota": "O catálogo lista outros serviços da DCTFWeb sem data de implantação. A MIT não aparece na tabela de procurações lida.",
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": ["tipo (caminho): LACUNA DE FONTE OFICIAL", "formato do campo dados: LACUNA DE FONTE OFICIAL"]
+        },
+        {
+          "id_sistema": "DCTFWEB",
+          "id_servico": "GERARGUIA31",
+          "tipo": null,
+          "descricao": "Gerar a guia da DCTFWeb",
+          "procuracao": "00103",
+          "procuracao_nota": null,
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": ["tipo (caminho): LACUNA DE FONTE OFICIAL"]
+        },
+        {
+          "id_sistema": "DCTFWEB",
+          "id_servico": "CONSRECIBO32",
+          "tipo": null,
+          "descricao": "Consultar o recibo da DCTFWeb",
+          "procuracao": "00103",
+          "procuracao_nota": null,
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": ["tipo (caminho): LACUNA DE FONTE OFICIAL"]
+        }
+      ]
+    },
+    "FIS-46": {
+      "titulo": "DCTF sem movimento",
+      "servicos": [
+        {
+          "id_sistema": "DCTFWEB",
+          "id_servico": "TRANSDECLARACAO310",
+          "tipo": null,
+          "descricao": "Transmitir a DCTFWeb",
+          "procuracao": "00103",
+          "procuracao_nota": null,
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": ["tipo (caminho): LACUNA DE FONTE OFICIAL", "como o pedido sem movimento é expresso no campo dados: LACUNA DE FONTE OFICIAL"]
+        },
+        {
+          "id_sistema": "DCTFWEB",
+          "id_servico": "CONSRECIBO32",
+          "tipo": null,
+          "descricao": "Consultar o recibo da DCTFWeb",
+          "procuracao": "00103",
+          "procuracao_nota": null,
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": ["tipo (caminho): LACUNA DE FONTE OFICIAL"]
+        }
+      ]
+    },
+    "FIS-54": {
+      "titulo": "DARF das quotas do IRPF",
+      "servicos": [
+        {
+          "id_sistema": "SICALC",
+          "id_servico": null,
+          "tipo": null,
+          "descricao": "DARF: consolidar, código de barras e receitas de apoio (números 51, 52 e 53 no catálogo)",
+          "procuracao": null,
+          "procuracao_nota": "n/a na tabela IC-02.",
+          "fonte": ["softwares:IC-01"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": [
+            "id_servico: a base guarda só os números 51, 52 e 53, sem o nome do serviço. LACUNA DE FONTE OFICIAL",
+            "tipo (caminho): LACUNA DE FONTE OFICIAL",
+            "se o Sicalc do Integra Contador atende a quota do IRPF de pessoa física: LACUNA DE FONTE OFICIAL"
+          ]
+        }
+      ]
+    },
+    "FIS-70": {
+      "titulo": "Emissão da guia de parcelamento do MEI",
+      "servicos": [
+        {
+          "id_sistema": "PARCMEI",
+          "id_servico": null,
+          "tipo": null,
+          "descricao": "Parcelamento do MEI: consultar pedidos, parcelas e detalhe e emitir o DAS. Existem também PARCMEI-ESP, PERTMEI e RELPMEI (catálogo de 11/11/2024).",
+          "procuracao": null,
+          "procuracao_nota": "A tabela IC-02 lista os códigos 00125, 00149/10011, 00210/10036, 00134, 00133, 00152/10012 e 00209/10035 para os parcelamentos, e a base não deixa explícito qual código vale para qual sistema. LACUNA DE FONTE OFICIAL (abrir softwares:IC-02).",
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": [
+            "id_servico: a base não traz o nome do serviço de emissão do DAS do parcelamento. LACUNA DE FONTE OFICIAL",
+            "tipo (caminho): LACUNA DE FONTE OFICIAL",
+            "o catálogo lista consulta e emissão de DAS, não o pedido de parcelamento: o pedido é sempre no portal"
+          ]
+        }
+      ]
+    },
+    "FIS-71": {
+      "titulo": "Emissão da guia de parcelamento do Simples Nacional",
+      "servicos": [
+        {
+          "id_sistema": "PARCSN",
+          "id_servico": null,
+          "tipo": null,
+          "descricao": "Parcelamento do Simples Nacional: consultar pedidos, parcelas e detalhe e emitir o DAS. Existem também PARCSN-ESP, PERTSN e RELPSN (catálogo de 11/11/2024).",
+          "procuracao": null,
+          "procuracao_nota": "A tabela IC-02 lista 00076/00188 para o Simples Nacional entre os códigos dos parcelamentos, e a base não deixa explícito qual código vale para qual sistema. LACUNA DE FONTE OFICIAL (abrir softwares:IC-02).",
+          "fonte": ["softwares:IC-01", "softwares:IC-02"],
+          "verificado_em": "2026-11-30",
+          "vigencia": "catálogo de 15/10/2026",
+          "lacunas": [
+            "id_servico: a base não traz o nome do serviço de emissão do DAS do parcelamento. LACUNA DE FONTE OFICIAL",
+            "tipo (caminho): LACUNA DE FONTE OFICIAL",
+            "o catálogo lista consulta e emissão de DAS, não o pedido de parcelamento: o pedido é sempre no portal"
+          ]
+        }
+      ]
+    }
+  }
+}

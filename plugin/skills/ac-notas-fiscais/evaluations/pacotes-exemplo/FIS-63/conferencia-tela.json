@@ -1,0 +1,37 @@
+[
+  {
+    "id": "P1",
+    "situacao": "OK",
+    "divergencias": [],
+    "nao_conferidos": [],
+    "instrucao": "pode clicar em Emitir NFS-e"
+  },
+  {
+    "id": "P2",
+    "situacao": "DIVERGE",
+    "divergencias": [
+      {
+        "campo": "valor_servico",
+        "lote": "1200.00",
+        "xml": "1300.00"
+      },
+      {
+        "campo": "valor_liquido",
+        "lote": "1200.00",
+        "xml": "1300.00",
+        "motivo": "sem retenção, o líquido deveria ser o valor menos os descontos"
+      }
+    ],
+    "nao_conferidos": [],
+    "instrucao": "não clique em Emitir: registre esta nota como parada com o campo que diverge, avise a contadora e siga para a próxima"
+  },
+  {
+    "id": "P3",
+    "situacao": "OK",
+    "divergencias": [],
+    "nao_conferidos": [
+      "competencia"
+    ],
+    "instrucao": "pode clicar em Emitir NFS-e"
+  }
+]

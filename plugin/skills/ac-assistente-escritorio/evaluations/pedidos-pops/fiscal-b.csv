@@ -1,0 +1,44 @@
+codigo,pedido,observacao
+FIS-01,faz a prospecção de clientes MEI de hoje,onda 2
+FIS-01,quero vender o acompanhamento mensal de MEI para mais gente,onda 2
+FIS-02,a Maria fechou o pacote de MEI; faz o onboarding dela,onda 2
+FIS-03,manda o resumo do dia 25 para os clientes MEI,onda 2
+FIS-03,confere quanto a Maria já usou do limite do MEI este ano,onda 2
+FIS-10,a Tech quer saber se continua no Simples em 2027,onda 2
+FIS-10,monta o diagnóstico de adequação ao Simples 2027 da Tech,onda 2
+FIS-11,mapeia a carteira do Simples e do MEI para avisar da reforma tributária,onda 2
+FIS-12,o cliente perguntou sobre split payment e crédito da CBS; prepara a resposta,onda 2
+FIS-13,atualiza as tarefas do acompanhamento da reforma da Tech deste mês,onda 2
+FIS-20,organiza a temporada do imposto de renda pessoa física dos clientes,onda 2
+FIS-20,faz a revisão anti-malha da declaração de IR do cliente,onda 2
+FIS-51,como explico aos clientes quem precisa declarar o imposto de renda?,onda 2
+FIS-51,qual material de IRPF eu mando para os clientes no começo da temporada?,onda 2
+FIS-52,quais documentos o cliente precisa mandar para o imposto de renda?,onda 2
+FIS-52,manda os documentos que o cliente precisa juntar para o IRPF,onda 2
+FIS-54,gera o DARF da quarta quota do IR do cliente,onda 2
+FIS-30,confere o valor da GNRE de ICMS ST do Comércio,onda 2
+FIS-30,a guia de substituição tributária veio alta; confere na Econet,onda 2
+FIS-31,gera o DAS do MEI da Maria de novembro,onda 2
+FIS-32,calcula o fator r da Tech de novembro e quanto de folha o DP precisa lançar,onda 2
+FIS-33,gera o DARF de PIS COFINS CSLL retido da nota do Comércio,onda 2
+FIS-36,apura o Simples da Tech de novembro que teve nota,onda 2
+FIS-37,a Tech não faturou em novembro; declara o Simples zerado,onda 2
+FIS-38,assina o contrato em PDF com o certificado digital,onda 2
+FIS-43,chegou o certificado digital e-CNPJ da Tech; instala,onda 2
+FIS-45,preciso retificar a DCTF de 2024 do Comércio,onda 2
+FIS-46,DCTF sem movimento de outubro de 2024 do Comércio,onda 2
+FIS-47,gera a EFD ICMS IPI do Comércio de novembro,onda 2
+FIS-48,manda a Reinf do INSS retido da obra,onda 2
+FIS-49,entrega a DIRBI do Comércio da desoneração da folha,onda 2
+FIS-50,faz a EFD Contribuições do Comércio no Lucro Presumido,onda 2
+FIS-70,emite a parcela do parcelamento do MEI da Maria,onda 2
+FIS-71,emite a guia da parcela do parcelamento do Simples da Tech,onda 2
+FIS-74,quanto o Comércio pagaria de IRPJ e CSLL no Lucro Presumido no trimestre,onda 2
+FIS-75,monta o guia do Lucro Presumido para o cliente prestador de serviço,onda 2
+FIS-76,o cliente do Lucro Real quer entender adições exclusões e o LALUR,onda 2
+FIS-77,dúvida sobre vedações e exclusão do Simples Nacional,onda 2
+FIS-78,qual a alíquota de ISS em Curitiba para desenvolvimento de software,onda 2
+FIS-79,faz o relatório de planejamento tributário comparando Simples e Presumido,onda 2
+FIS-80,simula os impostos do Comércio no Lucro Presumido e no Lucro Real,onda 2
+FIS-81,consulta na Econet se o CNAE da Tech tem fator r,onda 2
+FIS-82,esse serviço de limpeza tomado tem retenção? consulta na Econet,onda 2

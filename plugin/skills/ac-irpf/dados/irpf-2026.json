@@ -1,0 +1,190 @@
+{
+  "id": "irpf-2026",
+  "descricao": "Regras da declaração de IRPF 2026 (exercício 2026, ano-calendário 2025) que os scripts da ac-irpf usam. Só entra valor com fonte por id da base. Sem fonte na base, o valor é null e o texto é LACUNA DE FONTE OFICIAL: o script não conclui e pede a conferência da contadora.",
+  "exercicio": 2026,
+  "ano_calendario": 2025,
+  "lacuna": "LACUNA DE FONTE OFICIAL",
+  "como_preencher_lacuna": "A contadora confere a regra no site da Receita Federal e informa o limite, a fonte e a data num arquivo de limites (triagem_irpf.py modelo --tipo limites). Sem fonte escrita, o script ignora o valor.",
+  "obrigatoriedade": [
+    {
+      "id": "OBR-01",
+      "tipo": "valor",
+      "campo": "rendimentos_tributaveis",
+      "descricao": "Soma dos rendimentos tributáveis recebidos no ano-calendário",
+      "pergunta": "Quanto o cliente recebeu em 2025 de rendimentos tributáveis (salário, aluguel, autônomo, aposentadoria acima da faixa)?",
+      "limite": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-02",
+      "tipo": "valor",
+      "campo": "rendimentos_isentos",
+      "descricao": "Soma dos rendimentos isentos, não tributáveis e tributados exclusivamente na fonte",
+      "pergunta": "Quanto o cliente recebeu em 2025 de rendimentos isentos, não tributáveis ou tributados na fonte (poupança, FGTS, indenização, dividendos, 13º)?",
+      "limite": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-03",
+      "tipo": "valor",
+      "campo": "bens_total_31_12",
+      "descricao": "Valor total de bens e direitos em 31/12 do ano-calendário",
+      "pergunta": "Qual o valor total dos bens e direitos do cliente em 31/12/2025?",
+      "limite": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-04",
+      "tipo": "valor",
+      "campo": "rural_receita_bruta",
+      "descricao": "Receita bruta da atividade rural no ano-calendário",
+      "pergunta": "Qual foi a receita bruta de atividade rural do cliente em 2025?",
+      "limite": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-05",
+      "tipo": "fato",
+      "campo": "ganho_capital",
+      "descricao": "Venda de bem ou direito com ganho de capital",
+      "pergunta": "O cliente vendeu bem ou direito (imóvel, veículo, participação) em 2025?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-06",
+      "tipo": "fato",
+      "campo": "operacoes_bolsa",
+      "descricao": "Operações em bolsa de valores, mercadorias, futuros e assemelhados",
+      "pergunta": "O cliente operou em bolsa (ações, FIIs, ETFs, day trade, futuros) em 2025?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-07",
+      "tipo": "fato",
+      "campo": "exterior",
+      "descricao": "Bens, investimentos ou rendimentos no exterior",
+      "pergunta": "O cliente tem conta, investimento, bem ou renda no exterior?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-08",
+      "tipo": "fato",
+      "campo": "residente_mudanca",
+      "descricao": "Passou a residir no Brasil ou deixou de residir em 2025",
+      "pergunta": "O cliente passou a morar no Brasil ou saiu do país em 2025?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-09",
+      "tipo": "fato",
+      "campo": "venda_imovel_reinvestimento",
+      "descricao": "Venda de imóvel residencial com compra de outro no prazo (isenção por reinvestimento)",
+      "pergunta": "O cliente vendeu imóvel residencial e comprou outro depois?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    }
+  ],
+  "limites_e_deducoes": {
+    "desconto_simplificado_limite_ac_2025": {
+      "valor": "16754.34",
+      "unidade": "BRL por ano-calendário",
+      "descricao": "Teto do desconto simplificado anual de 2015 a 2025 (Lei 9.250, art. 10, IX, com a redação da Lei 15.270)",
+      "fonte": "fiscal:FIS-KB-014",
+      "vigencia": "ano-calendário 2015 a 2025",
+      "verificado_em": "2026-11-30"
+    },
+    "deducao_por_dependente_ac_2025": {
+      "valor": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "observacao": "A base só traz o valor da tabela do exercício 2027 (dp:dp-034). Não vale para o ano-calendário 2025 sem a contadora conferir.",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-022"],
+      "verificado_em": null
+    },
+    "limite_instrucao_ac_2025": {
+      "valor": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "observacao": "Idem: a base só traz o valor do exercício 2027 (dp:dp-034).",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-022"],
+      "verificado_em": null
+    },
+    "tabela_progressiva_anual_ac_2025": {
+      "valor": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "observacao": "A base só traz a tabela anual do exercício 2027 (dp:dp-034). O imposto sai do programa da Receita, não de conta da IA.",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-022"],
+      "verificado_em": null
+    },
+    "prazo_entrega_exercicio_2026": {
+      "valor": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "observacao": "As datas do POP FIS-51 vêm do kit da AC e não estão em fonte da base. A contadora confere no site da Receita antes de comunicar o cliente.",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036"],
+      "verificado_em": null
+    }
+  },
+  "lei_15270": {
+    "descricao": "O que a Lei 15.270/2025 muda e a partir de quando. Serve para a contadora não aplicar em 2026 o que só vale depois.",
+    "reducao_anual_art_11_a": {
+      "vale_a_partir_de": "exercício 2027, ano-calendário 2026",
+      "aplica_na_declaracao_2026": false,
+      "fonte": "fiscal:FIS-KB-014",
+      "verificado_em": "2026-11-30"
+    },
+    "tributacao_minima_art_16_a": {
+      "vale_a_partir_de": "exercício 2027, ano-calendário 2026",
+      "aplica_na_declaracao_2026": false,
+      "fonte": "fiscal:FIS-KB-014",
+      "verificado_em": "2026-11-30"
+    },
+    "retencao_dividendos_art_6_a": {
+      "vale_a_partir_de": "janeiro de 2026 (fatos geradores de 2026)",
+      "aplica_na_declaracao_2026": false,
+      "fonte": "fiscal:FIS-KB-014",
+      "verificado_em": "2026-11-30"
+    }
+  }
+}

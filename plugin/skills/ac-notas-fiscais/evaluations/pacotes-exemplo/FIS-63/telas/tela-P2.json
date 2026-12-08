@@ -1,0 +1,21 @@
+{
+  "prestador": {
+    "documento": "00.000.000/0001-00",
+    "opcao_simples": "3"
+  },
+  "tomador": {
+    "documento": "00000000000300"
+  },
+  "data_competencia": "2026-11-30",
+  "codigo_tributacao_nacional": "01.07.01",
+  "nbs": "1.1501.30.00",
+  "descricao": "Serviço de suporte técnico em TI, competência 11/2026",
+  "valor_servico": "1300.00",
+  "desconto_incondicionado": "0.00",
+  "local_prestacao": {
+    "codigo_ibge": "4106902"
+  },
+  "iss_retido": false,
+  "ambiente": "homologacao",
+  "valor_liquido": "1300.00"
+}

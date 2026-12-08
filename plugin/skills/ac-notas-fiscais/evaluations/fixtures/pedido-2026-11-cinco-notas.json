@@ -1,0 +1,19 @@
+{
+  "_aviso": "Pedido FICTÍCIO com 5 notas limpas para os casos 7, 8 e 9 e para a conferência XML x lote.",
+  "cliente": "Tech Fictícia Ltda",
+  "competencia": "2026-11",
+  "recebido_de": "cliente, e-mail fictício de 29/11/2026",
+  "ambiente_esperado": "homologacao",
+  "notas": [
+    {"id": "P1", "acao": "emitir", "tomador": {"documento": "00.000.000/0002-00"}, "servico": "suporte-ti", "valor": "3500.00",
+     "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}},
+    {"id": "P2", "acao": "emitir", "tomador": {"documento": "00.000.000/0003-00"}, "servico": "suporte-ti", "valor": "1200.00",
+     "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}},
+    {"id": "P3", "acao": "emitir", "tomador": {"documento": "00.000.000/0002-00"}, "servico": "suporte-ti", "valor": "2800.00",
+     "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}},
+    {"id": "P4", "acao": "emitir", "tomador": {"documento": "00.000.000/0003-00"}, "servico": "suporte-ti", "valor": "900.00",
+     "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}},
+    {"id": "P5", "acao": "emitir", "tomador": {"documento": "00.000.000/0002-00"}, "servico": "suporte-ti", "valor": "1500.00",
+     "local_prestacao": {"codigo_ibge": "4106902", "nome": "Curitiba/PR"}}
+  ]
+}
