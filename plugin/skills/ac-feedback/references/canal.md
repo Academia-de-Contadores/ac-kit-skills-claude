@@ -3,7 +3,7 @@
 Número do WhatsApp da Academia para feedback do kit, só dígitos, com código do país:
 
 ```
-NUMERO_WHATSAPP: A_DEFINIR
+NUMERO_WHATSAPP: 5541936186042
 ```
 
 ## Como montar o envio
