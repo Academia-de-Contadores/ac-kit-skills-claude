@@ -19,7 +19,7 @@ Use requisição HTTP/download direto para os arquivos. Se houver falha, informe
 
 ## A. Codex local — instalar e verificar arquivos persistentes
 
-Pré-requisito: Python 3.9+ no ambiente local do Codex. O agente executa os comandos; a aluna não precisa abrir um terminal. Se Python não estiver disponível, use o skill-installer nativo do Codex para as dez pastas `plugin/skills/<nome>` e preserve os recursos.
+Pré-requisito: Python 3.9+ no ambiente local do Codex. O agente executa os comandos; a aluna não precisa abrir um terminal. Se Python não estiver disponível, use o skill-installer nativo do Codex para as onze pastas `plugin/skills/<nome>` e preserve os recursos.
 
 1. Confira as skills já existentes em `~/.agents/skills` e `$CODEX_HOME/skills` (padrão `~/.codex/skills`). Não crie outra cópia de uma skill já carregada numa raiz diferente. Preserve personalizações.
 2. Baixe `install.py` da última release para uma pasta temporária e leia o código. O instalador não executa scripts das skills, não usa Git, não altera conectores nem permissões. Download: https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest/download/install.py
@@ -35,7 +35,7 @@ O instalador resolve uma única release, baixa o plugin e o SHA-256 dessa mesma 
 
 Alternativa sem acesso à API do GitHub: baixe o plugin pelo link abaixo, confira seu SHA-256 contra `SHA256SUMS.txt` da mesma release e execute `python3 install.py --target codex --archive /caminho/academia-skills-contabeis.zip`. O modo `--archive` pressupõe arquivo previamente inspecionado; não busca/verifica checksum remoto.
 
-Relate destino físico, versão/commit, dez nomes e integridade dos arquivos. A instalação é local para este usuário, não sincronização na conta da OpenAI. Abra uma conversa nova para verificar carregamento; se necessário, reinicie o aplicativo.
+Relate destino físico, versão/commit, onze nomes e integridade dos arquivos. A instalação é local para este usuário, não sincronização na conta da OpenAI. Abra uma conversa nova para verificar carregamento; se necessário, reinicie o aplicativo.
 
 ## B. Claude Chat / Desktop / Cowork — instalação nativa na conta
 
