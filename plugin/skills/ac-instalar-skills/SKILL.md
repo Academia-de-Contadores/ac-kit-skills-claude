@@ -1,6 +1,6 @@
 ---
 name: ac-instalar-skills
-description: Use quando a aluna da Academia pedir ajuda para instalar ou atualizar o kit de skills da Academia, conferir a versão instalada, achar plugin duplicado ou saber por que uma skill não aparece. A única rota é o zip baixado na área de membros e enviado em Personalizar > Plugins > Adicionar > Enviar plugin. Nunca fornece link de download.
+description: Use quando a aluna da Academia pedir ajuda para instalar ou atualizar o kit de skills da Academia, conferir a versão instalada, achar plugin duplicado ou saber por que uma skill não aparece. A única rota é o zip baixado na área de membros e enviado em Personalizar, Plugins, Adicionar, Enviar plugin. Nunca fornece link de download.
 ---
 
 # Instalar e atualizar o kit da Academia pelo zip da área de membros
