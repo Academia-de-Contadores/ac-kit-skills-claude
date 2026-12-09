@@ -8,9 +8,9 @@ Este repositório é a distribuição pública. `plugin/skills/` contém as cóp
 2. Atualize a versão em `plugin/.claude-plugin/plugin.json`, o catálogo/guia e a origem em `plugin/FONTES.json` quando mudar o conteúdo distribuído. O build também registra o commit, distinguindo revisões.
 3. Rode `python3 -m pip install -r requirements.txt` e `python3 scripts/build.py`. O diretório dist é gerado e não é versionado.
 4. Revise o conteúdo e faça commit/push em main (ou revise uma PR antes de mesclar).
-5. Aguarde o workflow “Validar e publicar kit” ficar verde. Confira a release e os downloads anônimos.
+5. Aguarde o workflow “Validar e publicar kit” ficar verde. O zip do plugin que vai para a área de membros é o `academia-skills-contabeis.zip` gerado em `dist/`, renomeado com a versão (por exemplo `academia-skills-contabeis-1.5.1.zip`). A aluna só recebe o arquivo pela área de membros.
 
-O workflow roda em push de main e manualmente. Cada commit publicado recebe uma release `kit-<SHA completo>`, preservando versões anteriores. Os nomes dos arquivos não mudam, então os links releases/latest/download continuam válidos. Uma repetição do mesmo workflow não sobrescreve uma release existente.
+O workflow roda em push de main e manualmente. Cada commit publicado recebe uma release `kit-<SHA completo>`, preservando versões anteriores. A release é só um arquivo de trabalho da equipe; a aluna não a usa. Uma repetição do mesmo workflow não sobrescreve uma release existente.
 
 ## Atualizações nos repositórios de origem
 
@@ -22,8 +22,8 @@ O pacote não altera permissões de contas, não distribui credenciais, não con
 
 ## Retorno a uma versão anterior
 
-Baixe os assets da release anterior e aplique pela interface do Claude, preservando personalizações. Não apague releases para corrigir uma nova versão: corrija o código e publique outro commit.
+Use o zip da versão anterior, guardado pela Academia, e envie-o em Personalizar > Plugins > Adicionar > Enviar plugin, preservando personalizações. Não apague releases para corrigir uma nova versão: corrija o conteúdo e gere outro zip.
 
-## Instalação em Claude e Codex (1.4.0)
+## Instalação e atualização (1.5.1)
 
-O fluxo canônico está em INSTALL.md. Mantenha README, comandos de encaminhamento e ac-instalar-skills alinhados. Rode `python3 -m unittest discover -s tests -v`, `python3 scripts/build.py` e os validadores oficiais `claude plugin validate .` e `claude plugin validate ./plugin`. A release inclui install.py e seu checksum. Não altere conteúdo técnico para adaptar o instalador. Teste Codex em destino isolado e Claude Code com CLAUDE_CONFIG_DIR isolado; registre separadamente o teste de conta Claude Chat/Cowork.
+A única rota ensinada à aluna é o zip da área de membros, enviado em Personalizar > Plugins > Adicionar > Enviar plugin. O fluxo canônico está em INSTALL.md. Mantenha README, os arquivos de docs/ e ac-instalar-skills alinhados com ele. Nenhum texto do kit deve mandar a aluna para link, catálogo, endereço de repositório ou comando de terminal. Rode `python3 -m unittest discover -s tests -v` e `python3 scripts/build.py`. Teste o zip enviando-o numa conta Claude real e registre o resultado separadamente.

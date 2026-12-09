@@ -7,7 +7,7 @@
     "societario": { "label": "Societário e Legalização", "emoji": "🏛️", "descricao": "Abertura, alteração, baixa, viabilidade e documentos." },
     "gestao-e-processos": { "label": "Gestão e Processos do Escritório", "emoji": "🗂️", "descricao": "Rotinas, entrada de clientes, responsabilidades e gestão no Notion." },
     "marketing-e-conteudo": { "label": "Marketing e Conteúdo", "emoji": "📣", "descricao": "Carrosséis, Reels, anúncios, sequências e revisão de promessas." },
-    "instalacao": { "label": "Instalação e Atualização", "emoji": "🧰", "descricao": "Instalar e atualizar skills e plugins por link." },
+    "instalacao": { "label": "Instalação e Atualização", "emoji": "🧰", "descricao": "Instalar e atualizar o kit pelo zip da área de membros." },
     "contabil": { "label": "Contábil", "emoji": "📒", "descricao": "Lançamentos, conciliação bancária, OFX para o Domínio e fechamento." },
     "escritorio": { "label": "Escritório e execução", "emoji": "🏢", "descricao": "Gerente que acha o processo certo e executoras que preparam o serviço no sistema, sempre com o ok da contadora." }
   },
@@ -87,10 +87,10 @@
     "ac-instalar-skills": {
       "departamento": "instalacao",
       "titulo": "Instalação e atualização",
-      "uso": "Conduz futuras instalações por link, confere compatibilidade, duplicatas e persistência na conta.",
+      "uso": "Ajuda a instalar e atualizar o kit pelo zip da área de membros, confere versão, duplicatas e se a instalação ficou na conta.",
       "status": "estavel",
       "requisitos": [],
-      "exemplo": "Use ac-instalar-skills e instale na minha conta esta skill: [link]. Confira se aparece na conta e me dê um teste em conversa nova."
+      "exemplo": "Use ac-instalar-skills para conferir se o kit da Academia está instalado certo e sem duplicata. Diga a versão instalada e me dê um teste em conversa nova."
     },
     "ac-feedback": {
       "departamento": "instalacao",

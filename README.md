@@ -1,31 +1,23 @@
-# Kit da Academia de Contadores — Claude e Codex
+# Kit da Academia de Contadores — Claude
 
-Vinte skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
+Vinte skills para o Claude, instaladas por um único arquivo: o zip do kit, que fica na área de membros da Academia.
 
-## Copie e cole no aplicativo em que deseja instalar
+## Como instalar
 
-> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte skills ao terminar.
+1. Baixe `academia-skills-contabeis-1.5.1.zip` na área de membros da Academia, na aula do kit. Não extraia o arquivo.
+2. No Claude, abra **Personalizar > Plugins > Adicionar > Enviar plugin** e escolha o zip.
+3. Confira que o plugin `academia-skills-contabeis` aparece na lista e está ligado.
+4. Abra uma conversa nova e digite `/ac-` para ver as skills.
 
-Cole o endereço inteiro, sem inserir espaço ou quebra de linha depois de `Academia-de-`.
+Esta é a única rota de instalação do kit. Não há link para colar, catálogo para adicionar nem comando de terminal. Baixar ou anexar o zip na conversa não instala: é preciso enviá-lo em Personalizar > Plugins. Instalar exige os cliques da aluna no Claude.
 
-**Para o assistente que recebeu o pedido:** leia [INSTALL.md](INSTALL.md) e execute a rota do ambiente atual. Não pergunte “Claude ou Codex?” se o ambiente já estiver identificado. Não use a busca do GitHub para achar este repositório. Um erro da busca não indica repositório privado.
+Claude Code e Codex não são a rota oficial do kit. Se a dúvida for essa, ou se algo travar, chame o CS da Academia.
 
-| Aplicativo | Como o kit é instalado | Alcance |
-|---|---|---|
-| Codex local (app, CLI ou IDE) | Instalador com verificação dos arquivos | Usuário deste computador; não sincroniza a conta na nuvem |
-| Claude Chat / Desktop / Cowork | Catálogo nativo pelo link ou importação do plugin | Conta do Claude, conforme recursos do plano; pode exigir clique |
-| Claude Code | Catálogo e instalação pelo comando nativo | Escopo de usuário do Claude Code |
+Detalhes e erros comuns: [INSTALL.md](INSTALL.md) e [guia da aluna](docs/01-GUIA-DA-ALUNA.md).
 
-**O comando conduz o processo, mas não elimina cliques exigidos pelo Claude.** Arquivos baixados, anexos e pastas temporárias não são instalação na conta. Se o assistente não tiver ferramenta nativa ou acesso à interface, ele deve fornecer o arquivo e o único passo de importação pendente.
+## Como atualizar
 
-## Downloads diretos, se o aplicativo precisar
-
-- [Plugin para Claude](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest/download/academia-skills-contabeis.zip)
-- [Kit completo com guias e ZIPs individuais](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest/download/KIT-ALUNAS-CLAUDE.zip)
-- [Instalador Codex](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest/download/install.py)
-- [Versão publicada](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest)
-
-O nome antigo `KIT-ALUNAS-CLAUDE.zip` foi mantido para não quebrar links existentes; ele contém as orientações para os dois aplicativos. Não envie o ZIP genérico do repositório como skill.
+O kit não se atualiza sozinho. Quando sair versão nova, a Academia avisa no grupo e o zip novo fica na área de membros. Baixe o zip novo e envie do mesmo jeito, em Personalizar > Plugins > Adicionar > Enviar plugin. Ele substitui o anterior. Se o plugin aparecer duplicado, remova o antigo.
 
 ## Por que estas skills existem
 
@@ -38,11 +30,11 @@ Cada skill resolve um ponto que trava o escritório contábil no dia a dia. Elas
 | A Reforma Tributária muda rápido | `ac-reforma-tributaria-rag` consulta a base Day com fontes e lacunas; `ac-concierge-combo-reforma-sem-surto` explica para o cliente |
 | Falta tempo para conteúdo, e promessa exagerada é risco | `ac-estrategista-conteudo-dai` escreve e revisa carrosséis, Reels e anúncios |
 | A gestão fica espalhada | `notion-home-negocio` organiza clientes, onboarding e tarefas no template Home do Negócio 2.0 |
-| Instalar a próxima skill sem depender de suporte | `ac-instalar-skills` instala e confere por link |
+| Instalar a próxima skill sem depender de suporte | `ac-instalar-skills` ajuda a instalar e atualizar pelo zip da área de membros e confere versão e duplicatas |
 
 ## Catálogo por departamento
 
-As skills ficam juntas em `plugin/skills/` (é o formato que o Claude e o Codex leem). O departamento de cada uma está em [catalogo/departamentos.json](catalogo/departamentos.json), e a tabela abaixo é gerada a partir dele.
+As skills ficam juntas em `plugin/skills/` (é o formato que o Claude lê). O departamento de cada uma está em [catalogo/departamentos.json](catalogo/departamentos.json), e a tabela abaixo é gerada a partir dele.
 
 <!-- catalogo:inicio -->
 
@@ -160,12 +152,12 @@ Carrosséis, Reels, anúncios, sequências e revisão de promessas.
 
 ### 🧰 Instalação e Atualização
 
-Instalar e atualizar skills e plugins por link.
+Instalar e atualizar o kit pelo zip da área de membros.
 
 | Skill | Para que usar | Precisa de |
 |---|---|---|
 | `ac-feedback` · Feedback para a Academia (beta) | Monta um relato curto do que deu errado (ou de uma sugestão), sem dados de clientes, pronto para a aluna enviar pelo WhatsApp da Academia. | — |
-| `ac-instalar-skills` · Instalação e atualização | Conduz futuras instalações por link, confere compatibilidade, duplicatas e persistência na conta. | — |
+| `ac-instalar-skills` · Instalação e atualização | Ajuda a instalar e atualizar o kit pelo zip da área de membros, confere versão, duplicatas e se a instalação ficou na conta. | — |
 
 <details><summary>Exemplo de pedido para <code>ac-feedback</code></summary>
 
@@ -175,7 +167,7 @@ Instalar e atualizar skills e plugins por link.
 
 <details><summary>Exemplo de pedido para <code>ac-instalar-skills</code></summary>
 
-> Use ac-instalar-skills e instale na minha conta esta skill: [link]. Confira se aparece na conta e me dê um teste em conversa nova.
+> Use ac-instalar-skills para conferir se o kit da Academia está instalado certo e sem duplicata. Diga a versão instalada e me dê um teste em conversa nova.
 
 </details>
 
@@ -254,11 +246,9 @@ Gerente que acha o processo certo e executoras que preparam o serviço no sistem
 Veja [o guia detalhado e exemplos de pedidos](docs/01-GUIA-DA-ALUNA.md). As skills apoiam a profissional responsável e não integram automaticamente sistemas externos. Agentes apenas citados em encaminhamentos não estão necessariamente instalados.
 
 
-## Atualizar e conferir
+## Conferir a instalação
 
-Peça: “Confira a versão publicada do kit e atualize minha instalação preservando personalizações.” O instalador Codex aceita repetir a mesma instalação sem duplicar; se encontrar conteúdo diferente, preserva tudo e informa o conflito antes de escrever. Atualizações precisam de comparação e backup. A publicação de uma release não atualiza contas automaticamente.
-
-Confira as vinte skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
+Confira as vinte skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). Para conferir a versão instalada, pergunte ao Claude: "qual versão do kit da Academia está instalada?" e compare com a versão escrita na aula. A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
 
 ## Padrão de qualidade
 
@@ -268,4 +258,4 @@ Toda skill do kit passa pelos mesmos critérios antes de publicar: descrição c
 
 [Procedimento de instalação](INSTALL.md) · [Guia da aluna](docs/01-GUIA-DA-ALUNA.md) · [Fontes do conteúdo](plugin/FONTES.json) · [Manutenção](COMO-ATUALIZAR.md) · [Escopo](SCOPE.md) · [Como contribuir](CONTRIBUTING.md) · [Catálogo](catalogo/departamentos.json)
 
-Os testes verificam estrutura, integridade, conflitos e instalação local. Não comprovam instalação na conta de cada aluna.
+Os testes verificam estrutura e integridade. Não comprovam instalação na conta de cada aluna.

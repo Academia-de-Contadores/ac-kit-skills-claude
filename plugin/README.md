@@ -14,20 +14,14 @@ Vinte skills: dezoito especialistas, ac-instalar-skills e ac-feedback, com seus 
 | Entrada de Clientes (beta) | `ac-entrada-clientes` | Cliente novo e transferência de contabilidade: checklist por departamento, acessos, riscos e handoffs. |
 | Gestão no Notion | `notion-home-negocio` | Opera o Notion do escritório no template Home do Negócio 2.0: perfil da cópia, clientes, onboarding, tarefas do time e pergunta do dia. Exige o conector do Notion. |
 
-Importe este plugin na sua conta Claude. Não contém configuração automática de permissões, conectores ou credenciais. O RAG exige transporte HTTP e serviço disponível. Consulte o guia externo.
+Envie este plugin na sua conta Claude pelo zip baixado na área de membros da Academia (Personalizar > Plugins > Adicionar > Enviar plugin). Não contém configuração automática de permissões, conectores ou credenciais. O RAG exige transporte HTTP e serviço disponível. Consulte o guia externo.
 
 Adaptações: menções de ambiente Codex no SKILL.md foram ajustadas para Claude; chamada $ac-* foi convertida para nome em linguagem natural. Na 1.3.0, o handoff de Reforma do Fiscal passou a apontar para ac-reforma-tributaria-rag, skill de consulta à base Day. Na 1.3.1, a IA do Combo voltou como ac-concierge-combo-reforma-sem-surto (Concierge do Combo da Reforma Sem Surto), renomeada para não confundir com a RAG. Fontes, regras de revisão e acervo preservados. Scripts de validação do repositório são materiais de origem e não precisam ser executados na instalação.
 
-## Futuras instalações
+## Instalação e atualização
 
-Inclui também ac-instalar-skills, assistente de instalação e atualização por link, e ac-feedback, que prepara o relato de feedback para a aluna enviar à Academia. Total: vinte skills. Não altera permissões automaticamente nem dispensa consentimentos da conta.
+Inclui também ac-instalar-skills, assistente de instalação e atualização pelo zip da área de membros, e ac-feedback, que prepara o relato de feedback para a aluna enviar à Academia. Total: vinte skills. Não altera permissões automaticamente nem dispensa consentimentos da conta.
 
-## Instalação por link
+## Como instalar e atualizar
 
-No Claude Code 2.1.275 ou posterior:
-
-```text
-/plugin install academia-skills-contabeis --marketplace Academia-de-Contadores/ac-kit-skills-claude
-```
-
-No Claude Chat/Cowork ou Codex, siga o [procedimento do kit](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/blob/main/INSTALL.md).
+A única rota é o zip do plugin, baixado na área de membros da Academia, na aula do kit. No Claude, abra Personalizar > Plugins > Adicionar > Enviar plugin e escolha o zip, sem extrair. Para atualizar, baixe o zip novo e envie do mesmo jeito. Se tiver dúvida, chame o CS.

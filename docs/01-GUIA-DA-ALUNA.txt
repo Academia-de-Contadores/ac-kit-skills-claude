@@ -1,29 +1,27 @@
 # Instalar as skills da Academia de Contadores no Claude
 
-Guia para alunas da Mentoria Master • pacote 1.4.3 • 27/11/2026
+Guia para alunas da Mentoria Master • pacote 1.5.1 • 09/12/2026
 
-## Comece pelo comando único (Claude ou Codex)
+## Comece pelo zip da área de membros
 
-Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte skills ao terminar.
+A única rota de instalação e de atualização do kit é o arquivo `academia-skills-contabeis-1.5.1.zip`, que fica na área de membros da Academia, na aula do kit. Você baixa o arquivo e o envia no Claude em Personalizar > Plugins > Adicionar > Enviar plugin. Não há link para colar, repositório para abrir nem comando para digitar.
 
-O procedimento completo está em INSTALL.md no repositório e no kit. No Claude, a primeira rota é Personalizar > Plugins > Adicionar > Adicionar marketplace, informando o link do repositório, e instalar o plugin Academia. Se esse controle não existir, use o ZIP conforme abaixo. No Codex local, o assistente usa o instalador para a pasta de skills do usuário deste computador. Não precisa fazer o download manual antes de tentar o comando.
-
-As seções seguintes descrevem a alternativa de importação no Claude.
+Claude Code e Codex não são a rota oficial do kit. Se você usa um deles, chame o CS da Academia.
 
 ## O resultado esperado
 
 Ao terminar, você terá vinte skills disponíveis (dezoito especialistas, uma de instalação e uma de feedback) na sua conta, para usar em novas conversas. Elas funcionam como especialistas que o Claude consulta conforme a tarefa. Não são contas separadas nem novos GPTs e não executam obrigações contábeis sozinhas.
 
-O pacote foi preparado e validado estruturalmente. A instalação e o teste em sua conta ainda precisam ser feitos. Um comando pode conduzir a instalação, mas não garante que o Claude possa mudar permissões ou salvar plugins sozinho: os cliques nativos de consentimento e importação, quando exigidos, são feitos por você.
+O pacote foi preparado e validado estruturalmente. A instalação e o teste em sua conta ainda precisam ser feitos. O Claude pode orientar e conferir, mas não instala o plugin sozinho: o envio do zip e os cliques de consentimento, quando exigidos, são feitos por você.
 
 ## 1. Arquivos recebidos
 
-- `academia-skills-contabeis.zip`: plugin com nove skills especialistas e ac-instalar-skills. É o arquivo principal.
-- `02-COMANDO-PARA-COLAR-NO-CLAUDE.txt`: pedido completo para conduzir a configuração e verificar a instalação.
-- `skills-individuais/`: vinte ZIPs alternativos, para contas que não ofereçam importação de plugin. Use o plugin OU os ZIPs individuais, evitando duplicatas.
+- `academia-skills-contabeis-1.5.1.zip`: plugin com as vinte skills. É o arquivo principal e o único que você envia no Claude.
+- `02-COMANDO-PARA-COLAR-NO-CLAUDE.txt`: pedido para o Claude conferir a instalação, a versão e duplicatas.
 - `03-TESTE-EM-CONVERSA-NOVA.txt`: teste final de persistência.
+- `06-ATUALIZAR-KIT.txt`: pedido para conferir e atualizar o kit quando sair versão nova.
 
-Se recebeu `KIT-ALUNAS-CLAUDE.zip`, extraia esse kit no Windows (botão direito > Extrair tudo). Não extraia o ZIP do plugin antes de enviá-lo no importador. Não envie o kit inteiro como se fosse uma skill.
+Não extraia o zip do plugin antes de enviá-lo. Não renomeie o arquivo. Se baixou um kit com mais arquivos, envie só o zip do plugin.
 
 ## 2. Preparação no Windows
 
@@ -47,34 +45,29 @@ Não é necessário selecionar “Ignorar todas as aprovações”. Essa opção
 
 As regras das próprias skills continuam distinguindo preparar um rascunho de enviar, protocolar, emitir, pagar, alterar sistemas ou transmitir obrigações. O pacote não liga Domínio, eSocial, WhatsApp, Drive ou outros sistemas automaticamente. Conectar esses serviços é uma configuração separada.
 
-## 4. Instalação guiada por comando
+## 4. Instalar o plugin
 
-1. Anexe `academia-skills-contabeis.zip` à conversa ou disponibilize-o na pasta autorizada.
-2. Abra `02-COMANDO-PARA-COLAR-NO-CLAUDE.txt`, copie TODO o texto e envie ao Claude.
-3. Se o Claude apresentar um cartão nativo para adicionar o plugin, confira o nome e conclua a instalação.
-4. Se ele disser que só consegue ler os arquivos nesta conversa, siga a instalação pela interface abaixo. Isso não exige trocar de conta nem liberar todas as permissões.
+1. Baixe `academia-skills-contabeis-1.5.1.zip` na área de membros, na aula do kit. Não extraia o arquivo.
+2. No Claude, abra Personalizar > Plugins > Adicionar > Enviar plugin e escolha o zip.
+3. Confirme que `academia-skills-contabeis` aparece na lista e está ligado.
+4. Abra Personalizar > Habilidades/Skills > Meus e confira as vinte skills. Algumas versões agrupam as skills dentro do plugin.
+5. Abra uma conversa nova e digite `/ac-` para ver as skills.
 
-## 5. Instalação pela interface, quando o comando não consegue concluir
+Baixar ou anexar o zip na conversa não instala: é preciso enviar em Personalizar > Plugins. O nome do botão pode variar com a versão do Claude e com o plano. Se não aparecer "Plugins" ou "Enviar plugin", ou se o Claude rejeitar o arquivo, não tente outra rota: anote o erro, tire um print e chame o CS.
 
-### Opção A — plugin único
+Depois, se quiser, cole no Claude o conteúdo de `02-COMANDO-PARA-COLAR-NO-CLAUDE.txt` para conferir versão, plugin ligado e duplicatas.
 
-1. Abra Personalização > Plugins.
-2. Procure a opção de adicionar/enviar um plugin personalizado. O nome do botão pode variar com a versão.
-3. Selecione `academia-skills-contabeis.zip` e conclua o fluxo de importação.
-4. Confirme que `academia-skills-contabeis` está instalado e habilitado.
-5. Abra Personalização > Habilidades/Skills > Meus e confira as vinte skills. Algumas versões agrupam as skills dentro do plugin.
+## 5. Atualizar o kit
 
-Se a interface não oferecer importação de plugin, ou rejeitar esse formato, use a Opção B e anote o erro para a Mentoria. Não trate uma rejeição como instalação concluída.
+O kit não se atualiza sozinho. Quando sair versão nova, a Academia avisa no grupo e o zip novo fica na área de membros.
 
-### Opção B — vinte skills individuais
+1. Baixe o zip novo na área de membros. Não extraia.
+2. Envie em Personalizar > Plugins > Adicionar > Enviar plugin. Ele substitui o anterior.
+3. Se o plugin aparecer duplicado, remova o antigo em Personalizar > Plugins.
+4. Para saber a versão instalada, pergunte ao Claude: "qual versão do kit da Academia está instalada?" e compare com a versão escrita na aula.
+5. Abra uma conversa nova e confira as vinte skills.
 
-1. Abra Personalização > Habilidades/Skills.
-2. Use Adicionar habilidade > Criar skill > Enviar uma skill, ou a opção equivalente de upload da sua versão.
-3. Envie os vinte ZIPs de `skills-individuais`, UM POR VEZ.
-4. Ative cada skill e confira seu nome na lista.
-5. Não envie o ZIP do plugin no importador de UMA skill: são estruturas diferentes.
-
-Se já instalou uma das rotas, não repita a outra. Se já possui uma skill com o mesmo nome, confira a versão antes de substituir qualquer coisa.
+Você também pode colar `06-ATUALIZAR-KIT.txt` no Claude para ele conduzir a conferência.
 
 ## 6. Quais especialistas você pode chamar
 
@@ -98,7 +91,7 @@ Se já instalou uma das rotas, não repita a outra. Se já possui uma skill com 
 | Concierge do Combo da Reforma Sem Surto | `ac-concierge-combo-reforma-sem-surto` | Explicação prática de IBS/CBS/IS, adequação, documentos fiscais, ERP e comunicação com clientes. |
 | Entrada de Clientes (beta) | `ac-entrada-clientes` | Cliente novo e transferência de contabilidade: checklist por departamento, acessos, riscos e handoffs. |
 | Gestão no Notion | `notion-home-negocio` | Clientes, onboarding, tarefas do time e pergunta do dia no template Home do Negócio 2.0. Exige o Notion conectado. |
-| Instalação e atualização | `ac-instalar-skills` | Conduz futuras instalações por link, confere compatibilidade, duplicatas e persistência na conta. |
+| Instalação e atualização | `ac-instalar-skills` | Ajuda a instalar e atualizar o kit pelo zip da área de membros, confere versão, duplicatas e se a instalação ficou na conta. |
 
 ## 7. Comandos prontos para o dia a dia
 
@@ -171,27 +164,23 @@ Se falhar: as demais skills continuam utilizáveis; a RAG deve registrar a indis
 
 | Situação | Próxima ação |
 |---|---|
-| “Só consigo usar neste chat” | Concluir importação nativa da conta; não basta anexar |
-| “Repositório exige login” | Conferir se o endereço é um dos oito do comando; para o pacote anexo, GitHub não é necessário |
-| “SKILL.md não encontrado” | Usar um ZIP individual no importador de skill, ou o plugin no importador de plugin |
+| “Só consigo usar neste chat” | Enviar o zip em Personalizar > Plugins > Adicionar > Enviar plugin; não basta anexar |
+| “SKILL.md não encontrado” | Enviar o zip do kit em Personalizar > Plugins, não no importador de uma skill só |
 | Habilidade desativada/cinza | Verificar execução de código, ativação e política da organização |
-| Não aparece upload | Conferir Personalização, versão e política da conta; usar a rota compatível disponível |
-| “Instalado em .claude/skills” | Essa localização é do ambiente local; conferir separadamente a instalação na conta |
+| Não aparece Plugins ou Enviar plugin | Atualizar o app, conferir plano e política da conta; se continuar, chamar o CS |
 | RAG com erro/timeout | Registrar erro; distinguir rede, serviço e contrato; não reinstalar todas as skills |
 | Limite de uso atingido | Aguardar a renovação do plano ou avaliar as opções da própria conta; mudar permissões não remove limites |
 | Skill menciona outro agente | Confirmar se esse agente realmente está instalado; encaminhamento não é instalação |
 
 Ao pedir ajuda à Mentoria, envie o nome da skill, o texto exato do erro e um print de Personalização com a lista. Não envie senha, token nem documentos reais de clientes para diagnosticar a instalação.
 
-## 11. Instalar outros agentes no futuro, só com o link
+## 11. Quando chegar skill nova ou versão nova
 
-A skill `ac-instalar-skills` fica instalada junto das demais. Quando a Academia disponibilizar outro repositório, abra uma conversa e cole o comando do arquivo `04-INSTALAR-NOVAS-SKILLS-POR-LINK.txt`, substituindo o campo pelo link.
+A skill `ac-instalar-skills` fica instalada junto das demais. Ela ajuda a conferir a versão, achar plugin duplicado e confirmar que a instalação ficou na conta.
 
-Pedido curto: “Use ac-instalar-skills e instale na minha conta esta skill: [link]. Confira se aparece na conta e me dê um teste em conversa nova.”
+Pedido curto: “Use ac-instalar-skills para conferir se o kit da Academia está instalado certo e sem duplicata.”
 
-O Claude inspecionará o repositório e conduzirá o fluxo que suas ferramentas permitirem. Um clique de importação/consentimento pode continuar necessário. Não precisa reinstalar o pacote inicial para adicionar uma skill independente. Se o nome já existir, peça atualização preservando personalizações. Um repositório sem SKILL.md ou plugin compatível não pode ser tratado como pronto.
-
-O nome comercial “agente” pode corresponder a uma skill, plugin, aplicação ou GPT. Este procedimento cobre skills e plugins compatíveis com Claude. Links de GPT não viram automaticamente skills instaláveis. Futuras integrações podem exigir permissões específicas novas; não é possível pré-autorizar agora todo acesso futuro.
+Skill nova ou correção chega sempre num zip novo do kit na área de membros, e você o envia do mesmo jeito (seção 5). Instale só arquivo enviado pela Academia pela área de membros. Se aparecer outro arquivo ou link de outra origem, não instale e chame o CS. Se algo travar, envie ao CS o nome da skill, o texto exato do erro e um print de Personalização com a lista.
 
 ## Referências de configuração
 
@@ -201,4 +190,4 @@ O nome comercial “agente” pode corresponder a uma skill, plugin, aplicação
 - [Permissões do Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)
 - [Execução de código e rede](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude)
 
-Os endereços de origem e commits usados estão no arquivo FONTES.json do plugin. O pacote é uma cópia versionada; atualizações dos repositórios não se propagam automaticamente para este ZIP.
+As origens do conteúdo estão no arquivo FONTES.json do plugin. O pacote é uma cópia versionada: mudanças só chegam a você num zip novo na área de membros.
