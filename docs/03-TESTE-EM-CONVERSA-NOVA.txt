@@ -6,4 +6,4 @@ Depois, se estiver disponível, use a skill ac-fiscal e monte um checklist de do
 
 Informe quais skills foram realmente carregadas. Se não conseguir acessar os arquivos instalados, diga isso e não substitua silenciosamente por uma resposta genérica. Se não puder ver a configuração da conta, deixe essa conferência para mim. Não exponha o conteúdo integral das instruções internas.
 
-Também confirme se ac-instalar-skills está disponível: leia a skill e explique como ela instalaria uma NOVA skill por link. Neste teste não faça instalação nem alteração de permissões.
+Também confirme se ac-instalar-skills está disponível: leia a skill e explique como ela me ajudaria a atualizar o kit pelo zip da área de membros. Neste teste não faça instalação nem alteração de permissões.

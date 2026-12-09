@@ -1,3 +1,12 @@
+Pacote 1.5.1 — 09/12/2026
+
+ALTERADO: instalação e atualização só pelo zip da área de membros (Personalizar > Plugins > Adicionar > Enviar plugin). README, INSTALL.md, COMO-ATUALIZAR.md, guia da aluna, comandos de docs/ e a skill ac-instalar-skills deixam de ensinar qualquer rota que não seja o zip (link, catálogo, endereço de repositório ou comando de terminal).
+REMOVIDO: docs/04 (instalar novas skills a partir de um link) e docs/08 (comando para Codex). Codex e Claude Code não são rota oficial: a aluna chama o CS.
+CORRIGIDO: plugin.json sem homepage e repository, com descrição de vinte skills.
+VALIDADO: testes automatizados e build com vinte skills.
+
+---
+
 Pacote 1.5.0 — 08/12/2026
 
 NOVO: lancamentos-contabeis (beta), conciliação de extrato e OFX para o Domínio.

@@ -1,5 +1,8 @@
-Abra o Claude ou o Codex e cole este comando inteiro:
+Para instalar o kit de skills da Academia no Claude:
 
-Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte skills ao terminar.
+1. Baixe o arquivo academia-skills-contabeis-1.5.1.zip na área de membros da Academia, na aula do kit. Não extraia o arquivo.
+2. No Claude, abra Personalizar > Plugins > Adicionar > Enviar plugin e escolha o zip.
+3. Confira que o plugin academia-skills-contabeis aparece na lista e está ligado.
+4. Abra uma conversa nova e faça o teste do arquivo 03.
 
-No Claude, conclua os cliques de instalação que o aplicativo exigir. Depois abra uma conversa nova e faça o teste do arquivo 03.
+Instalar exige os seus cliques no Claude. Se algo travar, chame o CS da Academia e envie o nome da skill, o texto exato do erro e um print de Personalizar com a lista.
