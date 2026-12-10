@@ -15,7 +15,7 @@ Toda resposta tecnica deve seguir:
 
 ## KB-001 — Cronograma 2026-2033
 
-Resposta curta: a transicao vai de 2026 a 2033. Em 2026 ha fase de teste/destaque de IBS/CBS em documentos fiscais. Em 2027 a CBS substitui PIS/Cofins e o IS começa. De 2029 a 2032 o IBS substitui gradualmente ICMS/ISS. Em 2033 o modelo novo passa a valer integralmente.
+Resposta curta: a transicao vai de 2026 a 2033. Em 2026 ha fase de teste/destaque de IBS/CBS em documentos fiscais. Em 01/01/2027 a CBS substitui PIS/Cofins (extintos nessa data). O IS comeca em 01/02/2027, pela MP 1.399/2026, que ainda precisa virar lei; nao cite aliquota de IS sem conferir o texto da MP (atualizado em 10/12/2026). De 2029 a 2032 o IBS substitui gradualmente ICMS/ISS. Em 2033 o modelo novo passa a valer integralmente.
 
 Aplicacao: vender 2026 como ano de preparacao de ERP, XML, cadastro, classificacao fiscal, creditos e comunicacao com clientes.
 
@@ -59,7 +59,7 @@ Alerta: nao prometer impacto exato sem dados de recebimento, setor e sistema.
 
 Resposta curta: NF-e/NFC-e e NFS-e tem trilhas tecnicas diferentes. NF-e/NFC-e seguem Portal NF-e/ENCAT; NFS-e segue SE/CGNFS-e/RFB.
 
-Fonte operacional: Portal NF-e com NT 2025.002 v1.40 conforme Deep Search; Portal NFS-e com NT 006/007/008 e anexos conforme Deep Search.
+Fonte operacional: Portal NF-e (NT 2025.002: conferir a versao vigente no Portal NF-e antes de responder; a v1.60 foi divulgada em 04/12/2026, com novo leiaute em producao em 14/12/2026 e novas validacoes em 22/03/2027 e 26/04/2027 (atualizado em 10/12/2026)); Portal NFS-e (NT 004 + NT 007 (leiaute 1.01) e NT 009 (leiaute 1.02) em producao em paralelo, Anexo VIII v1.02.00 (26/10/2026) e cronograma do Ato Conjunto RFB/CGIBS 7/2026; conferir a versao vigente no Portal NFS-e (atualizado em 10/12/2026)).
 
 Aplicacao: separar clientes por documento fiscal, testar emissores, validar XML e conferir classificacoes por tipo de operacao.
 

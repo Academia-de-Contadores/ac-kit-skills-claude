@@ -38,7 +38,7 @@ ficha:
     - "quais têm escala 6x1 ou trabalham aos sábados e domingos?"
     - "qual a data de vigência confirmada na norma?"
   pare_se:
-    - "dúvida sobre a norma vigente (EC 141/2026 (jornada de 42h semanais com 2 folgas a partir de 16/12/2026 e 40h a partir de 16/12/2027, conforme o aviso do POP)): conferir o texto oficial antes de falar em prazo"
+    - "dúvida sobre a norma vigente (EC 141/2026 (42h semanais e 2 repousos a partir de 16/12/2026, apurados pela média do mês, e 40h a partir de 16/12/2027; sem acordo coletivo, até 8h24 em 5 dias até 15/12/2027 pela cautelar do STF)): conferir o texto oficial antes de falar em prazo"
     - "cliente sem CCT no arquivo"
     - "mensagem com promessa de economia ou data sem fonte"
     - "envio em massa sem o ok da contadora"
@@ -47,6 +47,17 @@ ficha:
     - id: "dp:dp-014"
       sustenta: "EC 141/2026: 42 horas semanais e 2 repousos a partir de 16/12/2026 e 40 horas a partir de 16/12/2027, sem redução de salário; cláusulas coletivas incompatíveis perdem efeito em 2 meses (art. 3º)"
       vigencia: "promulgada em 16/10/2026"
+    - id: "dp:dp-238"
+      sustenta: "Decreto 13.173/2026: limite semanal e 2 repousos apurados pela média do mês-calendário, também na 12x36 e nos turnos de revezamento (arts. 2º e 3º); divisor do salário-hora 210 para 42h e 200 para 40h, valendo sempre o mais favorável ao empregado (art. 5º)"
+      vigencia: "decreto de 19/11/2026"
+    - id: "dp:dp-239"
+      sustenta: "Portaria MTE 2.041/2026: 2 repousos de 24 horas por semana, um de preferência no domingo; por norma coletiva, média de 2 por semana no mês com pelo menos 1 repouso a cada 6 dias seguidos de trabalho (art. 4º); 12x36 pela média do mês (art. 8º)"
+      vigencia: "DOU de 23/11/2026, com retificações até 25/11/2026"
+      observacao: "lida em resumo; a regra de arredondamento dos repousos do mês (art. 4º, § 4º) não foi lida na íntegra"
+    - id: "dp:dp-240"
+      sustenta: "STF, ADIs 8.041 e 8.042 (cautelar do Min. Flávio Dino): sem acordo coletivo até 15/12/2026, as 42h podem ser feitas em 5 dias de até 8h24, sem hora extra pelos 24 minutos, até 15/12/2027; 90 dias a partir de 16/12/2026 para renegociar as normas coletivas"
+      vigencia: "cautelar de 12/11/2026, ainda sem referendo do plenário"
+      observacao: "conferir no portal do STF antes de cada entrega"
     - id: "dp:dp-001"
       sustenta: "CLT: jornada de 8 horas por dia (art. 58) e até 2 horas extras por dia, com adicional de no mínimo 50% (art. 59)"
       vigencia: compilada
@@ -82,7 +93,7 @@ ficha:
   gate_humano: "a contadora aprova antes de qualquer envio, emissão, transmissão ou pagamento"
   evidencia:
     - "planilha da carteira salva e o registro no CRM do Notion de cada cliente avisado, com a data e o grupo"
-  reverificar_em: "2026-12-16"
+  reverificar_em: "2027-03-16"
   casos_de_borda:
     - "cliente sem DP conosco"
     - "empregador doméstico"
@@ -99,7 +110,7 @@ ficha:
 
 # DPE-01 · POP | Raio-X 6x1: classificar a carteira e oferecer a revisão de escala
 
-> **Atualização de legislação (30/11/2026): revisar antes de 16/12/2026.** A EC 141/2026 (promulgada em 16/10/2026, conferida no Planalto) fixa a jornada em 42h semanais com 2 folgas a partir de 16/12/2026 e em 40h a partir de 16/12/2027. Cláusulas de CCT incompatíveis perdem efeito em 16/12/2026, e não pode haver redução de salário nem de piso. A escala 6x1 deixa de ser permitida: o trabalho passa de "prever a mudança" para "implantar a 5x2 até 16/12". O texto da Day abaixo ainda não foi alterado. Base: `dp:dp-014` (EC 141/2026) no catálogo do DP da base de conhecimento.
+> **Atualização de legislação (10/12/2026).** A EC 141/2026 (`dp:dp-014`) fixa 42h semanais com 2 repousos a partir de 16/12/2026 e 40h a partir de 16/12/2027, sem redução de salário nem de piso. O Decreto 13.173/2026 (`dp:dp-238`) manda apurar o limite semanal e os 2 repousos pela média do mês-calendário (inclusive na 12x36 e nos turnos de revezamento) e fixa o divisor da hora em 210 (42h) e 200 (40h), valendo sempre o divisor mais favorável ao empregado, inclusive o menor da CCT. A Portaria MTE 2.041/2026 (`dp:dp-239`) detalha os repousos: 2 por semana, de 24h seguidas, um de preferência no domingo; por norma coletiva, média de 2 por semana no mês, com pelo menos 1 repouso a cada 6 dias de trabalho. Cautelar do STF nas ADIs 8.041 e 8.042 (`dp:dp-240`, 12/11/2026, ainda sem referendo do plenário): sem acordo coletivo até 15/12/2026, as 42h podem ser feitas em 5 dias de até 8h24, sem hora extra pelos 24 minutos, até 15/12/2027; há 90 dias a partir de 16/12/2026 para renegociar as cláusulas coletivas. A escala 6x1 de 44h deixa de caber em 16/12/2026. Conferir no STF se a cautelar segue valendo antes de cada entrega.
 
 > **Como a IA ajuda neste POP:** roda o script de jornada com a escala de cada cliente, classifica a carteira em grupos A, B e C (regra proposta; a Day confirma) e prepara a planilha e a mensagem de cada grupo pelo modelo `modelos/DPE-01-carteira-raio-x.modelo.md`; quem envia é a contadora, cliente a cliente.
 

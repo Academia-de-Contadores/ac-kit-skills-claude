@@ -15,6 +15,7 @@ Dado de saúde: o atestado fica só na pasta do escritório do cliente, nunca no
 - [ ] data de início e quantidade de dias iguais ao atestado
 - [ ] soma com afastamentos anteriores pelo mesmo motivo: se passar de 15 dias, marcar para a contadora (benefício do INSS)
 - [ ] licença-maternidade ou paternidade: marcar o DP-25 (reembolso) e o DP-23 (férias) se houver efeito
+- [ ] licença-paternidade a partir de 01/01/2027: dias, fim da licença e fim da estabilidade por `scripts/calculo_eventos.py licenca-paternidade --inicio AAAA-MM-DD` (10 dias em 2027, 15 em 2028, mais 15 na Empresa Cidadã); salário-paternidade pago pela empresa na folha e reembolsado (DP-25); anotar a estabilidade para o DP-37
 
 ## 3. Onde a contadora age (gate)
 
@@ -32,6 +33,7 @@ Dado de saúde: o atestado fica só na pasta do escritório do cliente, nunca no
 - motivo que não existe na Tabela 18
 - afastamentos que somam mais de 15 dias no mesmo motivo
 - dado de saúde (CID) sem autorização do funcionário
+- licença-paternidade com nascimento em 2026 e licença em 2027, ou reembolso do salário-paternidade ainda sem regulamento
 
 ## 6. Fontes
 
@@ -39,3 +41,4 @@ Dado de saúde: o atestado fica só na pasta do escritório do cliente, nunca no
 - `dp:dp-024`: MOS do eSocial S-1.3: evento S-2230 (afastamento temporário) e prazos de envio
 - `dp:dp-009`: Lei 8.213/1991: benefícios por incapacidade e salário-maternidade
 - `dp:dp-015`: Lei 15.371/2026: licença-paternidade e salário-paternidade
+- `dp:dp-241`: Lei 15.371/2026 (texto do Planalto): 10 dias em 2027, 15 em 2028, salário-paternidade pago pela empresa e reembolsado (art. 73-D da Lei 8.213) e estabilidade até 1 mês depois do fim da licença (art. 4º)

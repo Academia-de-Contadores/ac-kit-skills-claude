@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-11-30T23:50:15+00:00",
+  "gerado_em": "2026-12-10T19:08:13+00:00",
   "gerado_por": "scripts/resolver_fontes.py",
   "base": "Academia-de-Contadores/ac-base-conhecimento",
-  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "base_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7",
   "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
   "fontes": {
     "comum:RFB-28": {
@@ -34,6 +34,9 @@
       "prioridade": "P1",
       "pops": [
         "FIS-20"
+      ],
+      "dados": [
+        "dados/irpf-2027.json"
       ]
     },
     "fiscal:FIS-KB-014": {
@@ -53,7 +56,8 @@
         "FIS-52"
       ],
       "dados": [
-        "dados/irpf-2026.json"
+        "dados/irpf-2026.json",
+        "dados/irpf-2027.json"
       ]
     },
     "fiscal:FIS-KB-022": {
@@ -73,7 +77,8 @@
         "FIS-52"
       ],
       "dados": [
-        "dados/irpf-2026.json"
+        "dados/irpf-2026.json",
+        "dados/irpf-2027.json"
       ]
     },
     "fiscal:FIS-KB-036": {
@@ -92,7 +97,8 @@
         "FIS-51"
       ],
       "dados": [
-        "dados/irpf-2026.json"
+        "dados/irpf-2026.json",
+        "dados/irpf-2027.json"
       ]
     },
     "softwares:ECAC-06": {

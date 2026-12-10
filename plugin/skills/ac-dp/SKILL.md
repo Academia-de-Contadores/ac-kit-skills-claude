@@ -108,6 +108,11 @@ competente e decisões trabalhistas na CCT/ACT aplicável.
 - **eSocial e SST:** identifique evento provável e evidências, mas não confirme
   prazo, obrigação, ausência de risco ou transmissão. CAT, ASO, PGR, PCMSO,
   LTCAT e eventos de SST exigem os documentos e profissionais competentes.
+  Pergunte se o PGR já inclui os riscos psicossociais da NR-1 (em vigor desde
+  26/05/2026, `dp:dp-247`); a skill não faz o PGR.
+- **Clientes com 100 ou mais empregados:** avise o relatório semestral de
+  transparência salarial (Lei 14.611/2023, `dp:dp-086`) e a cota de pessoa com
+  deficiência (Lei 8.213/1991, art. 93, `dp:dp-009`).
 - **Pró-labore:** o DP organiza folha, eSocial e DCTFWeb previdenciária; reflexos
   fiscais e contábeis seguem em handoff, sem presumir execução da outra equipe.
 

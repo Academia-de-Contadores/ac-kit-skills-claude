@@ -1,0 +1,12 @@
+# Exemplo fictício (Tech Fictícia Ltda) para scripts/montar_lancamentos.py retencao-lucros (CON-05 e CON-08).
+# Uma linha por pagamento de lucros ou dividendos feito pelo cliente a um sócio pessoa física.
+# data dd/mm/aaaa; valor 1.234,56; residente sim ou nao.
+# origem: 2026 (lucro apurado a partir de 2026 ou sem aprovação até 31/12/2025);
+#         ate_2025_aprovado_2025 (lucro até 2025 com distribuição aprovada até 31/12/2025: fora da retenção);
+#         ate_2025_aprovado_jan_2026 (aprovada em janeiro de 2026 pela liminar do STF: o script para e a contadora decide).
+# A soma é por sócio e por mês: dois pagamentos no mesmo mês contam juntos para o limite.
+socio;data;valor;origem;residente
+Sócia Fictícia A;05/11/2026;30.000,00;2026;sim
+Sócia Fictícia A;20/11/2026;25.000,00;2026;sim
+Sócio Fictício B;10/11/2026;40.000,00;2026;sim
+Sócio Fictício B;10/11/2026;20.000,00;ate_2025_aprovado_2025;sim

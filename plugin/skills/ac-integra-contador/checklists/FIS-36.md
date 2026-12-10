@@ -15,12 +15,13 @@
 | competência (mês e ano) | rotina do mês | sim |
 | XML das notas de serviço do mês exportado do ISS (Curitiba ou São José dos Pinhais) | portal da prefeitura (FIS-34 ou rotina da contadora) | sim |
 | confirmação do cliente de que não há notas de mercadoria nem outras receitas no mês | cliente | sim |
-| relatório do Fator r e folha dos 12 meses, se a empresa tem Fator r | FIS-32 (`fator_r.py` da ac-fiscal) e DP | quando tiver Fator r |
+| relatório do Fator r e folha dos 12 meses (FS12): nos PA 11/2026 e 12/2026 de todas as atividades; nos outros meses, se a empresa tem Fator r | FIS-32 (`fator_r.py` da ac-fiscal) e DP | nos PA 11 e 12/2026, sempre; fora deles, quando tiver Fator r |
 
 ## Passos
 
 1. **IA:** Somar as notas do XML de {competencia_br} e comparar com a receita que o Domínio apurou (tolerância de R$ 0,01).
 2. **IA:** Se a empresa tem Fator r, conferir que o FIS-32 já rodou na competência e que o anexo (III ou V) está igual no Domínio.
+   Nos PA 11/2026 e 12/2026 o PGDAS-D pede a FS12 de todas as atividades, mesmo sem Fator r, e não há mais escolha entre caixa e competência (`softwares:SN-03`): sem a FS12, parar.
 3. **IA:** Conferir retenções de ISS nas notas (serviço com ISS retido muda o DAS).
 4. **IA:** Montar o quadro para a contadora: receita por anexo, ISS retido, Fator r e valor do DAS que o Domínio mostrou.
 5. **IA:** Não calcular o DAS: as tabelas dos Anexos não estão na base (LACUNA DE FONTE OFICIAL); o valor vem do Domínio e do PGDAS-D.

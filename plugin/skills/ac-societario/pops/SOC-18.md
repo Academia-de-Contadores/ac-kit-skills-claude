@@ -1,6 +1,6 @@
 ---
 codigo: SOC-18
-titulo: "POP | Cadastro de procuração no e-CAC"
+titulo: "POP | Autorização de acesso do escritório na Receita Federal (antiga procuração do e-CAC)"
 departamento: Societário
 skill_executora: ac-societario
 nivel: E1
@@ -9,7 +9,7 @@ fonte_notion: 2345eecf-f008-82c6-9d82-019844a8dbfc
 status: rascunho-convertido
 ficha:
   versao_ficha: 2
-  gatilho: "Na entrada do cliente, quando o escritório precisa de procuração eletrônica no e-CAC"
+  gatilho: "Na entrada do cliente, quando o escritório precisa da autorização de acesso aos serviços digitais da Receita Federal (antiga procuração eletrônica do e-CAC)"
   aplica_a:
     periodicidade: evento
     meses: []
@@ -43,7 +43,7 @@ ficha:
       obrigatorio: true
       muda_resultado: false
   entrevista:
-    - "quem vai clicar no e-CAC, a contadora ou o cliente?"
+    - "o titular (sócio administrador) concede pelo gov.br dele e quem do escritório valida?"
     - "o cliente tem gov.br com nível suficiente ou certificado digital?"
     - "é primeira autorização, renovação ou troca de contador?"
     - "quais serviços e por quanto tempo?"
@@ -53,7 +53,6 @@ ficha:
     - "CNPJ do cliente em situação que impede o uso da autorização (art. 14)"
     - "pedido de substabelecer a autorização (vedado, art. 8º, § 3º)"
     - "serviços ou prazo não definidos pela contadora"
-    - "o texto da Day ainda descreve a procuração antiga e precisa ser revisto"
   fontes:
     - id: "comum:RFB-28"
       sustenta: "autorização de acesso no Portal de Serviços (art. 6º, parágrafo único), serviços exatos e prazo de até 5 anos (art. 7º, § 1º), validação pelo representante em 30 dias (art. 7º, § 2º), procuração digital para quem não tem prata ou ouro (arts. 7º, II, 8º e 9º), emissão e cancelamento só pela internet (art. 12), automação vedada (art. 13) e situações do CNPJ que impedem o uso (art. 14)"
@@ -103,47 +102,46 @@ ficha:
   a_conferir: [aplica_a, entradas, entrevista, pare_se, fontes, meio, preparo, entrega, evidencia, reverificar_em, casos_de_borda, caso_teste, passa_para, executora]
 ---
 
-# SOC-18 · POP | Cadastro de procuração no e-CAC
+# SOC-18 · POP | Autorização de acesso do escritório na Receita Federal (antiga procuração do e-CAC)
 
-> **Atualização de legislação (30/11/2026):** A IN RFB 2.320/2026 trocou a procuração do e-CAC pela **Autorização de Acesso** e proíbe automatizar essa autorização. A IA só orienta: quem clica é a contadora ou o cliente. O texto da Day abaixo ainda descreve a procuração antiga e precisa ser revisto.
+> **Atualização de legislação (30/11/2026, texto revisto em 10/12/2026):** A IN RFB 2.320/2026 (`comum:RFB-28`) trocou a procuração do e-CAC pela **autorização de acesso**, concedida pelo cliente no Portal de Serviços da Receita e validada pela contadora em até 30 dias, com os serviços escolhidos (não "todos") e prazo de até 5 anos. O art. 13 proíbe automatizar essa autorização. O passo a passo abaixo foi ajustado a essa regra.
 
 > **Como a IA ajuda neste POP:** prepara o checklist `checklists/SOC-18.md` e a mensagem ao cliente com o representante, os serviços e o prazo da autorização de acesso. Não abre o Portal de Serviços nem o e-CAC: a IN RFB 2.320/2026, art. 13, proíbe automação de navegador nas autorizações de acesso. Quem concede é o cliente, pela conta gov.br dele; quem valida em até 30 dias é a contadora, no navegador dela. Por isso o POP passou de E3 para E1 (30/11/2026).
 
 ## Passo a passo (texto do POP da Day)
 
-> **Objetivo:** cadastrar no e-CAC a procuração eletrônica para o procurador, com vigência de 5 anos e todos os serviços, e assiná-la com o certificado digital.
+> **Objetivo:** fazer o cliente conceder ao escritório a autorização de acesso no Portal de Serviços da Receita Federal, com os serviços e o prazo (até 5 anos) definidos pela contadora, e a contadora validar a autorização.
 
-**Processo:** Cadastro de procuração no e-CAC
+**Processo:** Autorização de acesso na Receita Federal (antiga procuração do e-CAC)
 **Departamento:** Legalização
 **Tipo:** POP (passo a passo) · **Recorrência:** Entrada de cliente
-**Quando usar:** na entrada do cliente, quando o escritório precisa de procuração eletrônica no e-CAC
-**Sistemas e portais:** e-CAC (Receita Federal), [Gov.br](http://Gov.br) e certificado digital
+**Quando usar:** na entrada do cliente, quando o escritório precisa da autorização de acesso aos serviços da Receita Federal
+**Sistemas e portais:** Portal de Serviços da Receita Federal (https://servicos.receitafederal.gov.br) e [Gov.br](http://Gov.br) prata ou ouro
 **Fonte:** PDF - POP PROCURAÇÃO.pdf · Contabilidade Estruturada, Aula 10 (Societário); cópia na Aula 16 (Legalização e mapeamento)
 
 ---
 
 ### Passo a passo
 
-1. Acessar o link: https://cav.receita.fazenda.gov.br/ecac/
-2. Entrar com o certificado digital.
-   - No print da tela de entrada do e-CAC, o botão em destaque é **Entrar com [gov.br](http://gov.br)**.
-3. Clicar em **Senhas e Procurações** → **Cadastro, Consulta e Cancelamento – Procuração para e-CAC**.
-   - O link fica no bloco **Procuração para o Portal e-CAC – Eletrônica**.
-4. Clicar em **Cadastrar Procuração** (as outras opções da tela são Consultar por Outorgante, Consultar por Procurador e Cancelar Procuração).
-5. Preencher os dados do procurador (CPF/CNPJ), preencher a vigência (5 anos) e marcar a opção de todos os serviços.
-   - Em **Dados do Procurador**, escolher **Pessoa Física** ou **Pessoa Jurídica** e preencher o CPF ou o CNPJ.
-   - Em **Dados da Procuração**, a data inicial da **Vigência** já aparece preenchida no print; preencher a data final (formato ddmmaaaa).
-   - Em **Opções de Atendimento Permitidas para Delegação**, marcar a caixa **Todos os serviços existentes e os que…** (texto cortado no print).
-6. Por fim, cadastrar a procuração: marcar **Não sou um robô** e clicar em **Cadastrar Procuração**.
-7. Assinar com o certificado.
+1. Mandar ao cliente (titular ou sócio administrador) a mensagem do checklist com o CPF ou CNPJ do escritório, os serviços e o prazo definidos pela contadora.
+2. O cliente entra no Portal de Serviços da Receita (https://servicos.receitafederal.gov.br) com a conta gov.br dele, nível prata ou ouro.
+3. O cliente concede a autorização de acesso para o escritório (representante digital).
+   - Pessoa Física ou Pessoa Jurídica e o CPF ou o CNPJ de quem recebe.
+   - Marcar os serviços que a contadora definiu (a autorização precisa dizer com exatidão os serviços, IN RFB 2.320/2026, art. 7º, § 1º, I).
+   - Data final: até 5 anos (art. 7º, § 1º, IV).
+4. O cliente avisa o escritório que concedeu.
+5. A contadora entra no Portal de Serviços com o gov.br dela e valida a autorização em até 30 dias da concessão (art. 7º, § 2º).
+6. Cliente sem gov.br prata ou ouro: procuração digital, pelo caminho da seção 3 do checklist (art. 7º, II, e arts. 8º e 9º).
+7. Consultar a autorização ativa e salvar o comprovante na pasta do cliente.
 
 ---
 
 ### Pontos de atenção
 
-- O documento destaca em vermelho: marcar a opção de todos os serviços.
+- Marcar só os serviços que a contadora definiu; a opção "todos os serviços" da procuração antiga não existe mais na autorização de acesso.
+- Ninguém pede nem manda senha ou código. Nada de robô: quem clica é o cliente e a contadora (art. 13).
 
-> **Critério de conclusão:** procuração cadastrada no e-CAC e assinada com o certificado.
+> **Critério de conclusão:** autorização de acesso concedida pelo cliente, validada pela contadora e com o comprovante salvo na pasta do cliente.
 
 **Versão em PDF:** (anexo no Notion)
 

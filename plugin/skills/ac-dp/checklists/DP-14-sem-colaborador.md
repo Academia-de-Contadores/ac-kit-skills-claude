@@ -39,5 +39,6 @@
 - `dp:dp-101`: Manual do Usuário Web Geral do eSocial: Gestão da Folha e Encerrar Folha
 - `softwares:DOM-57`: Domínio: enviar eSocial sem movimento (alternativa pelo sistema)
 - `softwares:DOM-127`: Domínio: DCTFWeb sem movimento
-- `dp:dp-031`: DCTFWeb, Guia Rápido: antes, os eventos de fechamento do eSocial; entrega até o dia 15 e DARF até o dia 20
+- `dp:dp-031`: DCTFWeb, Guia Rápido: antes, os eventos de fechamento do eSocial; DARF até o dia 20 (o prazo de entrega do guia, dia 15, está superado pela IN RFB 2.248/2025, dp:dp-243)
+- `dp:dp-243`: IN RFB 2.248/2025: DCTFWeb até o último dia útil do mês seguinte; DARF até o dia 20
 - `comum:RFB-28`: IN RFB 2.320/2026: acesso ao e-CAC e procurações; nenhuma automação no e-CAC, a contadora faz o ato

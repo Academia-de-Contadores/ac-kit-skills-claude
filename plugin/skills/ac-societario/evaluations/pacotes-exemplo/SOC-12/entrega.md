@@ -130,12 +130,13 @@ Estado: COM RESSALVA (4 ressalva(s))
 2. taxa da JUCEPAR calculada pela soma dos eventos (R$ 134,55); a tabela não diz se a cobrança é por ato ou por evento quando o arquivamento tem vários eventos (regra na Res. CAD 01/2026, societario:PR-02, não reconferida). Tratamento: conferir o valor da guia gerada no Empresa Fácil antes de pagar.
 3. POP SOC-12 ainda não conferido pela Day
 4. fonte sem verificado_em (catálogo parcial ou inacessível): comum:FED-01, comum:FED-13, societario:FED-14, societario:PR-02, societario:PR-16, societario:PR-21
-5. Aprovar e enviar a mensagem ao cliente (a IA não envia)
-6. Fazer a consulta de viabilidade e preencher a FCN no Empresa Fácil com o dossiê (societario:PR-16)
-7. Gerar a taxa da Junta e conferir o valor da guia antes de pagar
-8. Mandar o link de assinatura aos sócios (SOC-13) e protocolar depois da compensação da taxa
-9. Depois do deferimento: escolher o regime e emitir o CNPJ no MAT pelo gov.br dela (societario:RFB-11); portal da RFB: só a contadora, sem robô (Termo de Uso da RFB, item 7.2.2, softwares:ECAC-06)
-10. Autorização de acesso no e-CAC (SOC-18): só a contadora, no navegador dela; nada automatizado (comum:RFB-28, art. 13; softwares:ECAC-06, item 7.2.2)
+5. Decidir com a contadora se o IBS e a CBS vão dentro do DAS ou no regime regular (regime_tributario.ibs_cbs = "simples" ou "regular"; LC 214/2025 e Res. CGSN 186/2026, alterada pela Res. CGSN 194/2026, comum:FED-57): empresa com CNPJ de 31/10 a 31/12/2026 não segue o prazo geral e decide na abertura; a opção vale por semestre e o prazo de cada semestre de 2027 em diante a contadora confere no ato do CGSN
+6. Aprovar e enviar a mensagem ao cliente (a IA não envia)
+7. Fazer a consulta de viabilidade e preencher a FCN no Empresa Fácil com o dossiê (societario:PR-16)
+8. Gerar a taxa da Junta e conferir o valor da guia antes de pagar
+9. Mandar o link de assinatura aos sócios (SOC-13) e protocolar depois da compensação da taxa
+10. Depois do deferimento: escolher o regime e emitir o CNPJ no MAT pelo gov.br dela (societario:RFB-11); portal da RFB: só a contadora, sem robô (Termo de Uso da RFB, item 7.2.2, softwares:ECAC-06)
+11. Autorização de acesso no Portal de Serviços da Receita (SOC-18): o cliente concede pelo gov.br dele e a contadora valida em até 30 dias, no navegador dela; nada automatizado (comum:RFB-28, art. 13; softwares:ECAC-06, item 7.2.2)
 
 ## Estado final
 

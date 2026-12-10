@@ -58,11 +58,15 @@ ficha:
     - id: "fiscal:FIS-KB-004"
       sustenta: "Perguntão do Simples Nacional e do MEI: interpretação oficial das regras do regime"
       observacao: "o Perguntão do MEI está desatualizado frente à LC 238/2026"
+    - id: "fiscal:FIS-KB-151"
+      sustenta: "Res. CGSN 196/2026: Anexos I a V reescritos para 2027, com o Anexo III para Fator r igual ou superior a 28% e o Anexo V abaixo de 28%"
+      vigencia: "efeitos em 01/01/2027"
   fontes_nao_se_aplica: null
   calculo:
     script: "scripts/fator_r.py"
     dados:
       - "dados/simples-fator-r-2026.json"
+      - "dados/simples-fator-r-2027.json"
     descricao: "Fator r = folha dos 12 meses / RBT12, anexo III ou V, conferência com o Fator r do Domínio e com as notas, e folha mínima ao DP = receita do mês x 28%; o DAS não é calculado (tabelas dos Anexos fora da base)"
   meio:
     tipo: script
@@ -105,6 +109,8 @@ ficha:
 > **Atualização de legislação (30/11/2026)**
 >
 > A regra é Fator R **igual ou superior a 28%** (0,28) para ficar no Anexo III; abaixo disso, Anexo V (LC 123/2006, art. 18, §5º-J e §5º-M). Os passos 7 e 8 abaixo foram ajustados para essa redação.
+>
+> Em 2027 os Anexos foram reescritos pela Res. CGSN 196/2026 (`fiscal:FIS-KB-151`), com o mesmo limiar de 28%; o fator_r.py usa a tabela do ano da competência (`dados/simples-fator-r-2027.json`). Atualizado em 10/12/2026.
 >
 > Base: `references/legislacao-vigente.md` desta skill.
 

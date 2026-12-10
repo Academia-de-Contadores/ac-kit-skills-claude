@@ -70,11 +70,17 @@ ficha:
     - id: "fiscal:FIS-KB-014"
       sustenta: "Lei 15.270/2025: tributação de dividendos e IR mínimo da pessoa física (IRPFM)"
       vigencia: "desde 01/01/2026"
+    - id: "fiscal:FIS-KB-112"
+      sustenta: "LC 214/2025: PIS e Cofins deixam de ser cobrados em 01/01/2027 e entra a CBS; art. 509 deixa só a CSLL de 1% na retenção de PJ a PJ nos pagamentos a partir de 01/01/2027"
+      vigencia: "01/01/2027"
+    - id: "fiscal:FIS-KB-022"
+      sustenta: "Lei 9.249/1995, art. 9º, § 2º (redação da LC 224/2025): IRRF de 17,5% sobre juros sobre capital próprio desde 01/01/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: "scripts/simulador_tributario.py"
     dados:
       - "dados/presumido-real-2026.json"
+      - "dados/presumido-real-2027.json"
     descricao: "IRPJ com adicional, CSLL, PIS e Cofins não cumulativos sobre o lucro e a base de créditos informados pela contadora (simulador_tributario.py, só 2026)"
   meio:
     tipo: modelo
@@ -116,6 +122,8 @@ ficha:
 >
 > - **PIS e Cofins não cumulativos** valem até dezembro/2026; a partir de 01/01/2027 entra a CBS (referência de 11,3% calculada pelo TCU, pendente de resolução do Senado até 15/12/2026; cobrada 11,2% em 2027).
 > - **Lei 15.270/2025:** IRRF de 10% sobre lucros e dividendos acima de R$ 50 mil por mês à mesma pessoa física desde 01/01/2026.
+> - **JCP (atualizado em 10/12/2026):** o IRRF sobre juros sobre capital próprio é de **17,5%** desde 01/01/2026 (Lei 9.249/1995, art. 9º, § 2º, com a LC 224/2025; `fiscal:FIS-KB-022`). O simulador_tributario.py calcula com `jcp`.
+> - **Tabela de 2027 (10/12/2026):** o simulador_tributario.py usa `dados/presumido-real-2027.json` para períodos de 2027: calcula IRPJ e CSLL, deixa CBS e IBS fora da conta (LACUNA DE FONTE OFICIAL até a resolução do Senado) e suspende a comparação com o Simples.
 >
 > Base: `references/legislacao-vigente.md` desta skill.
 

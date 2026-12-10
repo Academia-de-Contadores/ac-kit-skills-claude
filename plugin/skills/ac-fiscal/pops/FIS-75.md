@@ -72,11 +72,18 @@ ficha:
       sustenta: "IN RFB 1.700/2017: regulamento do IRPJ e da CSLL (Lucro Real, Presumido, adições e exclusões)"
     - id: "fiscal:FIS-KB-060"
       sustenta: "IN RFB 2.121/2022: regulamento do PIS e da Cofins"
+    - id: "fiscal:FIS-KB-112"
+      sustenta: "LC 214/2025: PIS e Cofins deixam de ser cobrados em 01/01/2027 e entra a CBS; art. 509 deixa só a CSLL de 1% na retenção de PJ a PJ nos pagamentos a partir de 01/01/2027"
+      vigencia: "01/01/2027"
+    - id: "comum:FED-58"
+      sustenta: "STF, liminar nas ADIs 7912 e 7914: prazo para aprovar a distribuição dos lucros de 2025 sem o IRRF novo prorrogado para 31/01/2026 (referendo sem resultado confirmado)"
+      vigencia: "26/12/2025"
   fontes_nao_se_aplica: null
   calculo:
     script: "scripts/simulador_tributario.py"
     dados:
       - "dados/presumido-real-2026.json"
+      - "dados/presumido-real-2027.json"
     descricao: "quadro do trimestre (IRPJ com adicional, CSLL, PIS, Cofins e ISS) com a presunção majorada acima de R$ 5 milhões por ano (simulador_tributario.py); reproduz o exemplo do guia com o ISS corrigido para R$ 44.466,82"
   meio:
     tipo: modelo
@@ -113,12 +120,13 @@ ficha:
 > **Atualização de legislação (30/11/2026)**
 >
 > - **LC 224/2025 (presunção majorada):** vale para o IRPJ desde **01/01/2026** e para a CSLL desde **01/04/2026**, sobre a receita que passar de R$ 5 milhões no ano (R$ 1,25 milhão por trimestre, proporcional). No 1º trimestre de 2026 a CSLL ainda usou 32% sobre toda a receita. O "202C" do original foi corrigido abaixo.
-> - **Lei 15.270/2025:** distribuição de lucros acima de R$ 50 mil por mês à mesma pessoa física tem IRRF de 10% desde 01/01/2026.
+> - **Lei 15.270/2025:** distribuição de lucros acima de R$ 50 mil por mês à mesma pessoa física tem IRRF de 10% desde 01/01/2026. Lucros de até 2025 com distribuição aprovada até **31/01/2026** ficam fora (prazo prorrogado de 31/12/2025 por liminar do STF nas ADIs 7912 e 7914, `comum:FED-58`; o referendo do Plenário não tinha resultado confirmado em 10/12/2026: conferir antes de orientar).
 > - **PIS (0,65%) e Cofins (3%)** valem até dezembro/2026; a partir de 01/01/2027 entra a CBS (referência de 11,3% calculada pelo TCU, pendente de resolução do Senado até 15/12/2026).
+> - **Tabela de 2027 (10/12/2026):** o simulador_tributario.py usa `dados/presumido-real-2027.json` para períodos de 2027: calcula IRPJ e CSLL, deixa CBS e IBS fora da conta (LACUNA DE FONTE OFICIAL até a resolução do Senado) e suspende a comparação com o Simples.
 >
 > Base: `references/legislacao-vigente.md` desta skill.
 
-> **Como a IA ajuda neste POP:** a IA roda o simulador_tributario.py com o faturamento do trimestre (inclusive a presunção majorada da LC 224/2025) e preenche o guia do cliente com o quadro mensal e trimestral e a provisão recomendada. Vencimentos não estão na base: a contadora confere. CBS de 2027 fica fora (o script recusa); o guia só vai ao cliente assinado e com o ok da contadora.
+> **Como a IA ajuda neste POP:** a IA roda o simulador_tributario.py com o faturamento do trimestre (inclusive a presunção majorada da LC 224/2025) e preenche o guia do cliente com o quadro mensal e trimestral e a provisão recomendada. Vencimentos não estão na base: a contadora confere. CBS e IBS de 2027 ficam fora (o script calcula só IRPJ e CSLL em 2027 e avisa); o guia só vai ao cliente assinado e com o ok da contadora.
 
 ## Passo a passo (texto do POP da Day)
 

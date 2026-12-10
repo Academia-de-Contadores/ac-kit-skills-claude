@@ -95,7 +95,10 @@ ficha:
     - id: "comum:FED-01"
       sustenta: "Código Civil: contrato da limitada (arts. 997, 1.052 a 1.065) e cônjuges sócios (art. 977)"
     - id: "societario:FED-14"
-      sustenta: "IN DREI 81/2020: nome empresarial e registro"
+      sustenta: "IN DREI 81/2020: registro; nome empresarial pela IN DREI/MEMP 1/2025 (societario:FED-60)"
+    - id: "societario:FED-60"
+      sustenta: "IN DREI/MEMP 1/2025: regras atuais do nome empresarial (revogou os arts. 18 a 26 da IN DREI 81/2020)"
+      vigencia: "05/01/2025, DOU 08/01/2025"
     - id: "comum:FED-13"
       sustenta: "LC 123/2006, art. 3º: enquadramento como ME ou EPP"
     - id: "comum:RFB-17"
@@ -122,6 +125,9 @@ ficha:
       sustenta: "Corpo de Bombeiros do PR, NPA 001: risco de incêndio e licenciamento"
     - id: "societario:RFB-11"
       sustenta: "Boletim do MAT: regime escolhido antes da emissão do CNPJ"
+    - id: "comum:FED-57"
+      sustenta: "Res. CGSN 194/2026 (altera a 186/2026): no Simples, a contadora decide se o IBS e a CBS vão no regime regular; empresa com CNPJ de 31/10 a 31/12/2026 não segue o prazo geral e decide na abertura (regime_tributario.ibs_cbs na ficha)"
+      vigencia: "DOU 28/09/2026"
     - id: "comum:RFB-28"
       sustenta: "IN RFB 2.320/2026, art. 13: acesso intermediado vedado; e-CAC só pela contadora"
     - id: "softwares:ECAC-06"
@@ -177,7 +183,7 @@ ficha:
 
 # SOC-12 · POP | Abertura de empresa no Paraná
 
-> **Atualização de legislação (30/11/2026):** Desde 01/12/2025, para emitir o CNPJ é preciso escolher antes o regime tributário, e a opção pelo Simples Nacional é feita no mesmo fluxo. Conferir se o passo a passo abaixo já reflete isso.
+> **Atualização de legislação (30/11/2026):** Desde 01/12/2025, para emitir o CNPJ é preciso escolher antes o regime tributário, e a opção pelo Simples Nacional é feita no mesmo fluxo. Conferir se o passo a passo abaixo já reflete isso. Desde 10/12/2026 a ficha também pede a decisão da contadora sobre o IBS e a CBS dentro do Simples ou no regime regular (Res. CGSN 194/2026, `comum:FED-57`).
 
 > **Como a IA ajuda neste POP:** monta o dossiê com `scripts/montar_abertura.py` (viabilidade, FCN, minuta, taxa e risco) e, depois do ok da contadora, preenche o Empresa Fácil pelo navegador dela, com o login dela, seguindo a receita `portais/empresa-facil-abertura.md` da ac-portais-governo. Antes de salvar a viabilidade, transmitir a FCN, gerar a taxa, salvar o contrato e protocolar, mostra a tela lado a lado com o dossiê e espera o ok. Quem assina é cada sócio (SOC-13). CNPJ no MAT e e-CAC: só a contadora, sem robô (IN RFB 2.320/2026, art. 13; Termo de Uso da RFB, item 7.2.2).
 

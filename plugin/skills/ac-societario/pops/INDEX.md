@@ -12,7 +12,7 @@
 | [SOC-15](SOC-15.md) | Checklist \| Alteração contratual | ac-societario | E1 | 2 |
 | [SOC-16](SOC-16.md) | Checklist \| Baixa de empresa | ac-societario | E1 | 2 |
 | [SOC-17](SOC-17.md) | POP \| Baixa de empresa no Paraná | ac-portais-governo | E3 | 3 |
-| [SOC-18](SOC-18.md) | POP \| Cadastro de procuração no e-CAC | ac-societario | E1 | 3 |
+| [SOC-18](SOC-18.md) | POP \| Autorização de acesso do escritório na Receita Federal (antiga procuração do e-CAC) | ac-societario | E1 | 3 |
 | [SOC-19](SOC-19.md) | POP \| Cadastro do cliente no Acessórias | ac-entrada-clientes | E3 | 2 |
 | [SOC-20](SOC-20.md) | Apresentação \| Onboarding do cliente | ac-entrada-clientes | E0 | 1 |
 | [SOC-21](SOC-21.md) | Checklist \| Atendimento ao cliente | ac-coleta-documentos | E2 | 1 |

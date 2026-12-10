@@ -5,7 +5,8 @@
 > Domínio é a contadora quem grava. Pedir extrato ou documento ao cliente sai
 > pela `ac-coleta-documentos`, com o ok da contadora. Consulta de comprovante
 > no e-CAC é da contadora, sem robô (IN RFB 2.320/2026, art. 13). Processo
-> interno do escritório: o POP não aplica regra legal própria.
+> interno do escritório; as regras legais do complemento de dez/2026 (lucros e
+> presunção) vêm com a fonte na linha.
 
 ## 0. Antes de começar
 
@@ -40,6 +41,8 @@
 | Despesas: grupos, portal do cliente, malotes | lista as despesas com o documento de cada uma | [ ] |
 | Extratos bancários | pedidos pela `ac-coleta-documentos`; lançamentos de extrato pela skill lancamentos-contabeis | [ ] |
 | Despesas da contabilidade, honorários e capital social | lançamentos montados pelo CON-08 (`scripts/montar_lancamentos.py`) | [ ] |
+| Distribuição de lucros do mês (desde 2026) | soma por sócio e por mês com `montar_lancamentos.py retencao-lucros`; acima de R$ 50.000,00, retenção de 10% sobre o total, DARF 1841-01, EFD-Reinf e DCTFWeb (`comum:dp-013`, `contabil:ctb-152`); lançamentos pelo CON-08, seção 8 | [ ] |
+| Lucro presumido com receita do ano acima de R$ 5 milhões | confere se a provisão de IRPJ e CSLL usou o acréscimo na presunção: 10% em 2026 (`fiscal:FIS-KB-043`), 20% em 2027 (`comum:FED-60`); a conta é do fiscal | [ ] |
 | Balancete mensal para conferência | a contadora tira; a IA aponta conta com saldo estranho | [ ] |
 
 ## 4. Paradas
@@ -48,7 +51,8 @@
 - notas sem importar ou extrato faltando;
 - Demonstrativo de Faturamento diferente do que foi para o Contábil;
 - balancete anterior não fechado;
-- no módulo Fiscal, as "duas abas" do pagamento ainda estão a validar com a Day.
+- no módulo Fiscal, as "duas abas" do pagamento ainda estão a validar com a Day;
+- lucro acima de R$ 50.000,00 no mês para o mesmo sócio sem a retenção, lucro de 2025 aprovado em janeiro de 2026 ou sócio não residente (a contadora decide).
 
 ## Evidência no pacote
 

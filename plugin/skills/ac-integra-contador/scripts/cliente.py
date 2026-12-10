@@ -53,7 +53,7 @@ CONDICOES = {
     "folha_no_dominio": "a folha é processada no Domínio",
     "contabil_no_dominio": "a contabilidade é feita no Domínio",
     "cliente_bpo": "o escritório faz o financeiro do cliente (BPO)",
-    "procuracao_ecac": "o escritório tem procuração no e-CAC",
+    "procuracao_ecac": "o escritório tem autorização de acesso na Receita Federal (antiga procuração do e-CAC, IN RFB 2.320/2026)",
     "certificado_no_escritorio": "o certificado digital do cliente fica com o escritório",
 }
 
@@ -62,14 +62,67 @@ OBRIGATORIAS = (
     "municipio", "uf", "codigo_ibge", "cnaes", "perfil", "socios", "funcionarios",
     "sistemas", "acessos", "contato", "honorarios",
 )
-NATUREZAS = ("MEI", "EI", "SLU", "LTDA", "SS", "SA", "EIRELI", "ASSOCIACAO", "PF")
-RE_CNPJ = re.compile(r"^\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}$")
+NATUREZAS = ("MEI", "EI", "SLU", "LTDA", "SS", "SA", "ASSOCIACAO", "PF")
+# A EIRELI não existe mais: as que havia viraram SLU (Lei 14.195/2021, art. 41) e o
+# art. 980-A do Código Civil foi revogado (Lei 14.382/2022). Fonte: societario:FED-07
+# e societario:FED-08. Ela não entra como natureza de cadastro novo; o histórico vai
+# em `natureza_anterior`.
+NATUREZAS_LEGADO = ("EIRELI",)
+# CNPJ numérico (os que já existem) ou alfanumérico (emitido a partir de julho de 2026,
+# IN RFB 2.229/2024, societario:RFB-04; FAQ da Receita, comum:RFB-05): 12 primeiras posições
+# com letras maiúsculas ou números e 2 dígitos verificadores sempre numéricos.
+RE_CNPJ = re.compile(r"^[0-9A-Z]{2}\.[0-9A-Z]{3}\.[0-9A-Z]{3}/[0-9A-Z]{4}-\d{2}$")
+PESOS_DV1 = (5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2)
+PESOS_DV2 = (6,) + PESOS_DV1
 RE_CPF = re.compile(r"^\d{3}\.\d{3}\.\d{3}-\d{2}$")
 RE_CNAE = re.compile(r"^\d{4}-\d/\d{2}$")
 RE_ID = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 RE_DATA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # Senha, token e chave nunca entram no cadastro: ele circula entre skills.
 PALAVRAS_SEGREDO = ("senha", "password", "token", "chave_privada", "secret", "pin")
+
+
+def _valor_cnpj(c: str) -> int:
+    """Valor do caractere no cálculo do DV: código ASCII menos 48 (0 a 9 = 0 a 9; A = 17 ... Z = 42)."""
+    return ord(c) - 48
+
+
+def dv_cnpj(base: str) -> str:
+    """Os 2 dígitos verificadores de um CNPJ, numérico ou alfanumérico (módulo 11).
+
+    `base` são as 12 primeiras posições, sem máscara. Cada caractere vale o
+    código ASCII menos 48; pesos 5 a 2 e 9 a 2 (1º DV) e 6 a 2 e 9 a 2 (2º DV);
+    resto da divisão por 11 menor que 2 dá 0, senão 11 menos o resto.
+    Fonte: FAQ do CNPJ alfanumérico da Receita (comum:RFB-05). Para CNPJ só com
+    números o resultado é o mesmo do cálculo antigo.
+    """
+    base = base.upper()
+    if len(base) != 12 or not re.match(r"^[0-9A-Z]{12}$", base):
+        raise ValueError("base do CNPJ precisa ter 12 letras maiúsculas ou números")
+
+    def digito(texto: str, pesos: tuple[int, ...]) -> str:
+        resto = sum(_valor_cnpj(c) * p for c, p in zip(texto, pesos)) % 11
+        return "0" if resto < 2 else str(11 - resto)
+
+    d1 = digito(base, PESOS_DV1)
+    return d1 + digito(base + d1, PESOS_DV2)
+
+
+def cnpj_sem_mascara(cnpj: str) -> str:
+    return re.sub(r"[./-]", "", str(cnpj)).upper()
+
+
+def cnpj_alfanumerico(cnpj: str) -> bool:
+    """True se o CNPJ tem alguma letra (formato emitido a partir de julho de 2026)."""
+    return any(c.isalpha() for c in cnpj_sem_mascara(cnpj))
+
+
+def cnpj_dv_confere(cnpj: str) -> bool:
+    """True se os dígitos verificadores batem com o cálculo da Receita."""
+    s = cnpj_sem_mascara(cnpj)
+    if len(s) != 14 or not re.match(r"^[0-9A-Z]{12}\d{2}$", s):
+        return False
+    return dv_cnpj(s[:12]) == s[12:]
 
 
 def _texto(v) -> bool:
@@ -105,9 +158,18 @@ def validar_cliente(dados: dict) -> list[str]:
     if not _texto(dados.get("razao_social")):
         erros.append("razao_social vazia")
     if not (isinstance(dados.get("cnpj"), str) and RE_CNPJ.match(dados["cnpj"])):
-        erros.append("cnpj precisa estar no formato 00.000.000/0000-00")
-    if dados.get("natureza_juridica") not in NATUREZAS:
+        erros.append("cnpj precisa estar no formato 00.000.000/0000-00 (ou alfanumérico, como "
+                     "12.ABC.345/01DE-35: letras maiúsculas nas 12 primeiras posições)")
+    natureza = dados.get("natureza_juridica")
+    if natureza in NATUREZAS_LEGADO:
+        erros.append(f"natureza_juridica {natureza} não existe mais (virou SLU pela Lei 14.195/2021): "
+                     "cadastre a natureza do cartão CNPJ atual (em geral SLU) e, se quiser guardar "
+                     f"o histórico, use \"natureza_anterior\": \"{natureza}\"")
+    elif natureza not in NATUREZAS:
         erros.append(f"natureza_juridica precisa ser um de: {', '.join(NATUREZAS)}")
+    anterior = dados.get("natureza_anterior")
+    if anterior is not None and anterior not in NATUREZAS + NATUREZAS_LEGADO:
+        erros.append("natureza_anterior precisa ser uma natureza conhecida (ex.: EIRELI) ou null")
     regime = dados.get("regime")
     if regime not in REGIMES:
         erros.append(f"regime precisa ser um de: {', '.join(REGIMES)}")
@@ -178,6 +240,19 @@ def validar_cliente(dados: dict) -> list[str]:
     return erros
 
 
+def avisos_cliente(dados: dict) -> list[str]:
+    """Avisos que não bloqueiam o cadastro, mas pedem conferência da contadora."""
+    avisos: list[str] = []
+    cnpj = dados.get("cnpj") if isinstance(dados, dict) else None
+    if isinstance(cnpj, str) and RE_CNPJ.match(cnpj) and not cnpj_dv_confere(cnpj):
+        avisos.append("o dígito verificador do cnpj não confere: se for cliente real, confira no "
+                      "cartão CNPJ (os clientes fictícios de exemplo têm dígito inválido de propósito)")
+    if isinstance(dados, dict) and dados.get("natureza_anterior") in NATUREZAS_LEGADO:
+        avisos.append(f"natureza_anterior {dados['natureza_anterior']}: confira se o contrato social e o "
+                      "cartão CNPJ já trazem a natureza atual (SLU)")
+    return avisos
+
+
 def condicoes(dados: dict) -> set[str]:
     """Regime e condições verdadeiras do cliente, no vocabulário da ficha (aplica_a)."""
     perfil = dados.get("perfil") or {}
@@ -213,9 +288,12 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     falhou = False
     for arq in argv[1:]:
-        erros = validar_cliente(carregar(arq))
+        dados = carregar(arq)
+        erros = validar_cliente(dados)
         for e in erros:
             print(f"{arq}: {e}")
+        for a in avisos_cliente(dados):
+            print(f"{arq}: aviso: {a}")
         falhou |= bool(erros)
         if not erros:
             print(f"{arq}: ok")

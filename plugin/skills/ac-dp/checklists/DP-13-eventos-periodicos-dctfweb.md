@@ -36,7 +36,8 @@
 
 - `dp:dp-024`: MOS do eSocial S-1.3: eventos periódicos S-1200, S-1210 e fechamento S-1299
 - `dp:dp-016`: leiautes do eSocial S-1.3 dos eventos S-1200, S-1210 e S-1299
-- `dp:dp-031`: DCTFWeb, Guia Rápido: antes, os eventos de fechamento do eSocial; entrega até o dia 15 e DARF até o dia 20
+- `dp:dp-031`: DCTFWeb, Guia Rápido: antes, os eventos de fechamento do eSocial; DARF até o dia 20 (o prazo de entrega do guia, dia 15, está superado pela IN RFB 2.248/2025, dp:dp-243)
+- `dp:dp-243`: IN RFB 2.248/2025: DCTFWeb até o último dia útil do mês seguinte; DARF até o dia 20
 - `dp:dp-029`: página oficial da DCTFWeb (IN RFB 2.237/2024): manuais e guia
 - `softwares:DOM-119`: Domínio: enviar eventos periódicos ao eSocial
 - `softwares:DOM-115`: Domínio: transmitir a DCTFWeb

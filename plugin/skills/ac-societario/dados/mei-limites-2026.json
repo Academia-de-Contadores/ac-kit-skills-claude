@@ -2,7 +2,7 @@
   "versao_esquema": 1,
   "tabela": "Limite de receita bruta do MEI e faixas do excesso (desenquadramento do Simei)",
   "moeda": "BRL",
-  "verificado_em": "2026-11-30",
+  "verificado_em": "2026-12-10",
   "reverificar_em": "2027-01-31",
   "anos": {
     "2026": {
@@ -12,14 +12,26 @@
       "estado": "conferido",
       "fonte": "societario:RFB-26",
       "nota": "Perguntão MEI (atualizado em 29/04/2025), com o teto de R$ 81 mil; a LC 238/2026 (comum:RFB-24) muda o teto só a partir de 2027"
+    },
+    "2027": {
+      "limite_anual": "110000.00",
+      "limite_mensal_inicio_no_ano": "9166.67",
+      "vigencia": "ano-calendário de 2027 (LC 238/2026, art. 2º, regra de transição)",
+      "estado": "condicional",
+      "fonte": "comum:RFB-24",
+      "condicao": "LC 238/2026, art. 3º: a ampliação só vale se a renúncia estiver prevista na lei orçamentária de 2027 (LRF, art. 14). Em 10/12/2026 a LOA 2027 não estava publicada (LACUNA DE FONTE OFICIAL): a contadora confere a LOA 2027 e só então roda o script com --condicao-confirmada",
+      "nota": "limite proporcional de R$ 9.166,67 por mês de atividade para quem começa em 2027, fração de mês conta como mês inteiro (art. 2º, parágrafo único). A partir de 2028 o teto passa a R$ 140.000,00 (art. 18-A, § 1º, da LC 123, efeitos em 01/01/2028), ainda não entra nesta tabela"
     }
   },
   "anos_sem_limite_conferido": {
-    "2027": "a LC 238/2026 (comum:RFB-24) prevê teto maior a partir de 2027, mas o art. 3º condiciona a ampliação: a contadora confere antes de o script usar"
+    "2028": "teto de R$ 140.000,00 da LC 238/2026 (comum:RFB-24) com efeitos em 01/01/2028 e a mesma condição do art. 3º: entra na tabela quando a contadora conferir"
   },
   "faixas_do_excesso": {
     "percentual_tolerado": "20",
-    "fonte": ["societario:RFB-26", "comum:RFB-23"],
+    "fonte": [
+      "societario:RFB-26",
+      "comum:RFB-23"
+    ],
     "ate_o_percentual": "excesso de até 20% do limite: o desenquadramento produz efeitos a partir de 1º de janeiro do ano seguinte (Perguntão MEI, seção 6)",
     "acima_do_percentual": "excesso acima de 20% do limite: o desenquadramento produz efeitos retroativos a 1º de janeiro do ano do excesso, ou ao início da atividade se a empresa começou no ano (Perguntão MEI, seção 6)",
     "decisao": "a contadora confere o efeito na fonte e decide como tratar; o script só mede o excesso"

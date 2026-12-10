@@ -8,13 +8,13 @@ gerado_em: "2026-11-30T18:00:00-03:00"
 estado: "COM RESSALVA"
 entradas:
   - arquivo: "entradas/vaga.csv"
-    sha256: cd77a53c205832816e057109fd3303d53d6e5d219f07b00da40e1eba166837cb
+    sha256: 77ef181de6d213fc21043b22a2d576bbf770d13303d30a67b485712625e6a2d9
     documento: "dados da vaga: função, CBO, salário combinado, jornada e dia de pagamento"
   - arquivo: "entradas/contrato.txt"
     sha256: "119ee00f108245ba2c6385dfe14d7e00be47e15fa88a4a60bb5bf4bfee98ccac"
     documento: "tipo de contrato pretendido (mensalista, horista, prazo determinado)"
   - arquivo: "entradas/horista.csv"
-    sha256: "96c15bb09fe7c53bc80694736563da6f718a9bf75945d5fd6753dae6c902672a"
+    sha256: "c43e38fffc73c03c68848a89dec872de320f61f2e028ad4794bad5d2c086614c"
     documento: "para horista: salário-hora, horas do mês, dias úteis, domingos e feriados"
 produzidos: [calculo-dsr.json, mensagem.md]
 fontes:
@@ -69,7 +69,7 @@ O sha256 de cada arquivo está no frontmatter.
 
 | Item | No documento | Conta ou conferência | Situação |
 |---|---|---|---|
-| DSR | exemplo do POP R$ 122,22 | R$ 825,00 / 27 x 4 | OK |
+| DSR | exemplo do POP R$ 163,78 | R$ 1.105,50 / 27 x 4 | OK |
 
 ## Fontes
 

@@ -20,7 +20,8 @@
 ## Passos
 
 1. **IA:** Conferir na nota o valor da retenção ou a base usada na apuração.
-2. **IA:** Conferir o código de receita contra a lista do POP: PIS 8109-02, Cofins 2172-01, CSLL 2372-01, contribuições de PJ a PJ 5952-07. O código 1708-06 que o POP lista para IRPJ está marcado A VALIDAR (no Sicalc, 1708 é o IRRF sobre serviços de PJ): a IA não usa esse código sem a contadora confirmar.
+2. **IA:** Conferir o código de receita contra a lista do POP: PIS 8109-02, Cofins 2172-01, CSLL 2372-01, contribuições de PJ a PJ 5952-07. O código 1708-06 é do IRRF sobre serviços prestados por PJ, não do IRPJ (o POP foi corrigido em 10/12/2026): a IA só usa esse código para a retenção do IRRF, com a contadora conferindo.
+   Pagamento a partir de 01/01/2027: não há mais retenção de PIS e Cofins, só CSLL de 1% e o IRRF (LC 214/2025, art. 509, `fiscal:FIS-KB-112`); o código da CSLL retida sozinha ainda não está na base (LACUNA DE FONTE OFICIAL): parar e a contadora confere. Retenção com fato gerador desde jan/2024 vai no R-4020 da EFD-Reinf e o DARF sai da DCTFWeb.
 3. **IA:** Conferir que o valor é de no mínimo R$ 10,00 (aviso do Sicalc no POP); abaixo disso, a contadora decide se acumula.
 4. **IA:** Montar a observação do DARF: `DARF REF NFS <número da nota>`.
 5. **IA:** Lembrar a contadora de olhar se o débito não está em Dívida Ativa (aviso do Sicalc no POP) antes do cálculo no Sicalc.

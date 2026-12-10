@@ -37,6 +37,16 @@ ficha:
       formato: "planilha (CSV)"
       obrigatorio: true
       muda_resultado: true
+    - documento: "para retenção na fonte (IRRF e contribuições de PJ a PJ): eventos R-4020 da EFD-Reinf da competência e situação da DCTFWeb (transmitida ou em andamento)"
+      origem: contadora
+      formato: "recibo da EFD-Reinf e da DCTFWeb (PDF)"
+      obrigatorio: false
+      muda_resultado: true
+    - documento: "data do pagamento da nota (define se retém PIS e Cofins: só pagamentos até 31/12/2026)"
+      origem: cliente
+      formato: "comprovante ou planilha (CSV)"
+      obrigatorio: false
+      muda_resultado: true
     - documento: "contadora logada quando o portal pedir"
       origem: contadora
       formato: "sessão aberta pela contadora"
@@ -47,8 +57,13 @@ ficha:
     - "de quem foi a retenção, do tomador ou do prestador?"
     - "o período de apuração é o mês da nota?"
     - "o valor principal já foi conferido?"
+    - "é retenção na fonte (vai pela EFD-Reinf e pelo DARF da DCTFWeb) ou tributo próprio da empresa?"
+    - "a nota foi paga até 31/12/2026 ou a partir de 01/01/2027?"
   pare_se:
-    - "o código 1708-06 do IRPJ está marcado como A VALIDAR no POP e não pode ser usado sem a contadora conferir (no Sicalc, 1708 é IRRF sobre serviços por PJ)"
+    - "o código 1708-06 é do IRRF sobre serviços prestados por PJ, não do IRPJ: só usar para a retenção do IRRF, com a contadora conferindo"
+    - "retenção na fonte (IRRF ou contribuições de PJ a PJ, 5952) com fato gerador desde jan/2024: o débito vai no evento R-4020 da EFD-Reinf e o DARF sai da DCTFWeb; o Sicalc fica só para os casos do P&R da DCTFWeb (perguntas 1.30 e 5.17)"
+    - "pagamento a partir de 01/01/2027: não há mais retenção de PIS e Cofins, só CSLL de 1% (e o IRRF); a contadora confere antes de montar a guia"
+    - "código de receita da CSLL retida sozinha em 2027 (a imprensa fala em 5987 no lugar do 5952): não usar sem a contadora conferir na tabela de códigos da Receita e na DCTFWeb"
     - "o valor total fica abaixo do mínimo do Sicalc"
     - "o débito está inscrito em Dívida Ativa"
     - "o período ou o código de receita estão em dúvida"
@@ -61,6 +76,16 @@ ficha:
       vigencia: "jan/2025"
     - id: "fiscal:FIS-KB-013"
       sustenta: "Perguntão PJ 2026: interpretação oficial do IRPJ, CSLL, PIS e Cofins"
+    - id: "dp:dp-032"
+      sustenta: "P&R da DCTFWeb de 23/09/2025: IRRF confessado na DCTFWeb desde jan/2024 (salvo poucos códigos) e ficha CSRF do PGD DCTF desabilitada (4.1); DARF numerado emitido pela DCTFWeb (1.3); DARF do Sicalc reconhecido (1.30); PIS e Cofins fora do MIT pelo Sicalc (5.17)"
+      vigencia: "edição 23/09/2025"
+    - id: "dp:dp-103"
+      sustenta: "manual da EFD-Reinf: eventos da série R-4000 (R-4020, pagamentos a PJ) que alimentam a DCTFWeb"
+    - id: "fiscal:FIS-KB-112"
+      sustenta: "LC 214/2025, art. 509 (efeitos em 01/01/2027, art. 544): a retenção dos arts. 30 e 31 da Lei 10.833/2003 fica só com a CSLL de 1%"
+      vigencia: "01/01/2027"
+    - id: "fiscal:FIS-KB-046"
+      sustenta: "Lei 10.833/2003, arts. 30, 31 e 35: retenção nos pagamentos de PJ a PJ e prazo de recolhimento até o último dia útil do 2º decêndio do mês seguinte ao pagamento"
     - id: "fiscal:FIS-KB-019"
       sustenta: "documentação do Integra Contador por serviço (PGMEI, PGDASD, PARCSN, PARCMEI, SICALC, DCTFWEB, MIT), para a troca do checklist pela API quando a AC contratar"
     - id: "softwares:IC-01"
@@ -85,18 +110,20 @@ ficha:
     - item: dado
       para: "notas que geram DARF, com tributo, período e valor destacado"
       modelo: "modelos/FIS-33-darf-notas.exemplo.csv"
-  entrega: "DARF gerado no Sicalc em PDF salvo como DARF REF NFS, com tabela de conferência (nota, tributo, código de receita, período, valor principal, vencimento) pronta para a contadora; o pagamento só depois do ok da contadora"
+  entrega: "DARF em PDF salvo como DARF REF NFS (da DCTFWeb para retenção na fonte; do Sicalc só nos casos do P&R da DCTFWeb), com tabela de conferência (nota, tributo, código de receita, período, valor principal, vencimento) pronta para a contadora; o pagamento só depois do ok da contadora"
   ato_externo: true
   gate_humano: "a contadora confere o quadro preparado, entra no sistema da Receita com o login dela e transmite ou emite ela mesma; a IA não entra no sistema"
   evidencia:
     - "PDF do DARF salvo como DARF REF NFS na pasta do cliente, com a tabela de conferência"
-  reverificar_em: null
+  reverificar_em: "2027-01-31"
   casos_de_borda:
     - "dívida já inscrita em Dívida Ativa (usar o Regularize)"
     - "valor abaixo de R$ 10,00 (juntar com outro período se a regra permitir)"
     - "retenção de mais de um tributo na mesma nota"
     - "guia em atraso com juros"
     - "nota cancelada depois da guia"
+    - "nota de 2026 paga em 2027: só CSLL de 1% (e IRRF), sem PIS e Cofins"
+    - "PIS e Cofins retidos em pagamentos de dezembro/2026: recolher até o último dia útil do 2º decêndio de janeiro/2027"
   caso_teste: "evaluations/casos/FIS-33.md"
   passa_para: "controle de pagamentos do cliente e apuração do mês na ac-fiscal"
   executora: ac-integra-contador
@@ -106,7 +133,15 @@ ficha:
 
 # FIS-33 · POP | Geração de guias de PIS, COFINS, CSLL, IRPJ e contribuições sociais de PJ a PJ
 
-> **Como a IA ajuda neste POP:** a IA lê a nota, monta a tabela de conferência (nota, tributo, código de receita, período, valor e vencimento) e confere o valor com o conferir_valores.py; o código 1708-06 marcado A VALIDAR no POP não é usado sem a contadora. O DARF é gerado pela contadora no Sicalc; a IA não entra no sistema e não paga.
+> **Atualização de legislação (10/12/2026)**
+>
+> - **Retenção na fonte desde 2024:** o IRRF (salvo poucos códigos) e as contribuições retidas de PJ a PJ são confessados na DCTFWeb, a partir do evento R-4020 da EFD-Reinf; a ficha CSRF do PGD DCTF foi desabilitada. O pagamento é pelo DARF emitido na própria DCTFWeb. O Sicalc fica para os casos que o P&R da DCTFWeb aceita: DARF do Sicalc que a DCTFWeb reconhece (pergunta 1.30) e PIS e Cofins que ainda não entram no MIT (pergunta 5.17) (`dp:dp-032`).
+> - **1708 é IRRF sobre serviços prestados por PJ**, não IRPJ. O passo 4 foi ajustado.
+> - **A partir de 01/01/2027** (pela data do pagamento) acaba a retenção de PIS e Cofins; fica só a CSLL de 1% e o IRRF continua (LC 214/2025, art. 509, com efeitos em 01/01/2027; `fiscal:FIS-KB-112`). Nota de 2026 paga em 2027 só retém CSLL. PIS e Cofins retidos até 31/12/2026 são recolhidos até o último dia útil do 2º decêndio de janeiro/2027 (Lei 10.833/2003, art. 35; `fiscal:FIS-KB-046`). O código da CSLL retida sozinha em 2027 não foi conferido na Receita: a contadora confere.
+>
+> Base: `references/legislacao-vigente.md` desta skill.
+
+> **Como a IA ajuda neste POP:** a IA lê a nota, monta a tabela de conferência (nota, tributo, código de receita, período, valor e vencimento) e confere o valor com o conferir_valores.py. Retenção na fonte vai pela EFD-Reinf e pelo DARF da DCTFWeb; o Sicalc só nos casos aceitos pelo P&R da DCTFWeb. A contadora gera o DARF; a IA não entra no sistema e não paga.
 
 ## Passo a passo (texto do POP da Day)
 
@@ -135,7 +170,7 @@ ficha:
    - COFINS – 2172-01
    - CSLL – 2372-01
    - Contribuições Sociais de PJ a PJ – 5952-07
-   - IRPJ – 1708-06 \[A VALIDAR: no Sicalc, 1708 é o código do IRRF sobre serviços prestados por PJ\]
+   - IRRF sobre serviços prestados por PJ – 1708-06 (não é IRPJ; corrigido em 10/12/2026)
    - Depois de escolher a receita, preencher **Período de Apuração** e **Valor do Principal**, campos destacados no print.
 5. Clicar em **Calcular**.
 6. Selecionar a guia na coluna **Sel** e clicar em **Emitir Darf**.

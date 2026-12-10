@@ -18,7 +18,7 @@ A IA Reforma Sem Surto:
 | Gap | Como a IA deve agir |
 |---|---|
 | Novas versoes futuras de NT/IT | citar a versao conhecida e recomendar checagem no portal oficial |
-| Anexo VI NFS-e v1.03 oficial | pedir validacao antes de resposta tecnica profunda de NFS-e |
+| Anexos da NFS-e RTC (Anexo VIII v1.02.00 de 26/10/2026 em dez/2026) (atualizado em 10/12/2026) | conferir a versao vigente no Portal NFS-e e pedir validacao antes de resposta tecnica profunda de NFS-e |
 | CT-e/BP-e/NFCom/NF3e sem fonte primaria carregada | orientar com ressalva e recomendar validacao no portal competente |
 | Simulacao de regime sem dados | pedir variaveis e nao concluir |
 | cClassTrib final sem dados | orientar caminho e pedir NCM/NBS, operacao, documento fiscal e validacao |

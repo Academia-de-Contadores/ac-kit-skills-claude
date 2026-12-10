@@ -161,8 +161,8 @@ A Reforma inicia uma das maiores mudanças estruturais já vistas. O modelo atua
 ### Tributos que serão extintos
 
 #### PIS e COFINS
-- **Extinção total prevista para 2029**, conforme art. 62 da LC 214/2025.
-- Em 2027 já ocorre a substituição do regime cumulativo pelo início da CBS.
+- **Extintos em 01/01/2027**, cumulativo e não cumulativo, quando começa a cobrança da CBS (EC 132/2023, ADCT art. 126, II) (atualizado em 10/12/2026).
+- A versão anterior deste guia dizia "extinção total em 2029": está errado, não use.
 
 #### ICMS
 - **Extinto em 2033**, com redução progressiva entre 2029 e 2032.
@@ -174,7 +174,7 @@ A Reforma inicia uma das maiores mudanças estruturais já vistas. O modelo atua
 #### IPI (quase totalmente)
 - O IPI deixa de ter função arrecadatória.
 - Passa a ter **alíquota zero**.
-- **Exceto** para produtos fabricados na **Zona Franca de Manaus** e **Áreas de Livre Comércio**, para manter incentivos regionais (art. 90 da LC 214/2025).
+- **Exceto** para produtos com industrialização incentivada na **Zona Franca de Manaus**, pelos critérios do art. 454 da LC 214/2025 (EC 132/2023, ADCT art. 126, III, a). A lista desses produtos ainda depende de ato do Executivo: a Receita fez consulta pública de listas preliminares de 01 a 09/12/2026, sem efeito legal (atualizado em 10/12/2026).
 
 A extinção dos tributos é real, mas **não será imediata** — convivência entre tributos antigos e novos durante **oito anos**.
 
@@ -373,27 +373,26 @@ Cronograma técnico conforme **art. 62 da LC 214/2025**:
 
 Em português claro: **2026 é "a prova do sistema", não da empresa. Mas se a empresa errar em 2026, ela vai sofrer em 2027.**
 
-### 2027 — Entrada Oficial da CBS (fim do PIS/COFINS cumulativo)
+### 2027 — Entrada Oficial da CBS (fim do PIS e da COFINS)
 **Base legal:** art. 62, I da LC 214/2025.
 
 **O que muda de verdade:**
 - Começa a cobrança efetiva da CBS.
-- Extinção do regime cumulativo de PIS/COFINS.
+- Extinção do PIS e da COFINS, cumulativo e não cumulativo (EC 132/2023, ADCT art. 126, II) (atualizado em 10/12/2026).
 - IOF-Seguros também é extinto.
 - O IBS continua como **"alíquota sombra"**, ainda sem substituição real.
 
 **Resultado prático:**
 - O modelo federal (CBS) começa a valer para operações reais.
 - Escritórios terão **dois sistemas simultâneos**:
-  - Sistema antigo (ICMS/ISS/PIS/COFINS não cumulativo)
+  - Sistema antigo (ICMS/ISS; PIS/COFINS já extintos) (atualizado em 10/12/2026)
   - Sistema novo (CBS + IBS sombra)
 
-### 2029 — Fim Definitivo do PIS e da COFINS
+### 2029 — Começa a redução do ICMS e do ISS
 **Base legal:** art. 62, II.
 
 **O que muda:**
-- Extinção total de PIS e COFINS (inclusive regime não cumulativo).
-- CBS substitui integralmente os dois tributos.
+- (atualizado em 10/12/2026) PIS e COFINS não chegam a 2029: foram extintos em 01/01/2027 (EC 132/2023, ADCT art. 126, II). A CBS já os substitui desde 2027.
 - IBS começa a operar com impacto real, reduzindo ICMS/ISS.
 
 **O que continua:**
@@ -441,13 +440,15 @@ Além disso, alguns setores terão regimes específicos, diferentes das reduçõ
 
 A lei **não estabelece** a alíquota padrão. O que existe é apenas a projeção técnica do Ministério da Fazenda:
 
-| Tributo | Estimativa |
+| Tributo | Estimativa antiga (superada) |
 |---|---|
 | CBS | 8,8% |
 | IBS | 17,7% |
 | **Total projetado** | **~26,5%** |
 
 > Esses números constam apenas em estimativas oficiais e apresentações da Fazenda — **não estão na legislação**.
+>
+> (atualizado em 10/12/2026) Projeção de 2024/2025, já superada. Para 2027, o TCU calculou a referência da CBS em 11,3% (Acórdão 2.933/2026), ainda pendente de resolução do Senado; a estimativa metodológica do IBS "cheio" é 18,7% (Resolução CGIBS 14/2026). Não use 8,8% e 17,7% como alíquota.
 
 **Pontos importantes:**
 - A alíquota real só será conhecida depois que estados, municípios e União definirem suas alíquotas de referência.
@@ -480,14 +481,13 @@ Essa alíquota é aplicada sobre a alíquota padrão, reduzindo-a em 60%.
 A redução depende de **lista técnica e enquadramento preciso**. Por isso, **CNAE e descrição de atividade serão críticos** para não pagar imposto errado.
 
 ### 3. Alíquota Zero — Cesta Básica Nacional
-**Base legal:** art. 53 da LC 214/2025.
+**Base legal:** art. 125 e Anexo I da LC 214/2025 (atualizado em 10/12/2026).
 
 A cesta básica nacional terá **alíquota zero** para garantir segurança alimentar.
 
 **Características:**
 - A lista é nacional e unificada (não depende de estado).
-- A definição exata da lista será feita por lei específica após recomendação da Comissão de Cesta Básica ligada ao Ministério da Agricultura + Ministério da Fazenda.
-- A LC 214/2025 determina os **critérios**, não a lista final.
+- (atualizado em 10/12/2026) A lista já existe: os produtos com alíquota zero de IBS e CBS estão no Anexo I da LC 214/2025 (art. 125). Confira o produto pelo NCM no Anexo I.
 
 **Critérios obrigatórios:**
 - Alimentos essenciais
@@ -614,7 +614,7 @@ A agropecuária recebe proteção especial enquanto o produtor rural pessoa fís
 
 **O que permanece:**
 - Todos os incentivos fiscais federais e regionais.
-- Manutenção do IPI para produtos fabricados na ZFM.
+- Manutenção do IPI só para produtos com industrialização incentivada na ZFM (art. 454 da LC 214/2025; lista definitiva ainda não publicada) (atualizado em 10/12/2026).
 - Compensação financeira para União, Estados e Municípios.
 
 **Impacto:** Empresas com operações na ZFM terão **regime híbrido**:
@@ -766,13 +766,11 @@ Não é um benefício para empresas — é uma política pública que impacta di
 
 ### 1. O que a lei determina sobre o cashback (EC 132/2023 + LC 214/2025)
 
-A LC 214/2025 estabelece diretrizes gerais, mas **NÃO traz**:
-- Valores
-- Percentuais
-- Faixas
-- Lista final de produtos
+(atualizado em 10/12/2026) A LC 214/2025 já traz os **percentuais mínimos** de devolução (art. 118):
+- 100% da CBS e 20% do IBS no botijão de gás de até 13 kg, na energia elétrica, na água, no esgoto, no gás canalizado e nas telecomunicações;
+- 20% da CBS e 20% do IBS nos demais casos.
 
-Esses pontos serão definidos por regulamentação federal, estadual e municipal.
+Valores, faixas e a forma de devolução dependem de regulamentação federal, estadual e municipal.
 
 A lei estabelece os **pilares**:
 

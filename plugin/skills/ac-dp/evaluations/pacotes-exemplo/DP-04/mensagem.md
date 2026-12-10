@@ -1,1 +1,1 @@
-Oi, Sócia Fictícia A! Para a admissão do auxiliar horista: salário de R$ 825,00 (R$ 5,50 x 150 horas) mais DSR de R$ 122,22, pagos à parte, como manda a Lei 605/1949 para o horista. Agende o exame admissional antes do primeiro dia e mande os documentos da lista do DP-02.
+Oi, Sócia Fictícia A! Para a admissão do auxiliar horista: salário de R$ 1.105,50 (R$ 7,37 x 150 horas) mais DSR de R$ 163,78, pagos à parte, como manda a Lei 605/1949 para o horista. Agende o exame admissional antes do primeiro dia e mande os documentos da lista do DP-02.

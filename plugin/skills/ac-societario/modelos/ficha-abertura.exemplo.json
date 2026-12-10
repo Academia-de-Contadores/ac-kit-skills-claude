@@ -54,7 +54,8 @@
     },
     "regime_tributario": {
       "regime": "Simples Nacional",
-      "definido_pela_contadora": true
+      "definido_pela_contadora": true,
+      "ibs_cbs": "simples"
     },
     "tipo_contrato": "proprio",
     "tipo_unidade": [

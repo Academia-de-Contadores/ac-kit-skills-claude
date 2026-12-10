@@ -76,7 +76,7 @@ ficha:
   fontes:
     - id: "societario:FED-15"
       sustenta: "qualificação dos sócios no preâmbulo do contrato (Cap. II, Seção I, item 3) e nome, capital, objeto e administração que o termo reúne antes da minuta (item 4)"
-      vigencia: "compilado até a IN DREI 01/2024; vigente em 30/11/2026"
+      vigencia: "Anexo IV compilado até a IN DREI 01/2024; IN 81 consolidada até a IN DREI/MEMP 1/2025 (nome empresarial, societario:FED-60); a IN DREI/MEMP 1/2026 (SINREM, societario:FED-20) veio depois: conferir se mexe no manual; vigente em 10/12/2026"
     - id: "comum:RFB-17"
       sustenta: "CNAE-Subclasses 2.3: código e descrição de cada CNAE da tabela do termo"
       vigencia: "versão 2.3, em vigor desde 01/01/2019"

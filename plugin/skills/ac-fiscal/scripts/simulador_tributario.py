@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Simulador de tributos do Lucro Presumido e do Lucro Real (FIS-74, 75, 76, 79 e 80).
 
-Tabela: dados/presumido-real-2026.json (Perguntão PJ 2026 e LC 224/2025). Só 2026:
-em 2027 entra a CBS e o script recusa até existir a tabela de 2027.
+Tabela do ano do período: dados/presumido-real-<ano>.json (Perguntão PJ 2026, LC 224/2025 e
+LC 214/2025). Ano sem tabela: o script recusa. Em 2027 PIS e Cofins acabam e a alíquota da
+CBS ainda depende do Senado (LACUNA DE FONTE OFICIAL): a tabela de 2027 calcula só IRPJ e
+CSLL e o resultado avisa que CBS e IBS ficaram fora da conta.
 
 Lucro Presumido (período de 1 a 3 meses):
   base IRPJ = receita x presunção da atividade; a parte da receita acima do limite do
@@ -11,7 +13,9 @@ Lucro Presumido (período de 1 a 3 meses):
   IRPJ = base x 15% + adicional de 10% sobre a base acima de R$ 20.000 x meses
   base CSLL = receita x presunção da CSLL (acréscimo de 10% só a partir de 01/04/2026)
   CSLL = base x 9%
-  PIS e Cofins cumulativos = receita do mês x 0,65% e 3%
+  PIS e Cofins cumulativos = receita do mês x 0,65% e 3% (só até 2026)
+JCP: IRRF de 17,5% sobre o valor pago ou creditado (Lei 9.249/1995, art. 9º, § 2º, com a
+LC 224/2025, desde 01/01/2026).
 Lucro Real: IRPJ e CSLL sobre o lucro informado (da DRE, com adições e exclusões já
 feitas pela contadora); PIS 1,65% e Cofins 7,6% sobre a receita menos a base de créditos.
 ISS e ICMS: só com alíquota ou valor conferido pela contadora.
@@ -35,10 +39,18 @@ from pathlib import Path
 SKILL = Path(__file__).resolve().parents[1]
 DADOS = SKILL / "dados" / "presumido-real-2026.json"
 CENTAVO = Decimal("0.01")
+FORA_2027 = ("CBS e IBS fora da conta: a alíquota da CBS de 2027 depende de resolução do Senado "
+             "(LACUNA DE FONTE OFICIAL); o total está incompleto e a contadora completa")
 
 
-def carregar(caminho: Path = DADOS) -> dict:
-    return json.loads(Path(caminho).read_text(encoding="utf-8"))
+def carregar(caminho: Path | None = None, ano: int | None = None) -> dict:
+    """Tabela pelo caminho ou pelo ano (dados/presumido-real-<ano>.json)."""
+    if caminho is None:
+        caminho = SKILL / "dados" / f"presumido-real-{ano}.json" if ano else DADOS
+    caminho = Path(caminho)
+    if not caminho.is_file():
+        raise ValueError(f"sem tabela do Presumido e do Real para {ano}: {caminho.name} não existe")
+    return json.loads(caminho.read_text(encoding="utf-8"))
 
 
 def _dec(valor, nome: str = "valor") -> Decimal:
@@ -62,8 +74,7 @@ def _q(valor: Decimal) -> Decimal:
 def _checar_ano(inicio: date, dados: dict) -> None:
     fim = date.fromisoformat(dados["vigencia"]["fim"])
     if inicio > fim or inicio < date.fromisoformat(dados["vigencia"]["inicio"]):
-        raise ValueError(f"período {inicio.isoformat()} fora da tabela {dados['arquivo']} "
-                         f"(2027 tem CBS no lugar de PIS e Cofins: falta a tabela de 2027)")
+        raise ValueError(f"período {inicio.isoformat()} fora da tabela {dados['arquivo']}")
 
 
 def _imposto_adicional(base: Decimal, meses: int, dados: dict) -> tuple[Decimal, Decimal]:
@@ -77,7 +88,7 @@ def _imposto_adicional(base: Decimal, meses: int, dados: dict) -> tuple[Decimal,
 def presumido(receitas: dict, meses: int, inicio: date, receita_mes=None, iss_aliquota=None,
               icms=None, dados: dict | None = None) -> dict:
     """receitas = {atividade: receita do período}; atividade é chave de presuncao_irpj."""
-    dados = dados or carregar()
+    dados = dados or carregar(ano=inicio.year)
     _checar_ano(inicio, dados)
     if not 1 <= meses <= 3:
         raise ValueError("Lucro Presumido: período de 1 a 3 meses (IRPJ e CSLL são trimestrais)")
@@ -115,9 +126,14 @@ def presumido(receitas: dict, meses: int, inicio: date, receita_mes=None, iss_al
     irpj, adicional = _imposto_adicional(base_irpj, meses, dados)
     csll = _q(base_csll * _dec(dados["csll"]["aliquota"]))
     base_mensal = _q(_dec(receita_mes, "receita_mes")) if receita_mes is not None else total
-    pis = _q(base_mensal * _dec(dados["pis_cofins"]["cumulativo"]["pis"]))
-    cofins = _q(base_mensal * _dec(dados["pis_cofins"]["cumulativo"]["cofins"]))
-    linhas = {"IRPJ": irpj, "IRPJ adicional": adicional, "CSLL": csll, "PIS": pis, "COFINS": cofins}
+    linhas = {"IRPJ": irpj, "IRPJ adicional": adicional, "CSLL": csll}
+    fora = []
+    if dados.get("pis_cofins"):
+        linhas["PIS"] = _q(base_mensal * _dec(dados["pis_cofins"]["cumulativo"]["pis"]))
+        linhas["COFINS"] = _q(base_mensal * _dec(dados["pis_cofins"]["cumulativo"]["cofins"]))
+    else:
+        fora = ["CBS", "IBS"]
+        avisos.append(FORA_2027)
     if iss_aliquota is not None:
         linhas["ISS"] = _q(base_mensal * _dec(iss_aliquota, "iss_aliquota"))
     else:
@@ -131,13 +147,13 @@ def presumido(receitas: dict, meses: int, inicio: date, receita_mes=None, iss_al
         "atividades": detalhe, "base_irpj": f"{_q(base_irpj)}", "base_csll": f"{_q(base_csll)}",
         "tributos": {k: f"{v}" for k, v in linhas.items()},
         "total": f"{_q(sum(linhas.values(), Decimal('0')))}",
-        "avisos": avisos, "natureza": "ESTIMATIVA",
+        "fora_da_conta": fora, "avisos": avisos, "natureza": "ESTIMATIVA",
     }
 
 
 def real(receita, lucro, meses: int, inicio: date, base_creditos="0", iss_aliquota=None, icms=None,
          dados: dict | None = None) -> dict:
-    dados = dados or carregar()
+    dados = dados or carregar(ano=inicio.year)
     _checar_ano(inicio, dados)
     if not 1 <= meses <= 12:
         raise ValueError("Lucro Real: período de 1 a 12 meses")
@@ -150,12 +166,17 @@ def real(receita, lucro, meses: int, inicio: date, base_creditos="0", iss_aliquo
         avisos.append("prejuízo no período: IRPJ e CSLL zerados; compensação futura é decisão da contadora")
     irpj, adicional = _imposto_adicional(base, meses, dados)
     csll = _q(base * _dec(dados["csll"]["aliquota"]))
-    nc = dados["pis_cofins"]["nao_cumulativo"]
-    pis = _q(max(rec - cred, Decimal("0")) * _dec(nc["pis"]))
-    cofins = _q(max(rec - cred, Decimal("0")) * _dec(nc["cofins"]))
-    if cred == 0:
-        avisos.append("sem base de créditos de PIS e Cofins: o valor fica acima do real se a empresa tiver créditos")
-    linhas = {"IRPJ": irpj, "IRPJ adicional": adicional, "CSLL": csll, "PIS": pis, "COFINS": cofins}
+    linhas = {"IRPJ": irpj, "IRPJ adicional": adicional, "CSLL": csll}
+    fora = []
+    if dados.get("pis_cofins"):
+        nc = dados["pis_cofins"]["nao_cumulativo"]
+        linhas["PIS"] = _q(max(rec - cred, Decimal("0")) * _dec(nc["pis"]))
+        linhas["COFINS"] = _q(max(rec - cred, Decimal("0")) * _dec(nc["cofins"]))
+        if cred == 0:
+            avisos.append("sem base de créditos de PIS e Cofins: o valor fica acima do real se a empresa tiver créditos")
+    else:
+        fora = ["CBS", "IBS"]
+        avisos.append(FORA_2027)
     if iss_aliquota is not None:
         linhas["ISS"] = _q(rec * _dec(iss_aliquota, "iss_aliquota"))
     if icms is not None:
@@ -163,14 +184,34 @@ def real(receita, lucro, meses: int, inicio: date, base_creditos="0", iss_aliquo
     return {
         "regime": "Lucro Real", "inicio": inicio.isoformat(), "meses": meses, "receita": f"{rec}",
         "lucro": f"{luc}", "base_creditos": f"{cred}", "tributos": {k: f"{v}" for k, v in linhas.items()},
-        "total": f"{_q(sum(linhas.values(), Decimal('0')))}", "avisos": avisos, "natureza": "ESTIMATIVA",
+        "total": f"{_q(sum(linhas.values(), Decimal('0')))}", "fora_da_conta": fora, "avisos": avisos,
+        "natureza": "ESTIMATIVA",
     }
+
+
+def jcp(valor, data_pagamento: date, dados: dict | None = None) -> dict:
+    """IRRF sobre juros sobre capital próprio pagos ou creditados ao sócio."""
+    dados = dados or carregar(ano=data_pagamento.year)
+    regra = dados.get("jcp")
+    if not regra or data_pagamento < date.fromisoformat(regra["desde"]):
+        raise ValueError(f"tabela {dados['arquivo']} sem a alíquota do IRRF sobre JCP para {data_pagamento.isoformat()}")
+    bruto = _q(_dec(valor, "valor do JCP"))
+    irrf = _q(bruto * _dec(regra["irrf"]))
+    return {"jcp_bruto": f"{bruto}", "aliquota_irrf": regra["irrf"], "irrf": f"{irrf}",
+            "liquido": f"{bruto - irrf}", "fonte": regra["fonte"],
+            "aviso": "limite de dedução do JCP (TJLP sobre o PL e 50% do lucro) fica com a contadora",
+            "natureza": "ESTIMATIVA"}
 
 
 def comparar(simples_informado, outro: dict) -> dict:
     """Diferença entre o DAS informado (PGDAS-D ou Domínio) e o total do outro regime."""
     s = _q(_dec(simples_informado, "simples_informado"))
     t = _q(_dec(outro["total"]))
+    if outro.get("fora_da_conta"):
+        return {"simples_informado": f"{s}", outro["regime"]: f"{t}", "diferenca_simples_menos_outro": None,
+                "leitura": "Comparação suspensa: o total do " + outro["regime"] + " está sem "
+                           + " e ".join(outro["fora_da_conta"]) + " e o DAS já traz esses tributos. "
+                           "A contadora completa a conta antes de comparar; não é promessa de economia."}
     return {"simples_informado": f"{s}", outro["regime"]: f"{t}", "diferenca_simples_menos_outro": f"{s - t}",
             "leitura": "Sob estas premissas, o regime com menor valor estimado é "
                        + ("o " + outro["regime"] if t < s else "o Simples Nacional" if s < t else "nenhum (empate)")
@@ -189,12 +230,15 @@ def rodar(pedido: dict) -> dict:
         r = pedido["real"]
         resultado["real"] = real(r["receita"], r["lucro"], meses, inicio, r.get("base_creditos", "0"),
                                  r.get("iss_aliquota"), r.get("icms"))
+    if pedido.get("jcp"):
+        j = pedido["jcp"]
+        resultado["jcp"] = jcp(j["valor"], date.fromisoformat(j.get("data_pagamento", pedido["inicio"])))
     if pedido.get("simples_informado") is not None:
         for chave in ("presumido", "real"):
             if chave in resultado:
                 resultado[f"comparacao_{chave}"] = comparar(pedido["simples_informado"], resultado[chave])
     if not resultado:
-        raise ValueError("informe 'presumido' e/ou 'real' no pedido")
+        raise ValueError("informe 'presumido', 'real' ou 'jcp' no pedido")
     return resultado
 
 

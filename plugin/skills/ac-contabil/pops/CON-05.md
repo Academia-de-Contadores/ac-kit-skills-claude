@@ -47,6 +47,11 @@ ficha:
       formato: "contrato de serviços e contrato social"
       obrigatorio: false
       muda_resultado: true
+    - documento: "pagamentos de lucros do mês por sócio (data, valor e ano do lucro), quando houver"
+      origem: cliente
+      formato: "modelos/pagamentos-lucros.exemplo.csv"
+      obrigatorio: false
+      muda_resultado: true
     - documento: "balancete do mês anterior"
       origem: escritorio
       formato: "pdf do balancete"
@@ -55,7 +60,7 @@ ficha:
   entrevista:
     - "qual a competência?"
     - "o cliente é pequeno (só folha, notas de saída e honorários) ou maior (envia malote e planilhas)?"
-    - "houve nota de entrada, despesa ou capital novo no mês?"
+    - "houve nota de entrada, despesa, capital novo ou pagamento de lucros a sócio no mês?"
   pare_se:
     - "folha ou pró-labore sem listagem"
     - "notas sem importar"
@@ -63,6 +68,8 @@ ficha:
     - "demonstrativo de faturamento diferente do que foi importado para o contábil"
     - "balancete anterior não fechado"
     - "no módulo Fiscal, as duas abas do pagamento estão a validar com a Day"
+    - "sócio recebeu mais de R$ 50.000,00 de lucros no mês sem a retenção de 10% (Lei 9.250, art. 6º-A) ou sem separar lucro de 2025 aprovado até 31/12/2025 de lucro de 2026"
+    - "cliente do presumido com receita do ano acima de R$ 5 milhões e provisão de IRPJ e CSLL sem o acréscimo na presunção (LC 224/2025; LC 239/2026 a partir de 2027)"
   fontes:
     - id: "contabil:ctb-004"
       sustenta: "NBC TG 1001, item 2.11: regime de competência, base da tabela do POP (despesa reconhecida na data do documento e pagamento na data do pagamento)"
@@ -70,11 +77,23 @@ ficha:
     - id: "contabil:ctb-006"
       sustenta: "ITG 2000 (R1), item 6: data, conta devedora, conta credora, histórico e valor em cada lançamento"
       vigencia: "R1 de dezembro de 2014"
+    - id: "comum:dp-013"
+      sustenta: "Lei 15.270/2025 (art. 6º-A da Lei 9.250): retenção de 10% sobre lucros pagos no mês pela mesma PJ à mesma PF acima de R$ 50.000,00; lucros até 2025 aprovados até 31/12/2025 ficam fora"
+      vigencia: "a partir de 01/01/2026"
+    - id: "contabil:ctb-152"
+      sustenta: "DARF 1841-01, EFD-Reinf R-4010 e DCTFWeb para o IRRF sobre lucros"
+      vigencia: "orientação da Receita de ago/2026"
+    - id: "fiscal:FIS-KB-043"
+      sustenta: "LC 224/2025, art. 4º, §§ 4º e 5º: acréscimo de 10% nos percentuais de presunção sobre a parcela da receita anual acima de R$ 5 milhões (IRPJ desde 01/01/2026; CSLL desde 01/04/2026 pela leitura do art. 14, a confirmar)"
+      vigencia: "2026"
+    - id: "comum:FED-60"
+      sustenta: "LC 239/2026: o acréscimo passa a 20%, para o IRPJ a partir de 01/01/2027 e para a CSLL a partir de 01/03/2027"
+      vigencia: "a partir de 2027"
   fontes_nao_se_aplica: null
   calculo:
-    script: null
-    dados: []
-    descricao: "não se aplica"
+    script: "scripts/montar_lancamentos.py"
+    dados: ["dados/irrf-lucros-2026.json"]
+    descricao: "o checklist não faz conta; quando houver pagamento de lucros, o subcomando retencao-lucros soma por sócio e por mês e aplica a retenção do art. 6º-A (os lançamentos seguem o CON-08)"
   meio:
     tipo: checklist
     caminho: "checklists/CON-05.md"
@@ -96,6 +115,8 @@ ficha:
   reverificar_em: "2027-05-31"
   casos_de_borda:
     - "Empresas menores e maiores têm roteiros diferentes (ver passo a passo, seção 4)"
+    - "lucro de 2025 com distribuição aprovada em janeiro de 2026 (liminar do STF nas ADIs 7912 e 7914, comum:FED-58): a contadora decide"
+    - "juros sobre capital próprio no lucro real: IRRF de 17,5% desde 2026 (fiscal:FIS-KB-043)"
   caso_teste: "evaluations/casos/CON-05.md"
   passa_para: "CON-06 (integração da folha), CON-07 (baixas e honorários) e CON-08 (regras de débito e crédito)"
   executora: ac-contabil
@@ -241,3 +262,10 @@ ficha:
 **Versão em PDF:** (anexo no Notion)
 
 > **Controle:** Revisar: no módulo Fiscal, o documento não diz quais são as "duas abas" · Aula 11 (Contábil)
+
+## Complemento da legislação (dez/2026, a conferir com a Day)
+
+> Não faz parte do texto da Day. Entrou na auditoria de legislação de 07/12/2026.
+
+- **Distribuição de lucros (desde 01/01/2026):** antes de fechar o mês, some o que cada sócio recebeu de lucros. Separe o lucro de 2025 aprovado até 31/12/2025 (fica fora) do lucro de 2026. Passou de R$ 50.000,00 no mês para o mesmo sócio, há retenção de 10% sobre o total, com DARF 1841-01, EFD-Reinf e DCTFWeb (`comum:dp-013`, `contabil:ctb-152`). A conta é do script (`montar_lancamentos.py retencao-lucros`) e o lançamento segue o CON-08, seção 8.
+- **Lucro presumido com receita do ano acima de R$ 5 milhões:** confira se a provisão de IRPJ e CSLL usou o acréscimo na presunção sobre a parte da receita que passou de R$ 5 milhões: 10% em 2026 (LC 224/2025, `fiscal:FIS-KB-043`) e 20% a partir de 2027 (LC 239/2026: IRPJ desde 01/01/2027 e CSLL desde 01/03/2027, `comum:FED-60`). A conta da provisão é do fiscal.

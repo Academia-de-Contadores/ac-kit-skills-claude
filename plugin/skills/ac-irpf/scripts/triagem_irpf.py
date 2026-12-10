@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Triagem do cliente de IRPF 2026 (POPs FIS-20, FIS-51, FIS-52 e COM-31).
+"""Triagem do cliente de IRPF (POPs FIS-20, FIS-51, FIS-52 e COM-31).
+
+As regras vêm de dados/irpf-<exercício>.json: irpf-2026.json (ano-calendário 2025) e
+irpf-2027.json (ano-calendário 2026, primeiro ano da Lei 15.270). Sem --dados, o
+script escolhe pelo ano_calendario do questionário.
 
 Lê o questionário respondido pelo cliente e devolve, em JSON (e em Markdown, se
 pedido):
@@ -22,7 +26,7 @@ Uso:
   python3 triagem_irpf.py modelo --saida questionario.json
   python3 triagem_irpf.py modelo --tipo limites --saida limites.json
   python3 triagem_irpf.py triar --questionario questionario.json --saida triagem.json
-        [--md triagem.md] [--limites limites.json] [--dados dados/irpf-2026.json]
+        [--md triagem.md] [--limites limites.json] [--dados dados/irpf-2027.json]
 
 Sai com 0 quando gerou a triagem e com 2 se o questionário não pôde ser lido.
 """
@@ -37,7 +41,8 @@ from datetime import datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
-DADOS_PADRAO = Path(__file__).resolve().parent.parent / "dados" / "irpf-2026.json"
+PASTA_DADOS = Path(__file__).resolve().parent.parent / "dados"
+DADOS_PADRAO = PASTA_DADOS / "irpf-2026.json"
 LACUNA = "LACUNA DE FONTE OFICIAL"
 CLASSES = ("simples", "media", "complexa")
 # Nomes dos pacotes do COM-31. Só o nome: o valor vem do FIN-03 e da contadora.
@@ -111,7 +116,7 @@ def modelo_questionario() -> dict:
         "versao": 1,
         "aviso": "Cliente fictício. CPF inválido de propósito. Copie, preencha com as respostas do cliente real "
                  "e guarde só na pasta do escritório. true ou false; null quando o cliente ainda não respondeu.",
-        "ano_calendario": 2025,
+        "ano_calendario": 2026,
         "contribuinte": {
             "nome": "Maria Fictícia da Silva",
             "cpf": "000.000.000-00",
@@ -127,6 +132,7 @@ def modelo_questionario() -> dict:
             "investimentos": True,
             "previdencia_privada": False,
             "criptoativos": False,
+            "apostas": False,
             "numero_fontes_pagadoras": 1
         },
         "fatos_do_ano": {
@@ -135,7 +141,9 @@ def modelo_questionario() -> dict:
             "rural": False,
             "exterior": False,
             "residente_mudanca": False,
-            "venda_imovel_reinvestimento": False
+            "venda_imovel_reinvestimento": False,
+            "lucros_acima_50mil_mes": False,
+            "cripto_fora_de_corretora_nacional": False
         },
         "dependentes": [
             {"nome": "Filho Fictício da Silva", "cpf": "000.000.001-91", "parentesco": "filho", "data_nascimento": "2015-06-01"}
@@ -158,7 +166,8 @@ def modelo_questionario() -> dict:
             "rendimentos_tributaveis": "98000.00",
             "rendimentos_isentos": "4200.00",
             "bens_total_31_12": "310000.00",
-            "rural_receita_bruta": "0.00"
+            "rural_receita_bruta": "0.00",
+            "renda_total_ano": "102200.00"
         },
         "declaracao_anterior": True,
         "pre_preenchida_disponivel": None,
@@ -201,6 +210,15 @@ def ler_json(caminho: Path, o_que: str) -> dict:
 
 def carregar_regras(caminho: Path | None = None) -> dict:
     return ler_json(caminho or DADOS_PADRAO, "dados das regras do IRPF")
+
+
+def regras_do_ano(ano_calendario) -> Path:
+    """Arquivo de regras do exercício seguinte ao ano-calendário; sem ele, o padrão (irpf-2026)."""
+    try:
+        caminho = PASTA_DADOS / f"irpf-{int(ano_calendario) + 1}.json"
+    except (TypeError, ValueError):
+        return DADOS_PADRAO
+    return caminho if caminho.is_file() else DADOS_PADRAO
 
 
 def limites_validos(limites: dict | None) -> tuple[dict, list[str]]:
@@ -310,7 +328,15 @@ def obrigatoriedade(q: dict, regras: dict, limites: dict) -> dict:
 
 # ---------------------------------------------------------------- perfil e documentos
 
-def perfis_do_cliente(q: dict) -> list[str]:
+def _limite_triagem(regras: dict | None, chave: str):
+    """Limite da triagem com fonte (dados/irpf-<ano>.json, bloco 'triagem'); None se o ano não tem a regra."""
+    item = ((regras or {}).get("triagem") or {}).get(chave) or {}
+    if not item.get("fonte"):
+        return None
+    return para_decimal(item.get("valor"))
+
+
+def perfis_do_cliente(q: dict, regras: dict | None = None) -> list[str]:
     renda, fatos = q.get("fontes_de_renda") or {}, q.get("fatos_do_ano") or {}
     desp, bens = q.get("despesas") or {}, q.get("bens") or {}
     perfis = []
@@ -340,6 +366,15 @@ def perfis_do_cliente(q: dict) -> list[str]:
     add("livro_caixa", sim(desp.get("livro_caixa")))
     add("bens", any(sim(bens.get(k)) for k in ("imoveis", "veiculos", "contas_e_aplicacoes", "participacoes_societarias")))
     add("dividas", sim(bens.get("dividas_e_financiamentos")))
+    add("apostas", sim(renda.get("apostas")))
+    add("cripto_decripto", sim(renda.get("criptoativos")) and sim(fatos.get("cripto_fora_de_corretora_nacional")))
+    # Lei 15.270: só nos anos em que o arquivo de regras traz o limite com fonte (ano-calendário 2026 em diante)
+    if _limite_triagem(regras, "lucros_mensais_mesma_pj") is not None:
+        add("lucros_com_retencao", sim(fatos.get("lucros_acima_50mil_mes")))
+    limite_renda = _limite_triagem(regras, "renda_total_altas_rendas")
+    renda_total = para_decimal((q.get("valores_do_ano") or {}).get("renda_total_ano"))
+    if limite_renda is not None and renda_total is not None:
+        add("altas_rendas", renda_total > limite_renda)
     return perfis
 
 
@@ -359,6 +394,10 @@ DOCUMENTOS = [
     ("DOC-030", "Informe de rendimentos de todos os bancos e corretoras em que o CPF tem conta", ["investimentos", "bens"], True),
     ("DOC-031", "Informe de previdência privada (PGBL ou VGBL) com contribuições e saldo", ["previdencia_privada"], True),
     ("DOC-032", "Extrato com saldo em 31/12 e movimentações de cada corretora de criptoativos", ["criptoativos"], True),
+    ("DOC-033", "Recibos de entrega da DeCripto (IN RFB 2.291/2025, desde 07/2026) de cada mês em que operou em corretora no exterior, P2P ou carteira própria; se faltar entrega, avisar a contadora", ["cripto_decripto"], True),
+    ("DOC-034", "Extrato ou informe de cada plataforma de apostas com os prêmios do ano, o saldo em 31/12 e o comprovante da devolução do saldo (as bets foram proibidas pela MP 1.394/2026 em 25/09/2026)", ["apostas"], True),
+    ("DOC-015", "Informe de rendimentos de cada empresa que pagou lucros, com o IRRF de 10% retido nos meses acima de R$ 50 mil (Lei 15.270), e as atas ou alterações que aprovaram a distribuição", ["lucros_com_retencao", "altas_rendas"], True),
+    ("DOC-016", "Lista de todos os rendimentos do ano, inclusive isentos e tributados na fonte (lucros, aplicações, aluguéis), e demonstrações financeiras das empresas de que é sócio, para o IRPF mínimo e o redutor da Lei 15.270", ["altas_rendas"], True),
     ("DOC-040", "Contrato, escritura ou recibo de compra e de venda do bem vendido, com valores, datas e dados da outra parte", ["ganho_capital"], True),
     ("DOC-041", "DARF do imposto sobre o ganho de capital pago, se houver", ["ganho_capital"], False),
     ("DOC-042", "Informe da corretora, relatório de operações e DARFs pagos nas operações em bolsa", ["bolsa"], True),
@@ -402,13 +441,16 @@ def complexidade(q: dict, perfis: list[str]) -> dict:
                           ("exterior", "bens ou rendimentos no exterior"),
                           ("rural", "atividade rural"),
                           ("criptoativos", "criptoativos"),
-                          ("mudanca_residencia", "mudança de residência fiscal")):
+                          ("mudanca_residencia", "mudança de residência fiscal"),
+                          ("lucros_com_retencao", "lucros acima de R$ 50 mil no mês com IRRF retido (Lei 15.270)"),
+                          ("altas_rendas", "renda total acima de R$ 600 mil no ano: IRPF mínimo e redutor (Lei 15.270)")):
         if perfil in perfis:
             motivos_fiscal.append(texto)
     motivos_complexa = [t for p, t in (("aluguel", "aluguel recebido (carnê-leão e informe)"),
                                        ("investimentos", "investimentos e vários informes"),
                                        ("autonomo", "renda de autônomo"),
-                                       ("socio_empresa", "sócio de empresa (pró-labore e lucros)")) if p in perfis]
+                                       ("socio_empresa", "sócio de empresa (pró-labore e lucros)"),
+                                       ("apostas", "ganhos com apostas (rendimento e saldo na bet)")) if p in perfis]
     n_fontes_pagadoras = para_decimal(renda.get("numero_fontes_pagadoras"))
     n_fontes_pagadoras = int(n_fontes_pagadoras) if n_fontes_pagadoras is not None else None
     n_tipos = sum(1 for k in ("salario_clt", "autonomo", "aluguel_recebido", "aposentadoria_pensao", "socio_empresa",
@@ -486,7 +528,7 @@ def triar(q: dict, regras: dict, limites_brutos: dict | None = None, em: str | N
     if erros:
         raise ErroTriagem("; ".join(erros))
     limites, avisos_limites = limites_validos(limites_brutos)
-    perfis = perfis_do_cliente(q)
+    perfis = perfis_do_cliente(q, regras)
     obrig = obrigatoriedade(q, regras, limites)
     docs = documentos_por_perfil(perfis)
     compl = complexidade(q, perfis)
@@ -509,7 +551,7 @@ def triar(q: dict, regras: dict, limites_brutos: dict | None = None, em: str | N
         "complexidade": compl,
         "avisos": avisos + avisos_limites,
         "regras_com_lacuna": sorted(c["id"] for c in obrig["criterios"] if c["situacao"] == "lacuna"),
-        "fonte_das_regras": "dados/irpf-2026.json",
+        "fonte_das_regras": f"dados/{regras.get('id', 'irpf')}.json",
         "proximo_passo": "A contadora lê a triagem, confere as lacunas e os avisos e aprova o envio da lista de "
                          "documentos ao cliente (FIS-52). A IA não envia nada ao cliente.",
     }
@@ -541,7 +583,7 @@ def para_markdown(t: dict) -> str:
 # ---------------------------------------------------------------- linha de comando
 
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description="Triagem do cliente de IRPF 2026")
+    ap = argparse.ArgumentParser(description="Triagem do cliente de IRPF")
     sub = ap.add_subparsers(dest="comando", required=True)
     p_mod = sub.add_parser("modelo", help="grava um modelo para copiar e preencher")
     p_mod.add_argument("--saida", required=True, type=Path)
@@ -551,7 +593,7 @@ def main(argv: list[str] | None = None) -> int:
     p_tri.add_argument("--saida", required=True, type=Path)
     p_tri.add_argument("--md", type=Path)
     p_tri.add_argument("--limites", type=Path, help="limites conferidos pela contadora, com fonte")
-    p_tri.add_argument("--dados", type=Path, help="tabela de regras (padrão: dados/irpf-2026.json)")
+    p_tri.add_argument("--dados", type=Path, help="tabela de regras (padrão: dados/irpf-<ano-calendário + 1>.json)")
     args = ap.parse_args(argv)
     try:
         if args.comando == "modelo":
@@ -561,7 +603,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         q = ler_json(args.questionario, "questionário")
         limites = ler_json(args.limites, "arquivo de limites") if args.limites else None
-        triagem = triar(q, carregar_regras(args.dados), limites,
+        triagem = triar(q, carregar_regras(args.dados or regras_do_ano(q.get("ano_calendario"))), limites,
                         hash_questionario=sha256_bytes(args.questionario.read_bytes()))
     except ErroTriagem as erro:
         print(f"erro: {erro}", file=sys.stderr)

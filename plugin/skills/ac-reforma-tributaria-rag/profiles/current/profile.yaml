@@ -9,7 +9,7 @@ source:
   editor_url: https://chatgpt.com/gpts/editor/g-6a1b93a521b4819189fda957bcf00115
   audited_at: "2026-09-24"
   audit: ../../evaluations/live-editor-audit-2026-09-24.md
-instructions: ../../instructions/current-live-2026-09-24.md
+instructions: ../../instructions/current-2026-12-10.md
 knowledge:
   status: current
   manifest: ../../knowledge/MANIFEST.md

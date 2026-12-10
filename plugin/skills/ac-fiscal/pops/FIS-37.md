@@ -44,6 +44,8 @@ ficha:
     - "há meses anteriores sem declaração?"
   pare_se:
     - "o cliente teve receita, nota ou recebimento no mês (usar FIS-36)"
+    - "PA 12/2026 de cliente que estava no regime de caixa e tem valores a receber em 31/12/2026: eles entram na apuração de dezembro, então o mês não é sem movimento (usar FIS-36)"
+    - "PA 11 ou 12/2026: o PGDAS-D pedir a folha dos 12 meses (FS12); a notícia da Receita fala em todas as atividades e não trata de PA zerado, então a contadora confere na tela antes de transmitir"
     - "há competência anterior não declarada ou em atraso (a contadora avalia multa)"
     - "o CNPJ está com pendência cadastral"
     - "qualquer acesso ao e-CAC (a contadora logada transmite; nunca automatizar)"
@@ -65,6 +67,12 @@ ficha:
       sustenta: "catálogo de serviços do Integra Contador (idSistema e idServico) para conferir qual serviço da API substitui este checklist"
     - id: "softwares:IC-02"
       sustenta: "procuração do e-CAC exigida por serviço do Integra Contador, condição para usar a API no lugar do checklist"
+    - id: "softwares:SN-03"
+      sustenta: "PGDAS-D atualizado: nos PA 11/2026 e 12/2026 a folha dos 12 meses (FS12) é informada em todas as atividades"
+      vigencia: "PA 11/2026"
+    - id: "fiscal:FIS-KB-151"
+      sustenta: "Res. CGSN 196/2026, art. 144-C: no regime de caixa, os valores não recebidos até 31/12/2026 entram na apuração de 12/2026"
+      vigencia: "DOU 24/11/2026"
     - id: "comum:RFB-28"
       sustenta: "IN RFB 2.320/2026, art. 13: procuração e autorização de acesso aos serviços digitais da RFB; por isso o acesso ao sistema da Receita fica com a contadora logada, sem automação"
     - id: "softwares:ECAC-06"
@@ -93,7 +101,7 @@ ficha:
   gate_humano: "a contadora confere o quadro preparado, entra no sistema da Receita com o login dela e transmite ou emite ela mesma; a IA não entra no sistema"
   evidencia:
     - "recibo e declaração do mês em PDF, obtidos em Consultar Declarações, salvos na pasta do cliente"
-  reverificar_em: null
+  reverificar_em: "2027-01-20"
   casos_de_borda:
     - "empresa nova sem faturamento"
     - "vários meses zerados em lote"
@@ -108,6 +116,13 @@ ficha:
 ---
 
 # FIS-37 · POP | Simples Nacional sem movimento
+
+> **Atualização de legislação (10/12/2026)**
+>
+> - **PA 11/2026 e 12/2026:** o PGDAS-D pede a folha dos 12 meses (FS12) de todas as atividades (`softwares:SN-03`). Para empresa zerada a regra não foi conferida: a contadora vê na tela.
+> - **PA 12/2026:** cliente que estava no regime de caixa e tem valores a receber em 31/12/2026 inclui esses valores na apuração de dezembro (Res. CGSN 196/2026, art. 144-C, `fiscal:FIS-KB-151`); nesse caso o mês vai para o FIS-36.
+>
+> Base: `references/legislacao-vigente.md` desta skill.
 
 > **Como a IA ajuda neste POP:** a IA confere a confirmação do cliente e a consulta de notas, marca a situação de cada CNPJ (zerada, com movimento ou atrasada) e deixa o checklist para a contadora transmitir no PGDAS-D logada. Se aparecer receita, manda para o FIS-36. Sem automação no sistema da Receita.
 

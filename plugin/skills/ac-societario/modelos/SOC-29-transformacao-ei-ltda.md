@@ -79,6 +79,8 @@ Conforme previsto na Lei nº 10.406/2002, resolve alterar e transformar o seu re
 
 **CLÁUSULA OITAVA · DA DISTRIBUIÇÃO DE LUCROS:** A sociedade poderá levantar balanços intermediários ou intercalares e distribuir lucros evidenciados nos mesmos.
 
+> Nota da contadora (não vai para o contrato): desde 01/01/2026 a Lei 15.270/2025 (`comum:dp-013`) manda reter 10% de IR sobre lucros acima de R$ 50 mil por mês pagos a um mesmo sócio pessoa física (Lei 9.250, art. 6º-A) e criou a tributação mínima anual acima de R$ 600 mil (art. 16-A). Distribuição precisa de escrituração e de deliberação dos sócios; orientar o cliente antes da primeira retirada.
+
 **CLÁUSULA NONA · DO PORTE EMPRESARIAL:** A sociedade declara, para os fins do artigo 3º da Lei Complementar nº 123/2006, que se enquadra na situação de {{porte_extenso}} ({{porte}}), que o valor da receita bruta anual não excede o limite fixado no inciso {{inciso_porte}} do artigo 3º da Lei Complementar nº 123/2006, e que não se enquadra em qualquer das hipóteses de exclusão relacionadas no artigo 3º da mesma lei.
 
 **CLÁUSULA DÉCIMA · DO FORO:** Fica eleito o Foro da Comarca de {{foro}}, para qualquer ação fundada neste contrato, renunciando-se a qualquer outro por muito especial que seja.

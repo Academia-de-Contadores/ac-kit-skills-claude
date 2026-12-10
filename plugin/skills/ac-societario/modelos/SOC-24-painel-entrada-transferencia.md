@@ -29,6 +29,8 @@ Situação: `feito`, `em andamento`, `depende de <quem>`, `não se aplica (motiv
 | Certificados digitais (e-CPF, e-CNPJ): validade e onde ficam | {{s_certificados}} | escritório, sem senha por mensagem | {{p_certificados}} |
 | Notion, controle de certificados e controle de licenciamento | {{s_controles}} | escritório | {{p_controles}} |
 | Parcelamentos | {{parcelamentos}} | contadora | {{p_parcelamentos}} |
+| Opções de 2027 já feitas pelo cliente: Simples (prazo até 15/10/2026) e IBS e CBS no regime regular (prazo até 30/10/2026) | {{s_opcoes_2027}} | contadora confere no Portal do Simples (`comum:FED-57`) | {{p_opcoes_2027}} |
+| Lucros até 2025: ata de aprovação, cronograma e saldo a pagar (Lei 15.270/2025) | {{s_lucros_2025}} | cliente e contabilidade anterior; contadora confere | {{p_lucros_2025}} |
 
 ### 2. Financeiro
 

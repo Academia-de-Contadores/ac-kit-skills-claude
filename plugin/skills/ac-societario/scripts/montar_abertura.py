@@ -465,6 +465,12 @@ def analisar_empresa(ficha, achados, pasta_entradas):
             achados.parar('regime tributário e opção pelo Simples não definidos pela contadora: desde 01/12/2025 o CNPJ só sai depois da escolha do regime no MAT (societario:RFB-11)')
         else:
             achados.decisoes.append('Definir o regime tributário antes da abertura (o CNPJ só sai depois da escolha no MAT, societario:RFB-11)')
+    if 'simples' in str(regime.get('regime') or '').lower() and regime.get('ibs_cbs') not in ('simples', 'regular'):
+        achados.decisoes.append('Decidir com a contadora se o IBS e a CBS vão dentro do DAS ou no regime regular '
+                                '(regime_tributario.ibs_cbs = "simples" ou "regular"; LC 214/2025 e Res. CGSN 186/2026, '
+                                'alterada pela Res. CGSN 194/2026, comum:FED-57): empresa com CNPJ de 31/10 a 31/12/2026 '
+                                'não segue o prazo geral e decide na abertura; a opção vale por semestre e o prazo de cada '
+                                'semestre de 2027 em diante a contadora confere no ato do CGSN')
     tipo = str(empresa.get('tipo_contrato') or '').lower()
     if not tipo:
         achados.decisoes.append('Escolher contrato padrão ou próprio (POP SOC-12, passo 4.2)')
@@ -909,7 +915,7 @@ def atos_da_contadora(pop):
             'Gerar a taxa da Junta e conferir o valor da guia antes de pagar',
             'Mandar o link de assinatura aos sócios (SOC-13) e protocolar depois da compensação da taxa',
             'Depois do deferimento: escolher o regime e emitir o CNPJ no MAT pelo gov.br dela (societario:RFB-11); portal da RFB: só a contadora, sem robô (Termo de Uso da RFB, item 7.2.2, softwares:ECAC-06)',
-            'Autorização de acesso no e-CAC (SOC-18): só a contadora, no navegador dela; nada automatizado (comum:RFB-28, art. 13; softwares:ECAC-06, item 7.2.2)',
+            'Autorização de acesso no Portal de Serviços da Receita (SOC-18): o cliente concede pelo gov.br dele e a contadora valida em até 30 dias, no navegador dela; nada automatizado (comum:RFB-28, art. 13; softwares:ECAC-06, item 7.2.2)',
         ]
     return atos
 

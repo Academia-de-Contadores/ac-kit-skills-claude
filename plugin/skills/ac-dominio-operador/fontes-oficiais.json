@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-01T00:21:10+00:00",
+  "gerado_em": "2026-12-10T19:08:13+00:00",
   "gerado_por": "scripts/resolver_fontes.py",
   "base": "Academia-de-Contadores/ac-base-conhecimento",
-  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "base_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7",
   "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
   "fontes": {
     "comum:FED-13": {
@@ -20,6 +20,51 @@
         "DP-26",
         "DP-29",
         "DP-31"
+      ]
+    },
+    "comum:FED-45": {
+      "titulo": "Emenda Constitucional 132/2023 (Reforma Tributária), com o ADCT arts. 125 a 133 (transição)",
+      "orgao": "Congresso Nacional (Mesas da Câmara e do Senado) / Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc132.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Promulgada em 20/12/2023. ADCT art. 126: a partir de 2027 cobra CBS e IS; extingue PIS e Cofins (art. 195, I, b e IV, e art. 239); IPI reduzido a zero salvo industrialização incentivada na ZFM",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-08"
+      ]
+    },
+    "comum:FED-58": {
+      "titulo": "STF, ADIs 7.912 e 7.914: decisão do Min. Nunes Marques que estendeu a 31/01/2026 o prazo de aprovação dos lucros de 2025 (Lei 15.270/2025)",
+      "orgao": "Supremo Tribunal Federal",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-prorroga-prazo-para-aprovacao-de-lucros-e-dividendos-ate-janeiro-de-2026/",
+      "tipo": "ementa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "desconhecida",
+      "vigencia_versao": "decisão monocrática de 26/12/2025; referendo no Plenário iniciado em 02/2026 e reiniciado em sessão presencial por destaque (situação final não confirmada)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "só busca",
+      "prioridade": "P1",
+      "pops": [
+        "CON-08"
+      ]
+    },
+    "comum:dp-013": {
+      "titulo": "Lei 15.270/2025 (redução do IR mensal/anual e tributação de altas rendas)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "vale a partir de janeiro/2026: redução de IR até R$ 5.000 (zera imposto), decrescente até R$ 7.350,00; retenção 10% sobre dividendos > R$ 50.000/mês",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-08"
       ]
     },
     "contabil:ctb-004": {
@@ -52,6 +97,36 @@
       "pops": [
         "CON-02",
         "CON-07",
+        "CON-08"
+      ]
+    },
+    "contabil:ctb-008": {
+      "titulo": "Orientação Técnica CFC nº 1/2026 - Aspectos contábeis do IBS, da CBS e do período de teste de 2026",
+      "orgao": "Conselho Federal de Contabilidade (CFC)",
+      "url": "https://cfc.org.br/wp-content/uploads/2026/07/CFC_Orientacao_Tecnica.pdf",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Orientação Técnica CFC 1/2026; DOU 20/07/2026 (data só em resultado de busca); aberta a partir do PDF",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-08"
+      ]
+    },
+    "contabil:ctb-010": {
+      "titulo": "Lei 6.404/1976 (Sociedades por Ações) - consolidada",
+      "orgao": "Presidência da República / Casa Civil",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Texto consolidado do Planalto; lei alteradora mais recente vista: Lei 14.711/2023 (aberta só parcialmente: o texto retornado parou no art. 66)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
         "CON-08"
       ]
     },
@@ -149,6 +224,21 @@
         "DP-31"
       ]
     },
+    "contabil:ctb-152": {
+      "titulo": "Receita Federal orienta o recolhimento do IRRF sobre lucros e dividendos (código 1841-01 residente, 1841-02 não residente; EFD-Reinf R-4010; DCTFWeb)",
+      "orgao": "Ministério da Fazenda / Receita Federal",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/agosto/receita-federal-orienta-sobre-recolhimento-do-imposto-retido-na-fonte-sobre-lucros-e-dividendos",
+      "tipo": "portal_servico",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): só link e resumo próprio",
+      "atualizacao": "estável",
+      "vigencia_versao": "notícia oficial de ago/2026; código instituído por ADE Codar 30/2025 (não lido)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-08"
+      ]
+    },
     "dp:dp-001": {
       "titulo": "CLT - Decreto-Lei 5.452/1943 (texto compilado)",
       "orgao": "Presidência da República / Casa Civil",
@@ -178,6 +268,24 @@
       "pops": [
         "DP-28",
         "DP-30"
+      ]
+    },
+    "dp:dp-009": {
+      "titulo": "Lei 8.213/1991 (benefícios) - compilada",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; muitas notas 'Incluído pela Lei 15.327/2026'",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
       ]
     },
     "dp:dp-010": {
@@ -328,6 +436,21 @@
       "prioridade": "P1",
       "pops": [
         "DP-16"
+      ]
+    },
+    "dp:dp-034": {
+      "titulo": "Receita Federal - Tributação de 2026 (tabela mensal do IRRF e tabela de redução da Lei 15.270)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026",
+      "tipo": "tabela_dados",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "anual",
+      "vigencia_versao": "mensal 2026: isenta até 2.428,80; 7,5% até 2.826,65; 15% até 3.751,05; 22,5% até 4.664,68; 27,5% acima; dedução dependente 189,59; simplificado 607,20; redução até 312,89 para renda até 5.000 e linear até 7.350",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "CON-08"
       ]
     },
     "dp:dp-043": {
@@ -494,6 +617,22 @@
         "DP-31"
       ]
     },
+    "dp:dp-242": {
+      "titulo": "Lei 14.973/2024 (reoneração gradual da folha das empresas na CPRB, art. 9º-A da Lei 12.546/2011)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2024/Lei/L14973.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "sancionada 16/09/2024; transição 2025 a 2027",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-28",
+        "DP-30"
+      ]
+    },
     "fiscal:FIS-KB-007": {
       "titulo": "NFS-e Nacional: Documentacao Atual (Producao)",
       "orgao": "CGNFS-e / Receita Federal",
@@ -507,6 +646,21 @@
       "prioridade": "P1",
       "pops": [
         "FIS-65"
+      ]
+    },
+    "fiscal:FIS-KB-043": {
+      "titulo": "LC 224/2025 benefícios fiscais (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://planalto.gov.br/ccivil_03/leis/LCP/Lcp224.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "CON-08"
       ]
     },
     "fiscal:FIS-KB-057": {

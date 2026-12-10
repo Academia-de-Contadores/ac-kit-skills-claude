@@ -46,6 +46,15 @@ item repetido. A contadora lê as lacunas e os avisos antes de aprovar o envio.
 | Bens | compra e venda de bens (RENAVAM de veículo comprado; valor, de quem e para quem) | |
 | Pagamentos | plano de saúde, despesas médicas e odontológicas, educação, previdência, doações | |
 
+### Itens novos a partir do IRPF 2027 (ano-calendário 2026), a conferir com a Day
+
+| Grupo | Documento | Quando pedir |
+|---|---|---|
+| Recebimentos | informe de cada empresa que pagou lucros, com o IRRF de 10% retido nos meses acima de R$ 50 mil, e as atas que aprovaram a distribuição | sócio que recebeu lucros acima de R$ 50 mil no mês da mesma empresa (Lei 15.270/2025, `fiscal:FIS-KB-014`) |
+| Recebimentos | lista de todos os rendimentos do ano, inclusive isentos e lucros, e demonstrações financeiras das empresas de que é sócio | renda total do ano acima de R$ 600 mil: tributação mínima e redutor (`fiscal:FIS-KB-014`) |
+| Recebimentos | extrato de cada plataforma de apostas com os prêmios, o saldo em 31/12 e o comprovante da devolução do saldo | apostou em bets em 2026 (proibidas desde 25/09/2026 pela MP 1.394/2026, `comum:FED-62`; no IRPF 2026 o saldo foi no código 06.02, `contabil:ctb-154`) |
+| Bens | recibos da DeCripto de cada mês em que operou | criptoativos em corretora no exterior, P2P ou carteira própria (IN RFB 2.291/2025, desde 07/2026, `comum:FED-63`); faltou entrega, avisar a contadora |
+
 ## Pare se
 
 - o cliente manda login e senha do gov.br (não guardar, avisar a contadora e orientar o cliente)

@@ -3,17 +3,17 @@
   "codigo_pop": "CON-08",
   "dados": "dados-4707.json",
   "saida_prevista": "lancamentos-4707.csv",
-  "gerado_em": "2026-12-01T00:06:59+00:00",
+  "gerado_em": "2026-12-10T18:51:52+00:00",
   "arquivo": {
     "caminho": "lancamentos-4707.csv",
-    "sha256": "0d8908c27b8cf90acb421baf6acaabc7a9dc18ce76f13bcfd808db197bbef4c8",
-    "bytes": 730,
+    "sha256": "dc51774e1ebda3213dbebba66c9db9170ab76a1665f98069ca8c684082703b8d",
+    "bytes": 731,
     "linhas_no_arquivo": 9,
     "cabecalho": true
   },
   "quantidade": 8,
   "totais": {
-    "Valor": "15860.00"
+    "Valor": "22860.00"
   },
   "erros": [],
   "avisos": [],

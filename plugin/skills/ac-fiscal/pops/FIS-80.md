@@ -54,7 +54,7 @@ ficha:
     - "há DRE do período?"
     - "a simulação é para 2026 ou já considera 2027?"
   pare_se:
-    - "o ano da simulação é 2027 (a planilha ainda não traz CBS, IBS nem a presunção majorada: usar só para 2026 e marcar como estimativa, conforme o aviso)"
+    - "o ano da simulação é 2027 (a planilha ainda não traz CBS, IBS nem a presunção majorada: usar só para 2026 e marcar como estimativa, conforme o aviso; o simulador_tributario.py de 2027 também deixa CBS e IBS fora da conta)"
     - "faltar DRE para o Lucro Real"
     - "a planilha tem erros marcados no POP (ICMS e total digitados na aba de comércio, título repetido e total sem o IRPJ adicional no Lucro Real) e eles não foram corrigidos"
     - "a alíquota de ISS ou ICMS não foi conferida"
@@ -76,11 +76,17 @@ ficha:
       sustenta: "IN RFB 1.700/2017: regulamento do IRPJ e da CSLL (Lucro Real, Presumido, adições e exclusões)"
     - id: "fiscal:FIS-KB-060"
       sustenta: "IN RFB 2.121/2022: regulamento do PIS e da Cofins"
+    - id: "fiscal:FIS-KB-112"
+      sustenta: "LC 214/2025: PIS e Cofins deixam de ser cobrados em 01/01/2027 e entra a CBS; art. 509 deixa só a CSLL de 1% na retenção de PJ a PJ nos pagamentos a partir de 01/01/2027"
+      vigencia: "01/01/2027"
+    - id: "fiscal:FIS-KB-022"
+      sustenta: "Lei 9.249/1995, art. 9º, § 2º (redação da LC 224/2025): IRRF de 17,5% sobre juros sobre capital próprio desde 01/01/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: "scripts/simulador_tributario.py"
     dados:
       - "dados/presumido-real-2026.json"
+      - "dados/presumido-real-2027.json"
     descricao: "tributos do Lucro Presumido e do Lucro Real em 2026, por atividade, marcados como ESTIMATIVA (simulador_tributario.py); recusa 2027 até existir a tabela da CBS"
   meio:
     tipo: script
@@ -118,9 +124,12 @@ ficha:
 >
 > O simulador precisa de: presunção majorada da LC 224/2025 acima de R$ 5 milhões; IRRF de 10% sobre dividendos acima de R$ 50 mil/mês (Lei 15.270/2025); e, para 2027, CBS no lugar de PIS/Cofins (referência de 11,3% do TCU, cobrada 11,2%, pendente do Senado até 15/12/2026) e IBS de 0,1%. Até atualizar a planilha, usar só para 2026 e marcar o resultado como estimativa.
 >
+> - **JCP (atualizado em 10/12/2026):** o IRRF sobre juros sobre capital próprio é de **17,5%** desde 01/01/2026 (Lei 9.249/1995, art. 9º, § 2º, com a LC 224/2025; `fiscal:FIS-KB-022`). O simulador_tributario.py calcula com `jcp`.
+> - **Tabela de 2027 (10/12/2026):** o simulador_tributario.py usa `dados/presumido-real-2027.json` para períodos de 2027: calcula IRPJ e CSLL, deixa CBS e IBS fora da conta (LACUNA DE FONTE OFICIAL até a resolução do Senado) e suspende a comparação com o Simples.
+>
 > Base: `references/legislacao-vigente.md` desta skill.
 
-> **Como a IA ajuda neste POP:** a IA monta a entrada da simulação com o cadastro e os números do cliente, roda o simulador_tributario.py (que já corrige os erros da planilha antiga, como o total sem o adicional do IRPJ no Lucro Real) e entrega a simulação marcada como ESTIMATIVA. Para 2027 o script recusa (CBS e IBS ainda sem tabela); proposta ao cliente só com o ok da contadora.
+> **Como a IA ajuda neste POP:** a IA monta a entrada da simulação com o cadastro e os números do cliente, roda o simulador_tributario.py (que já corrige os erros da planilha antiga, como o total sem o adicional do IRPJ no Lucro Real) e entrega a simulação marcada como ESTIMATIVA. Para 2027 o script calcula só IRPJ e CSLL e deixa CBS e IBS fora da conta (alíquota da CBS pendente), sem comparar com o Simples; proposta ao cliente só com o ok da contadora.
 
 ## Passo a passo (texto do POP da Day)
 

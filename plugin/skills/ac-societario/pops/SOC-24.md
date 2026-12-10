@@ -29,7 +29,7 @@ ficha:
       muda_resultado: false
     - documento: "autorização de acesso no e-CAC (ver SOC-18) e relatório de pendências do e-CAC"
       origem: contadora
-      formato: pdf
+      formato: "pdf (a autorização de acesso é concedida pelo cliente no Portal de Serviços da Receita e validada pela contadora, IN RFB 2.320/2026)"
       obrigatorio: true
       muda_resultado: true
     - documento: "documentos da contabilidade anterior (lista do SOC-30)"
@@ -62,6 +62,11 @@ ficha:
       formato: pdf
       obrigatorio: true
       muda_resultado: false
+    - documento: "ata ou deliberação que aprovou a distribuição dos lucros apurados até 2025 (data da aprovação), cronograma de pagamento e saldo desses lucros ainda a pagar"
+      origem: cliente
+      formato: "pdf (ata) e planilha ou razão da conta de lucros"
+      obrigatorio: false
+      muda_resultado: true
     - documento: "pró-labore, funcionários e quem emite as notas"
       origem: contadora
       formato: "modelos/entrada-cliente-decisoes.exemplo.md"
@@ -71,6 +76,7 @@ ficha:
     - "qual é a data em que assumimos?"
     - "o contador anterior vai colaborar?"
     - "há parcelamentos ou pendências no e-CAC?"
+    - "há lucros até 2025 com distribuição aprovada até 31/12/2025 e ainda a pagar? E o que o cliente optou para 2027 (Simples e IBS e CBS no regime regular)?"
     - "tem funcionários e pró-labore?"
     - "quem emite as notas?"
   pare_se:
@@ -79,6 +85,7 @@ ficha:
     - "contrato social diferente da operação real"
     - "certificado vencido"
     - "empresa sem escrituração"
+    - "lucros até 2025 a pagar sem a ata de aprovação até 31/12/2025 (ou até 31/01/2026, se a contadora decidir se apoiar na liminar do STF): a contadora decide se há retenção de 10% (Lei 15.270/2025)"
   fontes:
     - id: "contabil:ctb-024"
       sustenta: "Res. CFC 1.590/2020: contrato escrito (arts. 1º e 2º); a contabilidade anterior comunica os fatos ao novo responsável (art. 8º), devolve livros e documentos na forma do distrato (art. 9º) e cumpre as obrigações acessórias das competências do contrato dela (art. 10)"
@@ -86,6 +93,15 @@ ficha:
     - id: "comum:RFB-28"
       sustenta: "IN RFB 2.320/2026: acesso do escritório pela autorização de acesso do titular; art. 13 veda automação nos serviços digitais da Receita, por isso o relatório de pendências é tirado pela contadora"
       vigencia: "06/04/2026, DOU 09/04/2026"
+    - id: "comum:dp-013"
+      sustenta: "Lei 15.270/2025: retenção de 10% sobre lucros acima de R$ 50 mil por mês por sócio pessoa física (Lei 9.250, art. 6º-A); ficam fora os lucros apurados até 2025 com distribuição aprovada até 31/12/2025 e pagos nos termos do ato (art. 6º-A, § 3º), e eles saem da tributação mínima se pagos de 2026 a 2028 (art. 16-A, § 1º, XII)"
+      vigencia: "vigente desde 01/01/2026"
+    - id: "comum:FED-58"
+      sustenta: "STF, ADIs 7.912 e 7.914: liminar que estendeu a 31/01/2026 o prazo de aprovação dos lucros de 2025; referendo do Plenário não confirmado"
+      vigencia: "decisão de 26/12/2025"
+    - id: "comum:FED-57"
+      sustenta: "Res. CGSN 194/2026: opção pelo Simples para 2027 até 15/10/2026 e pelo regime regular de IBS e CBS até 30/10/2026; na transferência, a contadora confere o que o cliente já escolheu"
+      vigencia: "DOU 28/09/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: null
@@ -134,6 +150,8 @@ ficha:
 
 > **Como a IA ajuda neste POP:** preenche o painel das seis áreas com o modelo `modelos/SOC-24-painel-entrada-transferencia.md`, separa o que é da contabilidade anterior e o que é do escritório pela data do termo SOC-32, resume para o cliente o relatório de pendências que a contadora tirou no e-CAC e prepara as mensagens. A IA não entra no e-CAC e não recebe senha. Cadastros, envios e cobrança só com o ok da contadora.
 
+> **Atualização de legislação (10/12/2026):** a "procuração" do passo 4 agora é a autorização de acesso da IN RFB 2.320/2026, pelo SOC-18 (`comum:RFB-28`). Pedir também a ata de aprovação dos lucros até 2025 e o saldo a pagar (Lei 15.270/2025, `comum:dp-013`) e conferir as opções de 2027 já feitas pelo cliente (`comum:FED-57`).
+
 ## Passo a passo (texto do POP da Day)
 
 > **Objetivo:** mostrar, departamento por departamento, as etapas de entrada de um cliente que vem transferido de outra contabilidade, com as decisões que mudam o caminho.
@@ -152,7 +170,7 @@ ficha:
 1. Abrir grupo no WhatsApp com os sócios e dar as boas-vindas
 2. Confeccionar o contrato de prestação de serviços contábeis
 3. Solicitar documentos para a antiga contabilidade
-4. Fazer procuração para a Soluconte e para a Dayane Borges
+4. Pedir ao cliente a autorização de acesso para a Soluconte e para a Dayane Borges (SOC-18) e validar
 5. Tirar o relatório de pendências do e-CAC e passar ao cliente
 6. Verificar taxas/certificados do Corpo de Bombeiros, taxas de licenciamento e alvará
 7. Verificar certificados digitais e senhas (e-CPF/e-CNPJ)

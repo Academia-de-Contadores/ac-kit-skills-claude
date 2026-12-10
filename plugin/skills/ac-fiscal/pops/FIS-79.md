@@ -83,11 +83,17 @@ ficha:
     - id: "fiscal:FIS-KB-001"
       sustenta: "LC 123/2006: regras do Simples Nacional e do MEI que este POP aplica"
       vigencia: "compilada, em vigor"
+    - id: "fiscal:FIS-KB-112"
+      sustenta: "LC 214/2025: PIS e Cofins deixam de ser cobrados em 01/01/2027 e entra a CBS; art. 509 deixa só a CSLL de 1% na retenção de PJ a PJ nos pagamentos a partir de 01/01/2027"
+      vigencia: "01/01/2027"
+    - id: "fiscal:FIS-KB-022"
+      sustenta: "Lei 9.249/1995, art. 9º, § 2º (redação da LC 224/2025): IRRF de 17,5% sobre juros sobre capital próprio desde 01/01/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: "scripts/simulador_tributario.py"
     dados:
       - "dados/presumido-real-2026.json"
+      - "dados/presumido-real-2027.json"
     descricao: "Lucro Presumido por frente de receita (simulador_tributario.py) comparado com o DAS informado do PGDAS-D ou do Domínio; o Simples não é calculado (tabelas dos Anexos fora da base)"
   meio:
     tipo: modelo
@@ -127,6 +133,9 @@ ficha:
 > **Atualização de legislação (30/11/2026)**
 >
 > Incluir no relatório de planejamento: LC 224/2025 (presunção +10% acima de R$ 5 milhões no Lucro Presumido; IRPJ 01/01/2026, CSLL 01/04/2026), Lei 15.270/2025 (IRRF de 10% sobre dividendos acima de R$ 50 mil/mês e IRPFM) e, para 2027, CBS no lugar de PIS/Cofins (referência de 11,3% do TCU, pendente do Senado) e a opção do Simples pelo regime regular de IBS/CBS.
+>
+> - Incluir também no relatório: **JCP (atualizado em 10/12/2026):** o IRRF sobre juros sobre capital próprio é de **17,5%** desde 01/01/2026 (Lei 9.249/1995, art. 9º, § 2º, com a LC 224/2025; `fiscal:FIS-KB-022`). O simulador_tributario.py calcula com `jcp`.
+> - **Tabela de 2027 (10/12/2026):** o simulador_tributario.py usa `dados/presumido-real-2027.json` para períodos de 2027: calcula IRPJ e CSLL, deixa CBS e IBS fora da conta (LACUNA DE FONTE OFICIAL até a resolução do Senado) e suspende a comparação com o Simples.
 >
 > Base: `references/legislacao-vigente.md` desta skill.
 

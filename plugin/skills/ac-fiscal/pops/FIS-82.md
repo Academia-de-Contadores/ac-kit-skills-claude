@@ -48,6 +48,7 @@ ficha:
     - "a Econet mostra condições que exigem análise do contrato"
     - "a Econet pedir captcha ou login (a contadora entra)"
     - "a tela da consulta da Econet não é a descrita na receita (conferir na primeira execução)"
+    - "pagamento a partir de 01/01/2027 e a consulta mostra retenção de PIS e Cofins (4,65%): desde 01/01/2027 só a CSLL de 1% é retida, além do IRRF; a contadora confere antes de preencher a ficha"
   fontes:
     - id: "fiscal:FIS-KB-006"
       sustenta: "LC 116/2003: lista de serviços do ISS e local de incidência"
@@ -61,6 +62,11 @@ ficha:
     - id: "contabil:ctb-149"
       sustenta: "Econet Editora: ferramenta paga que a contadora consulta logada; só referência, sem copiar o texto"
       observacao: "fonte paga: entra só por id e link"
+    - id: "fiscal:FIS-KB-112"
+      sustenta: "LC 214/2025, art. 509 (efeitos em 01/01/2027): a retenção de PJ a PJ dos arts. 30 e 31 da Lei 10.833/2003 fica só com a CSLL de 1%; PIS e Cofins deixam de ser retidos nos pagamentos a partir de 01/01/2027"
+      vigencia: "01/01/2027"
+    - id: "fiscal:FIS-KB-046"
+      sustenta: "Lei 10.833/2003, arts. 30 e 31: retenção na fonte nos pagamentos de PJ a PJ por serviços"
   fontes_nao_se_aplica: null
   calculo:
     script: null
@@ -86,7 +92,7 @@ ficha:
   gate_humano: "a contadora confere a ficha de consulta; a decisão de reter ou não é dela"
   evidencia:
     - "tela da Econet com a condição de retenção salva na pasta do cliente, com o código e a data da consulta"
-  reverificar_em: null
+  reverificar_em: "2027-01-31"
   casos_de_borda:
     - "serviço com várias retenções ao mesmo tempo"
     - "prestador do Simples"
@@ -101,6 +107,12 @@ ficha:
 ---
 
 # FIS-82 · POP | Consulta de serviço com retenção na Econet
+
+> **Atualização de legislação (10/12/2026)**
+>
+> - **Retenção de PIS, Cofins e CSLL:** nos pagamentos a partir de **01/01/2027** acaba a retenção de PIS e Cofins e fica só a CSLL de 1%; o IRRF, o INSS e o ISS seguem as regras próprias. Vale a data do pagamento: nota de 2026 paga em 2027 só retém CSLL (LC 214/2025, art. 509; `fiscal:FIS-KB-112`). Se a consulta ainda mostrar 4,65% para pagamento de 2027, a contadora confere antes de usar.
+>
+> Base: `references/legislacao-vigente.md` desta skill.
 
 > **Como a IA ajuda neste POP:** a IA identifica o código do serviço na lista da LC 116, consulta as retenções na Econet pelo navegador da contadora depois do login dela, aba por aba, e preenche a ficha com IRRF, contribuições, INSS e ISS e a condição citada. Para em captcha, login ou condição que dependa do contrato; a decisão de reter é da contadora.
 

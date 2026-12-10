@@ -72,17 +72,19 @@ ficha:
     - "faturamento acima do limite sem a data do excesso apurada (a contadora decide como tratar)"
     - "regime e atividades novas sem decisão da contadora"
     - "DAS em atraso sem plano"
+    - "receita de 2027 medida com o teto de R$ 110 mil sem a contadora ter conferido a condição do art. 3º da LC 238/2026 (lei orçamentária de 2027)"
+    - "vedação ao Simples Nacional (a empresa sai do Simples, não só do Simei): a contadora decide"
     - "titular que não assina"
     - "empresa com funcionários"
   fontes:
     - id: "societario:RFB-26"
-      sustenta: "Perguntão MEI, seção 6: limite de R$ 81 mil em 2026, limite proporcional de quem começou no ano e efeitos do desenquadramento por excesso de até 20% e acima de 20%"
+      sustenta: "Perguntão MEI, seção 6: limite de R$ 81 mil em 2026, limite proporcional de quem começou no ano, efeitos do desenquadramento por excesso de até 20% e acima de 20%, e pergunta 6.6: desenquadrar do Simei não exclui do Simples Nacional, salvo vedação"
       vigencia: "atualizado em 29/04/2025; não reflete a LC 238/2026"
     - id: "comum:RFB-23"
       sustenta: "Res. CGSN 190/2026: regra do desenquadramento do MEI por excesso de até 20%"
       vigencia: "DOU 10/08/2026; efeitos em regra em 01/01/2027"
     - id: "comum:RFB-24"
-      sustenta: "LC 238/2026: teto maior do MEI a partir de 2027 e até 2 empregados, com a ampliação condicionada pelo art. 3º"
+      sustenta: "LC 238/2026: teto de R$ 110 mil em 2027 (art. 2º, transição; R$ 9.166,67 por mês para quem começa no ano) e R$ 140 mil a partir de 2028, com a ampliação condicionada pelo art. 3º (previsão na lei orçamentária); até 2 empregados só para MEI de atividade rural (art. 18-C)"
       vigencia: "21/10/2026"
     - id: "societario:RFB-27"
       sustenta: "serviço gov.br para comunicar o desenquadramento do Simei e sistema Deixar de ser MEI, com conta gov.br prata ou ouro"
@@ -94,14 +96,23 @@ ficha:
       sustenta: "Res. CGSN 140/2018, Anexo XI: ocupações permitidas ao MEI, para o desenquadramento por atividade"
       vigencia: "multivigente, até a Res. CGSN 198 de 16/11/2026"
     - id: "societario:FED-14"
-      sustenta: "IN DREI 81/2020: alteração do nome do MEI desenquadrado (art. 18-B) e transformação de empresário individual em Ltda (art. 43)"
+      sustenta: "IN DREI 81/2020: transformação de empresário individual em Ltda (art. 43); a regra do nome do MEI desenquadrado saiu do art. 18-B (revogado) e está no societario:FED-60"
       vigencia: "consolidada até a IN DREI/MEMP 01/2025"
+    - id: "societario:FED-60"
+      sustenta: "IN DREI/MEMP 1/2025, art. 6º, § 2º: o empresário individual desenquadrado da condição de MEI altera o nome empresarial na Junta, se for o caso, com viabilidade de nome deferida (o art. 35 revogou os arts. 18 a 26 da IN DREI 81/2020)"
+      vigencia: "05/01/2025, DOU 08/01/2025"
+    - id: "comum:FED-57"
+      sustenta: "Res. CGSN 194/2026: opção pelo Simples para 2027 só de 01/09 a 15/10/2026 (sem janela em janeiro de 2027) e opção pelo regime regular de IBS e CBS até 30/10/2026"
+      vigencia: "DOU 28/09/2026"
+    - id: "comum:RFB-28"
+      sustenta: "IN RFB 2.320/2026: autorização de acesso no lugar da procuração do e-CAC (SOC-18)"
+      vigencia: "DOU 09/04/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: "scripts/limite_mei.py"
     dados:
       - "dados/mei-limites-2026.json"
-    descricao: "soma a receita mês a mês, compara com o limite do ano (proporcional se a empresa começou no ano) e mede o mês em que passou, o excesso e a faixa de 20%; o efeito é decisão da contadora"
+    descricao: "soma a receita mês a mês, compara com o limite do ano (proporcional se a empresa começou no ano) e mede o mês em que passou, o excesso e a faixa de 20%; 2027 (R$ 110 mil) é condicional e só roda com --condicao-confirmada depois de a contadora conferir a lei orçamentária de 2027; o efeito é decisão da contadora"
   meio:
     tipo: checklist
     caminho: "checklists/SOC-27.md"
@@ -142,6 +153,8 @@ ficha:
 
 > **Como a IA ajuda neste POP:** soma a receita do ano com `scripts/limite_mei.py` (limite e faixas em `dados/mei-limites-2026.json`), mostra à contadora o mês em que passou e a faixa do excesso e preenche o checklist `checklists/SOC-27.md`. Quem decide o efeito e comunica o desenquadramento é a contadora (ou o titular), no Simei e no PGMEI: sistemas da Receita, sem robô. A minuta do contrato vem do SOC-29.
 
+> **Atualização de legislação (10/12/2026):** o desenquadramento do Simei não exclui do Simples Nacional: a empresa segue optante e passa ao PGDAS-D, salvo vedação (Perguntão MEI, pergunta 6.6, `societario:RFB-26`). Não se faz nova opção; se houver vedação e a empresa precisar optar de novo, a opção para 2027 já fechou em 15/10/2026 (Res. CGSN 194/2026, `comum:FED-57`) e a contadora decide. A "procuração" agora é a autorização de acesso do SOC-18 (IN RFB 2.320/2026, `comum:RFB-28`). O nome do MEI desenquadrado segue a IN DREI/MEMP 1/2025, art. 6º, § 2º (`societario:FED-60`), que revogou os arts. 18 a 26 da IN DREI 81/2020.
+
 ## Passo a passo (texto do POP da Day)
 
 > **Objetivo:** organizar, departamento por departamento, tudo o que precisa ser feito no desenquadramento de um MEI, com responsável e datas de recebimento e saída em cada etapa.
@@ -164,8 +177,8 @@ ficha:
 - [ ] Contrato social
 - [ ] Pagamento das taxas
 - [ ] Protocolar o processo
-- [ ] Fazer procuração para a Soluconte
-- [ ] Solicitar a opção pelo Simples Nacional
+- [ ] Pedir ao cliente a autorização de acesso para a Soluconte (SOC-18) e validar
+- [ ] Conferir no Portal do Simples se a empresa segue optante e se há vedação (sair do MEI não tira do Simples; não fazer nova opção)
 - [ ] Enviar taxas/certificados do Corpo de Bombeiros, taxas de licenciamento e alvará
 - [ ] Inserir no Notion
 - [ ] Cadastrar no Domínio

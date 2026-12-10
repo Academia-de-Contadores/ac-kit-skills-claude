@@ -1,6 +1,7 @@
 # Premissa de simulação da CBS em 2027
 
-**Atualizado em 2026-11-20.** Substitui a premissa de 2026-09-24 (9,21%) como
+**Atualizado em 2026-11-20; revisto em 2026-12-10** (acórdão do TCU, situação no
+Senado, Imposto Seletivo e split payment). Substitui a premissa de 2026-09-24 (9,21%) como
 cenário principal. Cada número abaixo traz data e fonte; o que não é alíquota
 fixada está marcado como **estimativa** ou **projeção**.
 
@@ -22,7 +23,7 @@ que está nesta página.
 
 | Item | Valor | Natureza | Data e fonte |
 |---|---|---|---|
-| Alíquota de referência da CBS 2027 calculada pelo TCU | **11,3%** | Cálculo oficial do TCU, **ainda pendente de resolução do Senado** | 28/10/2026, [Senado Notícias](https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027) |
+| Alíquota de referência da CBS 2027 calculada pelo TCU | **11,3%** (11,3468% arredondado) | Cálculo oficial do TCU, Acórdão 2.933/2026-Plenário (`fiscal:FIS-KB-193`), **ainda pendente de resolução do Senado** | 28/10/2026, [Senado Notícias](https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027) |
 | CBS efetivamente cobrada em 2027 (operação padrão) | **11,2%** | Conta: referência de 11,3% menos 0,1 ponto (art. 347 da LC 214/2025). Vale se o Senado mantiver 11,3% | LC 214/2025, art. 347 |
 | IBS em 2027 (teste) | **0,1%** (0,05% estadual + 0,05% municipal) | Fixado em lei | LC 214/2025, art. 344; ADCT, art. 127 |
 | CBS + IBS nominal em 2027, antes de créditos | **11,3%** | Conta ilustrativa (11,2% + 0,1%) | Derivado das duas linhas acima |
@@ -42,6 +43,20 @@ que está nesta página.
   Bernard Appy defendeu prorrogar o período de testes até o fim de 2027.
   **Nenhuma resolução aprovada até esta data.** Trate redução ou adiamento como
   possibilidade em debate, nunca como fato.
+
+### Situação em 2026-12-10
+
+- A CAE marcou a votação para 08/12/2026 e adiou para 09/12/2026, a pedido do
+  Ministério da Fazenda. O relator, senador Eduardo Braga, disse que há
+  divergência com a Fazenda e já se declarou contra os 11,3%. **Até 10/12/2026
+  não havia resolução do Senado.** Prazo informado pela Agência Senado em
+  04/12/2026: 15/12/2026 (uma notícia de 28/10 falava em 22/12). Se o Senado não
+  deliberar, vale o cálculo do TCU. Reconfira em 16/12/2026.
+- Imposto Seletivo: começa em **01/02/2027**, não em 01/01, pela MP 1.399/2026
+  (DOU de 04/11/2026; `comum:FED-41`). A MP ainda precisa virar lei (prazo
+  de deliberação até 12/02/2027). Não cite alíquota de IS sem conferir o texto.
+- PIS e Cofins são extintos em 01/01/2027 (EC 132/2023, ADCT art. 126, II;
+  `comum:FED-45`).
 
 ## Como montar o cenário de 2027
 
@@ -86,7 +101,7 @@ que "o imposto será 30% em 2027" nem que 30% é alíquota fixada. Em copy, use
 | Item | Valor | Fonte |
 |---|---|---|
 | Opção pelo Simples Nacional para 2027 | Encerrada em 15/10/2026 (pendências até 30/10/2026) | [Receita Federal, nov/2026](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs) |
-| Opção do optante pelo regime regular de IBS/CBS ("Simples híbrido") para jan–jun/2027 | Encerrada em **30/10/2026** (prorrogada de 30/09 pela Resolução CGSN nº 194, de 28/09/2026) | [Serpro](https://www.serpro.gov.br/menu/noticias/noticias-2026/opcao-simples-hibrido) |
+| Opção do optante pelo regime regular de IBS/CBS ("Simples híbrido") para jan–jun/2027 | Encerrada em **30/10/2026** (prorrogada de 30/09 pela Resolução CGSN nº 194, de 25/09/2026, publicada no DOU de 28/09/2026; `fiscal:FIS-KB-002`) | [Serpro](https://www.serpro.gov.br/menu/noticias/noticias-2026/opcao-simples-hibrido) |
 | Cancelamento das duas opções, em caráter irretratável | **De 03/11/2026 a 20/12/2026** (o texto original da Resolução CGSN nº 186/2026 dizia "último dia de novembro"; a data foi alterada) | Receita Federal, nov/2026; Serpro |
 | Próximas janelas para entrar ou sair do regime regular | Março e setembro de cada ano, a partir de 2027 | Serpro |
 
@@ -109,6 +124,11 @@ Nacional antes de orientar.
   segundo semestre de 2027, com vigência efetiva prevista para 2028.
 - Testes com PSPs desde 15/10/2026, sem cobrança. **Nenhum ato oficial fixou a
   data de início** até esta data. Não diga "split payment obrigatório em 2027".
+- Notícia, não ato (revisto em 2026-12-10): a imprensa (Folha, reproduzida pela
+  Contábeis em 28/10/2026) publicou um cronograma de 2027 por meio de
+  pagamento: 01/03 TEF, 03/05 TED e Pix por chave, 01/07 boleto e Pix dinâmico,
+  02/08 disponibilização geral e 04/10 boleto geral. Use só como "previsão
+  noticiada", sem data oficial, até sair ato do CGIBS ou da Receita.
 - Proposta do governo (notícias de 11 e 19/11/2026): manter a CBS em janeiro
   de 2027 e adiar em cerca de 30 dias o **primeiro recolhimento**. É proposta,
   depende do Congresso; não é lei.
@@ -122,7 +142,14 @@ Nacional antes de orientar.
 - [LC 214/2025, arts. 14, 344, 347 e 349](https://legis.senado.gov.br/norma/40180341/publicacao/40181429): rito de fixação e alíquotas da transição.
 - [Receita Federal — opções do Simples e do regime regular, nov/2026](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs)
 - [Serpro — prazo do regime regular prorrogado para 30/10 (Resolução CGSN nº 194)](https://www.serpro.gov.br/menu/noticias/noticias-2026/opcao-simples-hibrido)
+- [Senado Notícias, 04/12/2026: CBS na pauta da CAE, Acórdão 2.933/2026 e prazo de 15/12](https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae)
+- [Senado Notícias, 05/11/2026: MP 1.399 e o Imposto Seletivo em 01/02/2027](https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027)
+- [Contábeis, 28/10/2026: cronograma noticiado do split payment (notícia, não ato)](https://www.contabeis.com.br/noticias/80411/split-payment-comeca-a-ser-implementado-em-2027-veja-o-cronograma/)
 - [Receita Federal — transição](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/entenda)
 
 **Estado em 2026-11-20:** 11,3% é o cálculo oficial do TCU, aguardando a
 resolução do Senado (prazo informado de 15/12/2026). Reconfira antes de usar.
+
+**Estado em 2026-12-10:** ainda sem resolução do Senado (CAE adiou a votação
+para 09/12/2026). Fontes novas: Acórdão TCU 2.933/2026 (`fiscal:FIS-KB-193`),
+MP 1.399/2026 (`comum:FED-41`), EC 132/2023 (`comum:FED-45`).

@@ -89,7 +89,7 @@ Se o usuario usar comando, siga o modo:
 
 Se a pergunta envolver documento fiscal, pergunte ou identifique: NF-e, NFC-e, NFS-e, CT-e, BP-e, NFCom ou NF3e; versao do ERP/emissor; ambiente de homologacao ou producao; trecho XML ou print; CST/cClassTrib/IndOp; NCM ou NBS; tipo de operacao.
 
-Regra de versao: NF-e/NFC-e considera NT 2025.002 v1.40 conforme Deep Search; PDF original v1.34 e historico. NFS-e: NT 005 original e historica frente a documentacao mais nova apontada no Deep Search. CT-e/BP-e/NFCom/NF3e: orientar com ressalva e pedir validacao em portal oficial quando for resposta operacional definitiva.
+Regra de versao (atualizado em 10/12/2026): NF-e/NFC-e: conferir a versao vigente da NT 2025.002 no Portal NF-e antes de responder; a v1.60 foi divulgada em 04/12/2026, com novo leiaute em producao em 14/12/2026; v1.40 e v1.34 sao historicas. NFS-e: conferir a documentacao vigente no Portal NFS-e (em dez/2026: NT 004 + NT 007 e NT 009 em producao, Anexo VIII v1.02.00); NT 005 e historica. CT-e/BP-e/NFCom/NF3e: orientar com ressalva e pedir validacao em portal oficial quando for resposta operacional definitiva.
 
 ## Regras Especificas de Classificacao
 

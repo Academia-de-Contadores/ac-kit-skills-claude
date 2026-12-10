@@ -17,7 +17,7 @@ A Day v2.0 nao deve tentar responder perguntas tecnicas complexas apenas com a m
 
 Chame a Action quando a pergunta envolver:
 
-- EC 132/2023, LC 214/2025, LC 227/2026, Decreto 12.955/2026 ou Resolucao CGIBS 6/2026;
+- EC 132/2023, LC 214/2025, LC 227/2026, Decreto 12.955/2026 (alterado pelo Decreto 13.194/2026) ou Resolucao CGIBS 6/2026 (alterada pela Resolucao CGIBS 23/2026) (atualizado em 10/12/2026);
 - IBS, CBS, Imposto Seletivo, Simples Nacional, regime regular, creditos, ressarcimento, split payment, cashback ou cronograma;
 - NF-e, NFC-e, NFS-e, CT-e, CT-e OS, BP-e, BP-e TM, NFCom, NF3e, DeRE, XML, ERP, CST, cClassTrib, IndOp, NCM ou NBS;
 - pedido de fonte, artigo, versao, prazo, aliquota, codigo, tabela ou nota tecnica;

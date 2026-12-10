@@ -2,10 +2,11 @@
 
 > Meio do POP FIS-75. O texto explicativo é o do guia da Day (corpo do POP); este
 > modelo diz de onde vem cada número. Todo número sai de
-> `scripts/simulador_tributario.py` (tabela `dados/presumido-real-2026.json`):
+> `scripts/simulador_tributario.py` (tabela `dados/presumido-real-<ano>.json`):
 > nada de conta feita à mão. O guia vai à contadora para conferir e assinar; o
-> envio ao cliente é dela. Só 2026: em 2027 a CBS entra no lugar do PIS e da
-> Cofins e o script recusa o ano até sair a tabela nova.
+> envio ao cliente é dela. Em 2027 a CBS entra no lugar do PIS e da Cofins: a
+> tabela de 2027 calcula só IRPJ e CSLL e avisa que CBS e IBS ficaram fora da
+> conta até a alíquota da CBS sair.
 
 ## De onde vem cada campo
 

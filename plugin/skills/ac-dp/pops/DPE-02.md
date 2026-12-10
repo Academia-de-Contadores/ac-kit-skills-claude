@@ -43,12 +43,19 @@ ficha:
     - "número do simulador apresentado como certeza"
     - "começar o trabalho antes da primeira parcela"
     - "proposta com campo entre colchetes"
-    - "promessa de economia ou de data sem fonte (EC 141/2026 (jornada de 42h semanais com 2 folgas a partir de 16/12/2026 e 40h a partir de 16/12/2027, conforme o aviso do POP))"
+    - "promessa de economia ou de data sem fonte (EC 141/2026 (42h semanais e 2 repousos a partir de 16/12/2026, apurados pela média do mês, e 40h a partir de 16/12/2027; sem acordo coletivo, até 8h24 em 5 dias até 15/12/2027 pela cautelar do STF))"
     - "sugestão de reduzir salário ou pejotizar"
   fontes:
     - id: "dp:dp-014"
       sustenta: "EC 141/2026: 42 horas semanais e 2 repousos a partir de 16/12/2026 e 40 horas a partir de 16/12/2027, sem redução de salário; cláusulas coletivas incompatíveis perdem efeito em 2 meses (art. 3º)"
       vigencia: "promulgada em 16/10/2026"
+    - id: "dp:dp-238"
+      sustenta: "Decreto 13.173/2026: limite semanal e 2 repousos apurados pela média do mês-calendário, também na 12x36 e nos turnos de revezamento (arts. 2º e 3º); divisor do salário-hora 210 para 42h e 200 para 40h, valendo sempre o mais favorável ao empregado (art. 5º)"
+      vigencia: "decreto de 19/11/2026"
+    - id: "dp:dp-240"
+      sustenta: "STF, ADIs 8.041 e 8.042 (cautelar do Min. Flávio Dino): sem acordo coletivo até 15/12/2026, as 42h podem ser feitas em 5 dias de até 8h24, sem hora extra pelos 24 minutos, até 15/12/2027; 90 dias a partir de 16/12/2026 para renegociar as normas coletivas"
+      vigencia: "cautelar de 12/11/2026, ainda sem referendo do plenário"
+      observacao: "conferir no portal do STF antes de cada entrega"
     - id: "dp:dp-036"
       sustenta: "Mediador do MTE: CCT ou ACT registrada do cliente, com vigência e cláusulas de jornada, compensação e banco de horas"
   fontes_nao_se_aplica: null
@@ -79,7 +86,7 @@ ficha:
     - "proposta enviada com os números do simulador, escopo, limites e validade"
     - "follow-ups registrados no CRM"
     - "aceite escrito, cobrança e NFS-e separada emitidas e primeira parcela recebida"
-  reverificar_em: "2026-12-16"
+  reverificar_em: "2027-03-16"
   casos_de_borda:
     - "grupo econômico (soma os funcionários e aplica a régua uma vez)"
     - "várias unidades"
@@ -96,7 +103,7 @@ ficha:
 
 # DPE-02 · POP | Raio-X 6x1: conversa de venda, proposta e preço
 
-> **Atualização de legislação (30/11/2026): revisar antes de 16/12/2026.** A EC 141/2026 (promulgada em 16/10/2026, conferida no Planalto) fixa a jornada em 42h semanais com 2 folgas a partir de 16/12/2026 e em 40h a partir de 16/12/2027. Cláusulas de CCT incompatíveis perdem efeito em 16/12/2026, e não pode haver redução de salário nem de piso. A escala 6x1 deixa de ser permitida: o trabalho passa de "prever a mudança" para "implantar a 5x2 até 16/12". O texto da Day abaixo ainda não foi alterado. Base: `dp:dp-014` (EC 141/2026) no catálogo do DP da base de conhecimento.
+> **Atualização de legislação (10/12/2026).** A EC 141/2026 (`dp:dp-014`) fixa 42h semanais com 2 repousos a partir de 16/12/2026 e 40h a partir de 16/12/2027, sem redução de salário nem de piso. O Decreto 13.173/2026 (`dp:dp-238`) manda apurar o limite semanal e os 2 repousos pela média do mês-calendário (inclusive na 12x36 e nos turnos de revezamento) e fixa o divisor da hora em 210 (42h) e 200 (40h), valendo sempre o divisor mais favorável ao empregado, inclusive o menor da CCT. A Portaria MTE 2.041/2026 (`dp:dp-239`) detalha os repousos: 2 por semana, de 24h seguidas, um de preferência no domingo; por norma coletiva, média de 2 por semana no mês, com pelo menos 1 repouso a cada 6 dias de trabalho. Cautelar do STF nas ADIs 8.041 e 8.042 (`dp:dp-240`, 12/11/2026, ainda sem referendo do plenário): sem acordo coletivo até 15/12/2026, as 42h podem ser feitas em 5 dias de até 8h24, sem hora extra pelos 24 minutos, até 15/12/2027; há 90 dias a partir de 16/12/2026 para renegociar as cláusulas coletivas. A escala 6x1 de 44h deixa de caber em 16/12/2026. Conferir no STF se a cautelar segue valendo antes de cada entrega.
 
 > **Como a IA ajuda neste POP:** calcula o preço pela régua com o script `preco-raio-x`, preenche a proposta, o roteiro da ligação, o follow-up e o texto da cobrança pelo modelo `modelos/DPE-02-proposta-raio-x.modelo.md`, com os números só do simulador; quem envia, cobra e emite a NFS-e é a contadora.
 

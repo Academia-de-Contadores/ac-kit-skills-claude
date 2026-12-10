@@ -85,6 +85,9 @@ ficha:
       sustenta: "solução 357 do Domínio: configurar os parâmetros e gerar o arquivo da ECD (só por link)"
     - id: "contabil:ctb-029"
       sustenta: "solução 6973 do Domínio: checklist da ECD antes de gerar (só por link)"
+    - id: "comum:dp-013"
+      sustenta: "Lei 15.270/2025, art. 16-B, §§ 4º a 6º (na Lei 9.250): o redutor da tributação mínima do sócio de renda alta depende de demonstrações financeiras da PJ pela lei societária e pelas normas contábeis (na forma de regulamento); empresa fora do lucro real pode optar por cálculo simplificado do lucro contábil"
+      vigencia: "a partir do exercício 2027 (ano-calendário 2026)"
   fontes_nao_se_aplica: null
   calculo:
     script: null
@@ -121,6 +124,7 @@ ficha:
     - "ECD substituta"
     - "cliente sem e-CNPJ"
     - "signatário errado ou faltando"
+    - "cliente dispensado da ECD (Simples ou presumido com livro caixa) com sócio de renda alta: a escrituração completa e as demonstrações financeiras sustentam o redutor do art. 16-B da Lei 9.250 (comum:dp-013); avisar a contadora, regulamento ainda pendente"
   caso_teste: "evaluations/casos/CON-03.md"
   passa_para: "ECF na ac-fiscal, quando houver"
   executora: ac-contabil

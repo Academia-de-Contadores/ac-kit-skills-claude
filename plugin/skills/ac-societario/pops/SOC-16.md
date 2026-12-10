@@ -77,7 +77,7 @@ ficha:
   fontes:
     - id: "societario:FED-15"
       sustenta: "distrato de LTDA (Cap. II, Seção V): elementos mínimos, cláusulas obrigatórias (valor repartido, quem assume ativo e passivo, guarda dos livros) e assinatura de todos os sócios"
-      vigencia: "compilado até a IN DREI 01/2024; vigente em 30/11/2026"
+      vigencia: "Anexo IV compilado até a IN DREI 01/2024; IN 81 consolidada até a IN DREI/MEMP 1/2025 (nome empresarial, societario:FED-60); a IN DREI/MEMP 1/2026 (SINREM, societario:FED-20) veio depois: conferir se mexe no manual; vigente em 10/12/2026"
     - id: "societario:PR-06"
       sustenta: "fluxo da baixa de LTDA no Empresa Fácil: DBE antes, FCN da baixa isenta de taxa"
       vigencia: "guia de 2022 com telas até jul/2021"

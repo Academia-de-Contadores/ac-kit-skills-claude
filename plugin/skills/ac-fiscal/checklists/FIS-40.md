@@ -24,5 +24,6 @@ Antes: a IA preenche a ficha a partir do modelo `modelos/FIS-40-pedido-autorizac
 7. **Contadora ou outorgante (ato externo, gate):** com o ok da contadora, confirma o cadastro e conclui ao assinar com o gov.br ou o certificado. A pergunta com a opção "Não" do POP antigo está A VALIDAR: se aparecer, a contadora decide.
 8. **Contadora:** consulta a autorização (por outorgante) e salva o comprovante em `Clientes/<cliente>/FIS-40/`.
 9. **IA, depois do ato:** confere no comprovante o procurador, a vigência e os serviços.
+10. **Contadora (escritório como representante):** valida a autorização na aplicação da Receita em até 30 dias da concessão (IN RFB 2.320/2026, art. 7º, § 2º, `comum:RFB-28`) e salva o comprovante da validação. A IA só lembra o prazo e confere o comprovante.
 
 Pare se: o outorgante não tem gov.br prata ou ouro nem certificado; o procurador da ficha está errado; alguém pedir senha ou arquivo de certificado; a tela estiver diferente; houver autorização antiga ativa (a contadora decide se cancela).

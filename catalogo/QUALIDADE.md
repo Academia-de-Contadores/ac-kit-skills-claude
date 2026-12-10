@@ -4,16 +4,16 @@ Gerado por `python3 scripts/check_catalogo.py --relatorio`. Os critérios estão
 
 | Departamento | Skill | Linhas do SKILL.md | Caracteres da description | Arquivos | Cenários de teste | Observações |
 |---|---|---|---|---|---|---|
-| Contábil | `ac-contabil` | 59 | 189 | 87 | sim | beta |
+| Contábil | `ac-contabil` | 59 | 189 | 90 | sim | beta |
 | Contábil | `lancamentos-contabeis` | 162 | 243 | 23 | não | description começa em inglês; sem cenários de teste; beta |
-| Departamento Pessoal | `ac-dp` | 159 | 208 | 524 | sim | description começa em inglês |
+| Departamento Pessoal | `ac-dp` | 164 | 208 | 526 | sim | description começa em inglês |
 | Escritório e execução | `ac-assistente-escritorio` | 184 | 349 | 56 | sim | beta |
 | Escritório e execução | `ac-coleta-documentos` | 151 | 183 | 11 | sim | beta |
 | Escritório e execução | `ac-dominio-operador` | 197 | 198 | 30 | sim | beta |
 | Escritório e execução | `ac-integra-contador` | 153 | 230 | 22 | sim | beta |
-| Escritório e execução | `ac-irpf` | 122 | 165 | 17 | sim | beta |
+| Escritório e execução | `ac-irpf` | 124 | 165 | 18 | sim | beta |
 | Escritório e execução | `ac-portais-governo` | 206 | 263 | 28 | sim | beta |
-| Fiscal | `ac-fiscal` | 142 | 206 | 673 | sim | description começa em inglês |
+| Fiscal | `ac-fiscal` | 142 | 206 | 676 | sim | description começa em inglês |
 | Fiscal | `ac-notas-fiscais` | 151 | 270 | 67 | sim | beta |
 | Gestão e Processos do Escritório | `ac-entrada-clientes` | 99 | 289 | 27 | sim | description começa em inglês; beta |
 | Gestão e Processos do Escritório | `ac-processos-escritorio` | 94 | 145 | 83 | sim | description começa em inglês |
@@ -22,7 +22,7 @@ Gerado por `python3 scripts/check_catalogo.py --relatorio`. Os critérios estão
 | Instalação e Atualização | `ac-instalar-skills` | 77 | 268 | 1 | não | sem cenários de teste |
 | Marketing e Conteúdo | `ac-estrategista-conteudo-dai` | 102 | 231 | 115 | sim | description começa em inglês |
 | Reforma Tributária | `ac-concierge-combo-reforma-sem-surto` | 59 | 237 | 72 | sim | ok |
-| Reforma Tributária | `ac-reforma-tributaria-rag` | 109 | 231 | 146 | sim | ok |
+| Reforma Tributária | `ac-reforma-tributaria-rag` | 109 | 231 | 147 | sim | ok |
 | Societário e Legalização | `ac-societario` | 162 | 198 | 301 | sim | description começa em inglês |
 
 ## Erros

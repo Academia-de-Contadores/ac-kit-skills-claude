@@ -13,7 +13,7 @@
 |---|---|
 | `{{exercicio}}`, `{{ano_base}}` | ano corrente e anterior |
 | `{{inicio_prazo}}`, `{{fim_prazo}}` | site da Receita, conferido pela contadora em `{{data_conferencia}}` |
-| `{{limite_tributaveis}}`, `{{limite_isentos}}`, `{{limite_bens}}` | regras do exercício publicadas pela Receita, conferidas pela contadora |
+| `{{limite_tributaveis}}`, `{{limite_isentos}}`, `{{limite_bens}}`, `{{limite_rural}}` | regras do exercício publicadas pela Receita, conferidas pela contadora (no IRPF 2026 a receita bruta rural também era critério, `contabil:ctb-154`) |
 | `{{multa_minima}}`, `{{quotas_maximo}}`, `{{valor_minimo_quota}}` | regras do exercício, conferidas pela contadora |
 | `{{escritorio}}`, `{{canal}}`, `{{email}}` | dados do escritório |
 | `{{data_conferencia}}` | data em que a contadora conferiu os números |
@@ -22,7 +22,7 @@
 
 1. **Imposto de Renda {{exercicio}}:** período de entrega da declaração, ano-base {{ano_base}}.
 2. **Prazo de entrega:** de {{inicio_prazo}} até {{fim_prazo}}. Enviar os documentos o quanto antes.
-3. **Quem precisa declarar:** rendimentos tributáveis acima de {{limite_tributaveis}}; isentos acima de {{limite_isentos}}; bens acima de {{limite_bens}} em 31/12/{{ano_base}}; bolsa, ganho de capital e exterior conforme as regras do exercício.
+3. **Quem precisa declarar:** rendimentos tributáveis acima de {{limite_tributaveis}}; isentos acima de {{limite_isentos}}; bens acima de {{limite_bens}} em 31/12/{{ano_base}}; receita bruta da atividade rural acima de {{limite_rural}}; bolsa, ganho de capital e exterior conforme as regras do exercício. A partir do IRPF 2027: quem recebeu mais de R$ 600 mil no ano (somando isentos e lucros) entra na tributação mínima, e quem recebeu lucros acima de R$ 50 mil por mês da mesma empresa teve 10% retidos (Lei 15.270/2025, `fiscal:FIS-KB-014`); a regra de obrigatoriedade sai na IN do exercício.
 4. **Documentos necessários:** lista do FIS-52.
 5. **Imposto a pagar:** quota única ou até {{quotas_maximo}} quotas (mínimo de {{valor_minimo_quota}} por quota), conforme a regra do exercício.
 6. **Multa por atraso:** mínimo de {{multa_minima}}, conforme a regra do exercício.

@@ -32,9 +32,14 @@ ficha:
       formato: "confirmação escrita (MD ou mensagem)"
       obrigatorio: true
       muda_resultado: true
-    - documento: "relatório de Fator R, folha dos últimos 12 meses, se a empresa tem Fator R"
+    - documento: "folha de salários dos últimos 12 meses (FS12): nos PA 11/2026 e 12/2026 em todas as atividades; nos outros meses, só se a empresa tem Fator R"
       origem: sistema
-      formato: "resultado do fator_r.py (FIS-32)"
+      formato: "relatório do Domínio ou resultado do fator_r.py (FIS-32)"
+      obrigatorio: false
+      muda_resultado: true
+    - documento: "no PA 12/2026, para cliente que estava no regime de caixa em 2026: valores das vendas e serviços até 31/12/2026 ainda não recebidos, inclusive parcelas a vencer"
+      origem: cliente
+      formato: "planilha (CSV ou XLSX) com nota, data, valor e parcelas em aberto"
       obrigatorio: false
       muda_resultado: true
     - documento: "contadora logada no ISS, no Domínio e no e-CAC"
@@ -47,12 +52,16 @@ ficha:
     - "há notas canceladas ou substituídas no mês?"
     - "o cliente teve receita de mercadoria, exportação ou retenção de ISS?"
     - "a empresa está sujeita ao Fator R?"
+    - "no PA 12/2026: o cliente estava no regime de caixa em 2026 e tem valores a receber em 31/12/2026?"
     - "o município é SJP ou Curitiba?"
   pare_se:
     - "o XML do ISS não bate com o faturamento informado pelo cliente"
     - "a receita acumulada chega perto do sublimite ou do limite do Simples"
     - "o valor da apuração no Domínio diverge da expectativa"
     - "há nota fora do mês de competência"
+    - "PA 11 ou 12/2026 sem a folha dos 12 meses (FS12) de todas as atividades"
+    - "PA 12/2026 de cliente no regime de caixa sem a lista dos valores a receber em 31/12/2026 (eles entram nesta apuração)"
+    - "cliente que entra no Simples em 01/01/2027 vindo de fora do regime ou do MEI sem conferência do módulo Receitas Anteriores à Opção (prazos 20/12/2026 e 20/01/2027)"
     - "qualquer transmissão no PGDAS ou entrada no e-CAC (a contadora logada faz; nunca automatizar)"
   fontes:
     - id: "fiscal:FIS-KB-001"
@@ -74,6 +83,14 @@ ficha:
       sustenta: "catálogo de serviços do Integra Contador (idSistema e idServico) para conferir qual serviço da API substitui este checklist"
     - id: "softwares:IC-02"
       sustenta: "procuração do e-CAC exigida por serviço do Integra Contador, condição para usar a API no lugar do checklist"
+    - id: "softwares:SN-03"
+      sustenta: "PGDAS-D atualizado: nos PA 11/2026 e 12/2026 a folha dos 12 meses (FS12) é informada em todas as atividades e acaba a escolha entre caixa e competência"
+      vigencia: "PA 11/2026"
+    - id: "fiscal:FIS-KB-151"
+      sustenta: "Res. CGSN 196/2026, art. 144-C: no regime de caixa, os valores não recebidos até 31/12/2026, inclusive parcelas a vencer, entram na apuração de 12/2026 e o recebimento posterior não é tributado de novo; em 2027 a receita é reconhecida na emissão do documento fiscal"
+      vigencia: "DOU 24/11/2026; efeitos em 01/01/2027"
+    - id: "fiscal:FIS-KB-152"
+      sustenta: "roteiro do módulo Receitas Anteriores à Opção do PGDAS-D: prazos de 20/12/2026 e 20/01/2027 para quem entra no Simples em 2027"
     - id: "comum:RFB-28"
       sustenta: "IN RFB 2.320/2026, art. 13: procuração e autorização de acesso aos serviços digitais da RFB; por isso o acesso ao sistema da Receita fica com a contadora logada, sem automação"
     - id: "softwares:ECAC-06"
@@ -83,6 +100,7 @@ ficha:
     script: "scripts/fator_r.py"
     dados:
       - "dados/simples-fator-r-2026.json"
+      - "dados/simples-fator-r-2027.json"
     descricao: "Fator r e anexo conferidos pelo FIS-32 (fator_r.py); o valor do DAS vem do Domínio ou do PGDAS-D (tabelas dos Anexos fora da base)"
   meio:
     tipo: checklist
@@ -105,8 +123,10 @@ ficha:
   gate_humano: "a contadora confere o quadro preparado, entra no sistema da Receita com o login dela e transmite ou emite ela mesma; a IA não entra no sistema"
   evidencia:
     - "declaração e recibo do PGDAS-D em PDF salvos no portal do cliente e no Drive, mais o relatório de serviços do Domínio"
-  reverificar_em: null
+  reverificar_em: "2027-01-20"
   casos_de_borda:
+    - "PA 12/2026 de cliente no regime de caixa: valores a receber em 31/12/2026 entram na base de dezembro; recebimento em 2027 não entra de novo"
+    - "nota de 2026 cancelada ou devolvida em 2027: ajuste no período de apuração original"
     - "mês com nota cancelada"
     - "nota de serviço com ISS retido (não entra na guia)"
     - "empresa com atividade de dois anexos"
@@ -120,6 +140,14 @@ ficha:
 ---
 
 # FIS-36 · POP | Simples Nacional com movimento
+
+> **Atualização de legislação (10/12/2026)**
+>
+> - **PA 11/2026 e 12/2026:** o PGDAS-D pede a folha dos 12 meses (FS12) de **todas** as atividades, e não só de quem tem Fator r; a escolha entre caixa e competência deixou de existir (`softwares:SN-03`).
+> - **Regime de caixa (Res. CGSN 196/2026, art. 144-C):** quem apurava pelo caixa em 2026 inclui na apuração de **12/2026** (DAS com vencimento em 20/01/2027) os valores não recebidos até 31/12/2026, inclusive parcelas a vencer. O que for recebido em 2027 não é tributado de novo. A partir de 2027 a receita entra pela emissão da nota (`fiscal:FIS-KB-151`).
+> - **Quem entra no Simples em 01/01/2027** (inclusive ex-MEI): conferir no PGDAS-D o módulo Receitas Anteriores à Opção até **20/12/2026** (dez/2025 a nov/2026) e até **20/01/2027** (dez/2026); sem revisão valem os valores pré-preenchidos (`fiscal:FIS-KB-152`).
+>
+> Base: `references/legislacao-vigente.md` desta skill.
 
 > **Como a IA ajuda neste POP:** a IA soma as notas do XML, confere com a confirmação do cliente e com a apuração do Domínio, usa o Fator r do FIS-32 e monta a planilha da apuração com o rascunho da mensagem. A transmissão no PGDAS-D e a guia ficam com a contadora logada, sem automação; a API do Integra Contador só com o ok da AC.
 

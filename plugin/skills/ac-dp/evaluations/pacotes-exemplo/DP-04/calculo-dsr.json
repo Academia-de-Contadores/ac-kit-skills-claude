@@ -2,13 +2,13 @@
   "calculo": "dsr",
   "competencia": "2026-11",
   "resultado": {
-    "valor_variavel": "825.00",
+    "valor_variavel": "1105.50",
     "dias_uteis": 27,
     "domingos_feriados": 4,
-    "dsr": "122.22"
+    "dsr": "163.78"
   },
   "memoria": [
-    "DSR = R$ 825,00 / 27 dias úteis x 4 domingos e feriados = R$ 122,22"
+    "DSR = R$ 1.105,50 / 27 dias úteis x 4 domingos e feriados = R$ 163,78"
   ],
   "parametros_usados": [
     {
@@ -27,6 +27,7 @@
   "ressalvas": [
     "Ressalva a conferir (não é lacuna): os artigos citados aqui estão em leis catalogadas na base (CLT, Leis 4.090, 4.749, 7.418, 8.036, 8.212, 12.506, 605 e LC 123), mas o texto de cada artigo não foi lido no texto oficial pela base em 2026-11-30. O número e o artigo batem com a calculadora dp:dp-069. A Day confere cada artigo no link oficial e troca a ressalva por 'conferido_por'.",
     "Ressalva a conferir: o terço de férias é da Constituição (art. 7º, XVII), que não está na base; entra pela Súmula 328 do TST (dp:dp-043).",
+    "Ressalva a conferir: a tolerância de 8h24 por dia (dp:dp-240) é cautelar do STF ainda sem referendo do plenário; conferir no portal do STF antes de cada entrega. Vale só quando não há acordo ou convenção coletiva sobre a nova jornada.",
     "Ressalva a conferir (não é lacuna): o salário-família vem da página do eSocial (dp:dp-033); a portaria no DOU (dp:dp-050) não foi conferida."
   ],
   "dados": [

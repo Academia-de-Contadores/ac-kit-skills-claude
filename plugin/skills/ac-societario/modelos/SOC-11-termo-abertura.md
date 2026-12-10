@@ -34,6 +34,8 @@
 | Sócio majoritário | {{socio_majoritario}} |
 | Área do estabelecimento | {{endereco.area_m2}} m² |
 | Forma de atuação | {{empresa.forma_atuacao}} |
+| Regime tributário | {{empresa.regime_tributario.regime}} |
+| No Simples: IBS e CBS dentro do Simples ou no regime regular | {{empresa.regime_tributario.ibs_cbs}} |
 
 | CNAE | Descrição | Principal |
 |---|---|---|
@@ -65,6 +67,7 @@ Aceite do cliente: {{forma_aceite}} em {{data_aceite}} por {{nome_quem_aceitou}}
 |---|---|
 | `empresa.*`, `endereco.*`, `socios[]` | ficha da abertura (JSON), preenchida com o checklist do SOC-10 e a entrevista |
 | natureza jurídica, porte, CNAEs e principal | **decisão da contadora** (`empresa.cnaes_definidos_pela_contadora: true`); sem isso, parar |
+| regime e IBS e CBS | **decisão da contadora** (`empresa.regime_tributario`, com `ibs_cbs` "simples" ou "regular"; Res. CGSN 186/2026 alterada pela 194/2026, `comum:FED-57`); sem decisão, deixar `{{campo}}` e avisar |
 | `quantidade_socios` | contagem de `socios[]` |
 | `socio_majoritario` | sócio com mais quotas em `socios[].quotas`; empate: escrever "não há (quotas iguais)" |
 | descrição do CNAE | tabela CNAE-Subclasses 2.3 (`comum:RFB-17`), igual à da ficha |

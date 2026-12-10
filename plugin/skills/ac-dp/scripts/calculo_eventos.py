@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Contas dos eventos do DP: férias, 13º, aviso prévio, rescisão, horas extras,
 DSR, adiantamento, vale-transporte, salário-família, pró-labore, Fator R,
-jornada e escala (EC 141/2026), saldo de reembolso de salário-maternidade e
+jornada e escala (EC 141/2026, Decreto 13.173/2026), licença-paternidade
+(Lei 15.371/2026), saldo de reembolso de salário-maternidade e
 salário-família (PER/DCOMP) e o preço do Raio-X 6x1.
 
 Complementa ``calculo_folha.py`` (que confere INSS, IRRF e FGTS da folha do
@@ -24,6 +25,11 @@ Uso (exemplos com os clientes fictícios):
   python3 calculo_eventos.py fator-r --folha-12m 60000 --receita-12m 200000 --faturamento-mes 18000
   python3 calculo_eventos.py preco-raio-x --funcionarios 12 --implantacao
   python3 calculo_eventos.py jornada --dia seg-sex=08:00-12:00,13:00-17:00 --dia sab=08:00-12:00 --data 2026-12-16
+  python3 calculo_eventos.py horas-extras --salario 2300 --horas 4 --competencia 2026-12 --data-referencia 2026-12-20
+  python3 calculo_eventos.py jornada-mes --competencia 2027-01 --horas-mes 180 --repousos-mes 10 --maior-sequencia 5
+  python3 calculo_eventos.py hora-minima --competencia 2026-11
+  python3 calculo_eventos.py licenca-paternidade --inicio 2027-03-10
+  python3 calculo_eventos.py cpp-cprb --competencia 2027-01 --folha 30000
   python3 calculo_eventos.py saldo-reembolso --credito 2026-08=1500 --compensado 2026-08=900
 
 Regras da casa (as mesmas do calculo_folha.py):
@@ -93,6 +99,11 @@ def _mais_meses(data, meses):
     mes = mes % 12 + 1
     dia = min(data.day, calendar.monthrange(ano, mes)[1])
     return dt.date(ano, mes, dia)
+
+
+def _n(valor):
+    """Decimal sem zeros à direita e sem notação científica (220.00 vira 220; 8.40 vira 8.4)."""
+    return format(Decimal(valor).normalize(), "f")
 
 
 def _anos_completos(inicio, fim):
@@ -504,7 +515,17 @@ def dsr(prm, valor, dias_uteis, domingos_feriados):
     return _resultado(prm, "dsr", dados, memoria, [prm.fonte("dsr", "formula")])
 
 
-def horas_extras(prm, salario, horas, adicional=None, divisor=None, jornada_semanal=None, dias_uteis=None, domingos_feriados=None):
+def divisor_legal(prm, data):
+    """Divisor legal do salário-hora na data (220 até 15/12/2026, 210 até 15/12/2027, 200 depois; Decreto 13.173/2026)."""
+    item = prm.p["horas_extras"]["divisor_legal"]
+    faixa = _faixa_vigente(item, data, "horas_extras.divisor_legal")
+    return _num(faixa["valor"], "horas_extras.divisor_legal"), faixa
+
+
+def horas_extras(prm, salario, horas, adicional=None, divisor=None, jornada_semanal=None, dias_uteis=None, domingos_feriados=None,
+                 data_referencia=None):
+    """Horas extras com o divisor da data. Vale o menor divisor entre o legal da data, o da jornada contratual e o
+    informado (CCT ou contrato): o mais favorável ao empregado (Decreto 13.173/2026, art. 5º, parágrafo único)."""
     salario = _valor(salario, "salário")
     horas = _valor(horas, "horas")
     minimo = prm.par("horas_extras", "adicional_minimo")
@@ -513,27 +534,119 @@ def horas_extras(prm, salario, horas, adicional=None, divisor=None, jornada_sema
         adicional = adicional / 100
     if adicional < minimo:
         raise ErroDeEntrada("adicional de %s abaixo do mínimo legal de %s (CLT, art. 59, § 1º)" % (cf.pct(adicional), cf.pct(minimo)))
+    ref = _data(data_referencia, "data de referência") if data_referencia else prm.data
+    legal, faixa = divisor_legal(prm, ref)
     alertas = []
-    if divisor is None:
-        jornada = Decimal(str(jornada_semanal or 44))
-        divisor = jornada / 6 * 30
-        if jornada != 44:
-            alertas.append("divisor %s calculado pela jornada de %sh; conferir na CCT" % (divisor.normalize(), jornada.normalize()))
-        else:
-            alertas.append("divisor 220 (44h); com a EC 141/2026 a jornada cai para 42h a partir de 16/12/2026: conferir o divisor na CCT")
-    divisor = Decimal(str(divisor))
+    candidatos = [(legal, "legal em %s (%s)" % (ref.strftime("%d/%m/%Y"), faixa["artigo"]))]
+    if jornada_semanal:
+        jornada = Decimal(str(jornada_semanal))
+        candidatos.append((jornada / 6 * 30, "jornada contratual de %sh (%s / 6 x 30)" % (_n(jornada), _n(jornada))))
+    if divisor is not None:
+        candidatos.append((_num(divisor, "divisor"), "informado (CCT ou contrato)"))
+    escolhido, origem = min(candidatos, key=lambda c: c[0])
+    for valor_c, origem_c in candidatos:
+        if valor_c > escolhido:
+            alertas.append("divisor %s (%s) é maior que %s (%s): vale o mais favorável ao empregado (Decreto 13.173/2026, art. 5º, parágrafo único)"
+                           % (_n(valor_c), origem_c, _n(escolhido), origem))
+    alertas.append("divisor %s (%s); conferir se a CCT do cliente traz divisor menor" % (_n(escolhido), origem))
+    if not data_referencia:
+        fim_mes = _mais_meses(prm.data.replace(day=1), 1) - dt.timedelta(days=1)
+        for v in prm.p["horas_extras"]["divisor_legal"]["vigencias"]:
+            ini = dt.date.fromisoformat(v["inicio"]) if v.get("inicio") else None
+            if ini and prm.data < ini <= fim_mes:
+                alertas.append("a partir de %s o divisor legal passa a %s (%s): calcule à parte as horas feitas desde essa data (--data-referencia)"
+                               % (ini.strftime("%d/%m/%Y"), v["valor"], v["artigo"]))
+    divisor = escolhido
     hora = salario / divisor
     valor = cf.centavos(hora * (1 + adicional) * horas)
-    dados = {"valor_hora": cf.centavos(hora), "divisor": divisor, "adicional": adicional, "horas": horas, "valor_horas_extras": valor, "alertas": alertas}
-    memoria = ["hora normal = %s / %s = %s" % (cf.br(salario), divisor.normalize(), cf.br(hora)),
-               "horas extras = hora x (1 + %s) x %s h = %s" % (cf.pct(adicional), horas.normalize(), cf.br(valor))]
-    fontes = [prm.fonte("horas_extras", "adicional_minimo"), prm.fonte("horas_extras", "divisor_formula")]
+    dados = {"valor_hora": cf.centavos(hora), "divisor": divisor, "divisor_legal": legal, "data_referencia": ref.isoformat(),
+             "adicional": adicional, "horas": horas, "valor_horas_extras": valor, "alertas": alertas}
+    memoria = ["divisor = menor entre %s = %s" % ("; ".join("%s (%s)" % (_n(v), o) for v, o in candidatos), _n(divisor)),
+               "hora normal = %s / %s = %s" % (cf.br(salario), _n(divisor), cf.br(hora)),
+               "horas extras = hora x (1 + %s) x %s h = %s" % (cf.pct(adicional), _n(horas), cf.br(valor))]
+    fontes = [prm.fonte("horas_extras", "adicional_minimo"), prm.fonte("horas_extras", "divisor_formula"),
+              {"parametro": "horas_extras.divisor_legal", "artigo": faixa["artigo"], "fontes": faixa.get("confirmado_por", [])},
+              prm.fonte("horas_extras", "divisor_mais_favoravel")]
     if dias_uteis:
         d = dsr(prm, valor, dias_uteis, domingos_feriados or 0)["resultado"]["dsr"]
         dados["dsr_sobre_extras"] = d
         memoria.append("DSR sobre as extras = %s / %s x %s = %s" % (cf.br(valor), dias_uteis, domingos_feriados or 0, cf.br(d)))
         fontes.append(prm.fonte("dsr", "formula"))
     return _resultado(prm, "horas_extras", dados, memoria, fontes)
+
+
+def hora_minima(prm, data_referencia=None):
+    """Salário mínimo do ano dividido pelo divisor legal da data (conta de conferência do horista, DP-04)."""
+    ref = _data(data_referencia, "data de referência") if data_referencia else prm.data
+    legal, faixa = divisor_legal(prm, ref)
+    sm = prm.salario_minimo
+    hora = cf.centavos(sm / legal)
+    dados = {"salario_minimo": sm, "divisor_legal": legal, "data_referencia": ref.isoformat(), "hora_minima": hora,
+             "alertas": ["LACUNA DE FONTE OFICIAL: não há ato que diga se o valor-hora do salário mínimo sobe com o divisor 210; "
+                         "o decreto do salário mínimo traz o valor por hora (R$ 7,37 em 2026, dp:dp-035). Pare e chame a contadora antes de usar o valor com divisor 210."]
+             if legal != 220 else []}
+    memoria = ["hora mínima = %s / %s = %s" % (cf.br(sm), _n(legal), cf.br(hora))]
+    fontes = [{"parametro": "salario_minimo", "artigo": "decreto do salário mínimo do ano", "fontes": prm.v["salario_minimo"].get("confirmado_por", [])},
+              {"parametro": "horas_extras.divisor_legal", "artigo": faixa["artigo"], "fontes": faixa.get("confirmado_por", [])}]
+    return _resultado(prm, "hora_minima", dados, memoria, fontes)
+
+
+def licenca_paternidade(pasta, inicio, empresa_cidada=False):
+    """Dias de licença e salário-paternidade pela data de início e fim da estabilidade (Lei 15.371/2026)."""
+    pasta = Path(pasta) if pasta else cf.DADOS_PADRAO
+    p = json.loads((pasta / "parametros-trabalhistas.json").read_text(encoding="utf-8"))
+    lp = p["licenca_paternidade"]
+    inicio = _data(inicio, "início da licença")
+    faixa = _faixa_vigente(lp, inicio, "licenca_paternidade")
+    dias = int(_num(faixa["valor"], "licenca_paternidade"))
+    extra = int(_num(lp["empresa_cidada_dias_a_mais"]["valor"], "empresa_cidada")) if empresa_cidada else 0
+    total = dias + extra
+    fim = inicio + dt.timedelta(days=total - 1)
+    estab = _mais_meses(fim, int(_num(lp["estabilidade_meses_apos_fim"]["valor"], "estabilidade")))
+    ids = []
+    for item in (faixa, lp["estabilidade_meses_apos_fim"]) + ((lp["empresa_cidada_dias_a_mais"],) if empresa_cidada else ()):
+        for i in item.get("confirmado_por", []):
+            if i not in ids:
+                ids.append(i)
+    dados = {"inicio": inicio.isoformat(), "dias_lei": dias, "dias_empresa_cidada": extra, "dias_total": total,
+             "fim_licenca": fim.isoformat(), "estabilidade_ate": estab.isoformat(),
+             "quem_paga": "a empresa paga o salário-paternidade na folha e pede o reembolso à Previdência (Lei 8.213, art. 73-D)",
+             "alertas": ["dispensa sem justa causa vedada até %s; dispensa que frustre a licença gera indenização em dobro (Lei 15.371/2026, art. 4º)" % estab.strftime("%d/%m/%Y")]}
+    memoria = ["dias = %d (%s)%s = %d" % (dias, faixa["artigo"], " + %d da Empresa Cidadã" % extra if extra else "", total),
+               "fim = %s + %d dias - 1 = %s; estabilidade até 1 mês depois = %s" % (inicio.strftime("%d/%m/%Y"), total, fim.strftime("%d/%m/%Y"), estab.strftime("%d/%m/%Y"))]
+    return {"calculo": "licenca_paternidade", "resultado": dados, "memoria": memoria, "fontes": ids,
+            "dados": ["dados/parametros-trabalhistas.json"],
+            "ressalvas": ["o reembolso do salário-paternidade depende de regulamento da Previdência (Lei 8.213, art. 73-D, § 1º): conferir como compensar antes da primeira competência de 2027"]}
+
+
+def cpp_cprb(pasta, competencia, folha=None):
+    """Contribuição patronal sobre a folha de quem optou pela CPRB, na reoneração gradual (Lei 14.973/2024)."""
+    pasta = Path(pasta) if pasta else cf.DADOS_PADRAO
+    data = cf._competencia(competencia)
+    caminho = pasta / ("cprb-%d.json" % data.year)
+    if not caminho.is_file():
+        raise SemTabelaVigente("falta %s para a competência %s (a partir de 2028 a folha volta aos 20%% cheios; conferir a lei)" % (caminho.name, data.strftime("%Y-%m")))
+    d = json.loads(caminho.read_text(encoding="utf-8"))
+    cf._vigente(d, data, caminho.name)
+    cheia = _num(d["aliquota_cheia_art22"]["valor"], "aliquota_cheia_art22")
+    fracao = _num(d["fracao_folha"]["valor"], "fracao_folha")
+    aliq = cheia * fracao
+    dados = {"competencia": data.strftime("%Y-%m"), "aliquota_folha": aliq, "fracao_folha": fracao, "fracao_cprb": _num(d["fracao_cprb"]["valor"], "fracao_cprb"),
+             "decimo_terceiro_sem_contribuicao": d["decimo_terceiro_sem_contribuicao_na_substituicao"]["valor"] == "sim",
+             "alertas": ["só para empresa dos setores da Lei 12.546/2011 que optou pela CPRB no ano; sem a opção, a parte da empresa é de %s" % cf.pct(cheia)]}
+    memoria = ["alíquota sobre a folha = %s x %s = %s (%s)" % (cf.pct(cheia), _n(fracao), cf.pct(aliq), d["fracao_folha"]["artigo"]),
+               "CPRB = alíquota cheia da atividade x %s (%s)" % (_n(dados["fracao_cprb"]), d["fracao_cprb"]["artigo"])]
+    if folha is not None:
+        base = _valor(folha, "folha")
+        dados["folha"] = base
+        dados["contribuicao_folha"] = cf.centavos(base * aliq)
+        memoria.append("contribuição sobre a folha = %s x %s = %s" % (cf.br(base), cf.pct(aliq), cf.br(dados["contribuicao_folha"])))
+    ids = []
+    for f in d["fontes"]:
+        ids.append(f["id"])
+    return {"calculo": "cpp_cprb", "resultado": dados, "memoria": memoria, "fontes": ids, "dados": ["dados/" + caminho.name],
+            "ressalvas": ["a alíquota cheia da CPRB depende da atividade (Lei 12.546/2011, arts. 7º-A e 8º-A) e do CNAE: o script não a escolhe",
+                          "RAT/FAP e terceiros não mudam com a reoneração: seguem no Domínio"]}
 
 
 # ---------------------------------------------------------------------------
@@ -806,6 +919,14 @@ def jornada(pasta, dias, data=None):
     rep = _faixa_vigente(j["repousos_semanais_dias"], data, "jornada.repousos_semanais_dias")
     lim_sem = _num(sem["valor"], "limite_semanal") * 60
     repousos_min = int(_num(rep["valor"], "repousos"))
+    tol = None
+    if j.get("tolerancia_diaria_sem_acordo"):
+        try:
+            tol = _faixa_vigente(j["tolerancia_diaria_sem_acordo"], data, "jornada.tolerancia_diaria_sem_acordo")
+        except SemTabelaVigente:
+            tol = None
+    n_dias = len([d for d in DIAS_SEMANA if d in escala])
+    lim_tol = _num(tol["valor"], "tolerancia") * 60 if tol and n_dias <= int(tol["dias_por_semana_maximo"]) else None
     alertas, por_dia, total = [], [], 0
     for d in DIAS_SEMANA:
         if d not in escala:
@@ -818,6 +939,9 @@ def jornada(pasta, dias, data=None):
         a_dia = []
         if trab > max_dia:
             a_dia.append("%s: %s passa de %s por dia (8 horas mais 2 extras, CLT art. 59): pare e chame a contadora" % (d, _hm(trab), _hm(max_dia)))
+        elif lim_tol is not None and trab <= lim_tol:
+            a_dia.append("%s: %s passa de %s por dia: sem acordo coletivo sobre a nova jornada, até %s por dia em até %s dias é permitido sem hora extra pelos minutos a mais até %s (%s); com acordo, vale o acordo"
+                         % (d, _hm(trab), _hm(lim_dia), _hm(lim_tol), tol["dias_por_semana_maximo"], dt.date.fromisoformat(tol["fim"]).strftime("%d/%m/%Y"), tol["artigo"]))
         elif trab > lim_dia:
             a_dia.append("%s: %s passa de %s por dia: só com acordo de compensação ou banco de horas (CLT art. 59) ou como hora extra" % (d, _hm(trab), _hm(lim_dia)))
         for acima, minimo in faixas_int:
@@ -839,7 +963,8 @@ def jornada(pasta, dias, data=None):
     if total > lim_sem:
         alertas.append("semana de %s passa do limite de %s em %s (%s)" % (_hm(total), _hm(lim_sem), data.strftime("%d/%m/%Y"), sem["artigo"]))
     if repousos < repousos_min:
-        alertas.append("%d dia(s) de repouso na semana; o mínimo é %d em %s (%s)" % (repousos, repousos_min, data.strftime("%d/%m/%Y"), rep["artigo"]))
+        alertas.append("%d dia(s) de repouso na semana; o mínimo é %d em %s (%s); só com norma coletiva vale a média do mês (Portaria MTE 2.041/2026, art. 4º, § 3º): use jornada-mes"
+                       % (repousos, repousos_min, data.strftime("%d/%m/%Y"), rep["artigo"]))
     marcos = []
     for item, nome in ((j["limite_semanal_horas"], "limite semanal"), (j["repousos_semanais_dias"], "repousos")):
         for v in item["vigencias"]:
@@ -856,7 +981,7 @@ def jornada(pasta, dias, data=None):
     memoria = ["semana = soma dos períodos de cada dia = %s; limite em %s = %s (%s)" % (_hm(total), data.strftime("%d/%m/%Y"), _hm(lim_sem), sem["artigo"]),
                "repousos = 7 - %d dias trabalhados = %d; mínimo %d (%s)" % (len(trabalhados), repousos, repousos_min, rep["artigo"])]
     ids = []
-    for item in (j["limite_diario_horas"], j["maximo_diario_com_extras_horas"], sem, rep, j["intervalo_intrajornada"], j["interjornada_horas"]):
+    for item in (j["limite_diario_horas"], j["maximo_diario_com_extras_horas"], sem, rep, j["intervalo_intrajornada"], j["interjornada_horas"]) + ((tol,) if lim_tol is not None else ()):
         for i in item.get("confirmado_por", []):
             if i not in ids:
                 ids.append(i)
@@ -865,7 +990,65 @@ def jornada(pasta, dias, data=None):
             "ressalvas": list(p.get("ressalvas", [])) + [
                 "EC 141/2026, art. 5º: lei complementar pode dar transição a MEI, ME e EPP (não editada em 30/11/2026); conferir antes de aplicar a data a esses clientes",
                 "a CCT do cliente pode ter regra própria de compensação; o script não lê a CCT",
-                "trabalho noturno, turno que vira o dia, 12x36 e escalas de mais de uma semana não são tratados"]}
+                "trabalho noturno e turno que vira o dia não são tratados; 12x36, turnos de revezamento e escalas de mais de uma semana vão pela média do mês (jornada-mes, Decreto 13.173/2026)",
+                "a tolerância de 8h24 por dia vem de cautelar do STF (ADIs 8.041 e 8.042) ainda sem referendo do plenário: conferir no STF antes de entregar"]}
+
+
+def jornada_mes(pasta, competencia, horas_no_mes, repousos_no_mes, maior_sequencia_trabalho=None, data=None):
+    """Limite semanal e 2 repousos pela média do mês-calendário (Decreto 13.173/2026, arts. 2º e 3º; Portaria MTE 2.041/2026).
+
+    Para 12x36, turnos de revezamento e regime compensatório por norma coletiva. Semanas do mês = dias do mês / 7.
+    """
+    pasta = Path(pasta) if pasta else cf.DADOS_PADRAO
+    p = json.loads((pasta / "parametros-trabalhistas.json").read_text(encoding="utf-8"))
+    j = p["jornada"]
+    mes = cf._competencia(competencia)
+    dias_mes = calendar.monthrange(mes.year, mes.month)[1]
+    ref = _data(data, "data") if data else mes.replace(day=dias_mes)
+    sem = _faixa_vigente(j["limite_semanal_horas"], ref, "jornada.limite_semanal_horas")
+    rep = _faixa_vigente(j["repousos_semanais_dias"], ref, "jornada.repousos_semanais_dias")
+    horas = _valor(horas_no_mes, "horas no mês")
+    repousos = int(repousos_no_mes)
+    if repousos < 0 or repousos > dias_mes:
+        raise ErroDeEntrada("repousos no mês fora de 0 a %d" % dias_mes)
+    semanas = Decimal(dias_mes) / 7
+    media_horas = (horas / semanas).quantize(Decimal("0.01"), ROUND_HALF_UP)
+    media_rep = (Decimal(repousos) / semanas).quantize(Decimal("0.01"), ROUND_HALF_UP)
+    lim = _num(sem["valor"], "limite semanal")
+    rep_min = int(_num(rep["valor"], "repousos"))
+    alertas = []
+    if horas / semanas > lim:
+        alertas.append("média de %s h por semana passa do limite de %s h em %s (%s): compensar ou pagar como hora extra, conforme a norma coletiva"
+                       % (media_horas, _n(lim), ref.strftime("%d/%m/%Y"), sem["artigo"]))
+    if Decimal(repousos) / semanas < rep_min:
+        alertas.append("média de %s repouso(s) por semana abaixo de %d (%s)" % (media_rep, rep_min, rep["artigo"]))
+    for item in (j["limite_semanal_horas"], j["repousos_semanais_dias"]):
+        for v in item["vigencias"]:
+            ini = dt.date.fromisoformat(v["inicio"]) if v.get("inicio") else None
+            if ini and mes < ini <= mes.replace(day=dias_mes):
+                alertas.append("a regra muda em %s (%s): este mês foi conferido pela regra de %s; apure as duas partes do mês com a contadora"
+                               % (ini.strftime("%d/%m/%Y"), v["artigo"], ref.strftime("%d/%m/%Y")))
+    maximo_seq = int(_num(j["repouso_a_cada_dias_trabalhados_maximo"]["valor"], "repouso a cada dias"))
+    if maior_sequencia_trabalho is not None and int(maior_sequencia_trabalho) > maximo_seq:
+        alertas.append("%d dias seguidos de trabalho sem repouso; no regime compensatório o máximo é %d (%s)"
+                       % (int(maior_sequencia_trabalho), maximo_seq, j["repouso_a_cada_dias_trabalhados_maximo"]["artigo"]))
+    dados = {"competencia": mes.strftime("%Y-%m"), "data_referencia": ref.isoformat(), "dias_no_mes": dias_mes,
+             "semanas_no_mes": semanas.quantize(Decimal("0.0001"), ROUND_HALF_UP), "horas_no_mes": horas,
+             "media_horas_semana": media_horas, "limite_semanal": lim, "repousos_no_mes": repousos,
+             "media_repousos_semana": media_rep, "repousos_minimos_semana": rep_min, "alertas": alertas}
+    memoria = ["semanas do mês = %d / 7 = %s" % (dias_mes, dados["semanas_no_mes"]),
+               "média de horas = %s / %s = %s (limite %s, %s)" % (_n(horas), dados["semanas_no_mes"], media_horas, _n(lim), sem["artigo"]),
+               "média de repousos = %d / %s = %s (mínimo %d, %s)" % (repousos, dados["semanas_no_mes"], media_rep, rep_min, rep["artigo"])]
+    ids = []
+    for item in (sem, rep, j["apuracao_pela_media_mensal"], j["repouso_a_cada_dias_trabalhados_maximo"]):
+        for i in item.get("confirmado_por", []):
+            if i not in ids:
+                ids.append(i)
+    return {"calculo": "jornada_mes", "resultado": dados, "memoria": memoria, "fontes": ids,
+            "dados": ["dados/parametros-trabalhistas.json"],
+            "ressalvas": list(p.get("ressalvas", [])) + [
+                "a regra de arredondamento dos repousos do mês da Portaria MTE 2.041/2026 (art. 4º, § 4º) não foi lida na íntegra: o script compara só a média",
+                "a média mensal vale para 12x36, turnos de revezamento e regime compensatório previsto em norma coletiva; escala semanal fixa vai pelo comando jornada"]}
 
 
 # ---------------------------------------------------------------------------
@@ -976,8 +1159,9 @@ def main(argv=None):
     p.add_argument("--salario", required=True)
     p.add_argument("--horas", required=True)
     p.add_argument("--adicional", help="padrão: o mínimo legal (50%%)")
-    p.add_argument("--divisor")
+    p.add_argument("--divisor", help="divisor da CCT ou do contrato; vale o menor entre ele, o legal da data e o da jornada")
     p.add_argument("--jornada-semanal")
+    p.add_argument("--data-referencia", help="AAAA-MM-DD em que as horas foram feitas (padrão: primeiro dia da competência)")
     p.add_argument("--dias-uteis", type=int)
     p.add_argument("--domingos-feriados", type=int)
 
@@ -1021,6 +1205,24 @@ def main(argv=None):
     p.add_argument("--dia", action="append", required=True, help="dia=HH:MM-HH:MM[,HH:MM-HH:MM]; dia: seg a dom ou faixa seg-sex")
     p.add_argument("--data", help="AAAA-MM-DD de referência (padrão: hoje)")
 
+    p = novo("jornada-mes", "limite semanal e 2 repousos pela média do mês (12x36, revezamento, compensação por norma coletiva)", competencia=False)
+    p.add_argument("--competencia", required=True, help="AAAA-MM")
+    p.add_argument("--horas-mes", required=True, help="horas trabalhadas no mês, sem intervalos")
+    p.add_argument("--repousos-mes", type=int, required=True, help="dias de repouso no mês")
+    p.add_argument("--maior-sequencia", type=int, help="maior número de dias seguidos de trabalho no mês")
+    p.add_argument("--data", help="AAAA-MM-DD da regra a usar (padrão: último dia do mês)")
+
+    p = novo("hora-minima", "salário mínimo do ano dividido pelo divisor legal da data (conferência do horista)")
+    p.add_argument("--data-referencia", help="AAAA-MM-DD (padrão: primeiro dia da competência)")
+
+    p = novo("cpp-cprb", "parte da empresa sobre a folha de quem optou pela CPRB (10% em 2026, 15% em 2027)", competencia=False)
+    p.add_argument("--competencia", required=True, help="AAAA-MM")
+    p.add_argument("--folha", help="total da folha do mês (opcional)")
+
+    p = novo("licenca-paternidade", "dias de licença e salário-paternidade e fim da estabilidade (Lei 15.371/2026)", competencia=False)
+    p.add_argument("--inicio", required=True, help="AAAA-MM-DD do início da licença")
+    p.add_argument("--empresa-cidada", action="store_true", help="empresa no Programa Empresa Cidadã (mais 15 dias)")
+
     p = novo("saldo-reembolso", "saldo de salário-maternidade e salário-família a pedir no PER/DCOMP (DP-25)", competencia=False)
     p.add_argument("--credito", action="append", required=True, help="AAAA-MM=valor pago (repita)")
     p.add_argument("--compensado", action="append", help="AAAA-MM=valor já compensado (repita)")
@@ -1031,6 +1233,12 @@ def main(argv=None):
             return _imprimir(preco_raio_x(a.dados, a.funcionarios, a.implantacao, a.ccts), a.saida)
         if a.comando == "jornada":
             return _imprimir(jornada(a.dados, a.dia, a.data), a.saida)
+        if a.comando == "jornada-mes":
+            return _imprimir(jornada_mes(a.dados, a.competencia, a.horas_mes, a.repousos_mes, a.maior_sequencia, a.data), a.saida)
+        if a.comando == "cpp-cprb":
+            return _imprimir(cpp_cprb(a.dados, a.competencia, a.folha), a.saida)
+        if a.comando == "licenca-paternidade":
+            return _imprimir(licenca_paternidade(a.dados, a.inicio, a.empresa_cidada), a.saida)
         if a.comando == "saldo-reembolso":
             return _imprimir(saldo_reembolso(a.credito, a.compensado or ()), a.saida)
         prm = Parametros(a.competencia, a.dados)
@@ -1044,7 +1252,10 @@ def main(argv=None):
             r = rescisao(prm, a.admissao, a.desligamento, a.salario, a.motivo, a.aviso, a.medias, a.faltas,
                          a.ferias_vencidas, a.saldo_fgts, a.primeira_13_paga)
         elif a.comando == "horas-extras":
-            r = horas_extras(prm, a.salario, a.horas, a.adicional, a.divisor, a.jornada_semanal, a.dias_uteis, a.domingos_feriados)
+            r = horas_extras(prm, a.salario, a.horas, a.adicional, a.divisor, a.jornada_semanal, a.dias_uteis, a.domingos_feriados,
+                             a.data_referencia)
+        elif a.comando == "hora-minima":
+            r = hora_minima(prm, a.data_referencia)
         elif a.comando == "dsr":
             r = dsr(prm, a.valor, a.dias_uteis, a.domingos_feriados)
         elif a.comando == "adiantamento":

@@ -1,3 +1,12 @@
+Pacote 1.6.0 — 10/12/2026
+
+ATUALIZADO pela legislação de dezembro de 2026 e preparado para 2027 (auditoria de 07/12, aprovada pela AC e pela Day): ac-fiscal, ac-dp, ac-societario, ac-contabil, ac-irpf, ac-integra-contador, lancamentos-contabeis e as demais skills do escritório, exportadas do repositório de desenvolvimento. Principais pontos: fim do PIS e da Cofins e entrada da CBS em 01/01/2027, divisores da hora extra (220, 210 e 200) e jornada da EC 141/2026, licença-paternidade de 2027, CPRB de 2027, prazo da DCTFWeb, retenção de 10% sobre lucros acima de R$ 50 mil, CNPJ alfanumérico, autorização de acesso no lugar da procuração do e-CAC, FS12 nos PA 11 e 12/2026, Defis de 2026 e tabelas de 2027 onde a lei já define o valor.
+ATUALIZADO: ac-concierge-combo-reforma-sem-surto e ac-reforma-tributaria-rag (alíquota de referência de 11,3% calculada pelo TCU, NT v1.60 da NF-e, NFS-e, Imposto Seletivo).
+PENDENTE: o que ainda depende de ato oficial (alíquota da CBS pelo Senado, salário mínimo e tabelas do INSS e do IRRF de 2027, limite do MEI de 2027, IN da DIRPF 2027) fica marcado como LACUNA DE FONTE OFICIAL nas skills.
+VALIDADO: conferência do catálogo, testes automatizados e build com vinte skills.
+
+---
+
 Pacote 1.5.0 — 08/12/2026
 
 NOVO: lancamentos-contabeis (beta), conciliação de extrato e OFX para o Domínio.

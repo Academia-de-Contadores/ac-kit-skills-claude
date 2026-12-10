@@ -52,6 +52,8 @@ ficha:
     - "a pergunta é decisão de regime (usar o diagnóstico FIS-10)"
     - "a classificação final de CNAE, anexo, CFOP, CSOSN ou NCM fica com a contadora"
     - "a tese sobre retenção em dividendos no Simples é controversa"
+    - "cliente que entra no Simples em 01/01/2027 (de fora do regime, optante só em parte de 2026 ou ex-MEI) sem conferência do módulo Receitas Anteriores à Opção do PGDAS-D (prazos 20/12/2026 e 20/01/2027)"
+    - "pergunta sobre alíquota da 6ª faixa, juros e multas na receita bruta ou Anexos de 2027: ler o texto da Res. CGSN 196/2026 antes de responder"
   fontes:
     - id: "fiscal:FIS-KB-001"
       sustenta: "LC 123/2006: regras do Simples Nacional e do MEI que este POP aplica"
@@ -62,6 +64,13 @@ ficha:
     - id: "fiscal:FIS-KB-004"
       sustenta: "Perguntão do Simples Nacional e do MEI: interpretação oficial das regras do regime"
       observacao: "o Perguntão do MEI está desatualizado frente à LC 238/2026"
+    - id: "fiscal:FIS-KB-151"
+      sustenta: "Res. CGSN 196/2026: fim do regime de caixa (receita reconhecida na emissão do documento fiscal em 2027), valores a receber em 31/12/2026 na apuração de 12/2026 (art. 144-C), Defis de 2026 até 31/03/2027 pelo PGDAS-D 2018 (art. 144-F), juros e multas na receita bruta, novos Anexos I a V e Fator r de 28% mantido"
+      vigencia: "DOU 24/11/2026; efeitos em 01/01/2027"
+    - id: "fiscal:FIS-KB-152"
+      sustenta: "roteiro do módulo Receitas Anteriores à Opção do PGDAS-D: quem preenche, prazos de 20/12/2026 e 20/01/2027 e uso dos valores pré-preenchidos sem revisão"
+    - id: "softwares:SN-03"
+      sustenta: "PGDAS-D nos PA 11/2026 e 12/2026: FS12 em todas as atividades e fim da escolha entre caixa e competência"
     - id: "fiscal:FIS-KB-015"
       sustenta: "CNAE oficial do IBGE (seções, classes e subclasses) para conferir o código e a descrição"
     - id: "fiscal:FIS-KB-023"
@@ -71,6 +80,7 @@ ficha:
     script: "scripts/fator_r.py"
     dados:
       - "dados/simples-fator-r-2026.json"
+      - "dados/simples-fator-r-2027.json"
     descricao: "Fator r e anexo III ou V (fator_r.py); alíquota efetiva e DAS não são calculados (tabelas dos Anexos fora da base: LACUNA DE FONTE OFICIAL)"
   meio:
     tipo: modelo
@@ -92,13 +102,15 @@ ficha:
   gate_humano: "a contadora aprova o texto e os valores antes de qualquer envio ao cliente"
   evidencia:
     - "resposta salva na pasta do cliente com o capítulo do guia, a norma conferida e a data da consulta"
-  reverificar_em: null
+  reverificar_em: "2027-01-20"
   casos_de_borda:
     - "empresa perto do sublimite"
     - "exclusão do Simples com prazo de regularização"
     - "atividade que muda de anexo pelo Fator R"
     - "opção pelo regime regular de IBS e CBS"
     - "virada de 2026 para 2027"
+    - "cliente no regime de caixa em 2026 com valores a receber em 31/12/2026"
+    - "ex-MEI que entra no Simples em 01/01/2027"
   caso_teste: "evaluations/casos/FIS-77.md"
   passa_para: "FIS-10 (diagnóstico de adequação ao Simples 2027), FIS-32 (Fator R) e FIS-36 ou FIS-37 (apuração mensal)"
   executora: ac-fiscal
@@ -111,9 +123,11 @@ ficha:
 > **Atualização de legislação (30/11/2026)**
 >
 > - **Opção para 2027 (Res. CGSN 194/2026):** opção pelo Simples até 15/10/2026; opção pelo regime regular de IBS/CBS (1º semestre de 2027) até 30/10/2026; **cancelamento de 03/11 a 20/12/2026**; nova janela para o 2º semestre de 2027 de **01/03 a 31/03/2027**.
-> - **Res. CGSN 190/2026 (a partir de 01/01/2027):** IBS e CBS dentro do DAS (ou fora, para quem optou pelo regime regular); **a Defis deixa de existir** e vai para o PGDAS-D (uma vez por ano, de janeiro a março); sublimite de R$ 3,6 milhões vale também para o IBS.
+> - **Res. CGSN 190/2026 (a partir de 01/01/2027):** IBS e CBS dentro do DAS (ou fora, para quem optou pelo regime regular); **a Defis deixa de existir** e vai para o PGDAS-D (uma vez por ano, de janeiro a março) a partir do ano-calendário 2027; sublimite de R$ 3,6 milhões vale também para o IBS.
+> - **Res. CGSN 196/2026 (DOU 24/11/2026, atualizado em 10/12/2026):** a **Defis do ano-calendário 2026 ainda é entregue até 31/03/2027**, pelo PGDAS-D 2018 (art. 144-F). O regime de caixa acaba: em 2027 a receita entra pela emissão do documento fiscal, e quem estava no caixa inclui na apuração de **12/2026** os valores não recebidos até 31/12/2026, inclusive parcelas a vencer (art. 144-C). Juros e multas cobrados na operação compõem a receita bruta; novos Anexos I a V desde 01/01/2027 (`fiscal:FIS-KB-151`). O capítulo 8 abaixo vale só até 2026.
+> - **Módulo Receitas Anteriores à Opção (PGDAS-D):** quem entra no Simples em 01/01/2027 e em 2026 não era optante, foi só parte do ano ou saiu do Simei confere a receita e a folha pré-preenchidas até **20/12/2026** (dez/2025 a nov/2026) e até **20/01/2027** (dez/2026). Sem revisão valem os valores pré-preenchidos, que também dão a alíquota efetiva das notas (`fiscal:FIS-KB-152`).
 > - **MEI (LC 238/2026):** teto de R$ 110 mil em 2027 e R$ 140 mil em 2028, até 2 empregados.
-> - **Fator R:** igual ou superior a 28%.
+> - **Fator R:** igual ou superior a 28%, mantido nos Anexos de 2027 (Res. CGSN 196/2026).
 > - **Dividendos (Lei 15.270/2025):** a Receita entende que a retenção de 10% acima de R$ 50 mil/mês vale também para o Simples; há tese contrária. Conferir antes de orientar o cliente.
 > - **NFS-e:** desde 01/11/2026 o Simples emite só pelo Emissor Nacional.
 >
@@ -194,7 +208,7 @@ A RBA representa a soma total das receitas ao longo do ano, de janeiro até o m�
 
 **Seções:** Posso alterar do regime de caixa para o de competência no decorrer do ano?
 
-As ME e as EPP podem optar, anualmente, pelo regime de reconhecimento de suas receitas, adotando o regime de caixa (receita recebida) ou o regime de competência (receita auferida). A opção é irretratável para o ano-calendário a que se refere.
+As ME e as EPP podem optar, anualmente, pelo regime de reconhecimento de suas receitas, adotando o regime de caixa (receita recebida) ou o regime de competência (receita auferida). A opção é irretratável para o ano-calendário a que se refere. (Vale até o ano-calendário 2026: a partir de 2027 o regime de caixa acaba e a receita é reconhecida na emissão do documento fiscal; os valores a receber em 31/12/2026 entram na apuração de 12/2026, Res. CGSN 196/2026; atualizado em 10/12/2026.)
 
 ---
 

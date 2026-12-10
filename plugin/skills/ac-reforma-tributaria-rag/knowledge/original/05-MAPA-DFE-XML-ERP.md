@@ -15,8 +15,8 @@ A base tem cobertura ampla para DFe, mas nao deve ser considerada fechada para r
 
 | Documento | Cobertura local | Status | Acao antes dos 240 testes |
 |---|---|---|---|
-| NF-e/NFC-e | Base original v1.34; Econet v1.20/v1.30; Deep Search menciona v1.40; web em 28/05/2026 indicou NT 2025.002 v1.36 no Portal NF-e | Gap critico de versao | Baixar/verter NT 2025.002 v1.36 oficial antes de teste operacional definitivo |
-| NFS-e | NT 005 original e historica; Deep Search aponta NTs novas/Anexo VI | Gap medio/alto | Conferir Portal NFS-e e anexos vigentes |
+| NF-e/NFC-e | Base original v1.34; Econet v1.20/v1.30; Deep Search menciona v1.40; web em 28/05/2026 indicou NT 2025.002 v1.36 no Portal NF-e; (atualizado em 10/12/2026) v1.60 divulgada em 04/12/2026 (producao do novo leiaute em 14/12/2026; novas validacoes em 22/03 e 26/04/2027) | Gap critico de versao | Conferir a versao vigente no Portal NF-e e verter a NT oficial antes de teste operacional definitivo |
+| NFS-e | NT 005 original e historica; Deep Search aponta NTs novas/Anexo VI. (atualizado em 10/12/2026) Producao com NT 004 + NT 007 (leiaute 1.01) e NT 009 (leiaute 1.02) em paralelo; Anexo VIII v1.02.00 (26/10/2026) para item de servico x NBS x cClassTrib x cIndOp; cronograma do Ato Conjunto RFB/CGIBS 7/2026 | Gap medio/alto | Conferir Portal NFS-e e anexos vigentes |
 | CT-e/CT-e OS | Econet tem NTs RTC; portal SVRS indica atualizacoes 2025.001 | Coberto parcialmente | Validar versao vigente no SVRS |
 | BP-e/BP-e TM | Econet tem NTs RTC; portal SVRS indica atualizacoes | Coberto parcialmente | Validar versao vigente no SVRS |
 | NFCom | Econet tem NTs RTC; portal SVRS indica atualizacoes | Coberto parcialmente | Validar versao vigente no SVRS |

@@ -13,8 +13,18 @@
 > ou ouro (`societario:RFB-27`); teto e empregados a partir de 2027 (LC
 > 238/2026, `comum:RFB-24`, com condição no art. 3º); declaração anual do MEI
 > (Res. CGSN 183/2025, `comum:RFB-22`); ocupações permitidas (Res. CGSN
-> 140/2018, Anexo XI, `comum:RFB-21`); MEI desenquadrado e transformação em
-> Ltda no registro (IN DREI 81/2020, arts. 18-B e 43, `societario:FED-14`).
+> 140/2018, Anexo XI, `comum:RFB-21`); nome do MEI desenquadrado (IN
+> DREI/MEMP 1/2025, art. 6º, § 2º, `societario:FED-60`) e transformação em
+> Ltda no registro (IN DREI 81/2020, art. 43, `societario:FED-14`).
+>
+> Atualização (10/12/2026): sair do Simei não exclui do Simples Nacional; a
+> empresa segue optante e passa ao PGDAS-D, salvo vedação (Perguntão MEI,
+> pergunta 6.6, `societario:RFB-26`). Não fazer nova opção. Se houver vedação,
+> a opção para 2027 já fechou em 15/10/2026 (Res. CGSN 194/2026,
+> `comum:FED-57`): a contadora decide. O nome do MEI desenquadrado segue a IN
+> DREI/MEMP 1/2025, art. 6º, § 2º (`societario:FED-60`). O teto de R$ 110 mil
+> em 2027 depende do art. 3º da LC 238/2026 (lei orçamentária de 2027); até 2
+> empregados vale só para MEI de atividade rural.
 
 ## 0. Antes de começar (a IA confere)
 
@@ -57,8 +67,8 @@ fonte e decide.
 | Contrato social | minuta pelo SOC-29 | contadora revisa |
 | Pagamento das taxas | confere o valor da guia com a tabela da Junta | cliente paga |
 | Protocolar o processo | lista o que falta para protocolar | contadora |
-| Procuração para o escritório | autorização de acesso pelo SOC-18 | titular concede |
-| Opção pelo Simples Nacional | lembra a data e o regime decidido | contadora (sistema da Receita) |
+| Autorização de acesso para o escritório (antiga procuração) | prepara a mensagem pelo SOC-18 | titular concede, contadora valida |
+| Situação no Simples Nacional | confere se a empresa segue optante e se há vedação; não faz nova opção (pergunta 6.6 do Perguntão MEI) | contadora (Portal do Simples) |
 | Bombeiros, licenciamento e alvará | lista o que muda com o novo porte e a nova atividade | contadora |
 | Notion e cadastro no Domínio | ficha com os dados novos | equipe |
 | Precisa de e-CNPJ? | sim ou não, conforme o regime e as notas | contadora |

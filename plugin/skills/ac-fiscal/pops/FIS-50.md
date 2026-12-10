@@ -53,6 +53,7 @@ ficha:
     - "falta competência anterior entregue"
     - "a empresa mudou de regime no ano"
     - "é retificadora (a contadora decide)"
+    - "EFD-Contribuições de período de 2027 em diante: a entrega mensal normal acabou no PA 12/2026; só segue para fatos geradores anteriores ainda exigíveis pelo regime de caixa e para os créditos presumidos da CBS (F120, F130 e F150) conforme a NT EFD-Contribuições 13/2026 (a contadora decide)"
     - "assinatura e transmissão (a contadora com o certificado)"
   fontes:
     - id: "fiscal:FIS-KB-054"
@@ -61,6 +62,9 @@ ficha:
     - id: "fiscal:FIS-KB-055"
       sustenta: "página dos manuais da EFD-Contribuições e da EFD-Reinf"
       observacao: "a base só tem o link; manual não aberto"
+    - id: "fiscal:FIS-KB-154"
+      sustenta: "NT EFD-Contribuições 13/2026: apuração regular de PIS e Cofins até o PA 12/2026; em 2027 a escrituração fica só para fatos geradores anteriores exigíveis pelo regime de caixa e para os créditos presumidos da CBS (F120, F130 e F150 do estoque de abertura, este até o último dia de junho/2027)"
+      vigencia: "a partir do PA 01/2027"
     - id: "fiscal:FIS-KB-046"
       sustenta: "Leis 9.718/1998, 10.637/2002 e 10.833/2003: PIS e Cofins cumulativos e não cumulativos"
       vigencia: "compiladas, em vigor"
@@ -91,8 +95,10 @@ ficha:
   gate_humano: "a contadora confere a validação e a conferência, assina com o certificado e transmite ela mesma no programa da Receita"
   evidencia:
     - "recibo de transmissão da EFD e arquivo da escrituração salvos na pasta do cliente com a competência"
-  reverificar_em: null
+  reverificar_em: "2027-01-31"
   casos_de_borda:
+    - "Presumido no regime de caixa com receita de 2026 recebida em 2027 (EFD-Contribuições residual)"
+    - "estoque de abertura em 01/01/2027 com crédito presumido da CBS (registro F150, uma vez até junho/2027)"
     - "empresa sem movimento (arquivo zerado ou dispensa, a conferir)"
     - retificadora
     - "empresa que só presta serviço (sem EFD ICMS IPI)"
@@ -106,6 +112,12 @@ ficha:
 ---
 
 # FIS-50 · POP | Manual do Lucro Presumido (EFD Contribuições e EFD ICMS IPI)
+
+> **Atualização de legislação (10/12/2026)**
+>
+> - **EFD-Contribuições em 2027 (NT EFD-Contribuições 13/2026):** a entrega mensal normal vai até o **PA 12/2026**, porque PIS e Cofins acabam em 01/01/2027. De 2027 em diante a escrituração continua só para fatos geradores anteriores ainda exigíveis pelo regime de caixa e para os créditos presumidos da CBS: depreciação e ativo (F120 e F130) e estoque de abertura (F150, uma vez, até o último dia de junho/2027) (`fiscal:FIS-KB-154`). A EFD ICMS IPI segue normal.
+>
+> Base: `references/legislacao-vigente.md` desta skill.
 
 > **Como a IA ajuda neste POP:** a IA confere a sequência das entregas, compara a apuração do Domínio com as guias e com a EFD (conferir_valores.py) e lê o relatório de validação do programa. A assinatura e a transmissão ficam com a contadora no programa da Receita, sem automação.
 

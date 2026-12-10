@@ -1,8 +1,8 @@
 {
-  "bruto": "4.500,00",
-  "inss": "495,00",
-  "irrf": "112,45",
-  "liquido": "3.892,55",
+  "bruto": "8.000,00",
+  "inss": "880,00",
+  "irrf": "1.049,27",
+  "liquido": "6.070,73",
   "conta": "líquido = bruto - INSS - IRRF",
   "situacao": "CALCULADO"
 }

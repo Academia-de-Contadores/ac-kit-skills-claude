@@ -39,6 +39,8 @@ ficha:
     - "tem filiais em outro município ou estado?"
     - "tem contratos longos ou clientes que concentram o faturamento?"
   pare_se:
+    - "o cliente quer cancelar a opção pelo regime regular de IBS/CBS depois de 20/12/2026 (fora da janela; próxima mudança só em março/2027, para o 2º semestre)"
+    - "o cliente recebeu ressarcimento de CBS ou IBS no ano ou no anterior e quer voltar a recolher dentro do DAS (vedado pelo Decreto 12.955/2026, art. 41, § 5º)"
     - "o cliente é MEI (usar a trilha própria do guia)"
     - "faltar dado para calcular um cenário (marcar NÃO CALCULADO, não chutar)"
     - "o cliente quer saber se sai do Simples só pelo faturamento"
@@ -49,12 +51,17 @@ ficha:
     - id: "fiscal:FIS-KB-018"
       sustenta: "RAG da reforma tributária da AC (v2.3): fichas, contrato de busca e simulação da CBS de 2027 usados pela skill ac-reforma-tributaria-rag"
       vigencia: "foto de ago/2026"
-      observacao: "CBS e IBS de 2027 podem mudar até 15/12/2026 (prazo do Senado): reverificar"
+      observacao: "CBS e IBS de 2027 podem mudar até 15/12/2026 (prazo do Senado): reverificar. Desde a foto de ago/2026 saíram o Acórdão TCU 2.933/2026, a Res. CGSN 194, o Ato Conjunto 7, a MP 1.399, o Decreto 13.194, a Res. CGIBS 23 e nova versão da NT 2025.002: até a reingestão do corpus, conferir em references/legislacao-vigente.md"
     - id: "fiscal:FIS-KB-003"
       sustenta: "manuais oficiais do PGDAS-D, do PGMEI e dos parcelamentos do Simples, que descrevem as telas que a contadora usa"
     - id: "fiscal:FIS-KB-001"
       sustenta: "LC 123/2006: regras do Simples Nacional e do MEI que este POP aplica"
       vigencia: "compilada, em vigor"
+    - id: "fiscal:FIS-KB-002"
+      sustenta: "Res. CGSN 140/2018 multivigente, com a Res. CGSN 194/2026: opção pelo regime regular de IBS/CBS encerrada em 30/10/2026 e cancelamento até 20/12/2026"
+    - id: "comum:FED-40"
+      sustenta: "Decreto 13.194/2026 (altera o Decreto 12.955/2026, art. 41, § 5º): optante do Simples que recebeu ressarcimento de CBS ou IBS no ano ou no anterior não sai do regime regular"
+      vigencia: "02/12/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: null
@@ -95,6 +102,20 @@ ficha:
 ---
 
 # FIS-10 · POP | Diagnóstico de adequação ao Simples 2027 por cliente: dossiê, 4 cenários, reunião, ata e plano D7/D30/D90
+
+> **Atualização de legislação (10/12/2026): datas já confirmadas**
+>
+> O aviso "Confira a norma vigente" do passo a passo continua valendo; estas datas já foram conferidas e estão em `references/legislacao-vigente.md`:
+>
+> | Item | Data ou regra | Fonte |
+> |---|---|---|
+> | Opção pelo regime regular de IBS/CBS (1º semestre de 2027) | encerrada em 30/10/2026 | Res. CGSN 194/2026 (`fiscal:FIS-KB-002`) |
+> | Cancelamento dessa opção | **até 20/12/2026**; depois, a próxima mudança é na janela de março/2027, para o 2º semestre (datas exatas no Portal do Simples) | Res. CGSN 194/2026 (`fiscal:FIS-KB-002`) |
+> | Optante que recebeu ressarcimento de CBS ou IBS no ano ou no anterior | não pode sair do regime regular | Decreto 12.955/2026, art. 41, § 5º, com o Decreto 13.194/2026 (`comum:FED-40`) |
+> | CBS | cobrada desde 01/01/2027; alíquota de 2027 pendente da resolução do Senado (prazo 15/12/2026) | LC 214/2025 (`fiscal:FIS-KB-112`) |
+> | Simples em 2027 | Res. CGSN 196/2026: regime de caixa acaba, novos Anexos com CBS e IBS | `fiscal:FIS-KB-151` |
+>
+> Novas normas desde a foto do RAG (ago/2026): Decreto 13.194/2026 e Res. CGIBS 23/2026 (regulamentos da CBS e do IBS, `comum:FED-40` e `comum:FED-42`), MP 1.399/2026 (Imposto Seletivo, efeitos em 02/02/2027, `comum:FED-41`).
 
 > **Como a IA ajuda neste POP:** a IA monta o dossiê nos 4 blocos com o cadastro e os documentos, marca as lacunas, preenche a matriz dos cenários A a D com o que a skill ac-reforma-tributaria-rag sustenta (NÃO CALCULADO onde faltar dado) e deixa prontos o roteiro da reunião, a minuta da ata, o memorando e o plano D7/D30/D90. CBS e IBS de 2027 podem mudar até 15/12/2026; nada de promessa de economia, e o envio só com o ok da contadora.
 

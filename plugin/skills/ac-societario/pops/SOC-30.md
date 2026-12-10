@@ -17,12 +17,12 @@ ficha:
     regimes: []
     condicoes: []
   entradas:
-    - documento: "procurações ou autorizações de acesso no Conectividade Social, eSocial, e-CAC e Empregador Web"
+    - documento: "autorização de acesso na Receita Federal (serve ao e-CAC e ao eSocial), acesso no FGTS Digital e no Empregador Web; Conectividade Social só para competências até 02/2024"
       origem: cliente
       formato: "autorização de acesso (SOC-18) e acesso da contadora"
       obrigatorio: true
       muda_resultado: false
-    - documento: "DP: última DIRF e RAIS, GFIPs dos últimos 12 meses, relatório de médias, folhas dos últimos 12 meses, fichas de registro, rescisões, programação de férias, evolução de cargos e salários"
+    - documento: "DP: recibos do eSocial, da EFD-Reinf e da DCTFWeb e guias do FGTS Digital dos últimos 12 meses (DIRF só até o ano-calendário 2024 e GFIP só até a competência 02/2024), última RAIS, relatório de médias, folhas dos últimos 12 meses, fichas de registro, rescisões, programação de férias, evolução de cargos e salários"
       origem: cliente
       formato: "pdf e arquivos da contabilidade anterior"
       obrigatorio: false
@@ -36,6 +36,11 @@ ficha:
       origem: cliente
       formato: "pdf e arquivos da contabilidade anterior"
       obrigatorio: true
+      muda_resultado: true
+    - documento: "ata ou deliberação de aprovação dos lucros apurados até 2025 (aprovada até 31/12/2025), cronograma de pagamento e saldo desses lucros ainda a pagar"
+      origem: cliente
+      formato: "pdf (ata) e razão da conta de lucros"
+      obrigatorio: false
       muda_resultado: true
     - documento: "Legalização: certidão de inteiro teor ou contrato social, RG e CPF dos sócios"
       origem: cliente
@@ -57,11 +62,13 @@ ficha:
     - "qual foi a última escrituração da contabilidade anterior?"
     - "o contador anterior já foi avisado?"
     - "o cliente tem certificado A1?"
+    - "há lucros até 2025 com distribuição aprovada até 31/12/2025 e ainda a pagar?"
   pare_se:
     - "contador anterior não responde ou não entrega"
     - "documentos de folha sem fichas ou rescisões"
     - "escrituração parada há muito tempo"
     - "acessos sem autorização do cliente"
+    - "lucros até 2025 a pagar sem ata de aprovação: a contadora decide se há retenção de 10% (Lei 15.270/2025)"
   fontes:
     - id: "contabil:ctb-024"
       sustenta: "Res. CFC 1.590/2020: a contabilidade anterior comunica os fatos ao novo responsável (art. 8º), devolve livros, documentos e arquivos na forma e no prazo do distrato (art. 9º) e responde pelas obrigações acessórias das competências do contrato dela (art. 10)"
@@ -70,8 +77,21 @@ ficha:
       sustenta: "serviço Meus Clientes: consulta do vínculo do profissional contábil com o CNPJ na Redesim"
       vigencia: "página modificada em 23/07/2026"
     - id: "comum:RFB-28"
-      sustenta: "IN RFB 2.320/2026: acesso do escritório aos serviços da Receita pela autorização de acesso do titular, no lugar de senha"
+      sustenta: "IN RFB 2.320/2026: acesso do escritório aos serviços da Receita pela autorização de acesso do titular, no lugar de senha e da procuração do e-CAC"
       vigencia: "06/04/2026, DOU 09/04/2026"
+    - id: "comum:FED-70"
+      sustenta: "IN RFB 2.181/2024: DIRF substituída por eSocial e EFD-Reinf para fatos a partir de 01/01/2025 (última DIRF: ano-calendário 2024)"
+      vigencia: "DOU 15/03/2024"
+    - id: "dp:dp-028"
+      sustenta: "FAQ do FGTS Digital: recolhimento pelo FGTS Digital desde a competência 03/2024 (antes, SEFIP/GFIP e Conectividade Social)"
+      vigencia: "vigente em 30/11/2026"
+      observacao: "CC BY-ND: citado por id e link"
+    - id: "comum:dp-013"
+      sustenta: "Lei 15.270/2025: lucros até 2025 com distribuição aprovada até 31/12/2025 e pagos nos termos do ato ficam fora da retenção de 10% (Lei 9.250, art. 6º-A, § 3º) e da tributação mínima se pagos de 2026 a 2028 (art. 16-A, § 1º, XII)"
+      vigencia: "vigente desde 01/01/2026"
+    - id: "comum:FED-58"
+      sustenta: "STF, ADIs 7.912 e 7.914: liminar que estendeu a 31/01/2026 o prazo de aprovação dos lucros de 2025; referendo não confirmado"
+      vigencia: "decisão de 26/12/2025"
   fontes_nao_se_aplica: null
   calculo:
     script: null
@@ -110,6 +130,8 @@ ficha:
 
 > **Como a IA ajuda neste POP:** confere na pasta do cliente o que chegou e preenche as quatro seções de `checklists/SOC-30.md` (recebido, faltando ou não se aplica), prepara a mensagem ao cliente e a carta ao contador anterior com o termo do SOC-32. Onde o texto abaixo fala em senha, a IA só registra se o acesso da contadora existe: senha, código de acesso e certificado não passam pela IA. O envio é com o ok da contadora.
 
+> **Atualização de legislação (10/12/2026):** procuração do e-CAC virou autorização de acesso (IN RFB 2.320/2026, `comum:RFB-28`); DIRF extinta para fatos de 2025 em diante (`comum:FED-70`); FGTS pelo FGTS Digital desde a competência 03/2024 (`dp:dp-028`); lucros até 2025 pedem a ata de aprovação (Lei 15.270/2025, `comum:dp-013`).
+
 ## Passo a passo (texto do POP da Day)
 
 > **Objetivo:** listar, por departamento, os documentos necessários para a mudança de contador.
@@ -118,25 +140,25 @@ ficha:
 **Departamento:** Legalização e Contábil (a lista separa Departamento Pessoal, Fiscal, Contábil e Legalização)
 **Tipo:** Checklist · **Recorrência:** Entrada de cliente
 **Quando usar:** na entrada de um cliente que está mudando de contador
-**Sistemas e portais:** Conectividade Social, eSocial, e-CAC, Empregador Web, Portal do Simples Nacional, site da prefeitura, Posto Fiscal Eletrônico, portal da Sefaz e certificado digital A1
+**Sistemas e portais:** Portal de Serviços da Receita (autorização de acesso), eSocial, e-CAC, FGTS Digital, Empregador Web, Conectividade Social (competências até 02/2024), Portal do Simples Nacional, site da prefeitura, Posto Fiscal Eletrônico, portal da Sefaz e certificado digital A1
 **Fonte:** DOC - LISTA DE DOCUMENTOS NECESSÁRIOS PARA MUDANÇA DE CONTADOR.docx · Contabilidade Estruturada, Aula 11 (Contábil); cópia em PDF na Aula 16 (Legalização e mapeamento): PDF - LISTA DE DOCUMENTOS NECESSÁRIOS PARA MUDANÇA DE CONTADOR.pdf
 
 ### Orientações de uso
 
-1. A maioria desses documentos pode ser obtida de forma eletrônica; logo, com as devidas procurações, o novo responsável técnico terá acesso a boa parte das informações. Todavia, alguns documentos exigem atenção; portanto, listamos os documentos necessários por departamento.
+1. A maioria desses documentos pode ser obtida de forma eletrônica; logo, com as devidas autorizações de acesso, o novo responsável técnico terá acesso a boa parte das informações. Todavia, alguns documentos exigem atenção; portanto, listamos os documentos necessários por departamento.
 
 ---
 
 ### 1. Departamento Pessoal
 
-- [ ] Procuração no Conectividade Social
-- [ ] Procuração no portal do eSocial
-- [ ] Procuração no portal e-CAC
+- [ ] Procuração no Conectividade Social (só para competências até 02/2024)
+- [ ] Acesso no FGTS Digital
+- [ ] Autorização de acesso na Receita Federal para o eSocial e o e-CAC (SOC-18)
 - [ ] Procuração no Empregador Web
 - [ ] Senha de acesso do Empregador Web
-- [ ] Última DIRF enviada
+- [ ] Última DIRF enviada (só até o ano-calendário 2024)
 - [ ] Última RAIS enviada
-- [ ] GFIPs enviadas dos últimos 12 meses
+- [ ] Recibos do eSocial, da EFD-Reinf e da DCTFWeb e guias do FGTS Digital dos últimos 12 meses (GFIP só até a competência 02/2024)
 - [ ] Relatório de médias (dos últimos dois anos dos empregados ativos)
 - [ ] Relatório das folhas de pagamento dos últimos 12 meses, detalhando os cálculos e os valores pagos aos trabalhadores
 - [ ] Fichas de registro dos trabalhadores
@@ -162,6 +184,7 @@ ficha:
 - [ ] Livro Razão (até a última escrituração da contabilidade anterior)
 - [ ] Livro Diário (até a última escrituração da contabilidade anterior)
 - [ ] DRE – Demonstração do Resultado do Exercício
+- [ ] Ata de aprovação dos lucros até 2025 (até 31/12/2025), cronograma de pagamento e saldo desses lucros a pagar
 
 ---
 
@@ -174,7 +197,7 @@ ficha:
 
 ### Pontos de atenção
 
-- As procurações são suficientes para a entrega das declarações acessórias; todavia, se a empresa emitir um certificado digital A1, é de grande valia enviar uma cópia ao novo contador, facilitando assim alguns processos, como a consulta de NF-e ou CT-e no portal da Sefaz.
+- As autorizações de acesso são suficientes para a entrega das declarações acessórias; todavia, se a empresa emitir um certificado digital A1, é de grande valia enviar uma cópia ao novo contador, facilitando assim alguns processos, como a consulta de NF-e ou CT-e no portal da Sefaz.
 - No geral, o prazo médio para entrega da documentação é de 30 dias.
 
 **Versão em PDF:** (anexo no Notion)
