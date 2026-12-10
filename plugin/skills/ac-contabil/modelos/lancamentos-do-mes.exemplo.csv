@@ -2,13 +2,14 @@
 # Uma linha por partida simples: uma conta a débito e uma a crédito (códigos reduzidos do plano do cliente).
 # lote: linhas com o mesmo lote ficam juntas e viram um lote no Domínio ("Inicia Lote" = 1 na primeira).
 # data dd/mm/aaaa; valor 1.234,56; historico ou cod_historico (um dos dois).
-# Pró-labore líquido de 10/2026 (3.892,55) saiu de: montar_lancamentos.py pro-labore --bruto 4500,00 --inss 495,00 --irrf 112,45
+# Pró-labore líquido de 10/2026 (6.070,73) saiu de: montar_lancamentos.py pro-labore --bruto 8000,00 --inss 880,00 --irrf 1049,27
+# (IRRF da folha, conferido com o calculo_folha.py da ac-dp e a tabela de 2026; pró-labore até R$ 5.000,00 fica sem IRRF pela Lei 15.270)
 lote;data;debito;credito;valor;cod_historico;historico;filial;cc_debito;cc_credito
-1;05/11/2026;188;5;3.892,55;;PAGAMENTO PRO-LABORE LIQUIDO 10/2026 SOCIA FICTICIA A;;;
+1;05/11/2026;188;5;6.070,73;;PAGAMENTO PRO-LABORE LIQUIDO 10/2026 SOCIA FICTICIA A;;;
 2;10/11/2026;510;5;1.200,00;;PAGAMENTO REFERENTE HONORARIO CONTABIL 10/2026;;;
 3;20/11/2026;479;5;2.150,00;;PAGAMENTO SIMPLES NACIONAL 10/2026;;;
-4;30/11/2026;332;188;4.500,00;;PRO-LABORE 11/2026 SOCIA FICTICIA A;;;
-4;30/11/2026;188;191;495,00;;INSS RETIDO PRO-LABORE 11/2026;;;
-4;30/11/2026;188;178;112,45;;IRRF RETIDO PRO-LABORE 11/2026;;;
+4;30/11/2026;332;188;8.000,00;;PRO-LABORE 11/2026 SOCIA FICTICIA A;;;
+4;30/11/2026;188;191;880,00;;INSS RETIDO PRO-LABORE 11/2026;;;
+4;30/11/2026;188;178;1.049,27;;IRRF RETIDO PRO-LABORE 11/2026;;;
 5;30/11/2026;361;510;1.200,00;;VALOR REFERENTE HONORARIO CONTABIL 11/2026;;;
 6;30/11/2026;480;479;2.310,00;;SIMPLES NACIONAL 11/2026;;;

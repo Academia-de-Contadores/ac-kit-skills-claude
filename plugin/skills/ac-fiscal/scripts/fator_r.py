@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
@@ -30,8 +31,15 @@ CENTAVO = Decimal("0.01")
 QUATRO = Decimal("0.0001")
 
 
-def carregar(caminho: Path = DADOS) -> dict:
-    return json.loads(Path(caminho).read_text(encoding="utf-8"))
+def carregar(caminho: Path | None = None, competencia: str | None = None) -> dict:
+    """Tabela pelo caminho ou pelo ano da competência (dados/simples-fator-r-<ano>.json)."""
+    if caminho is None:
+        ano = re.search(r"\d{4}", competencia or "")
+        caminho = SKILL / "dados" / f"simples-fator-r-{ano.group()}.json" if ano else DADOS
+    caminho = Path(caminho)
+    if not caminho.is_file():
+        raise ValueError(f"sem tabela do Fator r para a competência {competencia}: {caminho.name} não existe")
+    return json.loads(caminho.read_text(encoding="utf-8"))
 
 
 def _dec(valor) -> Decimal:
@@ -64,7 +72,7 @@ def folha_minima(rpa, dados: dict | None = None) -> Decimal:
 
 def conferir(competencia: str, rpa, rbt12, folha12, fator_dominio=None, notas=None,
              dados: dict | None = None) -> dict:
-    dados = dados or carregar()
+    dados = dados or carregar(competencia=competencia)
     limiar = _dec(dados["limiar_fator_r"])
     margem = _dec(dados["margem_alerta"]["pontos"])
     fr = fator_r(folha12, rbt12)

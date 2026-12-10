@@ -1,0 +1,38 @@
+{
+  "arquivo": "retencao-inss-2027",
+  "descricao": "Percentual da retenção de contribuição previdenciária sobre o valor bruto da nota de serviço prestado mediante cessão de mão de obra ou empreitada. Usado por conferir_retencao_inss.py (POP FIS-35) para conferir a retenção destacada na nota antes do evento R-2010 da EFD-Reinf.",
+  "fontes": [
+    {
+      "id": "dp:dp-008",
+      "titulo": "Lei 8.212/1991 (compilada), art. 31",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+      "sustenta": "a contratante de serviço executado mediante cessão de mão de obra, inclusive em regime de trabalho temporário, retém 11% do valor bruto da nota fiscal ou fatura",
+      "verificado_em": "2026-12-10",
+      "observacao": "percentual da redação vigente do art. 31, sem alteração conhecida em 10/12/2026; a página do Planalto não abriu deste ambiente, então a frase não foi relida na compilação. A Day confere no Planalto."
+    },
+    {
+      "id": "dp:dp-042",
+      "titulo": "IN RFB 2.110/2022 (contribuições previdenciárias)",
+      "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+      "sustenta": "regulamenta a retenção (serviços sujeitos, base de cálculo, deduções de material e equipamento, dispensas)",
+      "verificado_em": "2026-12-10",
+      "observacao": "não lida nesta frente; as deduções e dispensas ficam com a contadora e o script não as aplica"
+    }
+  ],
+  "vigencia": {
+    "inicio": "2027-01-01",
+    "fim": null,
+    "nota": "Vale para nota com data de emissão em 2027. A Reforma do consumo não muda a retenção previdenciária do art. 31 da Lei 8.212/1991; reconferir no Planalto em janeiro de 2027."
+  },
+  "verificado_em": "2026-12-10",
+  "anos": {
+    "2027": {
+      "percentual": "11.00",
+      "fonte": "dp:dp-008"
+    }
+  },
+  "ressalvas": [
+    "Prestador optante pela CPRB, obra de construção civil, dedução de material ou equipamento e dispensa de retenção não estão nesta tabela: o script para e a contadora decide.",
+    "O código do tipo de serviço do R-2010 (tabela da EFD-Reinf) não está na base: LACUNA DE FONTE OFICIAL; a contadora escolhe no formulário."
+  ]
+}

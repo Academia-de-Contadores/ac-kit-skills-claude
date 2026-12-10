@@ -17,6 +17,14 @@
       "sustenta": "acréscimo de 10% nos percentuais de presunção sobre a receita que passar de R$ 5 milhões no ano (32% para 35,2%; 8% para 8,8%; CSLL 12% para 13,2%), no IRPJ desde 01/01/2026 e na CSLL desde 01/04/2026",
       "verificado_em": "2026-11-30",
       "observacao": "Números conferidos no quadro de legislação vigente da skill (references/legislacao-vigente.md, 30/11/2026). O limite de R$ 1.250.000,00 por trimestre é o de R$ 5 milhões no ano dividido por 4, como está no FIS-75."
+    },
+    {
+      "id": "fiscal:FIS-KB-022",
+      "titulo": "Lei 9.249/1995 (compilada), art. 9º, § 2º",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm",
+      "sustenta": "IRRF de 17,5% sobre juros sobre capital próprio na data do pagamento ou crédito, redação da LC 224/2025 com efeitos desde 01/01/2026",
+      "verificado_em": "2026-12-10",
+      "observacao": "Redação lida na norma atualizada da Câmara (Legin) em 10/12/2026; LC 224/2025 é fiscal:FIS-KB-043."
     }
   ],
   "vigencia": {
@@ -52,5 +60,6 @@
     "limite_anual": "5000000.00",
     "inicio_irpj": "2026-01-01",
     "inicio_csll": "2026-04-01"
-  }
+  },
+  "jcp": {"irrf": "0.175", "desde": "2026-01-01", "fonte": "fiscal:FIS-KB-022"}
 }

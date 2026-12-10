@@ -12,7 +12,7 @@
 Oi, {{contato}}! Conferimos a jornada da equipe da {{cliente}}:
 
 1. **Como está hoje:** {{escala_atual}}: {{semana_atual}} por semana e {{repousos}} folga(s).
-2. **Limite que vale:** {{limite_hoje}} por semana hoje. A partir de 16/12/2026, 42 horas com 2 folgas; a partir de 16/12/2027, 40 horas (Emenda Constitucional 141/2026).
+2. **Limite que vale:** {{limite_hoje}} por semana hoje. A partir de 16/12/2026, 42 horas com 2 folgas; a partir de 16/12/2027, 40 horas (Emenda Constitucional 141/2026). O limite e as folgas são apurados pela média do mês (Decreto 13.173/2026). Sem acordo coletivo, até 15/12/2027 as 42 horas podem ser feitas em 5 dias de até 8h24, sem hora extra pelos 24 minutos (decisão provisória do STF, ainda sem julgamento final).
 3. **O que a convenção coletiva diz:** {{clausulas_cct}}.
 4. **O que fazer:** {{recomendacao}}.
 5. **Pendências:** {{pendencias}}.
@@ -29,7 +29,8 @@ Qualquer mudança de horário, compensação ou banco de horas precisa de acordo
 | Atende 16/12/2026 (42h e 2 folgas) | {{atende_2026}} | {{atende_2026_proposta}} |
 | Atende 16/12/2027 (40h) | {{atende_2027}} | {{atende_2027_proposta}} |
 
-O que muda na folha e no ponto quando a escala mudar: divisor da hora (conferir na CCT),
+O que muda na folha e no ponto quando a escala mudar: divisor da hora (210 a partir de 16/12/2026 e 200 a partir de
+16/12/2027, Decreto 13.173/2026; se a CCT tiver divisor menor, vale o da CCT),
 controle de ponto parametrizado antes do início, alteração contratual no eSocial (S-2206)
 e comunicado por escrito à equipe (DPE-03 tem o passo a passo).
 

@@ -1,0 +1,49 @@
+{
+  "id": "irrf-lucros-2026",
+  "descricao": "Retenção do IRRF sobre lucros e dividendos pagos por uma pessoa jurídica a uma pessoa física residente (Lei 9.250, art. 6º-A, incluído pela Lei 15.270/2025). Usado por scripts/montar_lancamentos.py retencao-lucros (CON-05 e CON-08). Só entra valor com fonte por id da base.",
+  "vigencia": {
+    "inicio": "2026-01-01",
+    "fim": null,
+    "nota": "Lei 15.270/2025, art. 8º: efeitos a partir de 01/01/2026. Reabrir se sair lei nova, IN da Receita sobre o art. 6º-A ou o resultado do referendo das ADIs 7912 e 7914."
+  },
+  "verificado_em": "2026-12-10",
+  "limite_mensal_por_beneficiario": {
+    "valor": "50000.00",
+    "operador": "maior",
+    "unidade": "BRL por mês, mesma PJ para a mesma PF",
+    "sustenta": "art. 6º-A, caput: pagamento de lucros e dividendos em montante superior a R$ 50.000,00 no mesmo mês, pela mesma PJ à mesma PF residente, fica sujeito à retenção; os pagamentos do mês se somam",
+    "fonte": "comum:dp-013",
+    "verificado_em": "2026-12-10"
+  },
+  "aliquota": {
+    "valor": "0.10",
+    "sustenta": "art. 6º-A: 10% sobre o total pago no mês, sem dedução",
+    "fonte": "comum:dp-013",
+    "verificado_em": "2026-12-10"
+  },
+  "excecao_lucros_ate_2025": {
+    "sustenta": "art. 6º-A, § 3º: não se sujeitam à retenção os lucros apurados até o ano-calendário 2025 cuja distribuição foi aprovada até 31/12/2025 e que são exigíveis nos termos do ato de aprovação",
+    "aprovacao_ate": "2025-12-31",
+    "fonte": "comum:dp-013",
+    "prazo_estendido_por_liminar": {
+      "aprovacao_ate": "2026-01-31",
+      "status": "a confirmar: liminar do STF nas ADIs 7912 e 7914; resultado do referendo no Plenário não localizado em 2026-12-10",
+      "fonte": "comum:FED-58",
+      "verificado_em": "2026-12-10"
+    },
+    "verificado_em": "2026-12-10"
+  },
+  "recolhimento": {
+    "codigo_darf_residente": "1841-01",
+    "vencimento": "último dia útil do 2º decêndio do mês seguinte ao do pagamento ou crédito",
+    "declaracoes": "EFD-Reinf, evento R-4010, e confissão na DCTFWeb",
+    "como_emitir": "DARF numerado pelo Sicalc ou pela DCTFWeb; a contadora emite e paga, a IA só prepara",
+    "fonte": "contabil:ctb-152",
+    "verificado_em": "2026-12-10"
+  },
+  "fora_do_script": [
+    "beneficiário não residente: outra regra (art. 10 da Lei 9.249 e código 1841-02, vencimento no dia); o script para",
+    "lucros de 2025 aprovados entre 01/01 e 31/01/2026: dependem do referendo do STF; o script para e a contadora decide",
+    "pagamento por outra PJ do mesmo grupo: cada PJ apura a sua retenção; o script soma só o que o cliente pagou"
+  ]
+}

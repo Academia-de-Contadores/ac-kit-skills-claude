@@ -10,14 +10,14 @@
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-societario",
     "files": 301,
     "entrypoint_adapted": false,
-    "source_sha256": "3dbfe756d3e84b1b835747972f877d56e5535a5553ff02f074ddac52230ff4a3",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+    "source_sha256": "2ce0b372b5e2bab8c7f8b76570d35e8e1396bd28745bda186650884a407ba2f9",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7",
     "note": "Exportada do ac-skills por scripts/exportar_producao.py. Origem anterior: ac-agente-societario@c5b8740."
   },
   {
@@ -31,26 +31,26 @@
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-fiscal",
-    "files": 673,
+    "files": 676,
     "entrypoint_adapted": true,
-    "source_sha256": "29a45915b798bd70ee9eedbc077fca905684c50ff7bc6bceafd098dc9f17df81",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+    "source_sha256": "a6cd84b481354278c72cc7d7dcc87ab8b64923f394e9fc1dcb013ecc56ae4ed4",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7",
     "note": "Exportada do ac-skills por scripts/exportar_producao.py. Origem anterior: ac-agente-fiscal@b36a6f7."
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-dp",
-    "files": 524,
+    "files": 526,
     "entrypoint_adapted": false,
-    "source_sha256": "059558d147b39015ecd0be9850f46ab3d645924820825b107639db605a069d89",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+    "source_sha256": "85671f0da35a4b71f54ae4ef3c247852b8305a475d23e539631b565af032ee4f",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7",
     "note": "Exportada do ac-skills por scripts/exportar_producao.py. Origem anterior: ac-agente-dp@8038c6a."
   },
   {
@@ -92,99 +92,99 @@
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "lancamentos-contabeis",
     "files": 23,
     "entrypoint_adapted": false,
-    "source_sha256": "4cedaf2b1a74575e741f9f28b95c395591ff87378e9e7a0300c42afeed57b525",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a"
+    "source_sha256": "fb2f40bee282f91dca74f342bb5edefc21e4980608128d272ab8d1baceae4732",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7"
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-notas-fiscais",
     "files": 67,
     "entrypoint_adapted": false,
-    "source_sha256": "cc94a1fb2218b1b6a9cac1720a5a5f9ba9d16b5af9feaeed093bf4c207b6e3ae",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a"
+    "source_sha256": "448dd3717d835ac23d103128dd942c4c7d361ab00b64bb2ae20736866da2fa10",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7"
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-contabil",
-    "files": 87,
+    "files": 90,
     "entrypoint_adapted": false,
-    "source_sha256": "9d223fd7ce7d85bd65cfe74668fb93a2c02facbd2c030165d7731ad3a7dfc0c2",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a"
+    "source_sha256": "9c4b80ec5883f598ad76b9a69b3e8b16baa025027bf05aac42c0654ee96dd817",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7"
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-assistente-escritorio",
     "files": 56,
     "entrypoint_adapted": false,
-    "source_sha256": "457adc6aaf104d5fc02dbf61915faccfbde5470e00875c582c4bf37069e70364",
-    "exported_at": "2026-12-08"
+    "source_sha256": "b7ad072e1e1b82e2a7f1735e59a4e84ecca6039ec5b42549e3d22c645e108871",
+    "exported_at": "2026-12-10"
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-coleta-documentos",
     "files": 11,
     "entrypoint_adapted": false,
-    "source_sha256": "ee988940f70372edb2f7acb5bd01c4fa6c1019583b48e99212ce6c87aa5f5388",
-    "exported_at": "2026-12-08"
+    "source_sha256": "ec923d8fe6fedfb058633f77608a87debe789232eabdd9ebce0ff0e9d36c93d0",
+    "exported_at": "2026-12-10"
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-portais-governo",
     "files": 28,
     "entrypoint_adapted": false,
-    "source_sha256": "faee28a0f954f197e7aa90d20c84d198e67f03407d5c360bbfaccd7aebf45626",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a"
+    "source_sha256": "5309cab8ac0cbda69db510c37f47a5679b8ac72929e39d6ca2b1c638d63b94fb",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7"
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-dominio-operador",
     "files": 30,
     "entrypoint_adapted": false,
-    "source_sha256": "05608d335bfcfd701f19ed8e117eb3f90ba57a3921b706f96e220c79598a5eb8",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a"
+    "source_sha256": "04ec165fa9eeb8bd427470ca538c9e5cbf02cdb5422cc94040051295841f31dc",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7"
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-integra-contador",
     "files": 22,
     "entrypoint_adapted": false,
-    "source_sha256": "a77ecbbe9310f982316a055fe5801f8429be27c0d257b3c69cc59a5419f57b08",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a"
+    "source_sha256": "f5e30a0407e7d36ad97da0ed6e5a1fc58d5719ad7018af983c3a92dafea3217e",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7"
   },
   {
     "repository": "ac-skills",
-    "commit": "1f9aafc4a8d4fa8bc44df4268cb1da4d9e21dd11",
+    "commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
     "url": "https://github.com/Academia-de-Contadores/ac-skills",
     "skill": "ac-irpf",
-    "files": 17,
+    "files": 18,
     "entrypoint_adapted": false,
-    "source_sha256": "4a50fa9c0161399c3df419ff3d17e8cdf2490b3702b6235c3c2d3964f33e7e03",
-    "exported_at": "2026-12-08",
-    "base_conhecimento_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a"
+    "source_sha256": "0ac1e2ac83d705cc3afd1b041b2f1db10b0331a4fdfd51711a8ceced39e1d763",
+    "exported_at": "2026-12-10",
+    "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7"
   }
 ]

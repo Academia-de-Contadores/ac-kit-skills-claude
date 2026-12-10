@@ -1,4 +1,4 @@
-# IRPF 2026 (ano-calendário 2025): o processo blindado em passos curtos
+# IRPF 2026 (ano-calendário 2025) e preparação do IRPF 2027: o processo blindado em passos curtos
 
 Serve ao POP FIS-20 e aos POPs que o alimentam (FIS-51, FIS-52, COM-31). Cada
 passo diz o que a IA faz e o que a contadora faz. Toda regra leva o id da
@@ -16,6 +16,9 @@ fonte na base. Sem fonte na base: `LACUNA DE FONTE OFICIAL`, e a IA não conclui
 | `softwares:ECAC-04` | Serviços do e-CAC (cópia de declaração entregue) |
 | `comum:RFB-28` | IN RFB 2.320/2026, art. 13: autorização de acesso nunca é automatizada |
 | `softwares:ECAC-06` | Termo de uso da Receita: sem robô nem contornar acesso |
+| `contabil:ctb-154` | Coletiva do IRPF 2026 da Receita: critérios (inclusive rural), prazo, apostas como rendimento e código de bem 06.02 |
+| `comum:FED-62` | MP 1.394/2026: proíbe as apostas de quota fixa desde 25/09/2026 e manda devolver os saldos |
+| `comum:FED-63` | IN RFB 2.291/2025 (DeCripto): declaração de criptoativos desde 07/2026 |
 
 ## O que a base confirma e o que ela não tem
 
@@ -32,13 +35,44 @@ LACUNA DE FONTE OFICIAL (a base não traz o texto; a contadora confere em
 - limites de obrigatoriedade de declarar (rendimentos tributáveis, isentos,
   bens, receita rural) e os fatos que obrigam (ganho de capital, bolsa,
   exterior, mudança de residência, venda de imóvel com reinvestimento);
-- dedução por dependente, limite de instrução e tabela progressiva anual do
-  ano-calendário 2025 (a base só tem as do exercício 2027, `dp:dp-034`);
+- tabela progressiva anual do ano-calendário 2025 (a base só tem a do
+  exercício 2027, `dp:dp-034`); dedução por dependente (R$ 2.275,08) e limite
+  de instrução (R$ 3.561,50) já têm fonte na Lei 9.250 (`fiscal:FIS-KB-022`);
 - prazo de entrega do exercício 2026 (as datas do POP FIS-51 vêm do kit da AC).
 
 Os valores que o POP FIS-51 traz no slide "Quem precisa declarar" são do
 material do kit e não estão em fonte da base: use só depois que a contadora
 confirmar e preencher o arquivo de limites com fonte e data.
+
+## IRPF 2027 (exercício 2027, ano-calendário 2026): o que já se sabe
+
+Regras em `dados/irpf-2027.json`. A triagem escolhe o arquivo pelo
+`ano_calendario` do questionário (2026 usa o de 2027).
+
+Com fonte (Lei 15.270/2025, `fiscal:FIS-KB-014`; tabela da Receita, `dp:dp-034`;
+Lei 9.250 compilada, `fiscal:FIS-KB-022`):
+- tabela anual nova (isenção até R$ 29.145,60), desconto simplificado de até
+  R$ 17.640,00, dependente R$ 2.275,08 e instrução R$ 3.561,50;
+- redução anual do art. 11-A: zera o imposto até R$ 60.000,00 de rendimentos
+  tributáveis e cai até R$ 88.200,00;
+- tributação mínima (arts. 16-A e 16-B) para renda total acima de R$ 600 mil
+  no ano, até 10% a partir de R$ 1,2 milhão, com redutor ligado às
+  demonstrações da empresa; o IRRF de lucros do art. 6º-A é deduzido;
+- retenção de 10% sobre lucros acima de R$ 50 mil no mês pela mesma empresa.
+
+A IA não calcula o imposto: a triagem marca os perfis `lucros_com_retencao` e
+`altas_rendas` como complexos e pede os informes. O cálculo sai do programa
+da Receita.
+
+Perfis novos na triagem: `apostas` (prêmios e saldo em bets; as apostas de
+quota fixa foram proibidas pela MP 1.394/2026 em 25/09/2026, `comum:FED-62`,
+e os saldos devolvidos; a tributação dos prêmios de 2026 na DIRPF 2027 ainda
+depende da IN) e `cripto_decripto` (recibos da DeCripto, IN RFB 2.291/2025,
+`comum:FED-63`).
+
+LACUNA DE FONTE OFICIAL até a IN da DIRPF 2027 (em 2026 saiu em março): prazo
+de entrega, limites de obrigatoriedade, multa mínima, quotas, fichas novas do
+IRPF mínimo e dos lucros e regras da pré-preenchida.
 
 ## Passos
 

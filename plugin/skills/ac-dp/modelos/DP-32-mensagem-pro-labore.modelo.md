@@ -47,3 +47,9 @@ Cliente; ela vence no dia *{{dia_vencimento}} de cada mês*.
 
 Pare se: o valor fica abaixo do salário mínimo do ano (o script avisa) ou o
 cliente não é do Simples com Fator R e pediu a versão 2.
+
+Distribuição de lucros: desde 01/2026, lucro acima de R$ 50.000,00 no mês pago
+pela mesma empresa ao mesmo sócio tem retenção de 10% de IR na fonte, sem
+deduções (Lei 15.270/2025, art. 6º-A da Lei 9.250, `comum:dp-013`). Se o
+cliente pergunta "pró-labore ou lucro?", a mensagem não fecha a conta: chamar o
+Contábil e o Fiscal, que consideram a retenção no equilíbrio.

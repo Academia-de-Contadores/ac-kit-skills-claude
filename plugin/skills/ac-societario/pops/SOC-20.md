@@ -55,6 +55,7 @@ ficha:
   entrevista:
     - "o cliente já abriu a conta PJ?"
     - "vai ter pró-labore e de quanto?"
+    - "os sócios pretendem retirar lucros e quanto por mês, mais ou menos?"
     - "tem funcionários?"
     - "como prefere receber as guias, por e-mail ou pelo aplicativo?"
   pare_se:
@@ -71,6 +72,9 @@ ficha:
       sustenta: "DCTFWeb: DARF até o dia 20 (INSS do pró-labore no slide de pró-labore)"
       vigencia: "guia rápido sem data; conferir contra a IN RFB 2.237/2024"
       observacao: "CC BY-ND: citado por id e link"
+    - id: "comum:dp-013"
+      sustenta: "Lei 15.270/2025: retenção de 10% sobre lucros acima de R$ 50 mil por mês por sócio pessoa física (Lei 9.250, art. 6º-A) e tributação mínima de quem recebe mais de R$ 600 mil no ano (art. 16-A), frase de retirada de lucros no slide de pró-labore do modelo"
+      vigencia: "vigente desde 01/01/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: null

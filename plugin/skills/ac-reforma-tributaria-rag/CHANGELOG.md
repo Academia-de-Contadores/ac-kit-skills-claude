@@ -4,6 +4,15 @@ Todas as mudanças relevantes deste agente serão registradas aqui.
 
 ## Unreleased
 
+- 2026-12-10, auditoria de legislação: nova instrução `instructions/current-2026-12-10.md`
+  com a premissa de 11,3% (CBS 11,2% e IBS 0,1%) para colar no GPT online; o
+  perfil `current` e `agent.yaml` passam a apontar para ela. A captura ao vivo
+  de 24/09/2026 (9,21%) fica como histórico. Correções mínimas em
+  `knowledge/original/` (PIS e Cofins extintos em 2027, projeções 8,8% e 17,7%
+  superadas, cashback, cesta básica, IPI/ZFM, NT 2025.002 v1.60, NFS-e,
+  Decreto 13.194 e Res. CGIBS 23) e em `references/cbs-2027-simulation.md`
+  (Acórdão TCU 2.933/2026, situação no Senado em 10/12, Res. CGSN 194 de
+  25/09/2026, Imposto Seletivo em 01/02/2027, cronograma noticiado do split).
 - Confirma a release 0.2.0 como `validated`: o confronto P1–P5 com artefatos
   originais verificou as atribuições materiais de P1–P4 e o fallback sem fonte
   de P5.

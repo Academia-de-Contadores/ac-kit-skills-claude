@@ -1,10 +1,44 @@
 {
-  "gerado_em": "2026-12-01T00:12:18+00:00",
+  "gerado_em": "2026-12-10T19:08:13+00:00",
   "gerado_por": "scripts/resolver_fontes.py",
   "base": "Academia-de-Contadores/ac-base-conhecimento",
-  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "base_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7",
   "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
   "fontes": {
+    "comum:FED-40": {
+      "titulo": "Decreto 13.194/2026: altera o Decreto 12.955/2026 (regulamento da CBS)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+      "tipo": "decreto",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "Decreto de 02/12/2026; arts. 528 a 536 com efeitos em 01/01/2027",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-10",
+        "FIS-11",
+        "FIS-12",
+        "FIS-13"
+      ]
+    },
+    "comum:FED-58": {
+      "titulo": "STF, ADIs 7.912 e 7.914: decisão do Min. Nunes Marques que estendeu a 31/01/2026 o prazo de aprovação dos lucros de 2025 (Lei 15.270/2025)",
+      "orgao": "Supremo Tribunal Federal",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-prorroga-prazo-para-aprovacao-de-lucros-e-dividendos-ate-janeiro-de-2026/",
+      "tipo": "ementa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "desconhecida",
+      "vigencia_versao": "decisão monocrática de 26/12/2025; referendo no Plenário iniciado em 02/2026 e reiniciado em sessão presencial por destaque (situação final não confirmada)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "só busca",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-74",
+        "FIS-75"
+      ]
+    },
     "comum:RFB-23": {
       "titulo": "Resoluções CGSN nº 190 e 191/2026 (Reforma Tributária no Simples/MEI)",
       "orgao": "Comitê Gestor do Simples Nacional",
@@ -147,7 +181,8 @@
         "FIS-80"
       ],
       "dados": [
-        "dados/presumido-real-2026.json"
+        "dados/presumido-real-2026.json",
+        "dados/presumido-real-2027.json"
       ]
     },
     "contabil:ctb-020": {
@@ -212,7 +247,23 @@
         "FIS-35"
       ],
       "dados": [
-        "dados/retencao-inss-2026.json"
+        "dados/retencao-inss-2026.json",
+        "dados/retencao-inss-2027.json"
+      ]
+    },
+    "dp:dp-032": {
+      "titulo": "DCTFWeb - Perguntas e Respostas (23/09/2025)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/DCTFWeb/arquivos/perguntas-e-respostas-dctfweb-2025-09-23.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "edição 23/09/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-33"
       ]
     },
     "dp:dp-034": {
@@ -245,7 +296,8 @@
         "FIS-35"
       ],
       "dados": [
-        "dados/retencao-inss-2026.json"
+        "dados/retencao-inss-2026.json",
+        "dados/retencao-inss-2027.json"
       ]
     },
     "dp:dp-103": {
@@ -260,6 +312,7 @@
       "verificacao": "só busca",
       "prioridade": "P2",
       "pops": [
+        "FIS-33",
         "FIS-35"
       ]
     },
@@ -305,7 +358,8 @@
       ],
       "dados": [
         "dados/mei-limite-2026.json",
-        "dados/simples-fator-r-2026.json"
+        "dados/simples-fator-r-2026.json",
+        "dados/simples-fator-r-2027.json"
       ]
     },
     "fiscal:FIS-KB-002": {
@@ -320,6 +374,10 @@
       "verificacao": "aberto",
       "prioridade": "P1",
       "pops": [
+        "FIS-10",
+        "FIS-11",
+        "FIS-12",
+        "FIS-13",
         "FIS-31",
         "FIS-32",
         "FIS-36",
@@ -638,7 +696,15 @@
         "FIS-20",
         "FIS-51",
         "FIS-52",
-        "FIS-54"
+        "FIS-54",
+        "FIS-74",
+        "FIS-76",
+        "FIS-79",
+        "FIS-80"
+      ],
+      "dados": [
+        "dados/presumido-real-2026.json",
+        "dados/presumido-real-2027.json"
       ]
     },
     "fiscal:FIS-KB-023": {
@@ -807,7 +873,8 @@
         "FIS-80"
       ],
       "dados": [
-        "dados/presumido-real-2026.json"
+        "dados/presumido-real-2026.json",
+        "dados/presumido-real-2027.json"
       ]
     },
     "fiscal:FIS-KB-044": {
@@ -857,12 +924,14 @@
       "verificacao": "aberto",
       "prioridade": "P2",
       "pops": [
+        "FIS-33",
         "FIS-50",
         "FIS-74",
         "FIS-75",
         "FIS-76",
         "FIS-79",
-        "FIS-80"
+        "FIS-80",
+        "FIS-82"
       ]
     },
     "fiscal:FIS-KB-048": {
@@ -1065,6 +1134,30 @@
         "FIS-47"
       ]
     },
+    "fiscal:FIS-KB-112": {
+      "titulo": "LC 214/2025 IBS/CBS/IS (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-33",
+        "FIS-74",
+        "FIS-75",
+        "FIS-76",
+        "FIS-79",
+        "FIS-80",
+        "FIS-82"
+      ],
+      "dados": [
+        "dados/presumido-real-2027.json"
+      ]
+    },
     "fiscal:FIS-KB-131": {
       "titulo": "NFC-e PR / NFA-e PR / CT-e / MDF-e / PER-DCOMP",
       "orgao": "SEFA-PR / Receita Federal",
@@ -1094,6 +1187,59 @@
       "pops": [
         "FIS-59",
         "FIS-63"
+      ]
+    },
+    "fiscal:FIS-KB-151": {
+      "titulo": "Resolução CGSN nº 196, de 16/11/2026 (DOU 24/11/2026): Simples na transição da Reforma, fim do regime de caixa, Defis 2026, Anexos de 2027",
+      "orgao": "CGSN / Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+      "tipo": "resolucao",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV); a notícia gov.br é CC BY-ND 3.0 (só link e resumo próprio)",
+      "atualizacao": "a cada resolução",
+      "vigencia_versao": "Res. CGSN 196/2026, DOU 24/11/2026, Edição 220, Seção 1, p. 38; efeitos dos arts. 2º, 3º e 7º em 01/01/2027 (art. 8º)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-32",
+        "FIS-36",
+        "FIS-37",
+        "FIS-77"
+      ],
+      "dados": [
+        "dados/simples-fator-r-2027.json"
+      ]
+    },
+    "fiscal:FIS-KB-152": {
+      "titulo": "Roteiro do módulo Receitas Brutas Anteriores à Opção (PGDAS-D 2027)",
+      "orgao": "Receita Federal / CGSN (Portal do Simples Nacional)",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "página de órgão público sem licença explícita; licença a verificar: só link e resumo próprio",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "publicado 01/12/2026, atualizado 02/12/2026",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-03",
+        "FIS-36",
+        "FIS-77"
+      ]
+    },
+    "fiscal:FIS-KB-154": {
+      "titulo": "EFD-Contribuições: Nota Técnica nº 013/2026 (adequações para a CBS a partir de 2027) na página de documentos técnicos do SPED",
+      "orgao": "Receita Federal (SPED)",
+      "url": "https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/efd-contribuicoes/documentos-tecnicos",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br): só link e resumo próprio",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "NT 013/2026 (complementa a NT 011/2026); página modificada em 05/11/2026",
+      "verificado_em": "2026-12-10",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-50"
       ]
     },
     "societario:PR-35": {
@@ -1461,6 +1607,23 @@
       "prioridade": "P2",
       "pops": [
         "FIS-41"
+      ]
+    },
+    "softwares:SN-03": {
+      "titulo": "Notícia: PGDAS-D atualizado para a Reforma Tributária (PA 11/2026 e 12/2026; fim da escolha caixa/competência; FS12)",
+      "orgao": "Comitê Gestor do Simples Nacional",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=92a6104d-cbde-490c-9aa0-aebcca3d3310",
+      "tipo": "artigo",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "estável",
+      "vigencia_versao": "13/11/2026 (mod. 16/11/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-36",
+        "FIS-37",
+        "FIS-77"
       ]
     }
   }

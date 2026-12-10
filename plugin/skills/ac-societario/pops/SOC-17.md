@@ -85,6 +85,7 @@ ficha:
     - "dados cadastrais diferentes da última alteração contratual"
     - "sócio que não assina"
     - "captcha ou dois fatores no portal"
+    - "na liquidação, bem ou dinheiro entregue a sócio fora da proporção das quotas, ou entrega gratuita: pode ser doação sujeita ao ITCMD, que agora é progressivo (CF, art. 155, § 1º, VI; LC 227/2026); a contadora decide a resposta do ITCMD na FCN"
     - "qualquer passo na Redesim ou em outro sistema da Receita Federal pedido à IA (só a contadora, sem robô)"
     - "tela do Empresa Fácil diferente da receita (o guia da JUCEPAR é de 2021: conferir na primeira execução)"
   fontes:
@@ -106,6 +107,12 @@ ficha:
       sustenta: "Termo de Uso da RFB, item 7.2.2: sem robô nos serviços da Receita Federal sem autorização expressa (a parte do DBE fica com a contadora)"
       vigencia: "atualizado em 11/06/2026"
       observacao: "CC BY-ND: citado por id e link"
+    - id: "societario:FED-61"
+      sustenta: "CF, art. 155, § 1º, VI (EC 132/2023): ITCMD progressivo pelo valor do quinhão, do legado ou da doação"
+      vigencia: "EC 132 de 20/12/2023"
+    - id: "societario:FED-62"
+      sustenta: "LC 227/2026: normas gerais do ITCMD (fato gerador, doação e alíquotas progressivas); capítulo do ITCMD ainda não lido na base"
+      vigencia: "13/01/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: null
@@ -177,7 +184,7 @@ ficha:
 
 ### 1. Pedido de baixa do CNPJ na Redesim (DBE)
 
-1. Certificar-se de que o cliente tem certificado digital; caso não tenha, verificar se ele possui procuração para o nosso escritório.
+1. Certificar-se de que o cliente tem certificado digital; caso não tenha, verificar se ele concedeu autorização de acesso para o nosso escritório (SOC-18).
 2. Acessar a Redesim: https://www.gov.br/empresas-e-negocios/pt-br/redesim
 3. Clicar em **Meu CNPJ**.
    - Na página da Redesim, os cartões são Abrir CNPJ, Meu CNPJ, Meus Clientes e Proteger meu CPF.
@@ -219,7 +226,7 @@ ficha:
 12. Conferir e validar os dados da empresa e clicar em **Avançar**.
 13. Preencher todos os dados do sócio da empresa; em caso de dúvida, localizar as informações nos documentos pessoais dele, disponíveis no nosso servidor.
 14. Depois de preencher os dados dos sócios nas duas abas (sócios e administradores), clicar em **Avançar**.
-15. No ITCMD (**Tem transferência de bens ou cotas?**), sempre marcar **Não**.
+15. No ITCMD (**Tem transferência de bens ou cotas?**), marcar **Não**, salvo bem entregue a sócio fora da proporção das quotas ou transferência gratuita: nesse caso, parar e a contadora decide.
 16. Sobre a responsabilidade, sempre marcar o sócio administrador e clicar em **Avançar**.
     - Na tela **Dados Contratuais** do print aparecem **Responsável guarda livro**, **A responsabilidade do ativo e passivo da empresa será de todos os sócios?** (Sim) e **Possui valores a restituir aos sócios?** (Não).
 17. Clicar em **Gerar Contrato Social**.

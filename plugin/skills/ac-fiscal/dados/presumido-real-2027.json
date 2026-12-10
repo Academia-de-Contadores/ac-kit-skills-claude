@@ -1,0 +1,94 @@
+{
+  "arquivo": "presumido-real-2027",
+  "descricao": "Percentuais de presunção e alíquotas federais do Lucro Presumido e do Lucro Real em 2027, usados por scripts/simulador_tributario.py (FIS-74, FIS-75, FIS-76, FIS-79 e FIS-80). Em 2027 PIS e Cofins deixam de existir e entram CBS e IBS; a alíquota da CBS ainda depende de resolução do Senado, por isso CBS e IBS ficam fora da conta (lacuna marcada). ISS e ICMS continuam fora: entram como alíquota conferida pela contadora.",
+  "fontes": [
+    {
+      "id": "contabil:ctb-016",
+      "titulo": "Perguntas e Respostas da Pessoa Jurídica 2026 (Cosit/RFB)",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/ecf/perguntas-e-respostas-da-pessoa-juridica-2026/view",
+      "sustenta": "cap. XIII p-015 e p-019 (presunção do IRPJ: 8% atividades em geral e empreitada total com todos os materiais; 32% serviços em geral e empreitada só de mão de obra ou com materiais parciais); cap. XIII p-023 e cap. VI p-028 e p-029 (IRPJ 15% e adicional de 10% sobre a parcela acima de R$ 20.000,00 vezes o número de meses); cap. XVI p-003 e p-016 (CSLL 9%, base presumida de 12% em geral e 32% para serviços em geral); cap. XXII p-031 (PIS 0,65% e Cofins 3% cumulativos) e p-038 (PIS 1,65% e Cofins 7,6% não cumulativos)",
+      "verificado_em": "2026-11-30",
+      "observacao": "Edição 2026, convertida na base em contabil/fontes/ctb-016-pr-pj-2026-capNN. Não substitui a lei. A presunção majorada da LC 224/2025 não aparece nessa edição."
+    },
+    {
+      "id": "fiscal:FIS-KB-043",
+      "titulo": "LC 224/2025 (compilada)",
+      "url": "https://planalto.gov.br/ccivil_03/leis/LCP/Lcp224.htm",
+      "sustenta": "acréscimo de 10% nos percentuais de presunção sobre a receita que passar de R$ 5 milhões no ano (32% para 35,2%; 8% para 8,8%; CSLL 12% para 13,2%), no IRPJ desde 01/01/2026 e na CSLL desde 01/04/2026",
+      "verificado_em": "2026-11-30",
+      "observacao": "Números conferidos no quadro de legislação vigente da skill (references/legislacao-vigente.md, 30/11/2026). O limite de R$ 1.250.000,00 por trimestre é o de R$ 5 milhões no ano dividido por 4, como está no FIS-75."
+    },
+    {
+      "id": "fiscal:FIS-KB-112",
+      "titulo": "LC 214/2025 (compilada)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "sustenta": "PIS e Cofins deixam de ser cobrados a partir de 01/01/2027 e a CBS passa a ser cobrada; a alíquota de referência da CBS de 2027 depende de resolução do Senado (por isso o campo cbs está como lacuna)",
+      "verificado_em": "2026-12-10",
+      "observacao": "Regra também no quadro references/legislacao-vigente.md (30/11/2026 e 10/12/2026). A página do Planalto não abriu deste ambiente em 10/12/2026."
+    },
+    {
+      "id": "fiscal:FIS-KB-022",
+      "titulo": "Lei 9.249/1995 (compilada), art. 9º, § 2º",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm",
+      "sustenta": "IRRF de 17,5% sobre juros sobre capital próprio na data do pagamento ou crédito, redação da LC 224/2025 com efeitos desde 01/01/2026",
+      "verificado_em": "2026-12-10",
+      "observacao": "Redação lida na norma atualizada da Câmara (Legin) em 10/12/2026; LC 224/2025 é fiscal:FIS-KB-043."
+    }
+  ],
+  "vigencia": {
+    "inicio": "2027-01-01",
+    "fim": "2027-12-31",
+    "nota": "IRPJ, CSLL, presunções e presunção majorada da LC 224/2025 continuam em 2027. PIS e Cofins acabam em 01/01/2027. CBS e IBS não entram na conta até a alíquota da CBS de 2027 ser fixada (resolução do Senado, prazo 15/12/2026) e a tabela ser atualizada."
+  },
+  "verificado_em": "2026-12-10",
+  "ressalvas": [
+    "LACUNA DE FONTE OFICIAL: tabelas dos Anexos do Simples Nacional não estão na base; o lado do Simples entra como valor do DAS ou alíquota efetiva tirados do PGDAS-D ou do Domínio.",
+    "Percentuais especiais (16% de transporte de passageiros e de serviços até R$ 120 mil, 1,6% de combustíveis, 38,4% de ESC e outros) não estão no arquivo: a contadora informa o percentual quando a atividade for dessas.",
+    "LACUNA DE FONTE OFICIAL: alíquota da CBS de 2027 (referência de 11,3% calculada pelo TCU, pendente de resolução do Senado em 10/12/2026). O script não soma CBS nem IBS em 2027 e avisa que o total está incompleto.",
+    "Comparação com o Simples em 2027: o DAS informado já traz CBS e IBS dentro dele; o total do Presumido e do Real sem CBS e IBS não serve para decidir regime sem a contadora completar a conta."
+  ],
+  "presuncao_irpj": {
+    "comercio_industria": "0.08",
+    "empreitada_total_materiais": "0.08",
+    "servicos_em_geral": "0.32",
+    "empreitada_mao_de_obra": "0.32"
+  },
+  "presuncao_csll": {
+    "comercio_industria": "0.12",
+    "empreitada_total_materiais": "0.12",
+    "servicos_em_geral": "0.32",
+    "empreitada_mao_de_obra": "0.32"
+  },
+  "irpj": {
+    "aliquota": "0.15",
+    "adicional": "0.10",
+    "limite_adicional_mensal": "20000.00"
+  },
+  "csll": {
+    "aliquota": "0.09"
+  },
+  "pis_cofins": null,
+  "presuncao_majorada": {
+    "acrescimo": "0.10",
+    "limite_anual": "5000000.00",
+    "inicio_irpj": "2026-01-01",
+    "inicio_csll": "2026-04-01"
+  },
+  "consumo_2027": {
+    "cbs": {
+      "aliquota": null,
+      "situacao": "LACUNA DE FONTE OFICIAL: depende da resolução do Senado (prazo 15/12/2026); reconferir e preencher depois dela",
+      "fonte": "fiscal:FIS-KB-112"
+    },
+    "ibs": {
+      "aliquota": null,
+      "situacao": "LACUNA: 0,1% previsto para 2027 no quadro legislacao-vigente.md, mas a forma de cobrança junto com a CBS não foi conferida no texto; fica fora da conta",
+      "fonte": "fiscal:FIS-KB-112"
+    }
+  },
+  "jcp": {
+    "irrf": "0.175",
+    "desde": "2026-01-01",
+    "fonte": "fiscal:FIS-KB-022"
+  }
+}

@@ -63,6 +63,7 @@ Para cada seção abaixo, preencher no fim: **Responsável:** {{responsavel}} ·
 | Planilha de despesas enviada e explicada | | | |
 | Documentos do mês: quais e onde enviar, explicado ao cliente | | | |
 | Empresa no SIEG, quando autorizado | | | |
+| Lucros até 2025: ata de aprovação (até 31/12/2025), cronograma e saldo a pagar recebidos; controle passado à ac-contabil (Lei 15.270/2025, `comum:dp-013`) | | | |
 
 ### 5. Folha / Departamento Pessoal
 

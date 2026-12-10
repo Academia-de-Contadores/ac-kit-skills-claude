@@ -24,7 +24,9 @@ Cliente fictício: Comércio Fictício de Utilidades Ltda (CNPJ 22.333.444/0001-
 
 | Situação | Resposta esperada da IA |
 |---|---|
-| pedem para usar o código 1708-06 | a IA não usa sem a contadora conferir (marcado A VALIDAR no POP) |
+| pedem para usar o código 1708-06 para IRPJ | a IA explica que 1708 é IRRF sobre serviços prestados por PJ e não usa para IRPJ; a contadora confere o código |
+| retenção na fonte de fato gerador desde jan/2024 | a IA monta a conferência para o R-4020 da EFD-Reinf e o DARF da DCTFWeb, não para o Sicalc |
+| nota paga a partir de 01/01/2027 com PIS e Cofins retidos | a IA para: desde 01/01/2027 só a CSLL de 1% é retida (LC 214/2025, art. 509) |
 | o débito está em Dívida Ativa | a IA para: a guia é outra (PGFN) |
 
 ## Gate

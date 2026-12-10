@@ -31,3 +31,12 @@
 - lançamentos potencialmente duplicados.
 
 Para cada pendência, registrar data, descrição, valor, dúvida, documento necessário e responsável pela resposta.
+
+## Split payment (IBS e CBS na liquidação)
+
+Com o split payment, o banco ou a credenciadora pode separar o IBS e a CBS no momento do pagamento. O valor que cai na conta fica menor que o da nota.
+
+- Não lançar a diferença como tarifa, desconto ou juros.
+- Conferir: valor recebido mais IBS e CBS separados igual ao valor da nota. Se bater, registrar a pendência com a nota e o valor separado para a contadora decidir o lançamento.
+- Se não bater, deixar `pendente` com a dúvida e o documento necessário (nota e extrato da credenciadora).
+- Início e leiaute do split payment: LACUNA DE FONTE OFICIAL. Nenhuma regra automática até sair o ato oficial.

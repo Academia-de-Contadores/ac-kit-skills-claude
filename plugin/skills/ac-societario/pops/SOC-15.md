@@ -79,7 +79,7 @@ ficha:
   fontes:
     - id: "societario:FED-15"
       sustenta: "alteração contratual de LTDA (Cap. II, Seção IV): documentos, quem assina (ME e EPP com mais da metade do capital, sem ata), elementos mínimos e exigências por tipo de mudança; modelos do Cap. III"
-      vigencia: "compilado até a IN DREI 01/2024; vigente em 30/11/2026"
+      vigencia: "Anexo IV compilado até a IN DREI 01/2024; IN 81 consolidada até a IN DREI/MEMP 1/2025 (nome empresarial, societario:FED-60); a IN DREI/MEMP 1/2026 (SINREM, societario:FED-20) veio depois: conferir se mexe no manual; vigente em 10/12/2026"
     - id: "societario:PR-03"
       sustenta: "JUCEPAR, RP 01/2023: documento natodigital com assinatura eletrônica, endereço no preâmbulo e foro"
       vigencia: "alterada pelas RP 1/2024 e 2/2025"

@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-01T00:16:23+00:00",
+  "gerado_em": "2026-12-10T19:08:13+00:00",
   "gerado_por": "scripts/resolver_fontes.py",
   "base": "Academia-de-Contadores/ac-base-conhecimento",
-  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "base_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7",
   "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
   "fontes": {
     "comum:FED-13": {
@@ -260,6 +260,8 @@
         "DP-35"
       ],
       "dados": [
+        "dados/cprb-2026.json",
+        "dados/cprb-2027.json",
         "dados/parametros-trabalhistas.json"
       ]
     },
@@ -276,7 +278,11 @@
       "prioridade": "P1",
       "pops": [
         "DP-20",
-        "DP-24"
+        "DP-24",
+        "DP-28",
+        "DP-29",
+        "DP-30",
+        "DP-31"
       ]
     },
     "dp:dp-010": {
@@ -356,6 +362,9 @@
       "prioridade": "P1",
       "pops": [
         "DP-24"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
       ]
     },
     "dp:dp-016": {
@@ -489,6 +498,7 @@
       "pops": [
         "DP-12",
         "DP-16",
+        "DP-37",
         "DP-40"
       ]
     },
@@ -1222,6 +1232,179 @@
       "prioridade": "P3",
       "pops": [
         "DP-39"
+      ]
+    },
+    "dp:dp-238": {
+      "titulo": "Decreto 13.173/2026 (regulamenta a EC 141/2026: média mensal, 12x36, revezamento e divisores 210 e 200)",
+      "orgao": "Presidência da República",
+      "url": "https://legis.senado.leg.br/norma/44456556/publicacao/44457388",
+      "tipo": "decreto",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "a cada alteração",
+      "vigencia_versao": "Decreto de 19/11/2026, em vigor na publicação (art. 7º)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-05",
+        "DP-11",
+        "DPE-01",
+        "DPE-02",
+        "DPE-03",
+        "DPE-04"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-239": {
+      "titulo": "Portaria MTE 2.041/2026 (regras complementares da EC 141/2026: repousos, média mensal e regimes especiais)",
+      "orgao": "Ministério do Trabalho e Emprego",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-mte-n-2.041-de-19-de-novembro-de-2026-745783275",
+      "tipo": "resolucao",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "a cada alteração",
+      "vigencia_versao": "DOU de 23/11/2026; retificações em 23, 24 e 25/11/2026",
+      "verificado_em": "2026-12-10",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "DP-05",
+        "DPE-01",
+        "DPE-03",
+        "DPE-04"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-240": {
+      "titulo": "STF, ADIs 8.041 e 8.042: cautelar do Min. Flávio Dino sobre a transição da EC 141/2026 (8h24 em 5 dias sem acordo até 15/12/2027)",
+      "orgao": "Supremo Tribunal Federal",
+      "url": "https://noticias.stf.jus.br/?p=167784",
+      "tipo": "artigo",
+      "licenca": "Notícia oficial do STF; decisão judicial é ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "a cada decisão",
+      "vigencia_versao": "cautelar de 12/11/2026, sujeita a referendo; destaque do Min. Fux em 14/11/2026; mérito levado ao plenário em 17/11/2026",
+      "verificado_em": "2026-12-10",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "DP-05",
+        "DP-11",
+        "DPE-01",
+        "DPE-02",
+        "DPE-03",
+        "DPE-04"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-241": {
+      "titulo": "Lei 15.371/2026 (licença-paternidade e salário-paternidade), texto do Planalto",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "sancionada 31/03/2026 (DOU 01/04/2026); vigência 01/01/2027 (art. 14)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-24",
+        "DP-25",
+        "DP-37"
+      ],
+      "dados": [
+        "dados/parametros-trabalhistas.json"
+      ]
+    },
+    "dp:dp-242": {
+      "titulo": "Lei 14.973/2024 (reoneração gradual da folha das empresas na CPRB, art. 9º-A da Lei 12.546/2011)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2024/Lei/L14973.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "sancionada 16/09/2024; transição 2025 a 2027",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-28",
+        "DP-30"
+      ],
+      "dados": [
+        "dados/cprb-2026.json",
+        "dados/cprb-2027.json"
+      ]
+    },
+    "dp:dp-243": {
+      "titulo": "IN RFB 2.248/2025 (altera a IN RFB 2.237/2024: prazo da DCTFWeb no último dia útil do mês seguinte)",
+      "orgao": "Receita Federal",
+      "url": "https://www.in.gov.br/en/web/dou/-/instrucao-normativa-rfb-n-2.248-de-5-de-fevereiro-de-2025-611353694",
+      "tipo": "instrucao_normativa",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "IN de 05/02/2025, DOU de 07/02/2025",
+      "verificado_em": "2026-12-10",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "DP-13",
+        "DP-14",
+        "DP-34",
+        "DP-35"
+      ]
+    },
+    "dp:dp-244": {
+      "titulo": "Lei 10.820/2003 (consignado em folha), texto compilado",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/L10.820compilado.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "compilada; art. 1º, § 1º na redação da Lei 14.431/2022; art. 5º, § 1º na redação da Lei 13.172/2015; alterações da Lei 15.179/2025",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-12",
+        "DP-37"
+      ]
+    },
+    "dp:dp-245": {
+      "titulo": "Crédito do Trabalhador: Manual Operacional do Empregador (MTE)",
+      "orgao": "Ministério do Trabalho e Emprego",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/credito-do-trabalhador/empregador/manual-operacional-do-empregador",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo: só id, link e resumo próprio",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "página vigente em 10/12/2026; cita Portarias MTE 435/2025 e 506/2026",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-12",
+        "DP-37"
+      ]
+    },
+    "dp:dp-246": {
+      "titulo": "Decreto 12.712/2025 (PAT: teto de taxa, repasse, arranjo aberto, interoperabilidade e proibição de deságio)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12712.htm",
+      "tipo": "decreto",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "decreto de 11/11/2025 (DOU 12/11/2025); prazos de 90, 180 e 360 dias (art. 182-D)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "DP-17",
+        "DP-22"
       ]
     },
     "societario:FED-09": {

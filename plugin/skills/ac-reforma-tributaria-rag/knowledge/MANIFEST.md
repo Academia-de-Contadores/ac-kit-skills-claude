@@ -42,3 +42,15 @@ como evidência histórica.
 | `original/06-MAPA-SIMPLES-CREDITOS-SPLIT-CASHBACK.md` | `07d20efd53f806b8c96d34eeada8fa50fc951b048477d1b2a82ff7853ec4f991` | 1459 |
 | `original/07-REGRAS-DE-NAO-CALCULAR.md` | `cf9d10a45334a9df98ed8f1e91b990aae17ef677405a666e9abc829a0ba8ad50` | 1248 |
 | `original/08-GUIA-REFORMA-SEM-SURTO-DAY.md` | `696c99a6ea200ef0f19fbc94c59d386b40d823754d3330aab485472837611271` | 56005 |
+
+## Correção de legislação em 2026-12-10
+
+Por decisão da AC (auditoria de legislação de 07/12/2026), cinco arquivos de
+`original/` receberam correção mínima, marcada no texto com "(atualizado em
+10/12/2026)": 01, 03, 04, 05 e 08. Os SHA-256 e bytes da tabela acima são os da
+captura histórica e não valem mais para esses cinco arquivos. O que mudou:
+PIS e Cofins extintos em 01/01/2027 (não em 2029), alíquotas 8,8% e 17,7%
+marcadas como projeção superada, cashback (LC 214, art. 118), cesta básica
+(Anexo I), IPI e Zona Franca, NT 2025.002 v1.60, NFS-e, Decreto 13.194/2026 e
+Resolução CGIBS 23/2026. O corpus RAG online (`day_rtc_v2_3_20260801`) não foi
+reingerido: esta mudança fica para o responsável pelo RAG.

@@ -13,7 +13,7 @@
 <!-- obrigatoria: I -->
 
 {{texto_nome}}
-<!-- fonte: modelo do FED-15, Cap. III, "Do nome empresarial (art. 997, II, do CC)"; com nome fantasia, redação incluída pela IN DREI 01/2024 no mesmo modelo; regras do nome: FED-15, Cap. II, item 4.1, e CC art. 1.158 -->
+<!-- fonte: modelo do FED-15, Cap. III, "Do nome empresarial (art. 997, II, do CC)"; com nome fantasia, redação incluída pela IN DREI 01/2024 no mesmo modelo; regras do nome: FED-15, Cap. II, item 4.1, IN DREI/MEMP 1/2025 (societario:FED-60) e CC art. 1.158 -->
 
 ## CLÁUSULA {{clausula}} · DA SEDE
 <!-- obrigatoria: III -->

@@ -53,6 +53,7 @@ ficha:
     - "DAS em atraso com dívida"
     - "cliente quer contratar empregado"
     - "a regra de limite, DAS ou nota mudou e não foi conferida"
+    - "MEI desenquadrado do Simei que passa ao Simples em 01/01/2027: conferir no PGDAS-D o módulo Receitas Anteriores à Opção até 20/12/2026 (dez/2025 a nov/2026) e até 20/01/2027 (dez/2026); sem revisão valem os valores pré-preenchidos (FIS-77)"
   fontes:
     - id: "comum:RFB-24"
       sustenta: "LC 238/2026: novo teto do MEI e remissão de dívidas; em 2026 o limite continua R$ 81.000,00"
@@ -71,6 +72,8 @@ ficha:
       sustenta: "Anexo XI da Resolução CGSN 140/2018: ocupações permitidas ao MEI com o CNAE de cada uma"
     - id: "comum:RFB-28"
       sustenta: "IN RFB 2.320/2026, art. 13: procuração e autorização de acesso aos serviços digitais da RFB; por isso o acesso ao sistema da Receita fica com a contadora logada, sem automação"
+    - id: "fiscal:FIS-KB-152"
+      sustenta: "roteiro do módulo Receitas Anteriores à Opção do PGDAS-D: MEI desenquadrado que entra no Simples em 01/01/2027 confirma receita e folha até 20/12/2026 e 20/01/2027"
   fontes_nao_se_aplica: null
   calculo:
     script: "scripts/limite_mei.py"

@@ -7,7 +7,9 @@
 > pede senha nem certificado e não clica em transmitir.
 >
 > Regras e fontes: quem entrega a ECD e quem é dispensado (Simples Nacional,
-> inativa, presumido com livro caixa nas condições da lei), prazo até o último
+> inativa, presumido com livro caixa nas condições da lei; sócio de renda alta:
+> escrituração completa e demonstrações sustentam o redutor do art. 16-B da Lei
+> 9.250, `comum:dp-013`, regulamento pendente), prazo até o último
 > dia útil de junho do ano seguinte e assinatura com certificado ICP-Brasil
 > (IN RFB 2.003/2021, arts. 2º, 3º e 5º, `contabil:ctb-049`); prazo e
 > recuperação da ECD anterior (Perguntas frequentes da ECD,

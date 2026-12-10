@@ -128,26 +128,26 @@
     "desconto_simplificado_limite_ac_2025": {
       "valor": "16754.34",
       "unidade": "BRL por ano-calendário",
-      "descricao": "Teto do desconto simplificado anual de 2015 a 2025 (Lei 9.250, art. 10, IX, com a redação da Lei 15.270)",
+      "descricao": "Teto do desconto simplificado anual do ano-calendário 2015 até o 2025 (Lei 9.250, art. 10, IX, com a redação da Lei 15.270; a redação original da MP 644/2014, de R$ 16.595,53, perdeu a vigência). Confirmado na pergunta 012 do Perguntas e Respostas IRPF 2026 (fiscal:FIS-KB-036)",
       "fonte": "fiscal:FIS-KB-014",
       "vigencia": "ano-calendário 2015 a 2025",
-      "verificado_em": "2026-11-30"
+      "verificado_em": "2026-12-10"
     },
     "deducao_por_dependente_ac_2025": {
-      "valor": null,
-      "status": "LACUNA DE FONTE OFICIAL",
-      "observacao": "A base só traz o valor da tabela do exercício 2027 (dp:dp-034). Não vale para o ano-calendário 2025 sem a contadora conferir.",
-      "fonte": null,
-      "fonte_a_conferir": ["fiscal:FIS-KB-022"],
-      "verificado_em": null
+      "valor": "2275.08",
+      "unidade": "BRL por dependente por ano-calendário",
+      "descricao": "Dedução anual por dependente (Lei 9.250, art. 8º, II, c, item 9: a partir do ano-calendário 2015, sem alteração depois)",
+      "fonte": "fiscal:FIS-KB-022",
+      "vigencia": "a partir do ano-calendário 2015 (vale para o ano-calendário 2025)",
+      "verificado_em": "2026-12-10"
     },
     "limite_instrucao_ac_2025": {
-      "valor": null,
-      "status": "LACUNA DE FONTE OFICIAL",
-      "observacao": "Idem: a base só traz o valor do exercício 2027 (dp:dp-034).",
-      "fonte": null,
-      "fonte_a_conferir": ["fiscal:FIS-KB-022"],
-      "verificado_em": null
+      "valor": "3561.50",
+      "unidade": "BRL por pessoa por ano-calendário",
+      "descricao": "Limite anual de dedução com instrução (Lei 9.250, art. 8º, II, b, item 10: a partir do ano-calendário 2015, sem alteração depois)",
+      "fonte": "fiscal:FIS-KB-022",
+      "vigencia": "a partir do ano-calendário 2015 (vale para o ano-calendário 2025)",
+      "verificado_em": "2026-12-10"
     },
     "tabela_progressiva_anual_ac_2025": {
       "valor": null,

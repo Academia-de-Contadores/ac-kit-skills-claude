@@ -1,0 +1,55 @@
+{
+  "arquivo": "cprb-2027",
+  "descricao": "Reoneração gradual da folha para as empresas que optaram pela CPRB (Lei 14.973/2024, art. 9º-A da Lei 12.546/2011): fração da contribuição patronal sobre a folha (art. 22, I e III, da Lei 8.212) e fração das alíquotas da CPRB no ano. Só para quem está nos setores da Lei 12.546 e optou pela CPRB no ano; os demais pagam os 20% cheios (dados/parametros-trabalhistas.json, pro_labore.aliquota_empresa).",
+  "fontes": [
+    {
+      "id": "dp:dp-242",
+      "titulo": "Lei 14.973/2024 (reoneração gradual da folha)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2024/Lei/L14973.htm",
+      "sustenta": "art. 9º-A da Lei 12.546/2011: em 2025, 80% da CPRB e 25% das alíquotas do art. 22, I e III; em 2026, 60% e 50%; em 2027, 40% e 75%; § 1º: de 2025 a 2027 a contribuição da substituição parcial não incide sobre o 13º salário",
+      "verificado_em": "2026-12-10",
+      "observacao": "Texto lido no Planalto em 2026-12-10."
+    },
+    {
+      "id": "dp:dp-008",
+      "titulo": "Lei 8.212/1991 (custeio da Previdência), compilada",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+      "sustenta": "art. 22, I e III: 20% da empresa sobre a folha de empregados e sobre a remuneração de contribuinte individual",
+      "verificado_em": "2026-11-30"
+    }
+  ],
+  "vigencia": {
+    "inicio": "2027-01-01",
+    "fim": "2027-12-31",
+    "nota": "Valor fixado em lei. Em 2028 a folha volta a 20% cheios (Lei 14.973/2024); conferir se lei nova mudou a transição."
+  },
+  "verificado_em": "2026-12-10",
+  "aliquota_cheia_art22": {
+    "valor": "0.20",
+    "artigo": "Lei 8.212/1991, art. 22, I e III",
+    "confirmado_por": [
+      "dp:dp-008"
+    ]
+  },
+  "fracao_folha": {
+    "valor": "0.75",
+    "artigo": "Lei 12.546/2011, art. 9º-A, ano de 2027, alínea b (redação da Lei 14.973/2024)",
+    "confirmado_por": [
+      "dp:dp-242"
+    ]
+  },
+  "fracao_cprb": {
+    "valor": "0.40",
+    "artigo": "Lei 12.546/2011, art. 9º-A, ano de 2027, alínea a (redação da Lei 14.973/2024): fração das alíquotas dos arts. 7º-A e 8º-A; a alíquota cheia de cada atividade vem da Lei 12.546 e do CNAE do cliente",
+    "confirmado_por": [
+      "dp:dp-242"
+    ]
+  },
+  "decimo_terceiro_sem_contribuicao_na_substituicao": {
+    "valor": "sim",
+    "artigo": "Lei 12.546/2011, art. 9º-A, § 1º (2025 a 2027)",
+    "confirmado_por": [
+      "dp:dp-242"
+    ]
+  }
+}

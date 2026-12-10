@@ -4,7 +4,7 @@
 >
 > O FIS-40, do Fiscal, trata do mesmo serviço pelo mesmo caminho.
 >
-> O passo a passo da Day descreve a procuração antiga do e-CAC. Até ela revisar, este checklist segue a IN 2.320/2026 e o Guia do Usuário de Autorizações de Acesso (`comum:RFB-29`, CC BY-ND: citado por id e link).
+> O passo a passo do POP foi ajustado à IN 2.320/2026 em 10/12/2026. Este checklist segue a IN e o Guia do Usuário de Autorizações de Acesso (`comum:RFB-29`, CC BY-ND: citado por id e link).
 
 ## 1. O que pedir antes
 

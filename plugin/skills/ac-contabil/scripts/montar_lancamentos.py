@@ -7,6 +7,8 @@ Uso:
         [--ja-lancados razao-exportado.csv]
     python3 scripts/montar_lancamentos.py pro-labore --bruto 1320,00 --inss 145,20 [--irrf 0] \\
         [--liquido-informado 1174,80]
+    python3 scripts/montar_lancamentos.py retencao-lucros pagamentos-lucros.csv [--dados dados/irrf-lucros-2026.json] \\
+        [--saida retencao.json]
 
 `montar` lê o modelo `modelos/lancamentos-do-mes.exemplo.csv` (separado por ponto e
 vírgula; colunas lote, data, debito, credito, valor, cod_historico, historico e, se
@@ -26,6 +28,16 @@ CON-07), com "Inicia Lote" = 1 na primeira linha de cada lote, para o
 retidos (exemplo do POP, sem IRRF: 1.320,00 - 145,20 = 1.174,80) e, com o valor
 informado, diz OK ou DIVERGE.
 
+`retencao-lucros` lê os pagamentos de lucros do mês (modelo
+`modelos/pagamentos-lucros.exemplo.csv`: socio, data, valor, origem, residente), soma por
+sócio e por mês o que o cliente pagou e aplica a retenção do art. 6º-A da Lei 9.250
+(Lei 15.270/2025) com o limite e a alíquota de `dados/irrf-lucros-2026.json`: passou do
+limite, IRRF sobre o total do mês, sem dedução. Lucro apurado até 2025 e aprovado até
+31/12/2025 (origem `ate_2025_aprovado_2025`) fica fora. Para e chama a contadora quando
+o sócio não é residente ou o lucro de 2025 foi aprovado em janeiro de 2026 (liminar do
+STF ainda sem referendo localizado). Devolve os lançamentos sugeridos por nome de conta
+(a conta e o código vêm do plano do cliente).
+
 Saída: 0 sem erro (montar) ou OK (pro-labore); 1 com erro de dado ou DIVERGE; 2 com
 erro de entrada. O script não fala com o Domínio e não escolhe conta: a conta vem do
 plano do cliente e da tabela do POP, e a contadora confere. Só biblioteca padrão.
@@ -39,7 +51,7 @@ import re
 import sys
 import unicodedata
 from datetime import date
-from decimal import Decimal, InvalidOperation
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 from pathlib import Path
 
 CENTAVO = Decimal("0.01")
@@ -248,6 +260,89 @@ def pro_labore(bruto: str, inss: str, irrf: str = "0", liquido_informado: str | 
     return res
 
 
+DADOS_LUCROS = Path(__file__).resolve().parent.parent / "dados" / "irrf-lucros-2026.json"
+ORIGENS_LUCRO = {
+    "2026": "lucro apurado a partir de 2026 (ou sem aprovação até 31/12/2025)",
+    "ate_2025_aprovado_2025": "lucro apurado até 2025 com distribuição aprovada até 31/12/2025 (fora da retenção)",
+    "ate_2025_aprovado_jan_2026": "lucro apurado até 2025 com distribuição aprovada em janeiro de 2026 (liminar do STF)",
+}
+
+
+def _arred(v: Decimal) -> Decimal:
+    return v.quantize(CENTAVO, rounding=ROUND_HALF_UP)
+
+
+def retencao_lucros(pagamentos: Path, dados: Path | None = None) -> dict:
+    regra = json.loads(Path(dados or DADOS_LUCROS).read_text(encoding="utf-8"))
+    limite = Decimal(regra["limite_mensal_por_beneficiario"]["valor"])
+    aliquota = Decimal(regra["aliquota"]["valor"])
+    inicio = date.fromisoformat(regra["vigencia"]["inicio"])
+    cab, regs = _ler_csv(pagamentos)
+    faltam = [c for c in ("socio", "data", "valor", "origem") if c not in cab]
+    if faltam:
+        raise ErroEntrada(f"pagamentos sem a(s) coluna(s) {', '.join(faltam)} (use o modelo pagamentos-lucros.exemplo.csv)")
+    grupos: dict[tuple[str, str], dict] = {}
+    pare, erros = [], []
+    for n, r in regs:
+        onde = f"linha {n}"
+        try:
+            d, v = data(r.get("data", ""), onde), valor(r.get("valor", ""), onde)
+        except ErroEntrada as e:
+            erros.append(str(e))
+            continue
+        socio, origem = r.get("socio", ""), r.get("origem", "")
+        if not socio:
+            erros.append(f"{onde}: falta o sócio")
+            continue
+        if origem not in ORIGENS_LUCRO:
+            erros.append(f"{onde}: origem {origem!r} inválida (use {', '.join(ORIGENS_LUCRO)})")
+            continue
+        if d < inicio:
+            erros.append(f"{onde}: pagamento de {d.strftime('%d/%m/%Y')} antes da vigência da retenção ({inicio.strftime('%d/%m/%Y')})")
+            continue
+        residente = (r.get("residente") or "sim").strip().lower() not in ("nao", "não", "n", "false", "0")
+        if not residente:
+            pare.append(f"{onde}: {socio} não é residente; a retenção segue outra regra (código 1841-02, vencimento no dia); a contadora decide")
+        if origem == "ate_2025_aprovado_jan_2026":
+            pare.append(f"{onde}: lucro de 2025 aprovado em janeiro de 2026 ({socio}); depende do referendo das ADIs 7912 e 7914 (comum:FED-58); a contadora decide")
+        g = grupos.setdefault((socio, d.strftime("%Y-%m")), {"total_pago": Decimal(0), "total_sujeito": Decimal(0),
+                                                              "fora_da_retencao": Decimal(0), "pagamentos": 0})
+        g["total_pago"] += v
+        g["pagamentos"] += 1
+        if origem == "ate_2025_aprovado_2025":
+            g["fora_da_retencao"] += v
+        else:
+            g["total_sujeito"] += v
+    resultado, avisos = [], []
+    for (socio, mes), g in sorted(grupos.items()):
+        passa = g["total_sujeito"] > limite
+        if g["fora_da_retencao"] > 0 and not passa and g["total_pago"] > limite:
+            avisos.append(f"{socio} {mes}: o total pago passa do limite só com o lucro de 2025 aprovado em 2025; "
+                          "o script não soma esse lucro (art. 6º-A, § 3º). A contadora confirma a leitura")
+        irrf = _arred(g["total_sujeito"] * aliquota) if passa else Decimal("0.00")
+        lanc = [{"debito": "Lucros a Distribuir (passivo)", "credito": "Caixa ou Bancos", "valor": brl(g["total_pago"] - irrf),
+                 "historico": f"PAGAMENTO LUCROS {mes} {socio}"}]
+        if passa:
+            lanc.insert(0, {"debito": "Lucros a Distribuir (passivo)", "credito": "IRRF sobre Lucros a Recolher",
+                            "valor": brl(irrf), "historico": f"IRRF 10% SOBRE LUCROS {mes} {socio} (art. 6º-A Lei 9.250)"})
+            lanc.append({"debito": "IRRF sobre Lucros a Recolher", "credito": "Caixa ou Bancos", "valor": brl(irrf),
+                         "historico": f"PAGAMENTO DARF {regra['recolhimento']['codigo_darf_residente']} IRRF LUCROS {mes} {socio}",
+                         "quando": regra["recolhimento"]["vencimento"]})
+        resultado.append({
+            "socio": socio, "mes": mes, "pagamentos": g["pagamentos"],
+            "total_pago": brl(g["total_pago"]), "fora_da_retencao": brl(g["fora_da_retencao"]),
+            "total_sujeito": brl(g["total_sujeito"]), "limite": brl(limite), "passa_do_limite": passa,
+            "irrf": brl(irrf), "liquido_ao_socio": brl(g["total_pago"] - irrf), "lancamentos_sugeridos": lanc,
+        })
+    situacao = "ERRO" if erros else ("PARE" if pare else "OK")
+    return {
+        "situacao": situacao, "erros": erros, "pare_se": pare, "avisos": avisos, "por_socio_e_mes": resultado,
+        "regra": {"limite_mensal": brl(limite), "aliquota": str(aliquota), "fonte": regra["aliquota"]["fonte"],
+                  "recolhimento": regra["recolhimento"], "dados": Path(dados or DADOS_LUCROS).name},
+        "nota": "A conta e o código vêm do plano do cliente; DARF, EFD-Reinf e DCTFWeb são da contadora, depois do ok dela.",
+    }
+
+
 def em_markdown(res: dict) -> str:
     l = [f"# Conferência dos lançamentos · {res['competencia']}", "",
          f"Situação: **{res['situacao']}** · linhas: {res['quantidade']} · lotes: {res['lotes']} · "
@@ -278,8 +373,19 @@ def main(argv=None) -> int:
     p.add_argument("--inss", required=True)
     p.add_argument("--irrf", default="0")
     p.add_argument("--liquido-informado")
+    r = sub.add_parser("retencao-lucros", help="IRRF de 10% sobre lucros acima do limite mensal por sócio (art. 6º-A)")
+    r.add_argument("pagamentos", type=Path)
+    r.add_argument("--dados", type=Path)
+    r.add_argument("--saida", type=Path)
     args = ap.parse_args(argv)
     try:
+        if args.cmd == "retencao-lucros":
+            res = retencao_lucros(args.pagamentos, args.dados)
+            texto = json.dumps(res, ensure_ascii=False, indent=2)
+            if args.saida:
+                args.saida.write_text(texto + "\n", encoding="utf-8")
+            print(texto)
+            return {"OK": 0, "PARE": 1, "ERRO": 2}[res["situacao"]]
         if args.cmd == "pro-labore":
             res = pro_labore(args.bruto, args.inss, args.irrf, args.liquido_informado)
             print(json.dumps(res, ensure_ascii=False, indent=2))

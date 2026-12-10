@@ -1,0 +1,251 @@
+{
+  "id": "irpf-2027",
+  "descricao": "Regras da declaração de IRPF 2027 (exercício 2027, ano-calendário 2026) que os scripts da ac-irpf usam. Primeiro ano com a redução anual, a tributação mínima de altas rendas e a retenção sobre lucros da Lei 15.270/2025. Só entra valor com fonte por id da base. A Receita ainda não publicou a IN da DIRPF 2027 (prazo, limites de obrigatoriedade e fichas novas): esses campos são LACUNA DE FONTE OFICIAL e o script não conclui.",
+  "exercicio": 2027,
+  "ano_calendario": 2026,
+  "lacuna": "LACUNA DE FONTE OFICIAL",
+  "como_preencher_lacuna": "A contadora confere a regra no site da Receita Federal e informa o limite, a fonte e a data num arquivo de limites (triagem_irpf.py modelo --tipo limites). Sem fonte escrita, o script ignora o valor.",
+  "verificado_em": "2026-12-10",
+  "reverificar_em": "2027-03-31",
+  "obrigatoriedade": [
+    {
+      "id": "OBR-01",
+      "tipo": "valor",
+      "campo": "rendimentos_tributaveis",
+      "descricao": "Soma dos rendimentos tributáveis recebidos no ano-calendário",
+      "pergunta": "Quanto o cliente recebeu em 2026 de rendimentos tributáveis (salário, aluguel, autônomo, aposentadoria acima da faixa)?",
+      "limite": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-02",
+      "tipo": "valor",
+      "campo": "rendimentos_isentos",
+      "descricao": "Soma dos rendimentos isentos, não tributáveis e tributados exclusivamente na fonte",
+      "pergunta": "Quanto o cliente recebeu em 2026 de rendimentos isentos, não tributáveis ou tributados na fonte (poupança, FGTS, indenização, dividendos, 13º)?",
+      "limite": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-03",
+      "tipo": "valor",
+      "campo": "bens_total_31_12",
+      "descricao": "Valor total de bens e direitos em 31/12 do ano-calendário",
+      "pergunta": "Qual o valor total dos bens e direitos do cliente em 31/12/2026?",
+      "limite": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-04",
+      "tipo": "valor",
+      "campo": "rural_receita_bruta",
+      "descricao": "Receita bruta da atividade rural no ano-calendário",
+      "pergunta": "Qual foi a receita bruta de atividade rural do cliente em 2026?",
+      "limite": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-05",
+      "tipo": "fato",
+      "campo": "ganho_capital",
+      "descricao": "Venda de bem ou direito com ganho de capital",
+      "pergunta": "O cliente vendeu bem ou direito (imóvel, veículo, participação) em 2026?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-06",
+      "tipo": "fato",
+      "campo": "operacoes_bolsa",
+      "descricao": "Operações em bolsa de valores, mercadorias, futuros e assemelhados",
+      "pergunta": "O cliente operou em bolsa (ações, FIIs, ETFs, day trade, futuros) em 2026?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-07",
+      "tipo": "fato",
+      "campo": "exterior",
+      "descricao": "Bens, investimentos ou rendimentos no exterior",
+      "pergunta": "O cliente tem conta, investimento, bem ou renda no exterior?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-08",
+      "tipo": "fato",
+      "campo": "residente_mudanca",
+      "descricao": "Passou a residir no Brasil ou deixou de residir em 2026",
+      "pergunta": "O cliente passou a morar no Brasil ou saiu do país em 2026?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    },
+    {
+      "id": "OBR-09",
+      "tipo": "fato",
+      "campo": "venda_imovel_reinvestimento",
+      "descricao": "Venda de imóvel residencial com compra de outro no prazo (isenção por reinvestimento)",
+      "pergunta": "O cliente vendeu imóvel residencial e comprou outro depois?",
+      "vale": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036", "fiscal:FIS-KB-022"],
+      "vigencia": null,
+      "verificado_em": null
+    }
+  ],
+  "limites_e_deducoes": {
+    "desconto_simplificado_limite_ac_2026": {
+      "valor": "17640.00",
+      "unidade": "BRL por ano-calendário",
+      "descricao": "Teto do desconto simplificado anual (Lei 9.250, art. 10, X, redação da Lei 15.270)",
+      "fonte": "fiscal:FIS-KB-022",
+      "vigencia": "a partir do ano-calendário 2026",
+      "verificado_em": "2026-12-10"
+    },
+    "deducao_por_dependente_ac_2026": {
+      "valor": "2275.08",
+      "unidade": "BRL por dependente por ano-calendário",
+      "descricao": "Dedução anual por dependente (Lei 9.250, art. 8º, II, c, item 9; repetida na tabela da Receita de 2026)",
+      "fonte": "fiscal:FIS-KB-022",
+      "vigencia": "a partir do ano-calendário 2015",
+      "verificado_em": "2026-12-10"
+    },
+    "limite_instrucao_ac_2026": {
+      "valor": "3561.50",
+      "unidade": "BRL por pessoa por ano-calendário",
+      "descricao": "Limite anual de dedução com instrução (Lei 9.250, art. 8º, II, b, item 10; repetido na tabela da Receita de 2026)",
+      "fonte": "fiscal:FIS-KB-022",
+      "vigencia": "a partir do ano-calendário 2015",
+      "verificado_em": "2026-12-10"
+    },
+    "tabela_progressiva_anual_ac_2026": {
+      "faixas": [
+        {
+          "ate": "29145.60",
+          "aliquota": "0",
+          "deduzir": "0"
+        },
+        {
+          "ate": "33919.80",
+          "aliquota": "0.075",
+          "deduzir": "2185.92"
+        },
+        {
+          "ate": "45012.60",
+          "aliquota": "0.15",
+          "deduzir": "4729.91"
+        },
+        {
+          "ate": "55976.16",
+          "aliquota": "0.225",
+          "deduzir": "8105.85"
+        },
+        {
+          "ate": null,
+          "aliquota": "0.275",
+          "deduzir": "10904.66"
+        }
+      ],
+      "descricao": "Tabela progressiva anual do exercício 2027. Serve para a contadora conferir o resultado do programa; o imposto sai do programa da Receita, não de conta da IA.",
+      "fonte": "dp:dp-034",
+      "vigencia": "exercício 2027, ano-calendário 2026",
+      "verificado_em": "2026-12-10"
+    },
+    "prazo_entrega_exercicio_2027": {
+      "valor": null,
+      "status": "LACUNA DE FONTE OFICIAL",
+      "observacao": "A IN da DIRPF 2027 ainda não saiu (em 2026 saiu em março). A contadora confere no site da Receita antes de comunicar o cliente.",
+      "fonte": null,
+      "fonte_a_conferir": ["fiscal:FIS-KB-036"],
+      "verificado_em": "2026-12-10"
+    }
+  },
+  "lei_15270": {
+    "descricao": "O que a Lei 15.270/2025 muda nesta declaração. A IA não calcula imposto: os valores servem para triagem e para a contadora conferir o programa da Receita.",
+    "reducao_anual_art_11_a": {
+      "aplica_na_declaracao": true,
+      "vale_a_partir_de": "exercício 2027, ano-calendário 2026",
+      "zera_ate": "60000.00",
+      "reducao_maxima": "2694.15",
+      "decrescente_ate": "88200.00",
+      "formula_faixa_intermediaria": "8429.73 - 0.095575 x rendimentos tributáveis sujeitos ao ajuste",
+      "descricao": "Redução do imposto anual: zera o imposto de quem tem rendimentos tributáveis até R$ 60.000,00 e cai linearmente até R$ 88.200,00",
+      "fonte": "fiscal:FIS-KB-014",
+      "fonte_tabela": "dp:dp-034",
+      "verificado_em": "2026-12-10"
+    },
+    "tributacao_minima_art_16_a": {
+      "aplica_na_declaracao": true,
+      "vale_a_partir_de": "exercício 2027, ano-calendário 2026",
+      "limite_renda_total_ano": "600000.00",
+      "aliquota_maxima": "0.10",
+      "aliquota_maxima_a_partir_de": "1200000.00",
+      "descricao": "IRPF mínimo para quem tem rendimentos totais no ano acima de R$ 600.000,00 (inclui isentos e lucros, com as exclusões do art. 16-A); alíquota cresce de 0% a 10% até R$ 1.200.000,00. Alíquota = (renda total / 60.000) - 10, em % (§ 2º, II). Do mínimo se deduzem o imposto do ajuste, o retido exclusivamente na fonte, o pago de forma definitiva e o redutor do art. 16-B (§ 3º); depois, o IRRF de lucros antecipado pelo art. 6º-A (§ 5º). Redutor do art. 16-B quando a carga da PJ mais a do sócio passa das alíquotas nominais (34%, 40% ou 45%).",
+      "calculo": "sai do programa da Receita; a triagem só marca o caso como complexo",
+      "fichas_da_declaracao": "LACUNA DE FONTE OFICIAL: a IN da DIRPF 2027 ainda não saiu",
+      "fonte": "fiscal:FIS-KB-014",
+      "verificado_em": "2026-12-10"
+    },
+    "retencao_dividendos_art_6_a": {
+      "aplica_na_declaracao": true,
+      "vale_a_partir_de": "pagamentos a partir de janeiro de 2026",
+      "limite_mensal_mesma_pj": "50000.00",
+      "aliquota": "0.10",
+      "descricao": "Lucros acima de R$ 50.000,00 no mês pagos pela mesma PJ: 10% retidos na fonte. Na declaração, o IRRF retido aparece no informe da empresa e entra na conta do IRPF mínimo.",
+      "fonte": "fiscal:FIS-KB-014",
+      "verificado_em": "2026-12-10"
+    }
+  },
+  "triagem": {
+    "descricao": "Limites que o triagem_irpf.py usa para marcar perfis. Não decidem obrigatoriedade.",
+    "renda_total_altas_rendas": {
+      "valor": "600000.00",
+      "operador": "maior",
+      "perfil": "altas_rendas",
+      "fonte": "fiscal:FIS-KB-014",
+      "vigencia": "exercício 2027, ano-calendário 2026",
+      "verificado_em": "2026-12-10"
+    },
+    "lucros_mensais_mesma_pj": {
+      "valor": "50000.00",
+      "operador": "maior",
+      "perfil": "lucros_com_retencao",
+      "fonte": "fiscal:FIS-KB-014",
+      "vigencia": "pagamentos a partir de janeiro de 2026",
+      "verificado_em": "2026-12-10"
+    }
+  }
+}

@@ -24,6 +24,7 @@ Situação: `feito`, `em andamento`, `depende de <quem>`, `não se aplica (motiv
 | Viabilidade, FCN, contrato, taxas e protocolo (SOC-12) | {{s_junta}} | IA pelo navegador da contadora, com o ok dela | {{p_junta}} |
 | Certificado e-CPF dos sócios | {{s_ecpf}} | cliente | {{p_ecpf}} |
 | Regime e CNPJ no MAT depois do deferimento | {{s_mat}} | contadora (sem robô) | {{p_mat}} |
+| No Simples: IBS e CBS dentro do DAS ou no regime regular ({{ibs_cbs}}) | {{s_ibs_cbs}} | contadora decide, no Portal do Simples | {{p_ibs_cbs}} |
 | Autorização de acesso ao escritório (SOC-18) | {{s_autorizacao}} | cliente concede, contadora valida | {{p_autorizacao}} |
 | Bombeiros, licenças e alvará | {{s_licencas}} | contadora | {{p_licencas}} |
 | Contrato de prestação de serviços contábeis | {{s_contrato}} | escritório | {{p_contrato}} |
@@ -94,6 +95,7 @@ Situação: `feito`, `em andamento`, `depende de <quem>`, `não se aplica (motiv
 | Razão social | {{razao_social}} | contrato social registrado |
 | CNPJ | {{cnpj}} | cartão CNPJ |
 | Regime | {{regime}} | contadora (escolhido no MAT antes do CNPJ, `societario:RFB-11`) |
+| IBS e CBS (optante do Simples) | {{ibs_cbs}} | contadora: dentro do Simples ou regime regular (`comum:FED-57`) |
 | Início das atividades | {{inicio_atividades}} | cartão CNPJ |
 | Endereço | {{endereco}} | contrato social registrado |
 | Sócios e quotas | {{socios}} | contrato social registrado |
@@ -132,6 +134,10 @@ imposto nem de encargo sem a conta de um script.
 
 - regime definido pela contadora antes da emissão do CNPJ (`societario:RFB-11`;
   opção pelo Simples junto à inscrição, `comum:RFB-22`);
+- no Simples, decisão da contadora sobre o IBS e a CBS dentro do DAS ou no
+  regime regular (Res. CGSN 186/2026, alterada pela 194/2026, `comum:FED-57`):
+  CNPJ de 31/10 a 31/12/2026 decide na abertura; a partir de 2027, conferir o
+  prazo do semestre no ato do CGSN;
 - CNPJ emitido e contrato registrado antes dos cadastros do fiscal e do DP;
 - cada tarefa com quem faz e prazo; o que não se aplica, com o motivo;
 - nenhuma senha em mensagem, ficha, planilha ou pacote.

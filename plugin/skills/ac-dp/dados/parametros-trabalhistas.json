@@ -113,17 +113,57 @@
       "sustenta": "calculadora de conferência: férias com 1/3, dias de direito conforme as faltas, abono de 1/3 e rescisão por motivo",
       "verificado_em": "2026-11-30",
       "observacao": "Só o README foi lido. Não é fonte oficial."
+    },
+    {
+      "id": "dp:dp-238",
+      "titulo": "Decreto 13.173/2026 (regulamenta a EC 141/2026)",
+      "url": "https://legis.senado.leg.br/norma/44456556/publicacao/44457388",
+      "sustenta": "divisor do salário-hora 210 para a jornada de 42h e 200 para a de 40h, prevalecendo sempre o divisor mais favorável ao empregado, inclusive o menor da lei, da norma coletiva ou do contrato (art. 5º e parágrafo único); limite semanal e 2 repousos apurados pela média do mês-calendário, inclusive na 12x36 e nos turnos de revezamento (arts. 2º e 3º)",
+      "verificado_em": "2026-12-10",
+      "observacao": "Texto lido no site do Senado (legis.senado.leg.br) em 2026-12-10; o Senado avisa que não substitui o DOU. Decreto de 19/11/2026, em vigor na publicação (art. 7º)."
+    },
+    {
+      "id": "dp:dp-239",
+      "titulo": "Portaria MTE 2.041/2026 (regras complementares da EC 141/2026)",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-mte-n-2.041-de-19-de-novembro-de-2026-745783275",
+      "sustenta": "2 repousos semanais de 24 horas seguidas, um de preferência no domingo, podendo ser seguidos (art. 4º); por norma coletiva, média de 2 repousos por semana no mês-calendário com pelo menos 1 repouso a cada 6 dias seguidos de trabalho (art. 4º, § 3º); limites pela média do mês-calendário (art. 3º); 12x36 compensada ou paga como extra quando a média passar do limite (art. 8º)",
+      "verificado_em": "2026-12-10",
+      "observacao": "Resumo lido em cópia do DOU (DOU de 23/11/2026, com retificações em 23, 24 e 25/11/2026); o texto no in.gov.br não abriu na ferramenta. A regra de arredondamento dos repousos do mês (art. 4º, § 4º) não foi lida na íntegra: o script usa só a média (repousos do mês / semanas do mês >= 2)."
+    },
+    {
+      "id": "dp:dp-240",
+      "titulo": "STF, ADIs 8.041 e 8.042: cautelar do Min. Flávio Dino sobre a transição da EC 141/2026",
+      "url": "https://noticias.stf.jus.br/?p=167784",
+      "sustenta": "sem acordo ou convenção coletiva até 15/12/2026, as 42 horas podem ser distribuídas em 5 dias de até 8h24, sem hora extra pelos 24 minutos acima da oitava hora, até 15/12/2027; 90 dias a partir de 16/12/2026 para renegociar as contrapartidas das normas coletivas",
+      "verificado_em": "2026-12-10",
+      "observacao": "Cautelar de 12/11/2026 sujeita a referendo; o Min. Fux pediu destaque em 14/11/2026 e o relator levou o mérito ao plenário em 17/11/2026; a cautelar segue valendo até o julgamento. A notícia do STF não abriu na ferramenta; conteúdo conferido em duas reproduções da notícia. Reverificar no portal do STF antes de cada entrega."
+    },
+    {
+      "id": "dp:dp-241",
+      "titulo": "Lei 15.371/2026 (licença-paternidade e salário-paternidade), texto do Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm",
+      "sustenta": "licença e salário-paternidade de 10 dias a partir de 01/01/2027 e 15 dias a partir de 01/01/2028; 20 dias depende da meta fiscal (art. 11); a empresa paga o salário-paternidade e é reembolsada pela Previdência (art. 73-D da Lei 8.213); vedada a dispensa sem justa causa do início da licença até 1 mês depois do fim (art. 4º); Empresa Cidadã: mais 15 dias (art. 10); vigência em 01/01/2027 (art. 14)",
+      "verificado_em": "2026-12-10",
+      "observacao": "Texto lido no Planalto em 2026-12-10. Complementa dp:dp-015 (que aponta só a API do Senado)."
+    },
+    {
+      "id": "dp:dp-015",
+      "titulo": "Lei 15.371/2026 (registro da base, API do Senado)",
+      "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=LEI&numero=15371&ano=2026",
+      "sustenta": "registro da lei na base; os números vêm do texto do Planalto (dp:dp-241)",
+      "verificado_em": "2026-11-30"
     }
   ],
   "vigencia": {
     "inicio": "2026-01-01",
     "fim": null,
-    "nota": "Parâmetros de lei, sem prazo. Conferidos para as competências de 2026. Reabrir se a CLT, a Lei 8.036, a Lei 8.212 ou a LC 123 mudarem, e na virada da EC 141/2026 (dp:dp-014) para o divisor de horas."
+    "nota": "Parâmetros de lei. Conferidos para as competências de 2026 e preparados para 2027 (divisores do Decreto 13.173/2026 e licença-paternidade da Lei 15.371/2026). Reabrir se a CLT, a Lei 8.036, a Lei 8.212 ou a LC 123 mudarem, quando o STF julgar as ADIs 8.041 e 8.042 (dp:dp-240) e na fase de 40h (16/12/2027)."
   },
-  "verificado_em": "2026-11-30",
+  "verificado_em": "2026-12-10",
   "ressalvas": [
     "Ressalva a conferir (não é lacuna): os artigos citados aqui estão em leis catalogadas na base (CLT, Leis 4.090, 4.749, 7.418, 8.036, 8.212, 12.506, 605 e LC 123), mas o texto de cada artigo não foi lido no texto oficial pela base em 2026-11-30. O número e o artigo batem com a calculadora dp:dp-069. A Day confere cada artigo no link oficial e troca a ressalva por 'conferido_por'.",
-    "Ressalva a conferir: o terço de férias é da Constituição (art. 7º, XVII), que não está na base; entra pela Súmula 328 do TST (dp:dp-043)."
+    "Ressalva a conferir: o terço de férias é da Constituição (art. 7º, XVII), que não está na base; entra pela Súmula 328 do TST (dp:dp-043).",
+    "Ressalva a conferir: a tolerância de 8h24 por dia (dp:dp-240) é cautelar do STF ainda sem referendo do plenário; conferir no portal do STF antes de cada entrega. Vale só quando não há acordo ou convenção coletiva sobre a nova jornada."
   ],
   "ferias": {
     "periodo_aquisitivo_meses": {"valor": "12", "artigo": "CLT, art. 130, caput", "confirmado_por": ["dp:dp-001"]},
@@ -166,7 +206,16 @@
   },
   "horas_extras": {
     "adicional_minimo": {"valor": "0.50", "artigo": "CLT, art. 59, § 1º (e CF, art. 7º, XVI)", "confirmado_por": ["dp:dp-001", "dp:dp-069"]},
-    "divisor_formula": {"valor": "jornada_semanal / 6 * 30", "artigo": "conta usada pelas calculadoras: 44h dá 220", "confirmado_por": ["dp:dp-069"], "explicacao": "Não é texto de lei. Com a EC 141/2026 (dp:dp-014, 42h a partir de 16/12/2026), conferir o divisor na CCT do cliente; o script pede o divisor quando a jornada não é 44h."}
+    "divisor_formula": {"valor": "jornada_semanal / 6 * 30", "artigo": "conta usada pelas calculadoras (44h dá 220, 42h dá 210, 40h dá 200); serve para a jornada contratual menor", "confirmado_por": ["dp:dp-069"], "explicacao": "Não é texto de lei. O divisor legal por data está em divisor_legal; o script usa o menor entre o legal, o da jornada contratual e o informado (CCT ou contrato)."},
+    "divisor_legal": {
+      "artigo": "o divisor muda com a EC 141/2026; o script escolhe a faixa pela data de referência",
+      "vigencias": [
+        {"inicio": null, "fim": "2026-12-15", "valor": "220", "artigo": "jornada de 44h (CLT, art. 58): 44 / 6 x 30", "confirmado_por": ["dp:dp-001", "dp:dp-069"]},
+        {"inicio": "2026-12-16", "fim": "2027-12-15", "valor": "210", "artigo": "Decreto 13.173/2026, art. 5º, I (jornada de 42h)", "confirmado_por": ["dp:dp-238"]},
+        {"inicio": "2027-12-16", "fim": null, "valor": "200", "artigo": "Decreto 13.173/2026, art. 5º, II (jornada de 40h)", "confirmado_por": ["dp:dp-238"]}
+      ]
+    },
+    "divisor_mais_favoravel": {"valor": "sim", "artigo": "Decreto 13.173/2026, art. 5º, parágrafo único: prevalece sempre o divisor mais favorável ao empregado, inclusive o menor previsto em lei, norma coletiva ou contrato", "confirmado_por": ["dp:dp-238"]}
   },
   "dsr": {
     "formula": {"valor": "variavel / dias_uteis * domingos_e_feriados", "artigo": "Lei 605/1949, art. 7º", "confirmado_por": ["dp:dp-081", "dp:dp-069"]}
@@ -196,6 +245,25 @@
       "explicacao": "Artigo não lido no texto oficial pela base; os números são os do POP DP-05 da Day (seção 6)."
     },
     "interjornada_horas": {"valor": "11", "artigo": "CLT, art. 66", "confirmado_por": ["dp:dp-001"], "explicacao": "Artigo não lido no texto oficial pela base; o POP DP-05 da Day cita o texto do art. 66."}
+,
+    "apuracao_pela_media_mensal": {"valor": "mes_calendario", "artigo": "Decreto 13.173/2026, arts. 2º e 3º; Portaria MTE 2.041/2026, arts. 3º e 4º: limite semanal e 2 repousos apurados pela média do mês-calendário (12x36, turnos de revezamento e regime compensatório por norma coletiva)", "confirmado_por": ["dp:dp-238", "dp:dp-239"], "explicacao": "O script compara horas e repousos do mês com o limite semanal vezes as semanas do mês (dias do mês / 7). A regra de arredondamento da Portaria (art. 4º, § 4º) não foi lida na íntegra."},
+    "repouso_a_cada_dias_trabalhados_maximo": {"valor": "6", "artigo": "Portaria MTE 2.041/2026, art. 4º, § 3º: no regime compensatório por norma coletiva, pelo menos 1 repouso a cada 6 dias seguidos de trabalho", "confirmado_por": ["dp:dp-239"]},
+    "tolerancia_diaria_sem_acordo": {
+      "artigo": "STF, ADIs 8.041 e 8.042, cautelar de 12/11/2026 (sem referendo): sem acordo coletivo até 15/12/2026, as 42h podem ser feitas em 5 dias de até 8h24, sem hora extra pelos 24 minutos",
+      "vigencias": [
+        {"inicio": "2026-12-16", "fim": "2027-12-15", "valor": "8.4", "dias_por_semana_maximo": "5", "artigo": "STF, ADIs 8.041 e 8.042 (cautelar, sem referendo)", "confirmado_por": ["dp:dp-240"]}
+      ]
+    }
+  },
+  "licenca_paternidade": {
+    "artigo": "dias de licença-paternidade e de salário-paternidade pela data de início da licença; a empresa paga e é reembolsada (Lei 8.213, art. 73-D, na redação da Lei 15.371/2026); dispensa sem justa causa vedada do início da licença até 1 mês depois do fim (Lei 15.371/2026, art. 4º)",
+    "vigencias": [
+      {"inicio": null, "fim": "2026-12-31", "valor": "LACUNA DE FONTE OFICIAL", "valor_indicado": "5", "artigo": "CF, ADCT, art. 10, § 1º (5 dias), regra anterior à Lei 15.371/2026", "explicacao": "O ADCT não está catalogado na base. Para fechar: catalogar a Constituição (ADCT, art. 10, § 1º) e trocar valor por \"5\"."},
+      {"inicio": "2027-01-01", "fim": "2027-12-31", "valor": "10", "artigo": "Lei 15.371/2026, art. 11, I", "confirmado_por": ["dp:dp-241", "dp:dp-015"]},
+      {"inicio": "2028-01-01", "fim": null, "valor": "15", "artigo": "Lei 15.371/2026, art. 11, II; os 20 dias de 2029 dependem da meta fiscal (art. 11, §§ 1º e 2º) e não entram aqui", "confirmado_por": ["dp:dp-241", "dp:dp-015"]}
+    ],
+    "empresa_cidada_dias_a_mais": {"valor": "15", "artigo": "Lei 15.371/2026, art. 10 (Programa Empresa Cidadã)", "confirmado_por": ["dp:dp-241"]},
+    "estabilidade_meses_apos_fim": {"valor": "1", "artigo": "Lei 15.371/2026, art. 4º; parágrafo único: indenização em dobro se a dispensa frustrar a licença", "confirmado_por": ["dp:dp-241"]}
   },
   "vale_transporte": {
     "teto_desconto_salario_basico": {"valor": "0.06", "artigo": "Lei 7.418/1985, art. 4º, parágrafo único", "confirmado_por": ["dp:dp-005", "dp:dp-069"]}

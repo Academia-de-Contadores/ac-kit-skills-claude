@@ -6,9 +6,9 @@
       "id": "dp:dp-007",
       "titulo": "Lei 8.036/1990 (FGTS), texto compilado",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
-      "sustenta": "art. 15: depósito de 8% da remuneração paga ou devida no mês",
-      "verificado_em": "2026-11-30",
-      "observacao": "O valor de 8% foi lido no texto do Planalto pela pesquisa da base (nota T2-034, juntada ao registro dp:dp-007). A mesma nota diz que a alíquota de 2% do aprendiz não foi confirmada no texto."
+      "sustenta": "art. 15: depósito de 8% da remuneração paga ou devida no mês; § 7º: 2% no contrato de aprendizagem",
+      "verificado_em": "2026-12-10",
+      "observacao": "O valor de 8% foi lido no texto do Planalto pela pesquisa da base (nota T2-034, juntada ao registro dp:dp-007). O § 7º (2% do aprendiz) foi lido no Planalto em 2026-12-10."
     }
   ],
   "vigencia": {
@@ -16,16 +16,16 @@
     "fim": null,
     "nota": "Alíquota de lei, sem prazo. O arquivo foi conferido para as competências de 2026; reabrir se a Lei 8.036 mudar."
   },
-  "verificado_em": "2026-11-30",
+  "verificado_em": "2026-12-10",
   "aliquota_geral": {
     "valor": "0.08",
     "confirmado_por": ["dp:dp-007", "dp:dp-067", "dp:dp-069"]
   },
   "aliquota_aprendiz": {
-    "valor": "LACUNA DE FONTE OFICIAL",
-    "valor_indicado": "0.02",
-    "indicado_por": ["dp:dp-067"],
-    "explicacao": "Só uma calculadora (dp:dp-067, que cita a Lei 8.036, art. 15, § 7º) traz 2% para o contrato de aprendizagem. A dp:dp-069 não trata aprendiz e a pesquisa da base não confirmou o parágrafo no texto do Planalto. Para fechar: abrir o art. 15, § 7º, no link de dp:dp-007, trocar 'valor' por \"0.02\" e registrar quem conferiu e quando."
+    "valor": "0.02",
+    "confirmado_por": ["dp:dp-007", "dp:dp-067"],
+    "artigo": "Lei 8.036/1990, art. 15, § 7º (incluído pela Lei 10.097/2000): \"Os contratos de aprendizagem terão a alíquota a que se refere o caput deste artigo reduzida para dois por cento.\"",
+    "explicacao": "Parágrafo lido no texto do Planalto (link de dp:dp-007) em 2026-12-10, na aplicação da auditoria de legislação de 07/12/2026. Era LACUNA DE FONTE OFICIAL até então."
   },
   "origens_de_conferencia": {
     "dp:dp-067": {"repositorio": "https://github.com/mayconwisley/CalculosTrabalhistasTributarios", "licenca": "MIT", "commit": "baa9ad4", "arquivos": ["CalculosTrabalhistasTributarios.Domain/Trabalhista/Fgts/CategoriaFgts.cs", "CalculosTrabalhistasTributarios.Tests/ConferenciaFgtsTests.cs", "CalculosTrabalhistasTributarios.Tests/ContratosEspeciaisTests.cs"], "lido_em": "2026-11-30"},

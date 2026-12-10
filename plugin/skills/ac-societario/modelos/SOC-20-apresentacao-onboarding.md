@@ -31,6 +31,11 @@ nessa jornada, {{nome_contato}}!
 - É o salário do(a) dono(a) da empresa.
 - Nossa recomendação é tirar pelo menos um salário mínimo. {{pro_labore_combinado}}
 - INSS do pró-labore: vencimento no dia {{dia_vencimento_inss}} do mês seguinte.
+- E a retirada de lucros? Lucro não é pró-labore: só sai com a contabilidade
+  em dia e a distribuição aprovada pelos sócios. Desde 2026, acima de
+  R$ 50 mil por mês para o mesmo sócio, a empresa retém 10% de imposto de
+  renda, e quem recebe mais de R$ 600 mil no ano pode ter imposto mínimo na
+  declaração. Fale com a gente antes de retirar.
 
 ## Slide 5 · Como vou pagar meus impostos?
 
@@ -79,6 +84,10 @@ aulas.
 - vencimento de cada guia conferido na fonte da tabela acima no dia do uso; dia diferente do slide: parar;
 - feriado ou fim de semana no dia 20: avisar a contadora (a regra de antecipação ou prorrogação não está nesta skill);
 - pró-labore abaixo de um salário mínimo: avisar a contadora (recomendação do escritório);
+- frase de retirada de lucros (slide 4): Lei 15.270/2025, retenção de 10% acima
+  de R$ 50 mil por mês por sócio (Lei 9.250, art. 6º-A) e tributação mínima
+  acima de R$ 600 mil no ano (art. 16-A), `comum:dp-013`; o valor de cada
+  cliente vem da contadora, nunca de conta feita no texto;
 - nome do escritório e identidade visual do escritório, não do exemplo.
 
 ## Mensagem de boas-vindas

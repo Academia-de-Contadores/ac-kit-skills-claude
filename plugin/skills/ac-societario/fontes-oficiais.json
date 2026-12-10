@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-11-30T23:52:17+00:00",
+  "gerado_em": "2026-12-10T19:08:13+00:00",
   "gerado_por": "scripts/resolver_fontes.py",
   "base": "Academia-de-Contadores/ac-base-conhecimento",
-  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "base_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7",
   "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
   "fontes": {
     "comum:FED-01": {
@@ -36,6 +36,57 @@
         "SOC-11",
         "SOC-12",
         "SOC-29"
+      ]
+    },
+    "comum:FED-57": {
+      "titulo": "Resolução CGSN nº 194/2026 (altera a Res. CGSN 186/2026: prazos de opção pelo Simples e pelo regime regular de IBS e CBS para 2027)",
+      "orgao": "Comitê Gestor do Simples Nacional",
+      "url": "https://fenacon.org.br/wp-content/uploads/2026/09/Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-Resolucao-CGSN-no-194-DE-25-DE-setembro-DE-2026-DOU-Imprensa-Naciona.pdf",
+      "tipo": "resolucao",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "25/09/2026, DOU 28/09/2026 (Edição 183-C, Seção 1 Extra C, p. 8), vigência na publicação",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-12",
+        "SOC-23",
+        "SOC-24",
+        "SOC-27",
+        "SOC-28"
+      ]
+    },
+    "comum:FED-58": {
+      "titulo": "STF, ADIs 7.912 e 7.914: decisão do Min. Nunes Marques que estendeu a 31/01/2026 o prazo de aprovação dos lucros de 2025 (Lei 15.270/2025)",
+      "orgao": "Supremo Tribunal Federal",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-prorroga-prazo-para-aprovacao-de-lucros-e-dividendos-ate-janeiro-de-2026/",
+      "tipo": "ementa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "desconhecida",
+      "vigencia_versao": "decisão monocrática de 26/12/2025; referendo no Plenário iniciado em 02/2026 e reiniciado em sessão presencial por destaque (situação final não confirmada)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "só busca",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-24",
+        "SOC-26",
+        "SOC-30"
+      ]
+    },
+    "comum:FED-70": {
+      "titulo": "Instrução Normativa RFB nº 2.181/2024 (extinção da DIRF para fatos a partir de 2025)",
+      "orgao": "Receita Federal do Brasil",
+      "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial: domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "IN RFB 2.181, de 13/03/2024; a DIRF é substituída para fatos ocorridos a partir de 01/01/2025 (eSocial e EFD-Reinf)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "SOC-30"
       ]
     },
     "comum:RFB-17": {
@@ -122,6 +173,9 @@
         "SOC-22",
         "SOC-27",
         "SOC-28"
+      ],
+      "dados": [
+        "dados/mei-limites-2026.json"
       ]
     },
     "comum:RFB-28": {
@@ -138,8 +192,11 @@
       "pops": [
         "SOC-12",
         "SOC-18",
+        "SOC-23",
         "SOC-24",
         "SOC-26",
+        "SOC-27",
+        "SOC-28",
         "SOC-30"
       ]
     },
@@ -156,6 +213,25 @@
       "prioridade": "P1",
       "pops": [
         "SOC-18"
+      ]
+    },
+    "comum:dp-013": {
+      "titulo": "Lei 15.270/2025 (redução do IR mensal/anual e tributação de altas rendas)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "vale a partir de janeiro/2026: redução de IR até R$ 5.000 (zera imposto), decrescente até R$ 7.350,00; retenção 10% sobre dividendos > R$ 50.000/mês",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-20",
+        "SOC-24",
+        "SOC-26",
+        "SOC-29",
+        "SOC-30"
       ]
     },
     "contabil:ctb-024": {
@@ -175,6 +251,21 @@
         "SOC-30",
         "SOC-31",
         "SOC-32"
+      ]
+    },
+    "dp:dp-028": {
+      "titulo": "FGTS Digital - Perguntas Frequentes",
+      "orgao": "MTE / CAIXA",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/perguntas-frequentes",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "vigente; recolhimento via FGTS Digital desde competência 03/2024",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-30"
       ]
     },
     "dp:dp-031": {
@@ -260,6 +351,55 @@
         "SOC-15",
         "SOC-16",
         "SOC-29"
+      ]
+    },
+    "societario:FED-60": {
+      "titulo": "IN DREI/MEMP nº 1/2025 (nome empresarial; revoga os arts. 18 a 26 da IN DREI 81/2020)",
+      "orgao": "DREI / MEMP",
+      "url": "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/INDREI1de05dejaneirode2025NomeEmpresarial..pdf/@@display-file/file",
+      "tipo": "instrucao_normativa",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "05/01/2025, DOU 08/01/2025",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "SOC-10",
+        "SOC-12",
+        "SOC-27",
+        "SOC-28",
+        "SOC-29"
+      ]
+    },
+    "societario:FED-61": {
+      "titulo": "Constituição Federal, art. 155, § 1º, VI (ITCMD progressivo, incluído pela EC 132/2023)",
+      "orgao": "Presidência da República / Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "EC 132 de 20/12/2023",
+      "verificado_em": "2026-12-10",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "SOC-17"
+      ]
+    },
+    "societario:FED-62": {
+      "titulo": "Lei Complementar nº 227/2026 (CGIBS e normas gerais do ITCMD)",
+      "orgao": "Câmara dos Deputados (Legislação Informatizada) / Presidência da República",
+      "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-norma-pl.html",
+      "tipo": "lei",
+      "licenca": "ato oficial — domínio público (art. 8º IV Lei 9.610)",
+      "atualizacao": "estável",
+      "vigencia_versao": "13/01/2026",
+      "verificado_em": "2026-12-10",
+      "verificacao": "parcial",
+      "prioridade": "P2",
+      "pops": [
+        "SOC-17"
       ]
     },
     "societario:PR-01": {
@@ -523,7 +663,8 @@
       "verificacao": "aberto",
       "prioridade": "P2",
       "pops": [
-        "SOC-27"
+        "SOC-27",
+        "SOC-28"
       ],
       "dados": [
         "dados/mei-limites-2026.json"

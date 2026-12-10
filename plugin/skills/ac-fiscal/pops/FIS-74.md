@@ -52,6 +52,8 @@ ficha:
     - "a pergunta é de classificação final (NCM, CFOP, CST), que fica com a contadora"
     - "o DIFAL ou alíquota do estado não foi conferido na legislação estadual atual"
     - "faltam dados para qualquer cálculo"
+    - "a pergunta é de retenção de PIS, Cofins e CSLL em pagamento a partir de 01/01/2027 (só CSLL de 1%) ou de nota de 2026 paga em 2027"
+    - "a pergunta envolve lucros de 2025 aprovados depois de 31/12/2025 (liminar do STF até 31/01/2026, referendo sem resultado confirmado)"
   fontes:
     - id: "contabil:ctb-016"
       sustenta: "Perguntão PJ 2026: presunção do IRPJ de 8% e 32% (cap. 13, p-015 e p-019), IRPJ de 15% com adicional de 10% acima de R$ 20.000,00 por mês (cap. 13, p-023), CSLL de 9% com base de 12% e 32% (cap. 16, p-003 e p-016), PIS e Cofins cumulativos de 0,65% e 3% (cap. 22, p-031)"
@@ -73,11 +75,20 @@ ficha:
     - id: "fiscal:FIS-KB-014"
       sustenta: "Lei 15.270/2025: tributação de dividendos e IR mínimo da pessoa física (IRPFM)"
       vigencia: "desde 01/01/2026"
+    - id: "fiscal:FIS-KB-112"
+      sustenta: "LC 214/2025: PIS e Cofins deixam de ser cobrados em 01/01/2027 e entra a CBS; art. 509 deixa só a CSLL de 1% na retenção de PJ a PJ nos pagamentos a partir de 01/01/2027"
+      vigencia: "01/01/2027"
+    - id: "comum:FED-58"
+      sustenta: "STF, liminar nas ADIs 7912 e 7914: prazo para aprovar a distribuição dos lucros de 2025 sem o IRRF novo prorrogado para 31/01/2026 (referendo sem resultado confirmado)"
+      vigencia: "26/12/2025"
+    - id: "fiscal:FIS-KB-022"
+      sustenta: "Lei 9.249/1995, art. 9º, § 2º (redação da LC 224/2025): IRRF de 17,5% sobre juros sobre capital próprio desde 01/01/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: "scripts/simulador_tributario.py"
     dados:
       - "dados/presumido-real-2026.json"
+      - "dados/presumido-real-2027.json"
     descricao: "IRPJ, adicional, CSLL, PIS e Cofins do Lucro Presumido com a presunção majorada da LC 224/2025 (simulador_tributario.py, só 2026); ISS e ICMS só com alíquota conferida"
   meio:
     tipo: modelo
@@ -118,9 +129,12 @@ ficha:
 > **Atualização de legislação (30/11/2026)**
 >
 > - **LC 224/2025:** acréscimo de 10% nos percentuais de presunção sobre a receita que passar de **R$ 5 milhões no ano** (limite proporcional por trimestre). IRPJ desde **01/01/2026** e CSLL desde **01/04/2026**. Ex.: serviços 32% para 35,2%; comércio IRPJ 8% para 8,8%; CSLL comércio 12% para 13,2%.
-> - **Lei 15.270/2025:** desde 01/01/2026, **IRRF de 10%** sobre lucros e dividendos quando a mesma empresa paga mais de **R$ 50 mil no mês** à mesma pessoa física (sobre o total); imposto mínimo (IRPFM) para renda acima de R$ 600 mil/ano. Lucros de até 2025 aprovados até 31/12/2025 ficam fora. O capítulo 15 abaixo ("isenta") foi ajustado.
+> - **Lei 15.270/2025:** desde 01/01/2026, **IRRF de 10%** sobre lucros e dividendos quando a mesma empresa paga mais de **R$ 50 mil no mês** à mesma pessoa física (sobre o total); imposto mínimo (IRPFM) para renda acima de R$ 600 mil/ano. Lucros de até 2025 com distribuição aprovada até **31/01/2026** ficam fora (prazo prorrogado de 31/12/2025 por liminar do STF nas ADIs 7912 e 7914, `comum:FED-58`; o referendo do Plenário não tinha resultado confirmado em 10/12/2026: conferir antes de orientar). O capítulo 15 abaixo ("isenta") foi ajustado.
 > - **PIS e Cofins** são substituídos pela **CBS a partir de 01/01/2027**: os capítulos 5, 13 e 17 valem até dezembro/2026.
 > - O DIFAL citado como "em 2024" deve ser conferido na legislação estadual atual.
+> - **Retenção de PIS, Cofins e CSLL (10/12/2026):** nos pagamentos a partir de **01/01/2027** acaba a retenção de PIS e Cofins e fica só a CSLL de 1%; o IRRF continua. Vale a data do pagamento: nota de 2026 paga em 2027 só retém CSLL. PIS e Cofins retidos até 31/12/2026 são recolhidos até o último dia útil do 2º decêndio de janeiro/2027 (LC 214/2025, art. 509; `fiscal:FIS-KB-112`). O capítulo 17 abaixo foi ajustado.
+> - **JCP (atualizado em 10/12/2026):** o IRRF sobre juros sobre capital próprio é de **17,5%** desde 01/01/2026 (Lei 9.249/1995, art. 9º, § 2º, com a LC 224/2025; `fiscal:FIS-KB-022`). O simulador_tributario.py calcula com `jcp`.
+> - **Tabela de 2027 (10/12/2026):** o simulador_tributario.py usa `dados/presumido-real-2027.json` para períodos de 2027: calcula IRPJ e CSLL, deixa CBS e IBS fora da conta (LACUNA DE FONTE OFICIAL até a resolução do Senado) e suspende a comparação com o Simples.
 >
 > Base: `references/legislacao-vigente.md` desta skill.
 
@@ -273,7 +287,7 @@ O IRRF é um imposto federal brasileiro que incide sobre diversas fontes de rend
 
 **Seções:** Alíquotas de retenção · Obrigatoriedade de retenção · Procedimento para retenção · Exceções à regra de retenção
 
-Essa retenção é obrigatória em determinadas operações, principalmente na prestação de serviços por pessoas jurídicas a outras pessoas jurídicas de direito privado. A alíquota total para retenção nas operações abrangidas é de 4,65% (PIS 0,65%, COFINS 3,0% e CSLL 1,0%).
+Essa retenção é obrigatória em determinadas operações, principalmente na prestação de serviços por pessoas jurídicas a outras pessoas jurídicas de direito privado. A alíquota total para retenção nas operações abrangidas é de 4,65% (PIS 0,65%, COFINS 3,0% e CSLL 1,0%) nos pagamentos até 31/12/2026; nos pagamentos a partir de 01/01/2027, só a CSLL de 1,0% (LC 214/2025, art. 509; atualizado em 10/12/2026).
 
 ---
 

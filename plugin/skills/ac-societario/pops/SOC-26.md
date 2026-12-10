@@ -66,6 +66,7 @@ ficha:
     - "qual a data de início?"
     - "o contador anterior entregou os documentos?"
     - "há parcelamento ou pendência?"
+    - "há lucros até 2025 com distribuição aprovada até 31/12/2025 e ainda a pagar?"
     - "tem funcionários?"
     - "o cliente já foi orientado sobre notas e despesas?"
   pare_se:
@@ -74,6 +75,7 @@ ficha:
     - "contador anterior sem entregar documentos"
     - "parcelamento ou dívida que o cliente desconhece"
     - "empresa não cadastrada no Domínio"
+    - "lucros até 2025 a pagar sem a ata de aprovação: a contadora decide se há retenção de 10% (Lei 15.270/2025)"
   fontes:
     - id: "contabil:ctb-024"
       sustenta: "Res. CFC 1.590/2020: contrato escrito (arts. 1º e 2º); a contabilidade anterior comunica os fatos ao novo responsável (art. 8º), devolve livros e documentos na forma do distrato (art. 9º) e cumpre as obrigações acessórias das competências do contrato dela (art. 10)"
@@ -81,6 +83,12 @@ ficha:
     - id: "comum:RFB-28"
       sustenta: "IN RFB 2.320/2026: acesso do escritório pela autorização de acesso do titular; art. 13 veda automação nos serviços digitais da Receita, por isso o relatório de pendências é tirado pela contadora"
       vigencia: "06/04/2026, DOU 09/04/2026"
+    - id: "comum:dp-013"
+      sustenta: "Lei 15.270/2025: lucros apurados até 2025 com distribuição aprovada até 31/12/2025 e pagos nos termos do ato ficam fora da retenção de 10% (Lei 9.250, art. 6º-A, § 3º) e da tributação mínima se pagos de 2026 a 2028 (art. 16-A, § 1º, XII)"
+      vigencia: "vigente desde 01/01/2026"
+    - id: "comum:FED-58"
+      sustenta: "STF, ADIs 7.912 e 7.914: liminar que estendeu a 31/01/2026 o prazo de aprovação dos lucros de 2025; referendo não confirmado"
+      vigencia: "decisão de 26/12/2025"
   fontes_nao_se_aplica: null
   calculo:
     script: null
@@ -122,6 +130,8 @@ ficha:
 
 > **Como a IA ajuda neste POP:** preenche as sete seções e o encerramento com o modelo `modelos/SOC-26-checklist-transferencia.md`, a partir do que está na pasta do cliente, marca N/A com motivo e deixa cada pendência com responsável e próxima ação. Não fecha o processo sem a revisão da Gestão. A IA não entra no e-CAC e não recebe senha. Ações nos sistemas, envios e cobrança só com o ok da contadora.
 
+> **Atualização de legislação (10/12/2026):** a "procuração" da seção 1 agora é a autorização de acesso da IN RFB 2.320/2026, pelo SOC-18 (`comum:RFB-28`). No contábil, conferir a ata de aprovação dos lucros até 2025 e o saldo a pagar (Lei 15.270/2025, `comum:dp-013`): o controle passa para a ac-contabil.
+
 ## Passo a passo (texto do POP da Day)
 
 > **Objetivo:** garantir que a transferência de contabilidade seja cadastrada, conferida e encaminhada por todos os departamentos, sem pendências sem responsável.
@@ -146,7 +156,7 @@ ficha:
 - [ ] Criar grupo no WhatsApp com os sócios.
 - [ ] Providenciar o contrato de prestação de serviços contábeis.
 - [ ] Solicitar documentos à empresa e/ou à contabilidade anterior.
-- [ ] Fazer procuração para a Soluconte.
+- [ ] Pedir ao cliente a autorização de acesso para a Soluconte (SOC-18) e validar.
 - [ ] Emitir o Relatório de Pendências no e-CAC e encaminhá-lo ao cliente.
 - [ ] Verificar taxas e certificados do Corpo de Bombeiros, taxas de licenciamento e alvará.
 - [ ] Conferir certificados digitais e acessos:

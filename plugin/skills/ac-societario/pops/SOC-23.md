@@ -63,13 +63,14 @@ ficha:
       obrigatorio: false
       muda_resultado: false
   entrevista:
-    - "o regime já foi definido?"
+    - "o regime já foi definido? No Simples, o IBS e a CBS vão dentro do DAS ou no regime regular?"
     - "tem pró-labore e de quanto?"
     - "tem funcionários?"
     - "quem vai emitir as notas, o escritório ou o cliente?"
     - "a atividade exige licença ou cadastro estadual para nota?"
   pare_se:
     - "regime não definido"
+    - "cliente do Simples sem decisão da contadora sobre IBS e CBS dentro do Simples ou no regime regular (CNPJ de 31/10 a 31/12/2026 decide na abertura; daí em diante, conferir o prazo do semestre no ato do CGSN)"
     - "CNPJ ainda não emitido"
     - "processo da Junta com exigência"
     - "licenciamento ou alvará pendente"
@@ -82,6 +83,12 @@ ficha:
     - id: "comum:RFB-22"
       sustenta: "Res. CGSN 183/2025: opção pelo Simples Nacional junto à inscrição no CNPJ"
       vigencia: "26/09/2025, DOU 13/10/2025"
+    - id: "comum:FED-57"
+      sustenta: "Res. CGSN 194/2026 (altera a 186/2026): opção pelo regime regular de IBS e CBS no Simples, com prazo geral para 2027 até 30/10/2026 e regra própria para CNPJ de 31/10 a 31/12/2026"
+      vigencia: "DOU 28/09/2026"
+    - id: "comum:RFB-28"
+      sustenta: "IN RFB 2.320/2026: a procuração do e-CAC virou autorização de acesso, concedida pelo cliente e validada pela contadora (passo 9, pelo SOC-18)"
+      vigencia: "DOU 09/04/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: null
@@ -124,6 +131,8 @@ ficha:
 
 > **Atualização de legislação (30/11/2026):** Desde 01/12/2025, para emitir o CNPJ é preciso escolher antes o regime tributário, e a opção pelo Simples Nacional é feita no mesmo fluxo. Por isso a definição do regime vem antes da abertura.
 
+> **Atualização de legislação (10/12/2026):** a "procuração" do passo 9 agora é a autorização de acesso da IN RFB 2.320/2026, pelo SOC-18 (`comum:RFB-28`). Cliente do Simples decide com a contadora se o IBS e a CBS vão dentro do DAS ou no regime regular (Res. CGSN 194/2026, `comum:FED-57`).
+
 > **Como a IA ajuda neste POP:** preenche o painel das seis áreas com o modelo `modelos/SOC-23-painel-entrada-abertura.md`, monta a ficha de cadastro do Domínio e do Asaas e a linha da planilha de acessos (sem senha) e prepara as mensagens. Cadastros, envios e cobrança só com o ok da contadora. MAT, e-CAC, eSocial e DCTFWeb ficam com a contadora, sem robô. Os passos de outros POPs seguem cada POP (SOC-11, SOC-12, SOC-18).
 
 ## Passo a passo (texto do POP da Day)
@@ -149,8 +158,8 @@ ficha:
 6. Fazer o contrato social
 7. Emitir as taxas para pagamento
 8. Protocolar o processo no Empresa Fácil
-9. Fazer procuração para a Soluconte e para a Dayane Borges
-10. Solicitar a opção pelo Simples Nacional
+9. Pedir ao cliente a autorização de acesso para a Soluconte e para a Dayane Borges (SOC-18) e validar
+10. Solicitar a opção pelo Simples Nacional (e, com a contadora, decidir se o IBS e a CBS vão dentro do Simples ou no regime regular)
 11. Enviar taxas e certificados do Corpo de Bombeiros, taxas de licenciamento e alvará
 12. Confeccionar o contrato de prestação de serviços contábeis
 13. Inserir os acessos na planilha de acessos e no Notion

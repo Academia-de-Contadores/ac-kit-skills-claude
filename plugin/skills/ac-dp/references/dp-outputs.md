@@ -67,6 +67,12 @@ não conclua prazo, dispensa, ausência de risco ou responsabilidade técnica se
 fonte e documentos. Diferencie preparar dados, revisar, transmitir e guardar
 recibo.
 
+Pergunte sempre se o PGR do cliente já inclui os fatores de risco psicossociais
+relacionados ao trabalho: a NR-1 (GRO e PGR) traz essa gestão em vigor desde
+26/05/2026, com fiscalização orientativa nos primeiros 90 dias e autuação
+depois (`dp:dp-247`, `dp:dp-089`). A skill não faz o PGR: se não incluir ou se
+o cliente não souber, encaminhe ao responsável técnico de SST do cliente.
+
 ## `/pro-labore`
 
 Organize cadastro, competência, valor deliberado, remuneração, eventos de

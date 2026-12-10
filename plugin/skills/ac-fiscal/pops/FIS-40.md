@@ -42,10 +42,12 @@ ficha:
     - "o procurador informado está errado"
     - "a pergunta com a opção Não do POP antigo aparecer e estiver em dúvida (A VALIDAR)"
     - "alguém pedir senha ou arquivo de certificado"
+    - "a ficha não diz com exatidão quais serviços o cliente autoriza (IN RFB 2.320/2026, art. 7º, § 1º, I)"
+    - "a autorização foi concedida e o escritório ainda não validou: o prazo é de 30 dias da concessão (art. 7º, § 2º); passou do prazo, a contadora avisa o cliente para conceder de novo"
     - "qualquer ação no portal: a contadora ou o cliente fazem; a IA não clica, não preenche e não valida"
   fontes:
     - id: "comum:RFB-28"
-      sustenta: "IN RFB 2.320/2026: autorização de acesso de até 5 anos; art. 13 veda automação para outorgar, alterar ou revogar"
+      sustenta: "IN RFB 2.320/2026: autorização de acesso com os serviços autorizados indicados com exatidão e prazo de no máximo 5 anos (art. 7º, § 1º, I e IV), validada pelo representante em até 30 dias (art. 7º, § 2º); art. 13 veda automação para outorgar, alterar ou revogar"
     - id: "comum:RFB-29"
       sustenta: "guia do usuário: Autorização de Acesso (gov.br prata ou ouro) e Solicitação de Procuração Digital (sem prata ou ouro)"
     - id: "softwares:ECAC-08"
@@ -78,6 +80,7 @@ ficha:
   evidencia:
     - "ficha e instrução no pacote"
     - "comprovante da autorização (consulta por outorgante) salvo pela contadora, com vigência e procurador"
+    - "comprovante da validação pelo escritório (representante) dentro de 30 dias da concessão"
   reverificar_em: null
   casos_de_borda:
     - "cliente sem certificado e sem gov.br prata ou ouro"
@@ -93,6 +96,13 @@ ficha:
 ---
 
 # FIS-40 · POP | Cadastro de procuração eletrônica no e-CAC
+
+> **Atualização de legislação (10/12/2026)**
+>
+> - **IN RFB 2.320/2026 (DOU 09/04/2026):** a procuração eletrônica virou **Autorização de Acesso**, concedida pelo titular com gov.br prata ou ouro, ou **Solicitação de Procuração Digital** para quem não tem prata ou ouro. A autorização indica com exatidão os serviços autorizados, vale no máximo 5 anos e precisa ser **validada pelo escritório (representante) em até 30 dias** da concessão (art. 7º; `comum:RFB-28`). O art. 13 veda automação.
+> - A tela "Procuração para e-CAC" dos passos 4 a 7 é a antiga; a tela nova está no checklist `checklists/FIS-40.md` e no guia do usuário (`comum:RFB-29`). O critério de conclusão foi ajustado.
+>
+> Base: `references/legislacao-vigente.md` desta skill.
 
 > **Como a IA ajuda neste POP:** fora de qualquer automação (IN RFB 2.320/2026, art. 13): a IA só prepara a ficha da autorização de acesso, explica o checklist `checklists/FIS-40.md` e confere o comprovante. Quem cadastra a autorização é o outorgante ou a contadora, no e-CAC.
 
@@ -128,7 +138,7 @@ ficha:
 7. Por fim, cadastrar a procuração, assinar com o certificado do outorgante e assinalar a opção **Não**. \[A VALIDAR: o documento não diz em que pergunta fica a opção "Não"; o print logo abaixo destaca a caixa "Não sou um robô"\]
    - O print mostra a caixa **Não sou um robô** (reCAPTCHA) e os botões **Voltar**, **Limpar** e **Cadastrar Procuração**, com o último em destaque.
 
-> **Critério de conclusão:** a procuração foi cadastrada e assinada com o certificado do outorgante.
+> **Critério de conclusão:** a procuração foi cadastrada e assinada com o certificado do outorgante, e validada pelo escritório em até 30 dias (IN RFB 2.320/2026, art. 7º, § 2º; atualizado em 10/12/2026).
 
 ### Versão em PDF
 

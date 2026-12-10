@@ -14,8 +14,9 @@
 - [ ] tipo de rescisão existe na Tabela 19 do eSocial e tem comprovação
 - [ ] verbas pelo script: saldo de salário, aviso (30 + 3 por ano, até 90), 13º e férias proporcionais com o terço, férias vencidas e multa do FGTS
 - [ ] data limite do pagamento: 10 dias do término (CLT, art. 477, § 6º)
-- [ ] estabilidade (gestante, CIPA, acidente), afastamento ou CCT com verba própria: marcar
-- [ ] itens do POP: recibo e quitação, exame demissional, extrato do FGTS, guia rescisória (DP-40), chave de saque, seguro-desemprego (DP-41), baixa na CTPS
+- [ ] estabilidade (gestante, CIPA, acidente e, a partir de 01/01/2027, pai em licença-paternidade ou até 1 mês depois dela), afastamento ou CCT com verba própria: marcar
+- [ ] consignado do Crédito do Trabalhador: desconto na rescisão é o menor entre o percentual de garantia (Portal Emprega Brasil) e o saldo devedor, dentro de 40% (Lei 10.820/2003); a parcela vai na guia do FGTS Digital
+- [ ] itens do POP: recibo e quitação, exame demissional, saldo para fins rescisórios no FGTS Digital (não o extrato da Caixa), guia rescisória do FGTS Digital com a multa (DP-40; GRRF só para competências até 02/2024), chave de saque, seguro-desemprego (DP-41), baixa na CTPS
 
 ## 3. Contas (só por script)
 
@@ -35,7 +36,8 @@
 ## 6. Pare se
 
 - tipo de rescisão sem comprovação
-- gestante, afastado ou com estabilidade
+- gestante, afastado ou com estabilidade (inclusive o pai na estabilidade da licença-paternidade)
+- consignado sem consulta do percentual de garantia
 - prazo de 10 dias vencendo
 - CCT com verba própria
 - verba do Domínio diferente do script
@@ -50,3 +52,7 @@
 - `dp:dp-043`: TST, Súmulas 157, 171, 261 e 328: 13º e férias proporcionais no pedido de demissão e terço de férias
 - `dp:dp-047`: FGTS Digital, Nota Orientativa 13/2026: FGTS do 13º e da competência do desligamento
 - `dp:dp-024`: MOS do eSocial S-1.3: evento S-2299 (desligamento)
+- `dp:dp-027`: FGTS Digital, Manual de Orientação: saldo para fins rescisórios e guia rescisória
+- `dp:dp-241`: Lei 15.371/2026, art. 4º: estabilidade do pai até 1 mês depois do fim da licença-paternidade
+- `dp:dp-244`: Lei 10.820/2003, art. 1º, § 1º: consignado nas verbas rescisórias até 40%
+- `dp:dp-245`: Crédito do Trabalhador, Manual Operacional do Empregador (MTE): desconto na rescisão e guia do FGTS Digital

@@ -21,7 +21,9 @@ conferência da contadora. Imposto e restituição saem do programa da Receita,
 nunca de conta da IA.
 
 Regras e passos em [references/irpf.md](references/irpf.md); tabela de regras
-em `dados/irpf-2026.json`.
+em `dados/irpf-2026.json` (ano-calendário 2025) e `dados/irpf-2027.json`
+(ano-calendário 2026, com a Lei 15.270; prazo e limites ainda LACUNA DE FONTE
+OFICIAL). A triagem escolhe pelo ano do questionário.
 
 ## Scripts
 
@@ -114,7 +116,7 @@ faltar dado, ofereça o modelo (`modelo` de cada script).
 - Operar o e-CAC, o Portal de Serviços ou procuração e autorização de acesso (IN RFB 2.320/2026, art. 13, `comum:RFB-28`).
 - Pedir, ler, digitar ou guardar senha, token, código de dois fatores ou certificado.
 - Inventar regra, limite, prazo ou dedução, ou usar valor de memória, do kit ou de notícia. Sem fonte da base: `LACUNA DE FONTE OFICIAL`.
-- Aplicar nesta declaração o que a Lei 15.270 só põe a partir do exercício 2027 (`fiscal:FIS-KB-014`).
+- Aplicar na declaração de 2026 o que a Lei 15.270 só põe a partir do exercício 2027 (`fiscal:FIS-KB-014`), ou calcular de cabeça o IRPF mínimo de 2027: ele sai do programa da Receita.
 - Calcular imposto ou preço de honorário: o imposto sai do programa da Receita e o pacote e o preço vêm da contadora.
 - Enviar documento, lista ou mensagem ao cliente sem o ok dela.
 - Usar cliente real em teste: só os fictícios de `tests/fixtures/ac-irpf/`.

@@ -584,7 +584,8 @@ def conferir_funcionario(reg, tab, tolerancia):
                 itens.append(_item(reg, "FGTS", reg["fgts"], script, OK, ""))
             else:
                 motivo = "%s sobre a base de %s (%s) dá %s" % (pct(aliquota), br(reg["base_fgts"]), fonte_fgts, br(script))
-                indicado = tab.fgts_dados["aliquota_aprendiz"].get("valor_indicado")
+                bloco_ap = tab.fgts_dados["aliquota_aprendiz"]
+                indicado = bloco_ap.get("valor_indicado") or (bloco_ap["valor"] if LACUNA not in bloco_ap["valor"] else None)
                 if not reg["aprendiz"] and indicado and _perto(reg["fgts"], centavos(reg["base_fgts"] * _dec(indicado)), tolerancia):
                     motivo += "; o relatório parece usar a alíquota de aprendiz, mas a linha não está marcada como aprendiz"
                 itens.append(_item(reg, "FGTS", reg["fgts"], script, DIVERGE, motivo))

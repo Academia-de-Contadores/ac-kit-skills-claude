@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-11-30T23:50:15+00:00",
+  "gerado_em": "2026-12-10T19:08:13+00:00",
   "gerado_por": "scripts/resolver_fontes.py",
   "base": "Academia-de-Contadores/ac-base-conhecimento",
-  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "base_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7",
   "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
   "fontes": {
     "comum:RFB-24": {
@@ -42,6 +42,36 @@
         "FIS-54",
         "FIS-70",
         "FIS-71"
+      ]
+    },
+    "dp:dp-032": {
+      "titulo": "DCTFWeb - Perguntas e Respostas (23/09/2025)",
+      "orgao": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/DCTFWeb/arquivos/perguntas-e-respostas-dctfweb-2025-09-23.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "edição 23/09/2025",
+      "verificado_em": "2026-11-30",
+      "verificacao": "parcial",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-33"
+      ]
+    },
+    "dp:dp-103": {
+      "titulo": "EFD-Reinf - Manual de Orientação do Usuário v2.1.2.1",
+      "orgao": "Receita Federal (SPED)",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/sped/manuais-efd-reinf/manual-de-orientacao-do-usuario/manual-da-efd-reinf-versao-2-1-2-1.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br; SemDerivações) - conteúdo de órgão público, não é ato normativo",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "v2.1.2.1 (visto em resultado de busca)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "só busca",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-33"
       ]
     },
     "dp:dp-169": {
@@ -238,6 +268,67 @@
         "FIS-54"
       ]
     },
+    "fiscal:FIS-KB-046": {
+      "titulo": "Leis 10.637/2002 e 10.833/2003 e 9.718/1998 (PIS/Cofins)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "Compiladas: l10637.htm (161 tachados), l10.833.htm (463), l9718compilada.htm (43)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P2",
+      "pops": [
+        "FIS-33"
+      ]
+    },
+    "fiscal:FIS-KB-112": {
+      "titulo": "LC 214/2025 IBS/CBS/IS (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P3",
+      "pops": [
+        "FIS-33"
+      ]
+    },
+    "fiscal:FIS-KB-151": {
+      "titulo": "Resolução CGSN nº 196, de 16/11/2026 (DOU 24/11/2026): Simples na transição da Reforma, fim do regime de caixa, Defis 2026, Anexos de 2027",
+      "orgao": "CGSN / Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+      "tipo": "resolucao",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV); a notícia gov.br é CC BY-ND 3.0 (só link e resumo próprio)",
+      "atualizacao": "a cada resolução",
+      "vigencia_versao": "Res. CGSN 196/2026, DOU 24/11/2026, Edição 220, Seção 1, p. 38; efeitos dos arts. 2º, 3º e 7º em 01/01/2027 (art. 8º)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-36",
+        "FIS-37"
+      ]
+    },
+    "fiscal:FIS-KB-152": {
+      "titulo": "Roteiro do módulo Receitas Brutas Anteriores à Opção (PGDAS-D 2027)",
+      "orgao": "Receita Federal / CGSN (Portal do Simples Nacional)",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf",
+      "tipo": "manual_oficial",
+      "licenca": "página de órgão público sem licença explícita; licença a verificar: só link e resumo próprio",
+      "atualizacao": "várias vezes/ano",
+      "vigencia_versao": "publicado 01/12/2026, atualizado 02/12/2026",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-36"
+      ]
+    },
     "softwares:ECAC-06": {
       "titulo": "Termo de Uso e Política de Privacidade Geral da Receita Federal (item 7.2: condutas vedadas, inclui bots/scrapers e contornar procuração)",
       "orgao": "Receita Federal",
@@ -321,6 +412,22 @@
       "pops": [],
       "dados": [
         "dados/servicos-integra.json"
+      ]
+    },
+    "softwares:SN-03": {
+      "titulo": "Notícia: PGDAS-D atualizado para a Reforma Tributária (PA 11/2026 e 12/2026; fim da escolha caixa/competência; FS12)",
+      "orgao": "Comitê Gestor do Simples Nacional",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=92a6104d-cbde-490c-9aa0-aebcca3d3310",
+      "tipo": "artigo",
+      "licenca": "CC BY-ND 3.0 (rodapé gov.br) — uso interno/RAG com link",
+      "atualizacao": "estável",
+      "vigencia_versao": "13/11/2026 (mod. 16/11/2026)",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIS-36",
+        "FIS-37"
       ]
     }
   }

@@ -2,7 +2,7 @@
 
 > Meio do POP FIS-79. O texto do relatório é o modelo da Day (corpo do POP); este
 > arquivo diz de onde vem cada campo. O lado do Lucro Presumido sai de
-> `scripts/simulador_tributario.py` (dados `dados/presumido-real-2026.json`). O
+> `scripts/simulador_tributario.py` (dados `dados/presumido-real-<ano>.json`). O
 > lado do Simples NÃO é calculado pela IA: as tabelas dos Anexos não estão na base
 > (LACUNA DE FONTE OFICIAL), então o valor vem do PGDAS-D ou do Domínio (DAS
 > real dos últimos 12 meses ou simulação da contadora). Linguagem permitida:
@@ -30,9 +30,10 @@
 
 ## Premissas que o relatório precisa dizer
 
-- Ano da simulação: 2026 (em 2027 a CBS substitui PIS e Cofins; refazer com a tabela de 2027).
+- Ano da simulação: 2026 (em 2027 a CBS substitui PIS e Cofins; a tabela de 2027 já calcula IRPJ e CSLL, mas CBS e IBS ficam fora até a alíquota da CBS sair: sem eles o relatório não compara com o Simples).
 - Presunção majorada (LC 224/2025) acima de R$ 5 milhões no ano.
 - IRRF de 10% sobre lucros acima de R$ 50 mil por mês por sócio (Lei 15.270/2025, `fiscal:FIS-KB-014`), quando houver distribuição.
+- IRRF de 17,5% sobre juros sobre capital próprio, quando houver JCP (Lei 9.249/1995, art. 9º, § 2º, com a LC 224/2025, `fiscal:FIS-KB-022`).
 - Empreitada total só com contrato e notas que provem o fornecimento de todos os materiais (Perguntão PJ 2026, cap. XIII, p-019).
 
 ## Conclusão (texto da contadora)

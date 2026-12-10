@@ -22,9 +22,9 @@ Antes de considerar um cliente encerrado no mês, confirme todos os itens:
 - [ ] Receitas e despesas contabilizadas.
 - [ ] Empréstimos e financiamentos atualizados.
 - [ ] Aplicações financeiras conciliadas.
-- [ ] Impostos registrados corretamente.
+- [ ] Impostos registrados corretamente (cliente do presumido com receita do ano acima de R$ 5 milhões: presunção com acréscimo de 10% em 2026, `fiscal:FIS-KB-043`, e de 20% a partir de 2027, `comum:FED-60`).
 - [ ] Pró-labore contabilizado.
-- [ ] Distribuição de lucros registrada.
+- [ ] Distribuição de lucros registrada, com o total pago a cada sócio no mês, a separação entre lucro de 2025 aprovado até 31/12/2025 e lucro de 2026, e a retenção de 10% quando passar de R$ 50.000,00 no mês (Lei 15.270/2025, `comum:dp-013`; ver CON-08, seção 8).
 - [ ] Contas patrimoniais conciliadas.
 - [ ] Balancete, balanço e DRE revisados.
 - [ ] Pendências registradas.

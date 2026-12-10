@@ -19,11 +19,11 @@ Se o usuario nao informar, perguntar antes de cravar regra operacional.
 
 ## NF-e/NFC-e
 
-Fonte principal: Portal NF-e/ENCAT, NT 2025.002 v1.40 conforme Deep Search.
+Fonte principal: Portal NF-e/ENCAT, NT 2025.002: conferir a versao vigente no Portal NF-e antes de responder; a v1.60 foi divulgada em 04/12/2026, com novo leiaute em producao em 14/12/2026 e novas validacoes em 22/03/2027 e 26/04/2027 (atualizado em 10/12/2026).
 
 Base original preservada: NT 2025.002 v1.34.
 
-Decisao: v1.40 vence. A v1.34 e historica e serve para comparar mudancas e testar se a IA sabe reconhecer fonte desatualizada.
+Decisao (atualizado em 10/12/2026): vence a versao vigente no Portal NF-e (v1.60 em dez/2026). A v1.40 e a v1.34 sao historicas e servem para comparar mudancas e testar se a IA sabe reconhecer fonte desatualizada.
 
 Checklist pratico:
 
@@ -35,7 +35,7 @@ Checklist pratico:
 
 ## NFS-e
 
-Fonte principal: Portal NFS-e RTC, NT 006/007/008 e anexos conforme Deep Search.
+Fonte principal: Portal NFS-e RTC, NT 004 + NT 007 (leiaute 1.01) e NT 009 (leiaute 1.02) em producao em paralelo, Anexo VIII v1.02.00 (26/10/2026) e cronograma do Ato Conjunto RFB/CGIBS 7/2026; conferir a versao vigente no Portal NFS-e (atualizado em 10/12/2026).
 
 Base original preservada: NT 005 SE/CGNFS-e.
 

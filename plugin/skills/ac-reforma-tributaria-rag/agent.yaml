@@ -24,7 +24,7 @@ identity:
   soul: identity/soul.md
   definition: identity/identity.md
 instructions:
-  system: instructions/current-live-2026-09-24.md
+  system: instructions/current-2026-12-10.md
   guardrails: instructions/guardrails.md
 skills:
   - SKILL.md

@@ -74,6 +74,7 @@ ficha:
     - "sócio que não assina"
     - "endereço sem uso permitido"
     - "capital sem base (balanço ou acervo)"
+    - "vedação ao Simples Nacional na nova forma (por exemplo, sócio pessoa jurídica ou sócio domiciliado no exterior): a contadora decide"
   fontes:
     - id: "societario:FED-14"
       sustenta: "IN DREI 81/2020, art. 43: transformação do registro de empresário individual (inclusive MEI) em Ltda"
@@ -88,8 +89,20 @@ ficha:
       sustenta: "Res. CGSN 183/2025: declaração anual do MEI (DASN-Simei) e opção pelo Simples junto ao CNPJ"
       vigencia: "26/09/2025, DOU 13/10/2025"
     - id: "comum:RFB-24"
-      sustenta: "LC 238/2026: teto e número de empregados do MEI a partir de 2027, com a ampliação condicionada pelo art. 3º"
+      sustenta: "LC 238/2026: teto de R$ 110 mil em 2027 e R$ 140 mil a partir de 2028, com a ampliação condicionada pelo art. 3º; até 2 empregados só para MEI de atividade rural (art. 18-C)"
       vigencia: "21/10/2026"
+    - id: "societario:RFB-26"
+      sustenta: "Perguntão MEI, pergunta 6.6: desenquadrar do Simei não exclui do Simples Nacional, salvo vedação"
+      vigencia: "atualizado em 29/04/2025"
+    - id: "societario:FED-60"
+      sustenta: "IN DREI/MEMP 1/2025, art. 6º, § 2º: o empresário individual desenquadrado da condição de MEI altera o nome empresarial na Junta, se for o caso, com viabilidade de nome deferida (o art. 35 revogou os arts. 18 a 26 da IN DREI 81/2020)"
+      vigencia: "05/01/2025, DOU 08/01/2025"
+    - id: "comum:FED-57"
+      sustenta: "Res. CGSN 194/2026: opção pelo Simples para 2027 só de 01/09 a 15/10/2026 (sem janela em janeiro de 2027) e opção pelo regime regular de IBS e CBS até 30/10/2026"
+      vigencia: "DOU 28/09/2026"
+    - id: "comum:RFB-28"
+      sustenta: "IN RFB 2.320/2026: autorização de acesso no lugar da procuração do e-CAC (SOC-18)"
+      vigencia: "DOU 09/04/2026"
   fontes_nao_se_aplica: null
   calculo:
     script: null
@@ -130,7 +143,7 @@ ficha:
     - "MEI com pendência"
     - "transformação com entrada de sócio"
     - "mudança de município"
-    - "opção pelo Simples a solicitar"
+    - "empresa que, por vedação, saiu também do Simples e precisaria optar de novo (a opção para 2027 fechou em 15/10/2026)"
   caso_teste: "evaluations/casos/SOC-28.md"
   passa_para: "Societário, Financeiro, Fiscal, Folha, Contábil/Controladoria e Gestão (cada um tem sua seção no checklist)"
   executora: ac-societario
@@ -141,6 +154,8 @@ ficha:
 # SOC-28 · Checklist | Transformação de MEI
 
 > **Como a IA ajuda neste POP:** confere a seção 0 do `checklists/SOC-28.md`, pede a minuta pelo SOC-29 e preenche as seis seções com o que a IA prepara e quem age. Sair do Simei, a declaração anual, a opção pelo Simples, o eSocial e a DCTFWeb ficam com a contadora (ou o titular): sistemas da Receita, sem robô. Se a receita do ano passou do limite, o caminho é o SOC-27.
+
+> **Atualização de legislação (10/12/2026):** o desenquadramento do Simei não exclui do Simples Nacional: a empresa segue optante e passa ao PGDAS-D, salvo vedação (Perguntão MEI, pergunta 6.6, `societario:RFB-26`). Não se faz nova opção; se houver vedação e a empresa precisar optar de novo, a opção para 2027 já fechou em 15/10/2026 (Res. CGSN 194/2026, `comum:FED-57`) e a contadora decide. A "procuração" agora é a autorização de acesso do SOC-18 (IN RFB 2.320/2026, `comum:RFB-28`). O nome do MEI desenquadrado segue a IN DREI/MEMP 1/2025, art. 6º, § 2º (`societario:FED-60`), que revogou os arts. 18 a 26 da IN DREI 81/2020.
 
 ## Passo a passo (texto do POP da Day)
 
@@ -164,8 +179,8 @@ ficha:
 - [ ] Contrato social
 - [ ] Pagamento das taxas
 - [ ] Protocolar o processo
-- [ ] Fazer procuração para a Soluconte
-- [ ] Solicitar a opção pelo Simples Nacional
+- [ ] Pedir ao cliente a autorização de acesso para a Soluconte (SOC-18) e validar
+- [ ] Conferir no Portal do Simples se a empresa segue optante e se há vedação (sair do MEI não tira do Simples; não fazer nova opção)
 - [ ] Enviar taxas/certificados do Corpo de Bombeiros, taxas de licenciamento e alvará
 - [ ] Inserir no Notion / orientação tributária
 - [ ] Cadastrar no Domínio
