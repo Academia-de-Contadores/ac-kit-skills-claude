@@ -1,10 +1,10 @@
 # Kit da Academia de Contadores — Claude e Codex
 
-Vinte e uma skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
+Vinte e duas skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
 
 ## Copie e cole no aplicativo em que deseja instalar
 
-> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte e uma skills ao terminar.
+> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte e duas skills ao terminar.
 
 Cole o endereço inteiro, sem inserir espaço ou quebra de linha depois de `Academia-de-`.
 
@@ -129,9 +129,16 @@ Rotinas, entrada de clientes, responsabilidades e gestão no Notion.
 
 | Skill | Para que usar | Precisa de |
 |---|---|---|
+| `ac-calculadora-honorarios` · Calculadora de Honorários (beta) | Calcula o honorário pelo custo do escritório (método da Planilha de Precificação V2.0 da Day), confere a carteira, prepara reajuste, avulsos, IRPF e respostas a objeções, com a conta aberta. | execução de código ligada |
 | `ac-entrada-clientes` · Entrada de Clientes (beta) | Cliente novo e transferência de contabilidade: checklist por departamento, acessos, riscos e handoffs. | — |
 | `ac-processos-escritorio` · Processos do Escritório | Transforma uma rotina real em processo, checklist, matriz de responsabilidades e plano de teste. | — |
 | `notion-home-negocio` · Gestão no Notion | Clientes, onboarding, tarefas do time e pergunta do dia no template Home do Negócio 2.0. | conector do Notion ligado; cópia do template Home do Negócio 2.0 |
+
+<details><summary>Exemplo de pedido para <code>ac-calculadora-honorarios</code></summary>
+
+> Use a skill ac-calculadora-honorarios. Quanto cobro de um cliente fictício do Simples, comércio, 80 notas emitidas, 120 recebidas, 2 contas e 3 funcionários? Custo hora R$ 55,84, deduções 9%, margem 25%.
+
+</details>
 
 <details><summary>Exemplo de pedido para <code>ac-entrada-clientes</code></summary>
 
@@ -265,7 +272,7 @@ Veja [o guia detalhado e exemplos de pedidos](docs/01-GUIA-DA-ALUNA.md). As skil
 
 Peça: “Confira a versão publicada do kit e atualize minha instalação preservando personalizações.” O instalador Codex aceita repetir a mesma instalação sem duplicar; se encontrar conteúdo diferente, preserva tudo e informa o conflito antes de escrever. Atualizações precisam de comparação e backup. A publicação de uma release não atualiza contas automaticamente.
 
-Confira as vinte e uma skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
+Confira as vinte e duas skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
 
 ## Padrão de qualidade
 

@@ -1,0 +1,17 @@
+{
+  "id": "irpf-precificacao-2026",
+  "descricao": "Matriz de complexidade e faixas sugeridas do Guia de Precificação IRPF 2026 (Dayane Borges). Faixas de referência do guia, não tabela de mercado. Incluem triagem, documentos, organização, elaboração, revisão, transmissão e acompanhamento depois da entrega.",
+  "fonte": "Guia de Precificação IRPF 2026, área de membros da Academia de Contadores",
+  "verificado_em": "2026-12-09",
+  "faixas": {
+    "simples":       {"minutos": 30,  "preco_min": "200", "preco_max": "250", "perfil": "salário ou aposentadoria, 1 a 2 informes, até 1 dependente, poucas deduções, sem investimentos"},
+    "intermediario": {"minutos": 60,  "preco_min": "300", "preco_max": "350", "perfil": "salário e outras fontes, dependentes com renda, deduções relevantes, mais de 2 informes"},
+    "complexo":      {"minutos": 120, "preco_min": "450", "preco_max": null,  "perfil": "renda variável, ganho de capital, imóveis, aluguel, exterior, espólio, saída definitiva"}
+  },
+  "triagem": [
+    "fontes de renda (só salário ou aposentadoria, ou outras?)",
+    "investimentos (renda fixa, ações, fundos, cripto)",
+    "deduções e dependentes (saúde, educação, previdência, pensão)",
+    "volume documental (quantos bancos e informes)"
+  ]
+}

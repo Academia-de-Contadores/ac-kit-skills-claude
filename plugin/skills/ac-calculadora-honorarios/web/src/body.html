@@ -1,0 +1,177 @@
+<div class="acch-wrap">
+  <header class="acch-head">
+    <p class="acch-eyebrow">Academia de Contadores &middot; Ferramenta da aluna</p>
+    <h1 class="acch-h1">Calculadora de <i>Honorários</i></h1>
+    <p class="acch-sub">Descubra quanto cobrar a partir do seu custo, e não do que o mercado cobra. Tudo é calculado aqui, no seu navegador.</p>
+  </header>
+
+  <nav class="acch-tabs" role="tablist" aria-label="Tipo de cálculo">
+    <button type="button" class="acch-tab" role="tab" data-tab="custo" aria-selected="true">Pelo custo</button>
+    <button type="button" class="acch-tab" role="tab" data-tab="tabela" aria-selected="false">Tabela da aula</button>
+    <button type="button" class="acch-tab" role="tab" data-tab="extras" aria-selected="false">Serviços extras</button>
+    <button type="button" class="acch-tab" role="tab" data-tab="urgencia" aria-selected="false">Urgência IRPF</button>
+    <button type="button" class="acch-tab" role="tab" data-tab="6x1" aria-selected="false">Projeto 6x1</button>
+  </nav>
+
+  <!-- ============ ABA 1: PELO CUSTO ============ -->
+  <section class="acch-panel acch-on" data-panel="custo" role="tabpanel">
+    <div class="acch-cols">
+      <div class="acch-left">
+
+        <div class="acch-card acch-gold">
+          <div class="acch-step"><span class="acch-num">1</span><h2 class="acch-t">O custo do <i>seu escritório</i></h2></div>
+          <p class="acch-hint">Uma linha por pessoa, inclusive você. Quem não atende cliente (administrativo, comercial) entra no custo, mas não nas horas.</p>
+          <div data-list="equipe"></div>
+          <button type="button" class="acch-btn acch-ghost" data-act="add-pessoa">+ Adicionar pessoa</button>
+
+          <h3 class="acch-xg" style="margin-top:22px">Despesas fixas do mês</h3>
+          <p class="acch-hint">Tudo que se paga todo mês. Despesa anual (certificado, anuidade) dividida por 12.</p>
+          <div data-list="despesas"></div>
+          <button type="button" class="acch-btn acch-ghost" data-act="add-despesa">+ Adicionar despesa</button>
+          <p class="acch-note" style="margin-top:10px">Total das despesas fixas: <b data-out="tot-desp">R$ 0,00</b></p>
+
+          <h3 class="acch-xg" style="margin-top:22px">Percentuais</h3>
+          <div class="acch-grid2" style="margin-top:8px">
+            <label class="acch-f"><span>Imposto (%)</span><input class="acch-in" data-f="imposto" inputmode="decimal" placeholder="Ex.: 6" autocomplete="off"></label>
+            <label class="acch-f"><span>Inadimplência (%)</span><input class="acch-in" data-f="inadimplencia" inputmode="decimal" value="3" autocomplete="off"></label>
+            <label class="acch-f"><span>Comissões (%)</span><input class="acch-in" data-f="comissoes" inputmode="decimal" value="0" autocomplete="off"></label>
+            <label class="acch-f"><span>Reserva (%)</span><input class="acch-in" data-f="reserva" inputmode="decimal" value="0" autocomplete="off"></label>
+            <label class="acch-f acch-span2"><span>Tempo produtivo (%)</span><input class="acch-in" data-f="tempo" inputmode="decimal" value="75" autocomplete="off"></label>
+          </div>
+          <p class="acch-small" style="margin-top:10px">Imposto: alíquota efetiva (último DAS dividido pelo faturamento do mês). Tempo produtivo: a parte das horas que vira entrega, já descontadas reunião, interrupção e retrabalho. Padrão do método: 75%.</p>
+        </div>
+
+        <div class="acch-card acch-gold">
+          <div class="acch-step"><span class="acch-num">2</span><h2 class="acch-t">O perfil do <i>cliente</i></h2></div>
+          <p class="acch-hint">Os tempos por tarefa são os da Planilha V2.0 (valores de exemplo). Troque pelos do seu escritório assim que cronometrar três clientes típicos.</p>
+          <div class="acch-grid3">
+            <label class="acch-f"><span>Regime</span><select class="acch-in" data-f="regime"><option value="simples">Simples</option><option value="presumido">Presumido</option><option value="real">Real</option></select></label>
+            <label class="acch-f"><span>Atividade</span><select class="acch-in" data-f="atividade"><option value="servicos">Serviços</option><option value="comercio">Comércio</option><option value="industria">Indústria</option><option value="misto">Misto</option></select></label>
+            <label class="acch-f acch-span2" style="grid-column:1/-1"><span>Complexidade</span><select class="acch-in" data-f="complexidade"><option value="baixa">Baixa (organizado, manda tudo no prazo)</option><option value="normal" selected>Normal</option><option value="alta">Alta (atrasa documento, filial, muita exceção)</option></select></label>
+          </div>
+          <p class="acch-k" style="margin:16px 0 8px">Departamentos que você atende para este cliente</p>
+          <div class="acch-row" style="gap:18px">
+            <label class="acch-chk"><input type="checkbox" data-f="dep-fiscal" checked> Fiscal</label>
+            <label class="acch-chk"><input type="checkbox" data-f="dep-contabil" checked> Contábil</label>
+            <label class="acch-chk"><input type="checkbox" data-f="dep-dp" checked> DP</label>
+          </div>
+          <div class="acch-grid2" style="margin-top:16px">
+            <label class="acch-f"><span>Notas emitidas por mês</span><input class="acch-in" data-f="notas_emitidas" inputmode="numeric" placeholder="0" autocomplete="off"></label>
+            <label class="acch-f"><span>Notas recebidas por mês</span><input class="acch-in" data-f="notas_recebidas" inputmode="numeric" placeholder="0" autocomplete="off"></label>
+            <label class="acch-f"><span>Contas bancárias</span><input class="acch-in" data-f="contas" inputmode="numeric" placeholder="0" autocomplete="off"></label>
+            <label class="acch-f"><span>Funcionários CLT</span><input class="acch-in" data-f="funcionarios" inputmode="numeric" placeholder="0" autocomplete="off"></label>
+          </div>
+          <label class="acch-chk" style="margin-top:14px"><input type="checkbox" data-f="prolabore" checked> Tem pró-labore para processar (sócio não conta como funcionário)</label>
+          <p class="acch-k" style="margin:18px 0 8px">Adicionais fora da rotina (opcional)</p>
+          <div data-list="adicionais" style="display:grid;gap:10px"></div>
+          <label class="acch-f" style="margin-top:16px"><span>Piso do regime (R$)</span><input class="acch-in" data-f="piso" inputmode="decimal" autocomplete="off"></label>
+          <p class="acch-small" style="margin-top:6px">Piso de exemplo da planilha. Troque pelo mínimo que o seu escritório aceita cobrar.</p>
+        </div>
+
+        <div class="acch-card acch-gold">
+          <div class="acch-step"><span class="acch-num">3</span><h2 class="acch-t">Sua margem de <i>lucro</i></h2></div>
+          <p class="acch-hint">Quanto você quer que sobre depois de pagar equipe, despesas e impostos. A faixa saudável ensinada vai de 15% a 30%.</p>
+          <label class="acch-f"><span>Margem de lucro (%)</span><input class="acch-in" data-f="margem" inputmode="decimal" placeholder="Ex.: 25" autocomplete="off"></label>
+          <div data-out="margem-alerta" style="margin-top:10px"></div>
+          <label class="acch-f" style="margin-top:20px"><span>Quanto este cliente paga hoje, por mês (R$) &middot; opcional</span><input class="acch-in" data-f="atual" inputmode="decimal" placeholder="Para ver se está adequado" autocomplete="off"></label>
+        </div>
+
+        <div class="acch-row">
+          <button type="button" class="acch-btn" data-act="exemplo">Carregar exemplo do manual</button>
+          <button type="button" class="acch-btn acch-ghost" data-act="limpar">Limpar tudo</button>
+        </div>
+
+        <div class="acch-mini" data-out="mini">
+          <div><div class="acch-k">Honorário sugerido</div><div class="acch-mv" data-out="mini-v">R$ 0</div></div>
+          <button type="button" class="acch-btn" data-act="ver-resultado">Ver resultado</button>
+        </div>
+      </div>
+
+      <div class="acch-right acch-sticky" data-out="resultado-custo" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABA 2: TABELA DA AULA ============ -->
+  <section class="acch-panel" data-panel="tabela" role="tabpanel">
+    <div class="acch-cols acch-narrow">
+      <div class="acch-left">
+        <div class="acch-card acch-gold">
+          <div class="acch-step"><span class="acch-num">A5</span><h2 class="acch-t">Tabela da <i>aula</i></h2></div>
+          <p class="acch-hint">A tabela praticada pelo escritório da Day para empresas do Simples Nacional (aula A5, Precificação Estratégica). Serve para comparar com a sua conta pelo custo.</p>
+          <div class="acch-grid2">
+            <label class="acch-f acch-span2"><span>Faturamento mensal do cliente (R$)</span><input class="acch-in" data-f="t-fat" inputmode="decimal" placeholder="Ex.: 42000" autocomplete="off"></label>
+            <label class="acch-f"><span>Funcionários</span><input class="acch-in" data-f="t-func" inputmode="numeric" placeholder="0" autocomplete="off"></label>
+            <label class="acch-f acch-span2"><span>Regime</span><select class="acch-in" data-f="t-reg"><option value="simples">Simples Nacional</option><option value="presumido">Lucro Presumido</option><option value="real">Lucro Real</option><option value="mei">MEI</option></select></label>
+          </div>
+          <div class="acch-row" style="margin-top:16px">
+            <button type="button" class="acch-btn acch-ghost" data-ex="42000|3">42 mil, 3 func.</button>
+            <button type="button" class="acch-btn acch-ghost" data-ex="28000|6">28 mil, 6 func.</button>
+            <button type="button" class="acch-btn acch-ghost" data-ex="90000|2">90 mil, 2 func.</button>
+          </div>
+        </div>
+        <div class="acch-card" data-out="t-faixas"></div>
+      </div>
+      <div class="acch-right acch-sticky" data-out="resultado-tabela" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABA 3: SERVIÇOS EXTRAS ============ -->
+  <section class="acch-panel" data-panel="extras" role="tabpanel">
+    <div class="acch-cols acch-narrow">
+      <div class="acch-left">
+        <div class="acch-card acch-gold">
+          <div class="acch-step"><span class="acch-num">+</span><h2 class="acch-t">Serviços <i>extras</i></h2></div>
+          <p class="acch-hint">O que fica fora do honorário mensal. Marque o serviço, informe a quantidade e, se for para o mesmo dia, ative a urgência (+50%).</p>
+          <div data-list="extras"></div>
+        </div>
+      </div>
+      <div class="acch-right acch-sticky" data-out="resultado-extras" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABA 4: URGÊNCIA IRPF ============ -->
+  <section class="acch-panel" data-panel="urgencia" role="tabpanel">
+    <div class="acch-left" style="gap:20px">
+      <div class="acch-card acch-gold">
+        <div class="acch-step"><span class="acch-num">IR</span><h2 class="acch-t">Urgência do <i>IRPF</i></h2></div>
+        <p class="acch-hint">Nos 5 dias úteis finais antes do prazo da Receita, o honorário sobe em degraus. Informe a sua base e veja a régua.</p>
+        <label class="acch-f" style="max-width:420px"><span>Honorário base da declaração (R$)</span><input class="acch-in" data-f="u-base" inputmode="decimal" value="197" autocomplete="off"></label>
+      </div>
+      <div data-out="resultado-urgencia" aria-live="polite" style="display:grid;gap:16px"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABA 5: PROJETO 6x1 ============ -->
+  <section class="acch-panel" data-panel="6x1" role="tabpanel">
+    <div class="acch-cols acch-narrow">
+      <div class="acch-left">
+        <div class="acch-card acch-gold">
+          <div class="acch-step"><span class="acch-num">6x1</span><h2 class="acch-t">Projeto de revisão <i>6x1</i></h2></div>
+          <p class="acch-hint">Projeto pago uma vez, fora do honorário mensal (Raio-X 6x1 Lucrativo). Informe o tamanho da empresa e o escopo.</p>
+          <div class="acch-grid2">
+            <label class="acch-f"><span>Funcionários</span><input class="acch-in" data-f="p-func" inputmode="numeric" placeholder="Ex.: 12" autocomplete="off"></label>
+            <label class="acch-f"><span>Convenções coletivas</span><input class="acch-in" data-f="p-conv" inputmode="numeric" value="1" autocomplete="off"></label>
+          </div>
+          <label class="acch-chk" style="margin-top:14px"><input type="checkbox" data-f="p-impl"> Incluir implantação (folha, ponto e eSocial)</label>
+        </div>
+      </div>
+      <div class="acch-right acch-sticky" data-out="resultado-6x1" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <div class="acch-card" style="margin-top:26px;display:grid;gap:12px">
+    <p class="acch-k">Compartilhe esta simulação</p>
+    <div class="acch-row">
+      <button type="button" class="acch-btn" data-act="copiar-link">Copiar link desta simulação</button>
+    </div>
+    <div class="acch-linkbox" data-out="linkbox" hidden></div>
+    <p class="acch-small">O link guarda os valores que estão na tela. Quem abrir vê os mesmos números, calculados no próprio navegador.</p>
+  </div>
+
+  <footer class="acch-foot">
+    <p><b>Os valores da tabela são do escritório da Day, com data, não tabela de mercado. Seu preço vem do seu custo.</b></p>
+    <p>Nada é enviado a servidor: todo o cálculo roda no seu navegador, e esta página não guarda dados, não usa formulário nem pixel.</p>
+    <p data-out="fontes"></p>
+  </footer>
+  <div class="acch-toast" data-out="toast" role="status"></div>
+</div>

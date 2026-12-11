@@ -1,0 +1,43 @@
+{
+  "id": "planilha-v2-2026",
+  "descricao": "Parâmetros da Planilha de Precificação V2.0 (Dayane Borges, out/2026), aba Parâmetros e padrões da aba Custos. São valores de EXEMPLO da planilha: a contadora troca pelos tempos e pisos do escritório dela. As constantes de método (teto de 90%, régua de 15%, arredondamento de 10 em 10) são regra da planilha.",
+  "fonte": "Planilha de Precificação V2.0 e Manual da Planilha de Precificação V2.0, materiais de precificação da área de membros da Academia de Contadores",
+  "vigencia": "desde out/2026 (versão 2.0 da planilha)",
+  "verificado_em": "2026-12-09",
+  "metodo": {
+    "teto_deducoes_mais_margem": "0.90",
+    "arredondar_para_cima_de": "10",
+    "limite_atencao": "0.85",
+    "ocupacao_limite": "0.85",
+    "margem_saudavel": ["0.15", "0.30"]
+  },
+  "padroes_custos": {
+    "tempo_produtivo": "0.75",
+    "inadimplencia": "0.03",
+    "encargos_clt_simples": ["0.30", "0.35"],
+    "encargos_prolabore_socia_simples": "0"
+  },
+  "regimes": ["simples", "presumido", "real"],
+  "minutos": {
+    "apuracao":            {"departamento": "fiscal",   "unidade": "empresa",     "simples": 60, "presumido": 150, "real": 300},
+    "obrigacoes_acessorias": {"departamento": "fiscal", "unidade": "empresa",     "simples": 30, "presumido": 120, "real": 240},
+    "notas_emitidas":      {"departamento": "fiscal",   "unidade": "nota",        "simples": 2,  "presumido": 2,   "real": 3},
+    "notas_recebidas":     {"departamento": "fiscal",   "unidade": "nota",        "simples": 2,  "presumido": 3,   "real": 4},
+    "lancamentos":         {"departamento": "contabil", "unidade": "empresa",     "simples": 60, "presumido": 120, "real": 240},
+    "conciliacao":         {"departamento": "contabil", "unidade": "conta",       "simples": 30, "presumido": 30,  "real": 45},
+    "fechamento":          {"departamento": "contabil", "unidade": "empresa",     "simples": 30, "presumido": 60,  "real": 120},
+    "prolabore":           {"departamento": "dp",       "unidade": "empresa",     "simples": 30, "presumido": 30,  "real": 30},
+    "folha":               {"departamento": "dp",       "unidade": "funcionario", "simples": 30, "presumido": 30,  "real": 30},
+    "atendimento":         {"departamento": "gestao",   "unidade": "empresa",     "simples": 45, "presumido": 60,  "real": 90}
+  },
+  "piso": {"simples": "450", "presumido": "900", "real": "1800"},
+  "fator_atividade": {"servicos": "1.00", "comercio": "1.15", "industria": "1.30", "misto": "1.20"},
+  "fator_complexidade": {"baixa": "0.90", "normal": "1.00", "alta": "1.30"},
+  "adicionais_horas": {
+    "bpo_financeiro": "8",
+    "relatorio_gerencial": "3",
+    "reuniao_resultados": "1.5",
+    "planejamento_tributario": "2",
+    "controle_ponto": "1"
+  }
+}

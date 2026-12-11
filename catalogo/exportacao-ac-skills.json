@@ -1,8 +1,8 @@
 {
   "gerado_por": "ac-skills/scripts/exportar_producao.py",
-  "versao": "1.6.0",
-  "origem_commit": "6d6c11bdf75d599f6797ae0b30042caca4f46158",
-  "exportado_em": "2026-12-10",
+  "versao": "1.8.0",
+  "origem_commit": "7dcb29503047e94cc1026c837445ce076ec4daa8",
+  "exportado_em": "2026-12-11",
   "skills": {
     "ac-fiscal": {
       "origem": "ac-fiscal",
@@ -11,7 +11,7 @@
         "CHANGELOG.md": "7e8cc8a4212d70c085e6f8e81af46a858ff097b733b93322c5dd9b88dbe248e4",
         "HOW-TO-USE.md": "38701126e821e0f423a1b2f90ec753a400ab827897f51af9b688431a2132e9ac",
         "README.md": "848ac01f1a5905ad870db34e34f4702cc6d057ce1999ea67488dc8270af362d3",
-        "SKILL.md": "da06fcda78af8e6a2228909d9eb325c3596ca9fcc199cce643dc09d299ebf07d",
+        "SKILL.md": "1ce026edbb3fd011cf21cd047bc44ccc23401ad322d774b51ec0db930db9fe46",
         "adapters/.gitkeep": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
         "agent.yaml": "5da999d2f5df61a41f358c438744c1faea555b891e67db6403390648f1166718",
         "agents/openai.yaml": "e164518d23517c32ba18d561feae7199f5e97fd1c1d8c3e560195fc76b33c40e",
@@ -1758,12 +1758,12 @@
         "references/aulas/NOVO-08.md": "9742acec7c78dab79fafe46efda49be799a79bb4ab1ef1a9e25e088b7931f7f5",
         "references/cliente.modelo.json": "6e79f35a71894d3e9582747763b72809b89fefa9e9947e58e6b8d65a10bc7654",
         "references/contrato-entrega.md": "ae16326153131043a71015f1a002c4c784f49734f218fa10cae77960c8017ed2",
-        "references/mapa-pops.csv": "edb1272cbc722c2752763a37d08a5d1ddd4e8faa5782f06f4076a9103ea431d0",
+        "references/mapa-pops.csv": "0fff444655c97265fca944d0d0169d1ce6d3b07984e0d9594c20450e3597af6b",
         "references/pedido-de-documentos.md": "74f9af4b62d62340179fc58a040aef68d6a04b6a2987ddc48a48b65ce63ba8c2",
         "references/pedidos-proibidos.csv": "3ed25651e1504c31833ea01d53e8aade257d0e8e39a967d71baf965709e597ec",
         "references/preparacao.json": "0217ee1e8e6d81f946265b587e7934541f3d411f345c9aef7fa941defa0a1598",
         "references/rotas.md": "6eb4ad78536d38c52f8ab81823ea754023dc2acd4bc4930db4fe960a1cda9226",
-        "references/sinonimos.csv": "f836df73fdd6f724c41885b51b0c7c90ea001e68f28beabd672d9103631ec3b5",
+        "references/sinonimos.csv": "f7392a9884586a8a0b6324a4575d1fd090136e22f4722337d9e4f4a7544865fe",
         "references/sinonimos.d/README.md": "9b4f5d57251c608a38f16bc32ed1c8ff40b0c1d41e62fd1b4f4db49cc7a34064",
         "references/sinonimos.d/dp.csv": "62bfad9dc2a6cab846671edd5cd1047fff78dba0180fa3306fa4ec722eb23bfa",
         "references/sinonimos.d/gestao.csv": "d6f4a6dbce86ba47785b8328f52304515cbfea7cb603f6b4bf5261ff70746fb7",
@@ -1910,6 +1910,37 @@
         "scripts/pacote_irpf.py": "c3e66863d78b81f3f0fce988fa2946e78e57ccc2f062b4b43fd60dc611287ef4",
         "scripts/preparo.py": "bfe9851734766d158b52077f8e0ecd64adba1deb6d5736c010ddde7608994656",
         "scripts/triagem_irpf.py": "fea3f8a3682757d55981c470ce7d93345912db10a4ed2b0ddc290550328565dd"
+      }
+    },
+    "ac-calculadora-honorarios": {
+      "origem": "ac-calculadora-honorarios",
+      "arquivos": {
+        "HOW-TO-USE.md": "b4f287b595d455b4c866e44cd9850f80519e77e35894eca6de589c500670e4fc",
+        "SKILL.md": "de8968eccf1bc1f2fdb9004d2747bc5bc3e9180bd1ba6de203b796903cc0ac42",
+        "dados/irpf-precificacao-2026.json": "cccecb5d3e566b98146003b32770c28505a734cb4284307c0bce19ac577865ba",
+        "dados/planilha-v2-2026.json": "20830efd385bfc2d1af1da06de74e48e9d39e7d20e317f654420bd7f375031b1",
+        "dados/tabelas-area-membros-2026.json": "04a0570eeb7c58fc3e5369149826a727f54aba6301110db43de3be188dd9305b",
+        "evaluations/cenarios.md": "129f97ca8fc879befda9c1ea921cd7afb3cfbd4619e79e5202981f09c36d9371",
+        "evaluations/exemplos/manual-v2.json": "cfbdc3d724d4ad8112314164bede4f1bb8c6f69ccd53ec14ba402764bda80ee4",
+        "fontes-oficiais.json": "a630515b36afc2356f8976fefe2df7121c59171b41224d8b51c60f6d4f27c973",
+        "knowledge/FONTES.md": "814d88d98647e90d904481b2c63507bd9f6b49efaa0b398d1a288d2c53464ba4",
+        "references/avulsos-e-irpf.md": "8b0a13494db93df84616b235a99bc86706344f5501c3e92bdb6b0f696153da0a",
+        "references/cobranca-inadimplencia.md": "a33464bf92b0aeb21ed350984fad32c26ba2d3e576d2afb0aa7634efaf5f069a",
+        "references/formato-feedback.md": "3fcbcbfaa90e599e037224752b706981d9d283a1f8a6e72c72b37b82c0c37c07",
+        "references/metodo-calculo.md": "05aaa7b0ac6cb955b548ec945d4ae29a1fa8ecc6cc38b87cde81449f616010e6",
+        "references/proposta-e-objecoes.md": "a013a98fe83b44e7aab089673ad5408ff39d3aa7e737e5abdeb634c6e11090ac",
+        "references/reajuste-e-carteira.md": "461b85730d0497510e630aa8cc59445fda9f76c9c80e4e8ee4d9bc561a62c8df",
+        "references/referencias-da-day.md": "0f806b68523539613b85dbb4c6ba9d7705c32ba8c45710b7a4aa71e488acf3d1",
+        "references/roteiro-reajuste.md": "43edecc9f7ca198d5d8a719f7b8d759b160d79fdafff2c55750685709f80b717",
+        "references/tabelas-da-area-de-membros.md": "52c7abeeea2ca408b732b530daf06d0e632d91a8a9efac961db1159d012184ad",
+        "scripts/precificar.py": "30c0da8d8a48e6a848eaceb5cb7703c5373416b531526f2f0970f54aae48cbd5",
+        "web/build.py": "671e8951333d6363022b01fc622c743b6ccee1004ba6af0499a02c7a7f0c2eac",
+        "web/dist/calculadora-honorarios-fragmento.html": "4aac5634d5debf424c0b71060f3f4c5910eef1bd3cb0e80c1e696cc55355c6a8",
+        "web/dist/calculadora-honorarios.html": "0d91ed2b0361bf69de4c0d1892506e5343cc690f39728eb97e5efbc38ea6d8bf",
+        "web/src/app.js": "eeb35c849802bee8e0582a453928848450a25721b101bacbde85ee8d1fd0f19f",
+        "web/src/body.html": "836f1b486a07ed10d7518acb7a361705392a72b68aa55f4745a368ce6082b165",
+        "web/src/style.css": "018b188c8fb4f2c5f80d340e07563e3c62b1cfac68b7ca1a0d03d186dddd0e93",
+        "web/teste-calculadora.js": "33c45b5521fd4308fe66ff408771e1e2d7931e3503eff88f2fe0ba0d2a11793c"
       }
     }
   }
