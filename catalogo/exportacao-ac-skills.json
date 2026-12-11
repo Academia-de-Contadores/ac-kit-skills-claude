@@ -1935,8 +1935,6 @@
         "references/tabelas-da-area-de-membros.md": "52c7abeeea2ca408b732b530daf06d0e632d91a8a9efac961db1159d012184ad",
         "scripts/precificar.py": "30c0da8d8a48e6a848eaceb5cb7703c5373416b531526f2f0970f54aae48cbd5",
         "web/build.py": "671e8951333d6363022b01fc622c743b6ccee1004ba6af0499a02c7a7f0c2eac",
-        "web/dist/calculadora-honorarios-fragmento.html": "4aac5634d5debf424c0b71060f3f4c5910eef1bd3cb0e80c1e696cc55355c6a8",
-        "web/dist/calculadora-honorarios.html": "0d91ed2b0361bf69de4c0d1892506e5343cc690f39728eb97e5efbc38ea6d8bf",
         "web/src/app.js": "eeb35c849802bee8e0582a453928848450a25721b101bacbde85ee8d1fd0f19f",
         "web/src/body.html": "836f1b486a07ed10d7518acb7a361705392a72b68aa55f4745a368ce6082b165",
         "web/src/style.css": "018b188c8fb4f2c5f80d340e07563e3c62b1cfac68b7ca1a0d03d186dddd0e93",
