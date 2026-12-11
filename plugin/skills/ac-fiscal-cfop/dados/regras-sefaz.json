@@ -1,0 +1,496 @@
+{
+  "documento": "Manual de Orientação do Contribuinte 7.0 - Anexo I (Leiaute e Regras de Validação da NF-e e da NFC-e), versão 7.03",
+  "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=J%20I%20v4eN00E=",
+  "capturado_em": "2026-11-30",
+  "aviso": "Texto resumido e com erros de OCR corrigidos (sinais de diferente, letras trocadas). Regras de Notas Técnicas publicadas depois de outubro de 2020 não estão aqui. A mensagem oficial e o número da rejeição valem; em caso de dúvida, conferir o MOC e as Notas Técnicas vigentes no Portal da NF-e.",
+  "regras": [
+    {
+      "id": "I08-04",
+      "origem": "MOC",
+      "modelos": [
+        "55",
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "770",
+      "mensagem_sefaz": "Rejeição: CFOP Inexistente",
+      "o_que_significa": "O CFOP não existe na tabela de apoio do Portal da NF-e ou tem indNFe=0 (não pode ser usado em NF-e/NFC-e).",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-04 (NT 2015.002)"
+    },
+    {
+      "id": "I08-10",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "facultativa (a critério da UF)",
+      "rejeicao": "518",
+      "mensagem_sefaz": "Rejeição: CFOP de entrada para NF-e de saída",
+      "o_que_significa": "CFOP começando com 1, 2 ou 3 numa nota de saída (tpNF=1).",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-10"
+    },
+    {
+      "id": "I08-20",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "facultativa (a critério da UF)",
+      "rejeicao": "519",
+      "mensagem_sefaz": "Rejeição: CFOP de saída para NF-e de entrada",
+      "o_que_significa": "CFOP começando com 5, 6 ou 7 numa nota de entrada (tpNF=0).",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-20"
+    },
+    {
+      "id": "I08-30",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "731",
+      "mensagem_sefaz": "Rejeição: CFOP de operação com Exterior e idDest <> 3",
+      "o_que_significa": "CFOP começando com 3 ou 7 numa nota que não é de operação com o exterior.",
+      "excecoes": [
+        "Se a tag UFCons foi informada com \"EX\", CFOP iniciado por 7 é válido com idDest diferente de 3 (NT 2013/005 v1.10)."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-30"
+    },
+    {
+      "id": "I08-40",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "732",
+      "mensagem_sefaz": "Rejeição: CFOP de operação interestadual e idDest <> 2",
+      "o_que_significa": "CFOP começando com 2 ou 6 numa nota que não é interestadual.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-40"
+    },
+    {
+      "id": "I08-50",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "733",
+      "mensagem_sefaz": "Rejeição: CFOP de operação interna e idDest <> 1",
+      "o_que_significa": "CFOP começando com 1 ou 5 numa nota que não é interna.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-50"
+    },
+    {
+      "id": "I08-60",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "facultativa (a critério da UF)",
+      "rejeicao": "520",
+      "mensagem_sefaz": "Rejeição: CFOP de Operação com Exterior e UF destinatário difere de \"EX\"",
+      "o_que_significa": "CFOP de exterior com destinatário que não está no exterior.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-60"
+    },
+    {
+      "id": "I08-70",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "facultativa (a critério da UF)",
+      "rejeicao": "521",
+      "mensagem_sefaz": "Rejeição: Operação Interna e UF do emitente difere da UF do destinatário/remetente contribuinte do ICMS",
+      "o_que_significa": "Nota marcada como interna para contribuinte de outro estado.",
+      "excecoes": [
+        "Não se aplica se a tag UFCons foi informada com a UF do emitente (NT 2010/007).",
+        "Não se aplica a operação presencial (indPres=1) sem frete (modFrete=9) (NT 2011/004).",
+        "Na NFC-e, sem endereço do destinatário, a operação é considerada interna (NT 2015.002)."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-70"
+    },
+    {
+      "id": "I08-90",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "facultativa (a critério da UF)",
+      "rejeicao": "523",
+      "mensagem_sefaz": "Rejeição: CFOP não é de Operação Estadual e UF emitente igual à UF destinatário",
+      "o_que_significa": "CFOP começando com 2 ou 6 com emitente e destinatário na mesma UF (e CNPJ/CPF diferentes).",
+      "excecoes": [
+        "Se a tag UFCons foi informada com UF diferente da do emitente, CFOP iniciado por 2 ou 6 é válido (NT 2010/010)."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-90 (NT 2010/004)"
+    },
+    {
+      "id": "I08-140",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "327",
+      "mensagem_sefaz": "Rejeição: CFOP inválido para Nota Fiscal com finalidade de devolução de mercadoria",
+      "o_que_significa": "Nota de devolução (finNFe=4) só aceita CFOP de devolução (tabela CFOP, indDevol=1).",
+      "excecoes": [
+        "Aceita CFOP 1.949 e 2.949 na devolução de venda para não contribuinte (finNFe=4 e indIEDest=9) (NT 2015.002)."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-140"
+    },
+    {
+      "id": "I08-144",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "328",
+      "mensagem_sefaz": "Rejeição: CFOP de devolução de mercadoria para NF-e que não tem finalidade de devolução de mercadoria",
+      "o_que_significa": "CFOP de devolução (indDevol=1) em nota que não tem finalidade 2 (complementar) nem 4 (devolução).",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-144 (NT 2013/005)"
+    },
+    {
+      "id": "I08-150",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "725",
+      "mensagem_sefaz": "Rejeição: NFC-e com CFOP inválido",
+      "o_que_significa": "NFC-e só aceita os CFOP 5.101, 5.102, 5.103, 5.104, 5.115, 5.405, 5.656, 5.667 e 5.933.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-150 (NT 2013/005 v1.20, NT 2015.002)"
+    },
+    {
+      "id": "I08-160",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "374",
+      "mensagem_sefaz": "Rejeição: CFOP incompatível com o grupo de tributação",
+      "o_que_significa": "NFC-e com CFOP 5.933 (serviço) sem o grupo de ISSQN.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-160 (NT 2015.002)"
+    },
+    {
+      "id": "I08-170",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "374",
+      "mensagem_sefaz": "Rejeição: CFOP incompatível com o grupo de tributação",
+      "o_que_significa": "NFC-e com grupo de ISSQN e CFOP diferente de 5.933.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra I08-170 (NT 2015.002)"
+    },
+    {
+      "id": "N12-10",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "facultativa (a critério da UF)",
+      "rejeicao": "527",
+      "mensagem_sefaz": "Rejeição: Operação de Exportação com informação de ICMS incompatível",
+      "o_que_significa": "CFOP de exportação (começa com 7) com CST diferente de 41 ou CSOSN diferente de 300.",
+      "excecoes": [
+        "Não se aplica à NF-e de devolução (finNFe=4)."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12-10 (NT 2010/010)"
+    },
+    {
+      "id": "N12-20",
+      "origem": "MOC",
+      "modelos": [
+        "55",
+        "65"
+      ],
+      "aplicacao": "facultativa (a critério da UF)",
+      "rejeicao": "590",
+      "mensagem_sefaz": "Rejeição: Informado CST para emissor do Simples Nacional (CRT=1)",
+      "o_que_significa": "Empresa do Simples Nacional (CRT=1) informou CST em vez de CSOSN.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12-20 (NT 2010/010)"
+    },
+    {
+      "id": "N12-30",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "766",
+      "mensagem_sefaz": "Rejeição: Item com CST indevido",
+      "o_que_significa": "NFC-e só aceita CST 00, 20, 40, 41 e 60.",
+      "excecoes": [
+        "CST 90 aceito a critério da UF.",
+        "Não se aplica a notas emitidas antes de 01/04/2016."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12-30 (NT 2015.002)"
+    },
+    {
+      "id": "N12-40",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "382",
+      "mensagem_sefaz": "Rejeição: CFOP não permitido para o CST informado",
+      "o_que_significa": "NFC-e com CST 00, 20, 40, 41 ou 90 exige CFOP 5.101, 5.102, 5.103, 5.104 ou 5.115.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12-40 (NT 2015.002)"
+    },
+    {
+      "id": "N12-44",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "382",
+      "mensagem_sefaz": "Rejeição: CFOP não permitido para o CST informado",
+      "o_que_significa": "NFC-e com CST 60 exige CFOP 5.405, 5.656 ou 5.667.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12-44 (NT 2015.002)"
+    },
+    {
+      "id": "N12-70",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "508",
+      "mensagem_sefaz": "Rejeição: CST incompatível na operação com Não Contribuinte",
+      "o_que_significa": "Operação com não contribuinte (indIEDest=9) só aceita CST 00, 20, 40, 41 e 60.",
+      "excecoes": [
+        "Não se aplica a NF-e de entrada (tpNF=0).",
+        "CST 50 aceito em CFOP de retorno (indRetor=1), de remessa (indRemes=1) e nos CFOP 5.949 e 6.949.",
+        "Não se aplica quando há item de venda de veículo novo (grupo veicProd).",
+        "Não se aplica a notas emitidas antes de 01/07/2016.",
+        "CST 30 aceito em operação interestadual com combustível derivado de petróleo (lista de códigos ANP na regra).",
+        "CST 50 e 51 aceitos na devolução (finNFe=4).",
+        "CST 51 aceito nos CFOP 5.123, 5.922, 6.123 e 6.922 e em operação interna; o texto do MOC desta exceção está truncado e cita também retorno de depósito fechado/armazém geral (5.906, 5.907): conferir no MOC vigente.",
+        "CST 10 em operação interna, a critério da UF."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12-70 (NT 2017.002, NT 2015.003)"
+    },
+    {
+      "id": "N12-80",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "529",
+      "mensagem_sefaz": "Rejeição: CST incompatível na operação com Contribuinte Isento de Inscrição Estadual",
+      "o_que_significa": "Operação com contribuinte isento de IE (indIEDest=2) não aceita CST 50 nem 51.",
+      "excecoes": [
+        "CST 50 aceito em conserto ou reparo (1.915, 1.916, 2.915, 2.916, 5.915, 5.916, 6.915, 6.916) e em demonstração dentro do estado (1.912, 1.913, 5.912, 5.913).",
+        "Não se aplica a notas emitidas antes de 01/07/2016.",
+        "CST 51 em operação interna para pessoa jurídica, a critério da UF.",
+        "Na NFA-e em operação interna, a critério da UF."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12-80 (NT 2017.002, NT 2015.003)"
+    },
+    {
+      "id": "N12a-10",
+      "origem": "MOC",
+      "modelos": [
+        "55",
+        "65"
+      ],
+      "aplicacao": "facultativa (a critério da UF)",
+      "rejeicao": "591",
+      "mensagem_sefaz": "Rejeição: Informado CSOSN para emissor que não é do Simples Nacional (CRT diferente de 1)",
+      "o_que_significa": "CSOSN informado por empresa que não é do Simples Nacional (CRT 2 ou 3).",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12a-10 (NT 2010/010)"
+    },
+    {
+      "id": "N12a-20",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "383",
+      "mensagem_sefaz": "Rejeição: Item com CSOSN indevido",
+      "o_que_significa": "NFC-e só aceita CSOSN 102, 103, 300, 400 e 500.",
+      "excecoes": [
+        "CSOSN 900 aceito a critério da UF.",
+        "Não se aplica a notas emitidas antes de 01/04/2016."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12a-20 (NT 2015.002)"
+    },
+    {
+      "id": "N12a-30",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "384",
+      "mensagem_sefaz": "Rejeição: CSOSN não permitido para a UF",
+      "o_que_significa": "NFC-e com CSOSN 103 ou 400 quando a UF não permite (regra opcional da UF).",
+      "excecoes": [
+        "Não se aplica a notas emitidas antes de 01/04/2016."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12a-30 (NT 2015.002)"
+    },
+    {
+      "id": "N12a-34",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "385",
+      "mensagem_sefaz": "Rejeição: Grupo de tributação ICMSSN900 informando dados do ICMS-ST",
+      "o_que_significa": "NFC-e com CSOSN 900 trazendo dados de ICMS-ST.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12a-34 (NT 2015.002)"
+    },
+    {
+      "id": "N12a-40",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "386",
+      "mensagem_sefaz": "Rejeição: CFOP não permitido para o CSOSN informado",
+      "o_que_significa": "NFC-e com CSOSN 102, 103, 300, 400 ou 900 exige CFOP 5.101, 5.102, 5.103, 5.104 ou 5.115.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12a-40 (NT 2015.002)"
+    },
+    {
+      "id": "N12a-44",
+      "origem": "MOC",
+      "modelos": [
+        "65"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "386",
+      "mensagem_sefaz": "Rejeição: CFOP não permitido para o CSOSN informado",
+      "o_que_significa": "NFC-e com CSOSN 500 exige CFOP 5.405, 5.656 ou 5.667.",
+      "excecoes": [],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12a-44 (NT 2015.002)"
+    },
+    {
+      "id": "N12a-70",
+      "origem": "MOC",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "obrigatória",
+      "rejeicao": "600",
+      "mensagem_sefaz": "Rejeição: CSOSN incompatível na operação com Não Contribuinte",
+      "o_que_significa": "Operação com não contribuinte (indIEDest=9) só aceita CSOSN 102, 103, 300, 400 e 500.",
+      "excecoes": [
+        "Não se aplica a NF-e de entrada (tpNF=0).",
+        "Não se aplica a conserto ou reparo (5.915, 5.916, 6.915, 6.916) nem a demonstração dentro do estado (5.912, 5.913).",
+        "Não se aplica a notas emitidas antes de 01/07/2016."
+      ],
+      "fonte": "MOC 7.0 Anexo I v7.03, regra N12a-70 (NT 2015.003)"
+    },
+    {
+      "id": "IT2023002-VIGENCIA",
+      "origem": "IT 2023.002",
+      "modelos": [
+        "55",
+        "65"
+      ],
+      "aplicacao": "tabela oficial",
+      "rejeicao": "",
+      "mensagem_sefaz": "",
+      "o_que_significa": "A data de emissão está fora do início/fim de vigência do CFOP na tabela oficial.",
+      "excecoes": [],
+      "fonte": "Tabela de CFOP do IT 2023.002 v2.10, colunas Início e Fim de vigência"
+    },
+    {
+      "id": "IT2023002-IBSCBS",
+      "origem": "IT 2023.002",
+      "modelos": [
+        "55"
+      ],
+      "aplicacao": "tabela oficial",
+      "rejeicao": "",
+      "mensagem_sefaz": "",
+      "o_que_significa": "Emitente contribuinte exclusivo do IBS/CBS usando CFOP com indExcIBSCBS=0 (não permitido na NF-e desse emitente).",
+      "excecoes": [],
+      "fonte": "Tabela de CFOP do IT 2023.002 v2.10, coluna indExcIBSCBS. O número da regra de validação e da rejeição vem de Nota Técnica posterior ao MOC 7.03 e não foi conferido na fonte primária."
+    },
+    {
+      "id": "AC-DADOS",
+      "origem": "AC",
+      "modelos": [
+        "55",
+        "65"
+      ],
+      "aplicacao": "conferência interna",
+      "rejeicao": "",
+      "mensagem_sefaz": "",
+      "o_que_significa": "Dado de entrada incompleto, contraditório ou código inexistente nas tabelas da skill.",
+      "excecoes": [],
+      "fonte": "Conferência interna da skill ac-fiscal-cfop"
+    },
+    {
+      "id": "AC-FORA-DO-MOC",
+      "origem": "AC",
+      "modelos": [
+        "55",
+        "65"
+      ],
+      "aplicacao": "conferência interna",
+      "rejeicao": "",
+      "mensagem_sefaz": "",
+      "o_que_significa": "Situação criada por Nota Técnica posterior ao MOC 7.03 (finalidade 5 ou 6, CST 02, 15, 53, 61): a skill não confere, o escritório confirma.",
+      "excecoes": [],
+      "fonte": "Conferência interna da skill ac-fiscal-cfop"
+    },
+    {
+      "id": "AC-949",
+      "origem": "AC",
+      "modelos": [
+        "55",
+        "65"
+      ],
+      "aplicacao": "conferência interna",
+      "rejeicao": "",
+      "mensagem_sefaz": "",
+      "o_que_significa": "CFOP x.949 (outra operação não especificada) só depois de descartar um CFOP específico.",
+      "excecoes": [],
+      "fonte": "Conferência interna da skill ac-fiscal-cfop"
+    },
+    {
+      "id": "AC-ST",
+      "origem": "AC",
+      "modelos": [
+        "55",
+        "65"
+      ],
+      "aplicacao": "conferência interna",
+      "rejeicao": "",
+      "mensagem_sefaz": "",
+      "o_que_significa": "Operação com substituição tributária depende do cadastro do produto (NCM/CEST) e da lei do estado.",
+      "excecoes": [],
+      "fonte": "Conferência interna da skill ac-fiscal-cfop"
+    }
+  ]
+}

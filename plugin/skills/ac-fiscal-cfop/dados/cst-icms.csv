@@ -1,0 +1,12 @@
+codigo,descricao_oficial,grupo_xml,em_portugues_simples,fonte
+00,Tributada integralmente.,N02,Paga o ICMS normal da operação.,"MOC 7.0 Anexo I v7.03, campo N12"
+10,Tributada e com cobrança do ICMS por substituição tributária,N03,Paga o ICMS próprio e retém o ICMS-ST da etapa seguinte (a empresa é a substituta).,"MOC 7.0 Anexo I v7.03, campo N12"
+20,Com redução de base de cálculo,N04,"Paga ICMS sobre uma base reduzida, por benefício previsto na lei do estado.","MOC 7.0 Anexo I v7.03, campo N12"
+30,Isenta ou não tributada e com cobrança do ICMS por substituição tributária,N05,"A operação própria não tem ICMS, mas há retenção de ICMS-ST.","MOC 7.0 Anexo I v7.03, campo N12"
+40,Isenta,N06,Isenta de ICMS por lei ou convênio.,"MOC 7.0 Anexo I v7.03, campo N12"
+41,Não tributada,N06,Fora da incidência do ICMS (exemplo: exportação).,"MOC 7.0 Anexo I v7.03, campo N12"
+50,Suspensão,N06,"ICMS suspenso, normalmente em remessa que vai voltar, conforme a lei do estado.","MOC 7.0 Anexo I v7.03, campo N12"
+51,Diferimento,N07,"ICMS adiado para uma etapa seguinte, conforme a lei do estado.","MOC 7.0 Anexo I v7.03, campo N12"
+60,ICMS cobrado anteriormente por substituição tributária,N08,A mercadoria já veio com o ICMS-ST pago antes (a empresa é a substituída).,"MOC 7.0 Anexo I v7.03, campo N12"
+70,Com redução de base de cálculo e cobrança do ICMS por substituição tributária,N09,"Base reduzida e, além disso, retenção de ICMS-ST.","MOC 7.0 Anexo I v7.03, campo N12"
+90,Outros,N10,Nenhuma das situações anteriores. Exige justificativa do escritório.,"MOC 7.0 Anexo I v7.03, campo N12"

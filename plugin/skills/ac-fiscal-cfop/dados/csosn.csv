@@ -1,0 +1,11 @@
+codigo,descricao_oficial,grupo_xml,em_portugues_simples,fonte
+101,Tributada pelo Simples Nacional com permissão de crédito.,N10c,Venda do Simples que permite ao comprador aproveitar crédito de ICMS (a nota informa o percentual de crédito).,"MOC 7.0 Anexo I v7.03, campo N12a"
+102,Tributada pelo Simples Nacional sem permissão de crédito.,N10d,Venda do Simples sem crédito de ICMS para o comprador.,"MOC 7.0 Anexo I v7.03, campo N12a"
+103,Isenção do ICMS no Simples Nacional para faixa de receita bruta.,N10d,"Isenção de ICMS para a faixa de receita da empresa, quando o estado concede.","MOC 7.0 Anexo I v7.03, campo N12a"
+201,Tributada pelo Simples Nacional com permissão de crédito e com cobrança do ICMS por Substituição Tributária,N10e,"Como o 101, e a empresa ainda retém o ICMS-ST (substituta).","MOC 7.0 Anexo I v7.03, campo N12a"
+202,Tributada pelo Simples Nacional sem permissão de crédito e com cobrança do ICMS por Substituição Tributária,N10f,"Como o 102, e a empresa ainda retém o ICMS-ST (substituta).","MOC 7.0 Anexo I v7.03, campo N12a"
+203,Isenção do ICMS no Simples Nacional para faixa de receita bruta e com cobrança do ICMS por Substituição Tributária,N10f,"Como o 103, e a empresa ainda retém o ICMS-ST (substituta).","MOC 7.0 Anexo I v7.03, campo N12a"
+300,Imune.,N10d,Operação imune de ICMS (exemplo: exportação).,"MOC 7.0 Anexo I v7.03, campo N12a"
+400,Não tributada pelo Simples Nacional,N10d,"Operação sem ICMS dentro do Simples, conforme a lei.","MOC 7.0 Anexo I v7.03, campo N12a"
+500,ICMS cobrado anteriormente por substituição tributária (substituído) ou por antecipação.,N10g,"A mercadoria já veio com ICMS-ST pago antes, ou o ICMS foi antecipado (a empresa é a substituída).","MOC 7.0 Anexo I v7.03, campo N12a"
+900,Outros,N10h,Nenhuma das situações anteriores. Exige justificativa do escritório.,"MOC 7.0 Anexo I v7.03, campo N12a"

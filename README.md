@@ -1,10 +1,10 @@
 # Kit da Academia de Contadores — Claude e Codex
 
-Vinte skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
+Vinte e uma skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
 
 ## Copie e cole no aplicativo em que deseja instalar
 
-> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte skills ao terminar.
+> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte e uma skills ao terminar.
 
 Cole o endereço inteiro, sem inserir espaço ou quebra de linha depois de `Academia-de-`.
 
@@ -53,11 +53,18 @@ Notas, XML, conferências e pré-apuração revisável.
 | Skill | Para que usar | Precisa de |
 |---|---|---|
 | `ac-fiscal` · Fiscal | Triagem fiscal, notas/XML, matriz de conferência e pré-apuração revisável. | — |
+| `ac-fiscal-cfop` · CFOP, CST e CSOSN (beta) | Diz qual CFOP e CST ou CSOSN usar numa NF-e ou NFC-e (venda, devolução, remessa, venda à ordem, ST), explica o código e a rejeição da SEFAZ, conferindo na tabela oficial versionada. A contadora aprova. | execução de código ligada |
 | `ac-notas-fiscais` · Notas fiscais (NFS-e) (beta) | Prepara o lote de NFS-e no Emissor Nacional ou do MEI, confere com a ficha do cliente e guarda número, PDF e XML como evidência. A emissão só acontece depois do ok da contadora. | navegador da contadora com o portal já aberto (Claude in Chrome) |
 
 <details><summary>Exemplo de pedido para <code>ac-fiscal</code></summary>
 
 > Use a skill ac-fiscal para montar um checklist de pré-apuração mensal. Liste documentos, conferências e pendências; não calcule imposto sem dados.
+
+</details>
+
+<details><summary>Exemplo de pedido para <code>ac-fiscal-cfop</code></summary>
+
+> Use a skill ac-fiscal-cfop: cliente do Simples vende mercadoria para revenda a outro estado, para empresa com IE. Qual CFOP e CSOSN?
 
 </details>
 
@@ -258,7 +265,7 @@ Veja [o guia detalhado e exemplos de pedidos](docs/01-GUIA-DA-ALUNA.md). As skil
 
 Peça: “Confira a versão publicada do kit e atualize minha instalação preservando personalizações.” O instalador Codex aceita repetir a mesma instalação sem duplicar; se encontrar conteúdo diferente, preserva tudo e informa o conflito antes de escrever. Atualizações precisam de comparação e backup. A publicação de uma release não atualiza contas automaticamente.
 
-Confira as vinte skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
+Confira as vinte e uma skills e abra uma conversa nova usando [o teste](docs/03-TESTE-EM-CONVERSA-NOVA.txt). A conexão Notion e a consulta externa da Reforma RAG são verificações separadas.
 
 ## Padrão de qualidade
 

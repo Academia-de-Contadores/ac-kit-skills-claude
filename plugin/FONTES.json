@@ -186,5 +186,14 @@
     "source_sha256": "0ac1e2ac83d705cc3afd1b041b2f1db10b0331a4fdfd51711a8ceced39e1d763",
     "exported_at": "2026-12-10",
     "base_conhecimento_commit": "2d9113688a1927c759837ca3c9599e5b402b16d7"
+  },
+  {
+    "repository": "ac-skills",
+    "commit": "591a3e5",
+    "url": "https://github.com/Academia-de-Contadores/ac-skills",
+    "skill": "ac-fiscal-cfop",
+    "exported_at": "2026-12-11",
+    "entrypoint_adapted": false,
+    "note": "Copiada sem alteração de skills/ac-fiscal-cfop do ac-skills (main de 11/12/2026)."
   }
 ]

@@ -1,3 +1,11 @@
+Pacote 1.7.0 — 11/12/2026
+
+NOVO (beta): ac-fiscal-cfop, consulta de CFOP e CST/CSOSN com a tabela oficial versionada (Informe Técnico 2023.002 v2.10, 619 códigos) e as rejeições da SEFAZ. Validada pela Day com casos reais no começo de dezembro; vinha só no plugin interno, e a ac-fiscal já mandava chamar essa skill.
+CORRIGIDO: a descrição da ac-fiscal agora fala de CFOP, CST, CSOSN, ICMS, ST e DIFAL e aponta para a ac-fiscal-cfop. Antes o Claude não usava o kit em pergunta de CFOP (caso da venda à ordem, 11/12).
+VALIDADO: autoteste da ac-fiscal-cfop (45 casos), conferência do catálogo, testes automatizados e build com vinte e uma skills.
+
+---
+
 Pacote 1.6.0 — 10/12/2026
 
 ATUALIZADO pela legislação de dezembro de 2026 e preparado para 2027 (auditoria de 07/12, aprovada pela AC e pela Day): ac-fiscal, ac-dp, ac-societario, ac-contabil, ac-irpf, ac-integra-contador, lancamentos-contabeis e as demais skills do escritório, exportadas do repositório de desenvolvimento. Principais pontos: fim do PIS e da Cofins e entrada da CBS em 01/01/2027, divisores da hora extra (220, 210 e 200) e jornada da EC 141/2026, licença-paternidade de 2027, CPRB de 2027, prazo da DCTFWeb, retenção de 10% sobre lucros acima de R$ 50 mil, CNPJ alfanumérico, autorização de acesso no lugar da procuração do e-CAC, FS12 nos PA 11 e 12/2026, Defis de 2026 e tabelas de 2027 onde a lei já define o valor.

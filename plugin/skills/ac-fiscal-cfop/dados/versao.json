@@ -1,0 +1,28 @@
+{
+  "cfop": {
+    "documento": "Tabela de CFOP do Informe Técnico 2023.002 v2.10",
+    "publicada_em": "2026-09-04",
+    "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=74KmX8poGpM=",
+    "capturada_em": "2026-11-30",
+    "total_codigos": 619,
+    "sha256_cfop_csv": "e0327aecd4977f7717bbce709456b6a6e67e88c2b67c21abb919fbb9cbdcc3a5",
+    "aprovada_por": "",
+    "aprovada_em": ""
+  },
+  "moc": {
+    "documento": "MOC 7.0 Anexo I, versão 7.03 (outubro de 2020)",
+    "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=J%20I%20v4eN00E=",
+    "capturado_em": "2026-11-30",
+    "usado_para": "cst-icms.csv, csosn.csv, origem.csv e regras-sefaz.json"
+  },
+  "indicadores": {
+    "documento": "Informe Técnico 2023.002 v2.10 (PDF que descreve as colunas da tabela)",
+    "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=GyPA/cEjrMk=",
+    "observacao": "O texto do Anexo II do Convênio SINIEF s/nº de 15/12/1970 prevalece sobre a tabela; consulta oficial no CONFAZ."
+  },
+  "matriz": {
+    "status": "RASCUNHO - validar com a responsável técnica",
+    "aprovada_por": "",
+    "aprovada_em": ""
+  }
+}
