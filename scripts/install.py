@@ -13,7 +13,7 @@ import tempfile
 from urllib.request import Request, urlopen
 import zipfile
 
-REPO = 'Academia-de-Contadores/ac-kit-skills-claude'
+REPO = 'Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao'
 ASSET = 'academia-skills-contabeis.zip'
 
 

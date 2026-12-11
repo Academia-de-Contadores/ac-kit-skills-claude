@@ -25,7 +25,7 @@ Não altere silenciosamente regras técnicas, dados, alíquotas, revisões profi
 
 ## Escolha a rota do aplicativo atual
 
-Para o kit Academia, leia https://raw.githubusercontent.com/Academia-de-Contadores/ac-kit-skills-claude/main/INSTALL.md. Use o endereço direto, não a busca do GitHub; normalize apenas espaços/quebras inseridos acidentalmente no endereço conhecido. Falha de rede não prova que o repositório seja privado.
+Para o kit Academia, leia https://raw.githubusercontent.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao/main/INSTALL.md. Use o endereço direto, não a busca do GitHub; normalize apenas espaços/quebras inseridos acidentalmente no endereço conhecido. Falha de rede não prova que o repositório seja privado.
 
 No Codex local, instale as pastas de skills no diretório do usuário confirmado pelo ambiente (padrão atual ~/.agents/skills; algumas instalações usam $CODEX_HOME/skills). Inspecione scripts antes de executá-los. O instalador oficial scripts/install.py --target codex verifica SHA-256 da release e preserva skills existentes diferentes. Não instale novamente em outra raiz se o mesmo nome já estiver carregado. Verifique todos os recursos e teste numa conversa nova. Isso não instala na conta em nuvem do ChatGPT.
 
@@ -69,9 +69,9 @@ Essas páginas documentam o produto; nomes de menus e disponibilidade devem ser 
 
 ## Atualizar o kit oficial da Academia
 
-Repositório: https://github.com/Academia-de-Contadores/ac-kit-skills-claude
-Última versão publicada: https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest
-Plugin: https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest/download/academia-skills-contabeis.zip
-Metadados: https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest/download/version.json
+Repositório: https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao
+Última versão publicada: https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao/releases/latest
+Plugin: https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao/releases/latest/download/academia-skills-contabeis.zip
+Metadados: https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao/releases/latest/download/version.json
 
 Quando a aluna pedir atualização do kit, compare a versão e o commit desses metadados com a instalação disponível. Se ela já tiver a mesma versão e commit, não reinstale. Se não conseguir inspecionar a instalação, declare a lacuna e conduza a conferência pela interface. Baixe somente uma versão publicada com sucesso. A branch main pode conter uma mudança que ainda está sendo validada. As novas versões são públicas, mas uma importação manual não se atualiza sozinha. Preserve personalizações e confirme substituições conflitantes antes de sobrescrevê-las. Um novo repositório independente pode ser instalado ao lado deste pacote.

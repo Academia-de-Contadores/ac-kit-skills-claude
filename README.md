@@ -1,10 +1,12 @@
 # Kit da Academia de Contadores — Claude e Codex
 
+> Este repositório se chamava `ac-kit-skills-claude` até 11/12/2026. Os links antigos continuam funcionando: o GitHub leva para cá.
+
 Vinte e uma skills, um link e um comando. O repositório é público; não precisa de conta no GitHub.
 
 ## Copie e cole no aplicativo em que deseja instalar
 
-> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte e uma skills ao terminar.
+> Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte e uma skills ao terminar.
 
 Cole o endereço inteiro, sem inserir espaço ou quebra de linha depois de `Academia-de-`.
 
@@ -20,10 +22,10 @@ Cole o endereço inteiro, sem inserir espaço ou quebra de linha depois de `Acad
 
 ## Downloads diretos, se o aplicativo precisar
 
-- [Plugin para Claude](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest/download/academia-skills-contabeis.zip)
-- [Kit completo com guias e ZIPs individuais](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest/download/KIT-ALUNAS-CLAUDE.zip)
-- [Instalador Codex](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest/download/install.py)
-- [Versão publicada](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/releases/latest)
+- [Plugin para Claude](https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao/releases/latest/download/academia-skills-contabeis.zip)
+- [Kit completo com guias e ZIPs individuais](https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao/releases/latest/download/KIT-ALUNAS-CLAUDE.zip)
+- [Instalador Codex](https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao/releases/latest/download/install.py)
+- [Versão publicada](https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao/releases/latest)
 
 O nome antigo `KIT-ALUNAS-CLAUDE.zip` foi mantido para não quebrar links existentes; ele contém as orientações para os dois aplicativos. Não envie o ZIP genérico do repositório como skill.
 
