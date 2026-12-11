@@ -4,7 +4,7 @@ Guia para alunas da Mentoria Master • pacote 1.4.3 • 27/11/2026
 
 ## Comece pelo comando único (Claude ou Codex)
 
-Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/ac-kit-skills-claude . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte e uma skills ao terminar.
+Instala o kit da Academia neste aplicativo: https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao . Leia INSTALL.md, identifique se está no Codex ou no Claude e execute a rota correspondente. Preserve minhas skills existentes e confira as vinte e uma skills ao terminar.
 
 O procedimento completo está em INSTALL.md no repositório e no kit. No Claude, a primeira rota é Personalizar > Plugins > Adicionar > Adicionar marketplace, informando o link do repositório, e instalar o plugin Academia. Se esse controle não existir, use o ZIP conforme abaixo. No Codex local, o assistente usa o instalador para a pasta de skills do usuário deste computador. Não precisa fazer o download manual antes de tentar o comando.
 

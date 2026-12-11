@@ -1,3 +1,10 @@
+Pacote 1.7.1 — 11/12/2026
+
+RENOMEADO: o repositório passa a se chamar skills-escritorio-contabil-autogerenciavel-ia-alunas-producao. Links, comandos de instalação e o instalador apontam para o nome novo. Os links antigos (ac-kit-skills-claude) continuam funcionando, porque o GitHub redireciona; o conteúdo das skills não mudou.
+VALIDADO: conferência do catálogo, testes automatizados e build.
+
+---
+
 Pacote 1.7.0 — 11/12/2026
 
 NOVO (beta): ac-fiscal-cfop, consulta de CFOP e CST/CSOSN com a tabela oficial versionada (Informe Técnico 2023.002 v2.10, 619 códigos) e as rejeições da SEFAZ. Validada pela Day com casos reais no começo de dezembro; vinha só no plugin interno, e a ac-fiscal já mandava chamar essa skill.

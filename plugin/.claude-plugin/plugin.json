@@ -1,10 +1,10 @@
 {
   "name": "academia-skills-contabeis",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "description": "Dezenove skills da Academia (Fiscal, CFOP e CST/CSOSN, Notas fiscais, DP, Contábil, Societário, Lançamentos e OFX, Assistente do escritório, Coleta de documentos, Portais do governo, Domínio, Integra Contador, IRPF, Processos, Conteúdo D.A.I., Reforma RAG, Concierge do Combo da Reforma Sem Surto, Entrada de Clientes e gestão no Notion), um assistente para instalações e atualizações por link e uma skill de feedback para a Academia.",
   "author": {
     "name": "Academia de Contadores"
   },
-  "homepage": "https://github.com/Academia-de-Contadores/ac-kit-skills-claude",
-  "repository": "https://github.com/Academia-de-Contadores/ac-kit-skills-claude"
+  "homepage": "https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao",
+  "repository": "https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao"
 }
