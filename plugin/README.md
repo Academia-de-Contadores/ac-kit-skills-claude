@@ -27,7 +27,7 @@ Inclui também ac-instalar-skills, assistente de instalação e atualização po
 No Claude Code 2.1.275 ou posterior:
 
 ```text
-/plugin install academia-skills-contabeis --marketplace Academia-de-Contadores/ac-kit-skills-claude
+/plugin install academia-skills-contabeis --marketplace Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao
 ```
 
-No Claude Chat/Cowork ou Codex, siga o [procedimento do kit](https://github.com/Academia-de-Contadores/ac-kit-skills-claude/blob/main/INSTALL.md).
+No Claude Chat/Cowork ou Codex, siga o [procedimento do kit](https://github.com/Academia-de-Contadores/skills-escritorio-contabil-autogerenciavel-ia-alunas-producao/blob/main/INSTALL.md).
