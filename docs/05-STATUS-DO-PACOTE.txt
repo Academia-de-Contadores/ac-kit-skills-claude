@@ -1,3 +1,8 @@
+Pacote 1.8.0 — 11/12/2026
+
+NOVO (beta): ac-calculadora-honorarios, a Calculadora de Honorários. Calcula o honorário pelo custo do escritório (método da Planilha de Precificação V2.0 da Day), confere a carteira, prepara reajuste, serviços extras, urgência do IRPF e projeto 6x1, com a conta aberta feita por script. Compara com a tabela praticada do Simples e as referências da área de membros, sempre com data. Depois da conta, manda o link da versão visual (daycontadora.com.br/calculadora-de-honorarios) já preenchido com os números.
+VALIDADO: 21 testes da calculadora (exemplos do manual e dos materiais da área de membros), versão visual conferida em 150 casos contra o script, conferência do catálogo e build com vinte e duas skills.
+
 Pacote 1.7.1 — 11/12/2026
 
 RENOMEADO: o repositório passa a se chamar skills-escritorio-contabil-autogerenciavel-ia-alunas-producao. Links, comandos de instalação e o instalador apontam para o nome novo. Os links antigos (ac-kit-skills-claude) continuam funcionando, porque o GitHub redireciona; o conteúdo das skills não mudou.

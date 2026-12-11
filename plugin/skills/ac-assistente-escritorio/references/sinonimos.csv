@@ -32,7 +32,7 @@ conciliacao,assunto,ac-contabil,conciliacao|conciliacoes|conciliar|conciliacao b
 ecd,assunto,ac-contabil,ecd|sped contabil
 honorarios,assunto,ac-financeiro-bpo,honorario|honorarios|mensalidade do cliente|mensalidades
 cobranca,assunto,ac-financeiro-bpo,cobranca|cobrancas|cobrar|inadimplencia|inadimplente|inadimplentes|atrasado|atrasados|em atraso|regua de cobranca
-precificacao,assunto,ac-financeiro-bpo,precificacao|precificar|quanto cobrar|preco do honorario|tabela de honorarios|custo por cliente|markup
+precificacao,assunto,ac-calculadora-honorarios,precificacao|precificar|quanto cobrar|preco do honorario|tabela de honorarios|custo por cliente|markup
 numerosescritorio,assunto,ac-financeiro-bpo,numeros do escritorio|fechamento mensal dos numeros|faturamento do escritorio|lucro do escritorio|caixa do escritorio
 orcamento,assunto,ac-comercial,orcamento|orcamentos|pedido de orcamento|pediu orcamento|cotacao|lead|leads
 objecao,assunto,ac-comercial,objecao|objecoes|achou caro|esta caro|ta caro|muito caro|pediu desconto|desconto|descontos

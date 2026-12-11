@@ -179,6 +179,14 @@
       "status": "beta",
       "requisitos": ["execução de código ligada"],
       "exemplo": "Use a skill ac-irpf para fazer a triagem de um contribuinte fictício com salário e aluguel."
+    },
+    "ac-calculadora-honorarios": {
+      "departamento": "gestao-e-processos",
+      "titulo": "Calculadora de Honorários",
+      "uso": "Calcula o honorário pelo custo do escritório (método da Planilha de Precificação V2.0 da Day), confere a carteira, prepara reajuste, avulsos, IRPF e respostas a objeções, com a conta aberta.",
+      "status": "beta",
+      "requisitos": ["execução de código ligada"],
+      "exemplo": "Use a skill ac-calculadora-honorarios. Quanto cobro de um cliente fictício do Simples, comércio, 80 notas emitidas, 120 recebidas, 2 contas e 3 funcionários? Custo hora R$ 55,84, deduções 9%, margem 25%."
     }
   }
 }

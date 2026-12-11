@@ -1,0 +1,56 @@
+{
+  "gerado_em": "2026-12-01T00:01:22+00:00",
+  "gerado_por": "scripts/resolver_fontes.py",
+  "base": "Academia-de-Contadores/ac-base-conhecimento",
+  "base_commit": "9f6989f90d859dcd272ca6f71c646bd6373bdc2a",
+  "aviso": "Só metadados e link. O texto das fontes fica na base; fonte com licença restrita não é copiada.",
+  "fontes": {
+    "dp:dp-014": {
+      "titulo": "Emenda Constitucional 141/2026 (fim da escala 6x1; 42h depois 40h; 2 repousos semanais)",
+      "orgao": "Congresso Nacional (Mesas da Câmara e do Senado)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+      "tipo": "lei",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "estável",
+      "vigencia_versao": "promulgada 16/10/2026 (DOU edição extra); art. 7º XIII/XV; transição: 42h após 2 meses e 40h após mais 1 ano",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "COM-08",
+        "FIN-03"
+      ]
+    },
+    "fiscal:FIS-KB-112": {
+      "titulo": "LC 214/2025 IBS/CBS/IS (compilada)",
+      "orgao": "Presidência da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "tipo": "lei",
+      "licenca": "ato oficial: domínio público (Lei 9.610 art. 8º IV)",
+      "atualizacao": "a cada ato (diária)",
+      "vigencia_versao": "",
+      "verificado_em": "2026-11-30",
+      "verificacao": "aberto",
+      "prioridade": "P3",
+      "pops": [
+        "COM-08",
+        "FIN-03"
+      ]
+    },
+    "dp:dp-238": {
+      "titulo": "Decreto 13.173/2026 (regulamenta a EC 141/2026: média mensal, 12x36, revezamento e divisores 210 e 200)",
+      "orgao": "Presidência da República",
+      "url": "https://legis.senado.leg.br/norma/44456556/publicacao/44457388",
+      "tipo": "decreto",
+      "licenca": "Domínio público: ato oficial (Lei 9.610/98 art. 8º IV)",
+      "atualizacao": "a cada alteração",
+      "vigencia_versao": "Decreto de 19/11/2026, em vigor na publicação (art. 7º)",
+      "verificado_em": "2026-12-10",
+      "verificacao": "aberto",
+      "prioridade": "P1",
+      "pops": [
+        "FIN-03"
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "_sobre": "Tabelas da área de membros da Academia (Waid) usadas pela Calculadora de Honorários. São referências do escritório da Day (Soluconte) e sugestões de material de aula, com data. Não são tabela de mercado nem preço obrigatório.",
+  "verificado_em": "2026-12-09",
+  "tabela_simples": {
+    "fonte": "ORIENTAÇÕES PARA PRECIFICAÇÃO.pdf e TABELA DE PREÇOS PRATICADOS PARA EMPRESAS DO SN.xlsx (Método CEO Contábil, Mód. 7, aula A5 Precificação Estratégica, Waid aula 2260)",
+    "inclui": "pró-labore e até 1 funcionário",
+    "adicional_por_funcionario": 47,
+    "funcionarios_incluidos": 1,
+    "faixas": [
+      {"de": 0, "ate": 30000, "rotulo": "até 30 mil", "min": 497, "max": 497},
+      {"de": 35000, "ate": 50000, "rotulo": "35 a 50 mil", "min": 597, "max": 597},
+      {"de": 55000, "ate": 80000, "rotulo": "55 a 80 mil", "min": 697, "max": 697},
+      {"de": 85000, "ate": 100000, "rotulo": "85 a 100 mil", "min": 797, "max": 897}
+    ],
+    "lacunas": "O material não cobre faturamento entre as faixas (30 a 35 mil, 50 a 55 mil, 80 a 85 mil), acima de 100 mil, Lucro Presumido, Lucro Real nem MEI, e não diz quando usar 797 ou 897."
+  },
+  "urgencia_irpf": {
+    "fonte": "01_Tabela-Honorarios-Urgencia.xlsx (Bônus IRPF Sem Surto, Waid aula 2487)",
+    "base_minima_recomendada": 197,
+    "regra": "A tabela rege os 5 dias úteis finais antes do prazo da Receita Federal.",
+    "niveis": [
+      {"chave": "normal", "quando": "5 ou mais dias antes do prazo", "acrescimo": 0},
+      {"chave": "4dias", "quando": "4 dias antes do prazo", "acrescimo": 0.30},
+      {"chave": "3dias", "quando": "3 dias antes do prazo", "acrescimo": 0.50},
+      {"chave": "2dias", "quando": "2 dias antes do prazo", "acrescimo": 0.75},
+      {"chave": "ultimo", "quando": "último dia do prazo (sem garantia de entrega)", "acrescimo": 1.00}
+    ]
+  },
+  "servicos_extras": {
+    "fonte": "TABELA_DE_CUSTOS_ADICIONAIS_-_SERVICOS_EXTRAS.pdf (Soluconte, atualizada em 07/07/2026; Método CEO Contábil, aula A5, Waid aula 2260)",
+    "urgencia_acrescimo": 0.50,
+    "urgencia_quando": "execução no mesmo dia ou fora da fila operacional",
+    "itens": [
+      {"chave": "guia-atualizacao-1", "grupo": "Guias e tributos", "servico": "Atualização de guia, 1ª atualização", "valor": 0, "forma": "cortesia", "a_partir_de": false},
+      {"chave": "guia-atualizacao", "grupo": "Guias e tributos", "servico": "Atualização de guia, 2ª atualização em diante", "valor": 30, "forma": "por guia", "a_partir_de": false},
+      {"chave": "guia-avulsa", "grupo": "Guias e tributos", "servico": "Emissão de guia avulsa fora da rotina mensal", "valor": 30, "forma": "por guia", "a_partir_de": false},
+      {"chave": "das-antigo", "grupo": "Guias e tributos", "servico": "Reemissão de DAS de períodos antigos", "valor": 30, "forma": "por competência", "a_partir_de": false},
+      {"chave": "levantamento-debitos", "grupo": "Guias e tributos", "servico": "Levantamento de débitos tributários (o primeiro sem custo, até 5 débitos)", "valor": 150, "forma": "por levantamento", "a_partir_de": false},
+      {"chave": "certidoes", "grupo": "Certidões", "servico": "Pacote de certidões federal, estadual, municipal e FGTS (uma grátis a cada 3 meses)", "valor": 150, "forma": "pacote", "a_partir_de": false},
+      {"chave": "simulacao-parcelamento", "grupo": "Parcelamentos", "servico": "Simulação de parcelamento", "valor": 100, "forma": "por simulação", "a_partir_de": false},
+      {"chave": "parcelamento-federal", "grupo": "Parcelamentos", "servico": "Parcelamento Receita Federal ou PGFN", "valor": 250, "forma": "por parcelamento", "a_partir_de": false},
+      {"chave": "parcelamento-estadual", "grupo": "Parcelamentos", "servico": "Parcelamento estadual", "valor": 250, "forma": "por parcelamento", "a_partir_de": false},
+      {"chave": "parcelamento-municipal", "grupo": "Parcelamentos", "servico": "Parcelamento municipal", "valor": 250, "forma": "por parcelamento", "a_partir_de": false},
+      {"chave": "reparcelamento", "grupo": "Parcelamentos", "servico": "Reparcelamento", "valor": 300, "forma": "por reparcelamento", "a_partir_de": false},
+      {"chave": "nota-avulsa", "grupo": "Fiscal", "servico": "Emissão de nota fiscal avulsa pelo escritório", "valor": 50, "forma": "por nota", "a_partir_de": false},
+      {"chave": "consulta-tributaria", "grupo": "Fiscal", "servico": "Consulta tributária simples, sem parecer formal", "valor": 200, "forma": "por demanda", "a_partir_de": false},
+      {"chave": "retificacao-atraso", "grupo": "Fiscal", "servico": "Retificação de apuração por informação enviada fora do prazo", "valor": 200, "forma": "por competência", "a_partir_de": false},
+      {"chave": "admissao-extra", "grupo": "Departamento pessoal", "servico": "Admissão extra fora do pacote contratado", "valor": 50, "forma": "por colaborador", "a_partir_de": false},
+      {"chave": "rescisao-extra", "grupo": "Departamento pessoal", "servico": "Rescisão extra fora do pacote contratado", "valor": 180, "forma": "por colaborador", "a_partir_de": false},
+      {"chave": "reprocessar-folha", "grupo": "Departamento pessoal", "servico": "Reprocessamento de folha por informação enviada fora do prazo", "valor": 150, "forma": "por competência", "a_partir_de": false},
+      {"chave": "holerite-2via", "grupo": "Departamento pessoal", "servico": "Segunda via de holerite", "valor": 30, "forma": "por documento", "a_partir_de": false},
+      {"chave": "informe-rendimentos", "grupo": "Departamento pessoal", "servico": "Informe de rendimentos de colaborador fora da entrega anual", "valor": 50, "forma": "por colaborador", "a_partir_de": false},
+      {"chave": "relatorio-folha", "grupo": "Departamento pessoal", "servico": "Relatório personalizado de folha", "valor": 100, "forma": "a partir de", "a_partir_de": true},
+      {"chave": "balancete", "grupo": "Contábil", "servico": "Balancete fora da rotina", "valor": 250, "forma": "por competência", "a_partir_de": false},
+      {"chave": "dre", "grupo": "Contábil", "servico": "DRE extraordinária", "valor": 250, "forma": "por relatório", "a_partir_de": false},
+      {"chave": "declaracao-faturamento", "grupo": "Contábil", "servico": "Declaração de faturamento", "valor": 80, "forma": "por declaração", "a_partir_de": false},
+      {"chave": "carta-banco", "grupo": "Contábil", "servico": "Carta para instituição financeira", "valor": 100, "forma": "por documento", "a_partir_de": false},
+      {"chave": "documentos-antigos", "grupo": "Contábil", "servico": "Levantamento de documentos contábeis antigos (até 12 meses)", "valor": 100, "forma": "até 12 meses", "a_partir_de": false},
+      {"chave": "pesquisa-documental", "grupo": "Contábil", "servico": "Pesquisa documental superior a 12 meses", "valor": 200, "forma": "a partir de", "a_partir_de": true},
+      {"chave": "viabilidade", "grupo": "Societário", "servico": "Pesquisa de viabilidade avulsa", "valor": 80, "forma": "por pesquisa", "a_partir_de": false},
+      {"chave": "contrato-2via", "grupo": "Societário", "servico": "Segunda via de contrato social", "valor": 50, "forma": "por documento", "a_partir_de": false},
+      {"chave": "regularizacao-cadastral", "grupo": "Societário", "servico": "Regularização cadastral simples", "valor": 150, "forma": "a partir de", "a_partir_de": true},
+      {"chave": "atualizacao-cadastro", "grupo": "Societário", "servico": "Atualização de cadastro em órgão público", "valor": 150, "forma": "a partir de", "a_partir_de": true},
+      {"chave": "consultivo-hora", "grupo": "Atendimento e consultivo", "servico": "Atendimento consultivo extraordinário", "valor": 350, "forma": "por hora", "a_partir_de": false},
+      {"chave": "reuniao-tecnica", "grupo": "Atendimento e consultivo", "servico": "Reunião técnica extraordinária", "valor": 350, "forma": "por hora", "a_partir_de": false},
+      {"chave": "fiscalizacao", "grupo": "Atendimento e consultivo", "servico": "Acompanhamento de fiscalização ou intimação", "valor": 500, "forma": "a partir de", "a_partir_de": true},
+      {"chave": "relatorio-banco", "grupo": "Atendimento e consultivo", "servico": "Relatório para banco, licitação ou financiamento", "valor": 300, "forma": "a partir de", "a_partir_de": true}
+    ]
+  },
+  "projeto_6x1": {
+    "fonte": "Como_precificar.pdf, Material 09 do Raio-X 6x1 Lucrativo (Waid aula 2679), v4 candidata de 30/10/2026",
+    "tipo": "projeto pago uma vez, fora do honorário mensal",
+    "piso": 500,
+    "funcionarios_no_piso": 5,
+    "por_funcionario_adicional": 50,
+    "implantacao_adicional": 300,
+    "acompanhamento_mensal_a_partir_de": 150,
+    "mais_de_uma_convencao_acrescimo": 0.20
+  }
+}

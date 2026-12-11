@@ -13,8 +13,10 @@ Gerado por `python3 scripts/check_catalogo.py --relatorio`. Os critérios estão
 | Escritório e execução | `ac-integra-contador` | 153 | 230 | 22 | sim | beta |
 | Escritório e execução | `ac-irpf` | 124 | 165 | 18 | sim | beta |
 | Escritório e execução | `ac-portais-governo` | 206 | 263 | 28 | sim | beta |
-| Fiscal | `ac-fiscal` | 142 | 206 | 676 | sim | description começa em inglês |
+| Fiscal | `ac-fiscal` | 142 | 432 | 676 | sim | ok |
+| Fiscal | `ac-fiscal-cfop` | 112 | 533 | 25 | não | sem cenários de teste; beta |
 | Fiscal | `ac-notas-fiscais` | 151 | 270 | 67 | sim | beta |
+| Gestão e Processos do Escritório | `ac-calculadora-honorarios` | 63 | 604 | 26 | sim | beta |
 | Gestão e Processos do Escritório | `ac-entrada-clientes` | 99 | 289 | 27 | sim | description começa em inglês; beta |
 | Gestão e Processos do Escritório | `ac-processos-escritorio` | 94 | 145 | 83 | sim | description começa em inglês |
 | Gestão e Processos do Escritório | `notion-home-negocio` | 55 | 461 | 8 | não | sem cenários de teste |
@@ -34,7 +36,7 @@ Nenhum.
 - ac-dp: description começa em inglês ('Use when...'); padronizar em português
 - ac-entrada-clientes: description começa em inglês ('Use when...'); padronizar em português
 - ac-estrategista-conteudo-dai: description começa em inglês ('Use when...'); padronizar em português
-- ac-fiscal: description começa em inglês ('Use when...'); padronizar em português
+- ac-fiscal-cfop: sem pasta evaluations/ com cenários de teste
 - ac-instalar-skills: sem pasta evaluations/ com cenários de teste
 - ac-processos-escritorio: description começa em inglês ('Use when...'); padronizar em português
 - ac-societario: description começa em inglês ('Use when...'); padronizar em português

@@ -1,0 +1,19 @@
+{
+  "_fonte": "Exemplo do Manual da Planilha de Precificação V2.0 (valores fictícios de demonstração)",
+  "custos": {
+    "equipe": [
+      {"nome": "sócia", "salario": 6000, "encargos": 0, "beneficios": 0, "producao": true, "horas_mes": 120},
+      {"nome": "analista", "salario": 3200, "encargos": 0.32, "beneficios": 650, "producao": true, "horas_mes": 176},
+      {"nome": "assistente de DP", "salario": 2600, "encargos": 0.32, "beneficios": 650, "producao": true, "horas_mes": 176}
+    ],
+    "despesas_fixas": {"aluguel": 1800, "energia e água": 250, "internet e telefone": 200, "sistema contábil": 900,
+                       "outros softwares": 300, "certificado e anuidades": 80, "marketing": 500, "material": 150,
+                       "cursos": 400, "tarifas": 80, "equipamentos": 150},
+    "percentuais": {"imposto": 0.06, "comissoes": 0, "inadimplencia": 0.03, "reserva": 0},
+    "tempo_produtivo": 0.75
+  },
+  "margem": 0.25,
+  "cliente": {"cliente": "Tech Fictícia Ltda", "regime": "simples", "atividade": "comercio", "complexidade": "normal",
+              "fiscal": true, "contabil": true, "dp": true, "notas_emitidas": 80, "notas_recebidas": 120,
+              "contas": 2, "funcionarios": 3, "adicionais": ["relatorio_gerencial"]}
+}
