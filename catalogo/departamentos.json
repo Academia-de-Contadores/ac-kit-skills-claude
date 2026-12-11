@@ -20,6 +20,14 @@
       "requisitos": [],
       "exemplo": "Use a skill ac-fiscal para montar um checklist de pré-apuração mensal. Liste documentos, conferências e pendências; não calcule imposto sem dados."
     },
+    "ac-fiscal-cfop": {
+      "departamento": "fiscal",
+      "titulo": "CFOP, CST e CSOSN",
+      "uso": "Diz qual CFOP e CST ou CSOSN usar numa NF-e ou NFC-e (venda, devolução, remessa, venda à ordem, ST), explica o código e a rejeição da SEFAZ, conferindo na tabela oficial versionada. A contadora aprova.",
+      "status": "beta",
+      "requisitos": ["execução de código ligada"],
+      "exemplo": "Use a skill ac-fiscal-cfop: cliente do Simples vende mercadoria para revenda a outro estado, para empresa com IE. Qual CFOP e CSOSN?"
+    },
     "ac-reforma-tributaria-rag": {
       "departamento": "reforma-tributaria",
       "titulo": "Reforma com consulta à base Day",

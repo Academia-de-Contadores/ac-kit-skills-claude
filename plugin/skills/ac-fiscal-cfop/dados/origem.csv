@@ -1,0 +1,10 @@
+codigo,descricao_oficial,fonte
+0,"Nacional, exceto as indicadas nos códigos 3, 4, 5 e 8","MOC 7.0 Anexo I v7.03, campo N11"
+1,"Estrangeira - Importação direta, exceto a indicada no código 6","MOC 7.0 Anexo I v7.03, campo N11"
+2,"Estrangeira - Adquirida no mercado interno, exceto a indicada no código 7","MOC 7.0 Anexo I v7.03, campo N11"
+3,"Nacional, mercadoria ou bem com Conteúdo de Importação superior a 40% e inferior ou igual a 70%","MOC 7.0 Anexo I v7.03, campo N11"
+4,"Nacional, cuja produção tenha sido feita em conformidade com os processos produtivos básicos de que tratam as legislações citadas nos Ajustes","MOC 7.0 Anexo I v7.03, campo N11"
+5,"Nacional, mercadoria ou bem com Conteúdo de Importação inferior ou igual a 40%","MOC 7.0 Anexo I v7.03, campo N11"
+6,"Estrangeira - Importação direta, sem similar nacional, constante em lista da CAMEX e gás natural","MOC 7.0 Anexo I v7.03, campo N11"
+7,"Estrangeira - Adquirida no mercado interno, sem similar nacional, constante lista CAMEX e gás natural","MOC 7.0 Anexo I v7.03, campo N11"
+8,"Nacional, mercadoria ou bem com Conteúdo de Importação superior a 70%","MOC 7.0 Anexo I v7.03, campo N11"

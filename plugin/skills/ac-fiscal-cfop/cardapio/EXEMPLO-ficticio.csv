@@ -1,0 +1,6 @@
+cliente,operacao,sentido,destino,destinatario,modelo,regime,finalidade,cfop,csosn,cst,origem,observacao,aprovado_por,aprovado_em,revisar_em
+EXEMPLO Comércio de Peças (fictício),Venda de peça de revenda para oficina com inscrição estadual no mesmo estado,saida,interna,contribuinte,55,simples,1,5.102,102,,0,,EXEMPLO (fictício),2026-11-30,2027-05-31
+EXEMPLO Comércio de Peças (fictício),Venda de peça de revenda para oficina com inscrição estadual em outro estado,saida,interestadual,contribuinte,55,simples,1,6.102,102,,0,,EXEMPLO (fictício),2026-11-30,2027-05-31
+EXEMPLO Comércio de Peças (fictício),Venda no balcão com cupom (NFC-e) de peça sem substituição tributária,saida,interna,nao_contribuinte,65,simples,1,5.102,102,,0,,EXEMPLO (fictício),2026-11-30,2027-05-31
+EXEMPLO Comércio de Peças (fictício),Venda no balcão com cupom (NFC-e) de peça com ICMS-ST já pago na compra,saida,interna,nao_contribuinte,65,simples,1,5.405,500,,0,Só para peças cadastradas com ST pelo escritório,EXEMPLO (fictício),2026-11-30,2027-05-31
+EXEMPLO Comércio de Peças (fictício),Devolução ao fornecedor de peça comprada para revenda no mesmo estado,saida,interna,contribuinte,55,simples,4,5.202,,,0,Finalidade 4 e nota de compra referenciada. CSOSN acompanha a nota de compra: o escritório define antes de aprovar.,,,

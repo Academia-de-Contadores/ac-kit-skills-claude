@@ -1,6 +1,6 @@
 ---
 name: ac-fiscal
-description: Use when contadores precisam triar rotinas fiscais brasileiras, conferir notas ou XML, preparar pré-apuração, investigar portais, regularização ou classificação fiscal sem concluir decisão tributária final.
+description: Use quando a contadora pedir orientação fiscal do dia a dia, como triar rotinas fiscais, conferir notas ou XML, preparar pré-apuração, investigar portais, regularização, ICMS, ST, DIFAL ou classificação fiscal. Para escolher CFOP, CST ou CSOSN de uma operação (venda, devolução, remessa, venda à ordem, bonificação) ou entender rejeição da SEFAZ por esses códigos, chame a skill ac-fiscal-cfop. Não conclui decisão tributária final.
 ---
 
 # Fiscal

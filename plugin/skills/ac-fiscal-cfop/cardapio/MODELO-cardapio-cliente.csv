@@ -1,0 +1,3 @@
+cliente,operacao,sentido,destino,destinatario,modelo,regime,finalidade,cfop,csosn,cst,origem,observacao,aprovado_por,aprovado_em,revisar_em
+NOME DO CLIENTE,Venda de mercadoria de revenda para empresa com inscrição estadual no mesmo estado,saida,interna,contribuinte,55,simples,1,5.102,102,,0,,,,
+NOME DO CLIENTE,Venda no balcão com cupom (NFC-e),saida,interna,nao_contribuinte,65,simples,1,5.102,102,,0,,,,
